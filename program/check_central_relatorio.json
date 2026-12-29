@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-29 00:56:18 -03",
+  "gerado_em": "2026-12-29 00:57:50 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 25105,
+    "catalogo_total": 25108,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,19 +14,94 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 21083
+    "restantes": 21061
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 21083",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 21061",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "english-zero-article-institutions-routines-transport-expressions",
-      "title": "English Zero Article with Institutions Routines and Transport Expressions",
+      "slug": "binary-search-trees-ordered-keys-traversals-deletion-degeneration",
+      "title": "Binary Search Trees: Ordered Keys, Traversals, Deletion Cases and Degeneration",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/binary-search-trees-ordered-keys-traversals-deletion-degeneration/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "dns-resolution-recursive-queries-caching-ttl-record-types",
+      "title": "DNS Resolution: Recursive Queries, Caching, Time to Live and Record Types",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/dns-resolution-recursive-queries-caching-ttl-record-types/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "merge-sort-divide-conquer-stability-recurrence-external-sorting",
+      "title": "Merge Sort: Divide and Conquer, Stability, Recurrence Costs and External Sorting",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/merge-sort-divide-conquer-stability-recurrence-external-sorting/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "relational-normalisation-functional-dependencies-normal-forms-anomalies",
+      "title": "Relational Normalisation: Functional Dependencies, Normal Forms, Anomalies and Decomposition",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/relational-normalisation-functional-dependencies-normal-forms-anomalies/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "virtual-memory-paging-page-tables-tlb-thrashing",
+      "title": "Virtual Memory and Paging: Page Tables, Translation Lookaside Buffers and Thrashing",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/virtual-memory-paging-page-tables-tlb-thrashing/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "english-apposition-nonfinite-clauses-sentence-compression",
+      "title": "English Apposition and Nonfinite Clauses in Sentence Compression",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/english-zero-article-institutions-routines-transport-expressions/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/english-apposition-nonfinite-clauses-sentence-compression/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -38,10 +113,25 @@
       "erros": []
     },
     {
-      "slug": "iceland-volcanic-eruptions-ash-aviation-tourism-hazard-management",
-      "title": "Iceland Volcanic Eruptions Ash Aviation and Tourism Hazard Management",
+      "slug": "english-ellipsis-substitution-cohesion-spoken-written-texts",
+      "title": "English Ellipsis and Substitution for Cohesion in Spoken and Written Texts",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/english-ellipsis-substitution-cohesion-spoken-written-texts/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "lake-baikal-warming-endemic-species-shoreline-development",
+      "title": "Lake Baikal Warming Endemic Species and Shoreline Development",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/iceland-volcanic-eruptions-ash-aviation-tourism-hazard-management/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/lake-baikal-warming-endemic-species-shoreline-development/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -53,10 +143,10 @@
       "erros": []
     },
     {
-      "slug": "complex-numbers-polar-form-modulus-argument-de-moivre-roots",
-      "title": "Complex Numbers in Polar Form: Modulus, Argument, De Moivre Powers and Roots",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/complex-numbers-polar-form-modulus-argument-de-moivre-roots/",
+      "slug": "madagascar-deforestation-erosion-baobab-forest-survival",
+      "title": "Madagascar Deforestation Erosion and Baobab Forest Survival",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/madagascar-deforestation-erosion-baobab-forest-survival/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -68,10 +158,10 @@
       "erros": []
     },
     {
-      "slug": "determinants-matrix-inverses-signed-area-singularity-linear-systems",
-      "title": "Determinants and Matrix Inverses: Signed Area, Singularity and Linear Systems",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/determinants-matrix-inverses-signed-area-singularity-linear-systems/",
+      "slug": "tigris-euphrates-dams-marsh-restoration-livelihoods-iraq",
+      "title": "Tigris Euphrates Dams Marsh Restoration and Livelihoods in Iraq",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/tigris-euphrates-dams-marsh-restoration-livelihoods-iraq/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -83,100 +173,10 @@
       "erros": []
     },
     {
-      "slug": "sine-cosine-laws-triangle-solutions-ambiguous-cases-surveying",
-      "title": "The Sine and Cosine Laws: Triangle Solutions, Ambiguous Cases and Surveying",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/sine-cosine-laws-triangle-solutions-ambiguous-cases-surveying/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "graph-traversal-breadth-first-depth-first-topological-order",
-      "title": "Graph Traversal: Breadth-First Search, Depth-First Search and Topological Order",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/graph-traversal-breadth-first-depth-first-topological-order/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "hamming-codes-parity-checks-minimum-distance-single-error-correction",
-      "title": "Hamming Codes: Parity Checks, Minimum Distance and Single-Error Correction",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/hamming-codes-parity-checks-minimum-distance-single-error-correction/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "huffman-coding-prefix-codes-entropy-bounds-compression-tradeoffs",
-      "title": "Huffman Coding: Prefix Codes, Entropy Bounds and Compression Trade-offs",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/huffman-coding-prefix-codes-entropy-bounds-compression-tradeoffs/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "public-key-cryptography-rsa-diffie-hellman-factoring-assumptions",
-      "title": "Public-Key Cryptography: RSA, Diffie-Hellman Exchange and Factoring Assumptions",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/public-key-cryptography-rsa-diffie-hellman-factoring-assumptions/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "threads-race-conditions-mutexes-deadlock-safe-shared-state",
-      "title": "Threads and Race Conditions: Mutexes, Deadlock and Safe Shared State",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/threads-race-conditions-mutexes-deadlock-safe-shared-state/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "arcade-vehicle-handling-drift-physics-collision-forgiveness-track-reading",
-      "title": "Arcade Vehicle Handling: Drift Physics, Collision Forgiveness and Track Reading",
+      "slug": "badge-break-room-union-organising-quality-assurance-testers-studios",
+      "title": "Badge and Break Room: Union Organising among Quality Assurance Testers in Game Studios",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/arcade-vehicle-handling-drift-physics-collision-forgiveness-track-reading/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/badge-break-room-union-organising-quality-assurance-testers-studios/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -188,10 +188,10 @@
       "erros": []
     },
     {
-      "slug": "character-creator-design-appearance-options-identity-expression-default-bias",
-      "title": "Character Creator Design: Appearance Options, Identity Expression and Default Bias",
+      "slug": "keys-before-launch-creator-coverage-embargoes-preview-access-marketing",
+      "title": "Keys before Launch: Creator Coverage, Embargoes and Preview Access in Game Marketing",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/character-creator-design-appearance-options-identity-expression-default-bias/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/keys-before-launch-creator-coverage-embargoes-preview-access-marketing/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -203,10 +203,10 @@
       "erros": []
     },
     {
-      "slug": "dungeon-affix-design-rotating-modifiers-timed-runs-group-composition",
-      "title": "Dungeon Affix Design: Rotating Modifiers, Timed Runs and Group Composition",
+      "slug": "one-price-many-wallets-regional-pricing-currency-crises-access-games",
+      "title": "One Price, Many Wallets: Regional Pricing, Currency Crises and Access to Games",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/dungeon-affix-design-rotating-modifiers-timed-runs-group-composition/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/one-price-many-wallets-regional-pricing-currency-crises-access-games/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -218,10 +218,10 @@
       "erros": []
     },
     {
-      "slug": "extraction-shooter-design-stash-risk-extraction-points-gear-fear",
-      "title": "Extraction Shooter Design: Stash Risk, Extraction Points and Gear Fear",
+      "slug": "season-ticket-battle-passes-fear-missing-out-calendar-driven-play",
+      "title": "The Season Ticket: Battle Passes, Fear of Missing Out and Calendar-Driven Play",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/extraction-shooter-design-stash-risk-extraction-points-gear-fear/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/season-ticket-battle-passes-fear-missing-out-calendar-driven-play/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -233,10 +233,10 @@
       "erros": []
     },
     {
-      "slug": "fighting-game-wakeup-pressure-okizeme-throw-breaks-defensive-options",
-      "title": "Fighting Game Wakeup Pressure: Okizeme, Throw Breaks and Defensive Options",
+      "slug": "shirts-plush-limited-drops-merchandise-economies-fan-identity",
+      "title": "Shirts, Plush and Limited Drops: Merchandise Economies and Fan Identity around Game Franchises",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/fighting-game-wakeup-pressure-okizeme-throw-breaks-defensive-options/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/shirts-plush-limited-drops-merchandise-economies-fan-identity/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -248,10 +248,10 @@
       "erros": []
     },
     {
-      "slug": "horde-mode-direction-spawn-budgets-special-enemies-recovery-valleys",
-      "title": "Horde Mode Direction: Spawn Budgets, Special Enemies and Recovery Valleys",
+      "slug": "trophies-livestream-award-shows-announcements-marketing-calendar-games",
+      "title": "Trophies on a Livestream: Award Shows, Announcements and the Marketing Calendar of Games",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/horde-mode-direction-spawn-budgets-special-enemies-recovery-valleys/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/trophies-livestream-award-shows-announcements-marketing-calendar-games/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -263,10 +263,10 @@
       "erros": []
     },
     {
-      "slug": "survival-horror-sanity-systems-perception-distortion-safe-rooms-scarce-saves",
-      "title": "Survival Horror Sanity Systems: Perception Distortion, Safe Rooms and Scarce Saves",
+      "slug": "unpaid-archivists-fan-wikis-lore-documentation-community-knowledge-work",
+      "title": "The Unpaid Archivists: Fan Wikis, Lore Documentation and Community Knowledge Work",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/survival-horror-sanity-systems-perception-distortion-safe-rooms-scarce-saves/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/unpaid-archivists-fan-wikis-lore-documentation-community-knowledge-work/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -278,10 +278,10 @@
       "erros": []
     },
     {
-      "slug": "captains-of-the-sands-pedro-bala-bahia-amado",
-      "title": "Captains of the Sands and the Children the City Abandons: Pedro Bala and Bahia in Amado",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/captains-of-the-sands-pedro-bala-bahia-amado/",
+      "slug": "english-causative-have-get-services-responsibility-instruction",
+      "title": "English Causative Have and Get, Services and Responsibility in Instruction",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/english-causative-have-get-services-responsibility-instruction/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -293,10 +293,10 @@
       "erros": []
     },
     {
-      "slug": "left-hand-darkness-genly-estraven-gender-leguin",
-      "title": "The Left Hand of Darkness and the Envoy Who Misreads: Genly, Estraven, and Gender in Le Guin",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/left-hand-darkness-genly-estraven-gender-leguin/",
+      "slug": "english-demonstratives-deixis-reference-spoken-interaction",
+      "title": "English Demonstratives, Deixis and Reference in Spoken Interaction",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/english-demonstratives-deixis-reference-spoken-interaction/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,10 +308,10 @@
       "erros": []
     },
     {
-      "slug": "name-of-the-rose-william-adso-library-eco",
-      "title": "The Name of the Rose and the Library That Kills: William, Adso, and Signs in Eco",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/name-of-the-rose-william-adso-library-eco/",
+      "slug": "english-prepositions-time-scheduling-instruction-learners",
+      "title": "English Prepositions of Time and Scheduling Instruction for Learners",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/english-prepositions-time-scheduling-instruction-learners/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,10 +323,10 @@
       "erros": []
     },
     {
-      "slug": "arithmetic-geometric-progressions-term-formulas-series-sums-limits",
-      "title": "Arithmetic and Geometric Progressions: Term Formulas, Series Sums and Growth Limits",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/arithmetic-geometric-progressions-term-formulas-series-sums-limits/",
+      "slug": "rydberg-atom-electric-field-electrometry",
+      "title": "Rydberg Atoms Measuring Weak Electric Fields Precisely",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/rydberg-atom-electric-field-electrometry/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,10 +338,10 @@
       "erros": []
     },
     {
-      "slug": "normal-distribution-standardisation-tail-areas-bell-curves-mislead",
-      "title": "The Normal Distribution: Standardisation, Tail Areas and When Bell Curves Mislead",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/normal-distribution-standardisation-tail-areas-bell-curves-mislead/",
+      "slug": "lake-chad-shrinkage-pastoral-mobility-fishing-livelihoods",
+      "title": "Lake Chad Shrinkage, Pastoral Mobility and Fishing Livelihoods",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/lake-chad-shrinkage-pastoral-mobility-fishing-livelihoods/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +353,10 @@
       "erros": []
     },
     {
-      "slug": "pythagorean-theorem-right-triangles-converse-distance-integer-triples",
-      "title": "The Pythagorean Theorem: Right Triangles, Converse Tests, Distance and Integer Triples",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/pythagorean-theorem-right-triangles-converse-distance-integer-triples/",
+      "slug": "sahel-farmer-managed-natural-regeneration-dryland-restoration",
+      "title": "Sahel Farmer Managed Natural Regeneration and Dryland Restoration",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/sahel-farmer-managed-natural-regeneration-dryland-restoration/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +368,10 @@
       "erros": []
     },
     {
-      "slug": "quadratic-formula-discriminant-completing-square-root-behaviour",
-      "title": "The Quadratic Formula: Discriminants, Completing the Square and Root Behaviour",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/quadratic-formula-discriminant-completing-square-root-behaviour/",
+      "slug": "yangtze-sediment-trapping-dams-delta-erosion-china",
+      "title": "Yangtze Sediment Trapping by Dams and Delta Erosion in China",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/yangtze-sediment-trapping-dams-delta-erosion-china/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +383,10 @@
       "erros": []
     },
     {
-      "slug": "vectors-dot-product-magnitude-angles-projections-work",
-      "title": "Vectors and the Dot Product: Magnitude, Angles, Projections and Work",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/vectors-dot-product-magnitude-angles-projections-work/",
+      "slug": "play-on-our-terms-indigenous-developers-decolonial-games",
+      "title": "Play on Our Terms: Indigenous Developers and Decolonial Game Design",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/play-on-our-terms-indigenous-developers-decolonial-games/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

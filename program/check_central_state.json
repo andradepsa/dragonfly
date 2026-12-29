@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 25105,
+  "catalog_total": 25108,
   "checked_total": 24472,
-  "failed": 20438,
-  "passed": 4034,
-  "remaining_never_checked": 633,
-  "updated_at": "2026-12-29T03:56:18Z"
+  "failed": 20413,
+  "passed": 4059,
+  "remaining_never_checked": 636,
+  "updated_at": "2026-12-29T03:57:50Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -27971,15 +27971,12 @@
   },
   "badge-break-room-union-organising-quality-assurance-testers-studios": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/badge-break-room-union-organising-quality-assurance-testers-studios/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T03:57:50Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/badge-break-room-union-organising-quality-assurance-testers-studios/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/badge-break-room-union-organising-quality-assurance-testers-studios/"
-   ],
+   "errors": [],
    "fingerprint": "b60e5528963a2880",
    "published_at": "2026-12-24T21:21:56Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Badge and Break Room: Union Organising among Quality Assurance Testers in Game Studios"
   },
   "badges-and-credentialing-in-learning-games-skill-badges-portfolios-and-open-credentials": {
@@ -36145,15 +36142,12 @@
   },
   "binary-search-trees-ordered-keys-traversals-deletion-degeneration": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/binary-search-trees-ordered-keys-traversals-deletion-degeneration/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T03:57:50Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/binary-search-trees-ordered-keys-traversals-deletion-degeneration/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/binary-search-trees-ordered-keys-traversals-deletion-degeneration/"
-   ],
+   "errors": [],
    "fingerprint": "66fd5805b6f04f9e",
    "published_at": "2026-12-24T21:23:18Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Binary Search Trees: Ordered Keys, Traversals, Deletion Cases and Degeneration"
   },
   "bind-point-relocation-cooldown-home-location-travel-friction-design": {
@@ -92000,15 +91994,12 @@
   },
   "dns-resolution-recursive-queries-caching-ttl-record-types": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/dns-resolution-recursive-queries-caching-ttl-record-types/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T03:57:50Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/dns-resolution-recursive-queries-caching-ttl-record-types/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/dns-resolution-recursive-queries-caching-ttl-record-types/"
-   ],
+   "errors": [],
    "fingerprint": "89e04cd9a995b3a7",
    "published_at": "2026-12-24T21:23:18Z",
-   "status": "fail",
+   "status": "pass",
    "title": "DNS Resolution: Recursive Queries, Caching, Time to Live and Record Types"
   },
   "dns-resolver-caching-delays-after-a-school-website-address-change": {
@@ -102265,15 +102256,12 @@
   },
   "english-apposition-nonfinite-clauses-sentence-compression": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/english-apposition-nonfinite-clauses-sentence-compression/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T03:57:50Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/english-apposition-nonfinite-clauses-sentence-compression/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/english-apposition-nonfinite-clauses-sentence-compression/"
-   ],
+   "errors": [],
    "fingerprint": "5e9ac3ff1a875e3b",
    "published_at": "2026-12-24T21:23:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "English Apposition and Nonfinite Clauses in Sentence Compression"
   },
   "english-at-rural-produce-markets-grading-prices-crates-and-transport-negotiations": {
@@ -102455,15 +102443,12 @@
   },
   "english-causative-have-get-services-responsibility-instruction": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/english-causative-have-get-services-responsibility-instruction/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T03:57:50Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/english-causative-have-get-services-responsibility-instruction/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/english-causative-have-get-services-responsibility-instruction/"
-   ],
+   "errors": [],
    "fingerprint": "67c2669a82a028ff",
    "published_at": "2026-12-24T21:19:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "English Causative Have and Get, Services and Responsibility in Instruction"
   },
   "english-chant-lyrics-exchange-students-rowing-regatta": {
@@ -102704,15 +102689,12 @@
   },
   "english-demonstratives-deixis-reference-spoken-interaction": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/english-demonstratives-deixis-reference-spoken-interaction/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T03:57:50Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/english-demonstratives-deixis-reference-spoken-interaction/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/english-demonstratives-deixis-reference-spoken-interaction/"
-   ],
+   "errors": [],
    "fingerprint": "5cd30e6c4a2746b7",
    "published_at": "2026-12-24T21:19:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "English Demonstratives, Deixis and Reference in Spoken Interaction"
   },
   "english-department-heads-curriculum-mapping-lesson-observations-moderation-meetings": {
@@ -102806,15 +102788,12 @@
   },
   "english-ellipsis-substitution-cohesion-spoken-written-texts": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/english-ellipsis-substitution-cohesion-spoken-written-texts/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T03:57:50Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/english-ellipsis-substitution-cohesion-spoken-written-texts/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/english-ellipsis-substitution-cohesion-spoken-written-texts/"
-   ],
+   "errors": [],
    "fingerprint": "fea8ec3d407cce18",
    "published_at": "2026-12-24T21:23:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "English Ellipsis and Substitution for Cohesion in Spoken and Written Texts"
   },
   "english-even-focus-particle-scalar-presupposition-additivity": {
@@ -103883,15 +103862,12 @@
   },
   "english-prepositions-time-scheduling-instruction-learners": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/english-prepositions-time-scheduling-instruction-learners/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T03:57:50Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/english-prepositions-time-scheduling-instruction-learners/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/english-prepositions-time-scheduling-instruction-learners/"
-   ],
+   "errors": [],
    "fingerprint": "6e3e4168b63b8e15",
    "published_at": "2026-12-24T21:19:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "English Prepositions of Time and Scheduling Instruction for Learners"
   },
   "english-preregistration-registered-reports-hypotheses-analysis-plans": {
@@ -157436,15 +157412,12 @@
   },
   "keys-before-launch-creator-coverage-embargoes-preview-access-marketing": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/keys-before-launch-creator-coverage-embargoes-preview-access-marketing/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T03:57:50Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/keys-before-launch-creator-coverage-embargoes-preview-access-marketing/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/keys-before-launch-creator-coverage-embargoes-preview-access-marketing/"
-   ],
+   "errors": [],
    "fingerprint": "54955e1201b9a25f",
    "published_at": "2026-12-24T21:21:56Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Keys before Launch: Creator Coverage, Embargoes and Preview Access in Game Marketing"
   },
   "keys-handover-message-named-actor-receipt-signature-audit-portuguese": {
@@ -160252,15 +160225,12 @@
   },
   "lake-baikal-warming-endemic-species-shoreline-development": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/lake-baikal-warming-endemic-species-shoreline-development/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T03:57:50Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/lake-baikal-warming-endemic-species-shoreline-development/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/lake-baikal-warming-endemic-species-shoreline-development/"
-   ],
+   "errors": [],
    "fingerprint": "199dd1e1a6d6c7c5",
    "published_at": "2026-12-24T21:23:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Lake Baikal Warming Endemic Species and Shoreline Development"
   },
   "lake-balkhash-ili-inflow-china": {
@@ -160278,15 +160248,12 @@
   },
   "lake-chad-shrinkage-pastoral-mobility-fishing-livelihoods": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/lake-chad-shrinkage-pastoral-mobility-fishing-livelihoods/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T03:57:50Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/lake-chad-shrinkage-pastoral-mobility-fishing-livelihoods/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/lake-chad-shrinkage-pastoral-mobility-fishing-livelihoods/"
-   ],
+   "errors": [],
    "fingerprint": "93c15ec9e04bbc92",
    "published_at": "2026-12-24T21:19:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Lake Chad Shrinkage, Pastoral Mobility and Fishing Livelihoods"
   },
   "lake-effect-snow-great-lakes-cold-air-outbreaks": {
@@ -171098,15 +171065,12 @@
   },
   "madagascar-deforestation-erosion-baobab-forest-survival": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/madagascar-deforestation-erosion-baobab-forest-survival/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T03:57:50Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/madagascar-deforestation-erosion-baobab-forest-survival/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/madagascar-deforestation-erosion-baobab-forest-survival/"
-   ],
+   "errors": [],
    "fingerprint": "4fde3f5ac7aae4c0",
    "published_at": "2026-12-24T21:23:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Madagascar Deforestation Erosion and Baobab Forest Survival"
   },
   "madagascar-eastern-escarpment-gullies-called-lavaka-near-alaotra": {
@@ -179331,15 +179295,12 @@
   },
   "merge-sort-divide-conquer-stability-recurrence-external-sorting": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/merge-sort-divide-conquer-stability-recurrence-external-sorting/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T03:57:50Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/merge-sort-divide-conquer-stability-recurrence-external-sorting/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/merge-sort-divide-conquer-stability-recurrence-external-sorting/"
-   ],
+   "errors": [],
    "fingerprint": "c874845feafcf114",
    "published_at": "2026-12-24T21:23:18Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Merge Sort: Divide and Conquer, Stability, Recurrence Costs and External Sorting"
   },
   "merge-the-meadow-cooperative-editing-game-conflicting-map-changes": {
@@ -197513,15 +197474,12 @@
   },
   "one-price-many-wallets-regional-pricing-currency-crises-access-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/one-price-many-wallets-regional-pricing-currency-crises-access-games/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T03:57:50Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/one-price-many-wallets-regional-pricing-currency-crises-access-games/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/one-price-many-wallets-regional-pricing-currency-crises-access-games/"
-   ],
+   "errors": [],
    "fingerprint": "25bd330e74506560",
    "published_at": "2026-12-24T21:21:56Z",
-   "status": "fail",
+   "status": "pass",
    "title": "One Price, Many Wallets: Regional Pricing, Currency Crises and Access to Games"
   },
   "one-row-of-maize-left-standing-for-birds-at-harvest-time": {
@@ -213669,15 +213627,12 @@
   },
   "play-on-our-terms-indigenous-developers-decolonial-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/play-on-our-terms-indigenous-developers-decolonial-games/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T03:57:50Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/play-on-our-terms-indigenous-developers-decolonial-games/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/play-on-our-terms-indigenous-developers-decolonial-games/"
-   ],
+   "errors": [],
    "fingerprint": "dbd0544e646e727f",
    "published_at": "2026-12-24T21:19:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Play on Our Terms: Indigenous Developers and Decolonial Game Design"
   },
   "playa-crack-networks-and-talus-slope-sorting-in-the-yellow-river-loess": {
@@ -231424,15 +231379,12 @@
   },
   "relational-normalisation-functional-dependencies-normal-forms-anomalies": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/relational-normalisation-functional-dependencies-normal-forms-anomalies/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T03:57:50Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/relational-normalisation-functional-dependencies-normal-forms-anomalies/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/relational-normalisation-functional-dependencies-normal-forms-anomalies/"
-   ],
+   "errors": [],
    "fingerprint": "62fa8371a6468498",
    "published_at": "2026-12-24T21:23:18Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Relational Normalisation: Functional Dependencies, Normal Forms, Anomalies and Decomposition"
   },
   "relational-quantum-mechanics-observer-relative-facts": {
@@ -240984,15 +240936,12 @@
   },
   "rydberg-atom-electric-field-electrometry": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/rydberg-atom-electric-field-electrometry/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T03:57:50Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/rydberg-atom-electric-field-electrometry/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/rydberg-atom-electric-field-electrometry/"
-   ],
+   "errors": [],
    "fingerprint": "1cacc22c15fb40d0",
    "published_at": "2026-12-24T21:19:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Rydberg Atoms Measuring Weak Electric Fields Precisely"
   },
   "rydberg-blockade-radius-in-caesium-vapour-cells-under-doppler-broadening": {
@@ -241679,15 +241628,12 @@
   },
   "sahel-farmer-managed-natural-regeneration-dryland-restoration": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/sahel-farmer-managed-natural-regeneration-dryland-restoration/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T03:57:50Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/sahel-farmer-managed-natural-regeneration-dryland-restoration/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/sahel-farmer-managed-natural-regeneration-dryland-restoration/"
-   ],
+   "errors": [],
    "fingerprint": "7050f64fb10e9826",
    "published_at": "2026-12-24T21:19:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sahel Farmer Managed Natural Regeneration and Dryland Restoration"
   },
   "sahel-parkland-trees-and-millet-yields-near-maradi-in-niger": {
@@ -248321,15 +248267,12 @@
   },
   "season-ticket-battle-passes-fear-missing-out-calendar-driven-play": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/season-ticket-battle-passes-fear-missing-out-calendar-driven-play/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T03:57:50Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/season-ticket-battle-passes-fear-missing-out-calendar-driven-play/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/season-ticket-battle-passes-fear-missing-out-calendar-driven-play/"
-   ],
+   "errors": [],
    "fingerprint": "ca9cb33ea3992539",
    "published_at": "2026-12-24T21:21:56Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Season Ticket: Battle Passes, Fear of Missing Out and Calendar-Driven Play"
   },
   "seasonal-coffee-pickers-follow-harvest-calendars-pinned-inside-rural-bus-stations": {
@@ -253704,15 +253647,12 @@
   },
   "shirts-plush-limited-drops-merchandise-economies-fan-identity": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/shirts-plush-limited-drops-merchandise-economies-fan-identity/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T03:57:50Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/shirts-plush-limited-drops-merchandise-economies-fan-identity/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/shirts-plush-limited-drops-merchandise-economies-fan-identity/"
-   ],
+   "errors": [],
    "fingerprint": "cb0fbf9f099a2dce",
    "published_at": "2026-12-24T21:21:56Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Shirts, Plush and Limited Drops: Merchandise Economies and Fan Identity around Game Franchises"
   },
   "shivering-thermogenesis-recruits-motor-units-to-defend-body-temperature": {
@@ -281498,15 +281438,12 @@
   },
   "tigris-euphrates-dams-marsh-restoration-livelihoods-iraq": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/tigris-euphrates-dams-marsh-restoration-livelihoods-iraq/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T03:57:50Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/tigris-euphrates-dams-marsh-restoration-livelihoods-iraq/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/tigris-euphrates-dams-marsh-restoration-livelihoods-iraq/"
-   ],
+   "errors": [],
    "fingerprint": "6b4673629512ac6e",
    "published_at": "2026-12-24T21:23:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Tigris Euphrates Dams Marsh Restoration and Livelihoods in Iraq"
   },
   "tijuca-forest-reforestation-rio-de-janeiro-water-brazil-1861-1961": {
@@ -286756,15 +286693,12 @@
   },
   "trophies-livestream-award-shows-announcements-marketing-calendar-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/trophies-livestream-award-shows-announcements-marketing-calendar-games/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T03:57:50Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/trophies-livestream-award-shows-announcements-marketing-calendar-games/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/trophies-livestream-award-shows-announcements-marketing-calendar-games/"
-   ],
+   "errors": [],
    "fingerprint": "aebba353d7aaac47",
    "published_at": "2026-12-24T21:21:56Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Trophies on a Livestream: Award Shows, Announcements and the Marketing Calendar of Games"
   },
   "trophy-design-and-championship-rituals-confetti-lifts-and-mvp-awards": {
@@ -290456,15 +290390,12 @@
   },
   "unpaid-archivists-fan-wikis-lore-documentation-community-knowledge-work": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/unpaid-archivists-fan-wikis-lore-documentation-community-knowledge-work/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T03:57:50Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/unpaid-archivists-fan-wikis-lore-documentation-community-knowledge-work/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/unpaid-archivists-fan-wikis-lore-documentation-community-knowledge-work/"
-   ],
+   "errors": [],
    "fingerprint": "e72c1c1a1cc13725",
    "published_at": "2026-12-24T21:21:56Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Unpaid Archivists: Fan Wikis, Lore Documentation and Community Knowledge Work"
   },
   "unpaid-care-time-diary-recall-gap-household-labour-audit-sociology": {
@@ -294933,15 +294864,12 @@
   },
   "virtual-memory-paging-page-tables-tlb-thrashing": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/virtual-memory-paging-page-tables-tlb-thrashing/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T03:57:50Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/virtual-memory-paging-page-tables-tlb-thrashing/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/virtual-memory-paging-page-tables-tlb-thrashing/"
-   ],
+   "errors": [],
    "fingerprint": "411ee2261355e8f0",
    "published_at": "2026-12-24T21:23:18Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Virtual Memory and Paging: Page Tables, Translation Lookaside Buffers and Thrashing"
   },
   "virtual-real-estate-and-metaverse-speculation-land-parcels-nfts-and-empty-worlds": {
@@ -304328,15 +304256,12 @@
   },
   "yangtze-sediment-trapping-dams-delta-erosion-china": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/yangtze-sediment-trapping-dams-delta-erosion-china/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T03:57:50Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/yangtze-sediment-trapping-dams-delta-erosion-china/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/yangtze-sediment-trapping-dams-delta-erosion-china/"
-   ],
+   "errors": [],
    "fingerprint": "f893cc1632e9e785",
    "published_at": "2026-12-24T21:19:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Yangtze Sediment Trapping by Dams and Delta Erosion in China"
   },
   "yangtze-three-gorges-downstream-lakes": {

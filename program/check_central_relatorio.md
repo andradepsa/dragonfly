@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-29 00:56:18 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-29 00:57:50 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 25105
+- catalogo_total: 25108
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-29 00:56:18 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 21083
+- restantes: 21061
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 21083
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 21061
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS english-zero-article-institutions-routines-transport-expressions
-- titulo: English Zero Article with Institutions Routines and Transport Expressions
+### PASS binary-search-trees-ordered-keys-traversals-deletion-degeneration
+- titulo: Binary Search Trees: Ordered Keys, Traversals, Deletion Cases and Degeneration
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/binary-search-trees-ordered-keys-traversals-deletion-degeneration/
+- erro: nenhum
+
+### PASS dns-resolution-recursive-queries-caching-ttl-record-types
+- titulo: DNS Resolution: Recursive Queries, Caching, Time to Live and Record Types
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/dns-resolution-recursive-queries-caching-ttl-record-types/
+- erro: nenhum
+
+### PASS merge-sort-divide-conquer-stability-recurrence-external-sorting
+- titulo: Merge Sort: Divide and Conquer, Stability, Recurrence Costs and External Sorting
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/merge-sort-divide-conquer-stability-recurrence-external-sorting/
+- erro: nenhum
+
+### PASS relational-normalisation-functional-dependencies-normal-forms-anomalies
+- titulo: Relational Normalisation: Functional Dependencies, Normal Forms, Anomalies and Decomposition
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/relational-normalisation-functional-dependencies-normal-forms-anomalies/
+- erro: nenhum
+
+### PASS virtual-memory-paging-page-tables-tlb-thrashing
+- titulo: Virtual Memory and Paging: Page Tables, Translation Lookaside Buffers and Thrashing
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/virtual-memory-paging-page-tables-tlb-thrashing/
+- erro: nenhum
+
+### PASS english-apposition-nonfinite-clauses-sentence-compression
+- titulo: English Apposition and Nonfinite Clauses in Sentence Compression
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/english-zero-article-institutions-routines-transport-expressions/
+- url: https://andradepsa.github.io/dragonfly-english/articles/english-apposition-nonfinite-clauses-sentence-compression/
 - erro: nenhum
 
-### PASS iceland-volcanic-eruptions-ash-aviation-tourism-hazard-management
-- titulo: Iceland Volcanic Eruptions Ash Aviation and Tourism Hazard Management
+### PASS english-ellipsis-substitution-cohesion-spoken-written-texts
+- titulo: English Ellipsis and Substitution for Cohesion in Spoken and Written Texts
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/english-ellipsis-substitution-cohesion-spoken-written-texts/
+- erro: nenhum
+
+### PASS lake-baikal-warming-endemic-species-shoreline-development
+- titulo: Lake Baikal Warming Endemic Species and Shoreline Development
 - disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/iceland-volcanic-eruptions-ash-aviation-tourism-hazard-management/
+- url: https://andradepsa.github.io/dragonfly-geography/articles/lake-baikal-warming-endemic-species-shoreline-development/
 - erro: nenhum
 
-### PASS complex-numbers-polar-form-modulus-argument-de-moivre-roots
-- titulo: Complex Numbers in Polar Form: Modulus, Argument, De Moivre Powers and Roots
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/complex-numbers-polar-form-modulus-argument-de-moivre-roots/
+### PASS madagascar-deforestation-erosion-baobab-forest-survival
+- titulo: Madagascar Deforestation Erosion and Baobab Forest Survival
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/madagascar-deforestation-erosion-baobab-forest-survival/
 - erro: nenhum
 
-### PASS determinants-matrix-inverses-signed-area-singularity-linear-systems
-- titulo: Determinants and Matrix Inverses: Signed Area, Singularity and Linear Systems
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/determinants-matrix-inverses-signed-area-singularity-linear-systems/
+### PASS tigris-euphrates-dams-marsh-restoration-livelihoods-iraq
+- titulo: Tigris Euphrates Dams Marsh Restoration and Livelihoods in Iraq
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/tigris-euphrates-dams-marsh-restoration-livelihoods-iraq/
 - erro: nenhum
 
-### PASS sine-cosine-laws-triangle-solutions-ambiguous-cases-surveying
-- titulo: The Sine and Cosine Laws: Triangle Solutions, Ambiguous Cases and Surveying
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/sine-cosine-laws-triangle-solutions-ambiguous-cases-surveying/
-- erro: nenhum
-
-### PASS graph-traversal-breadth-first-depth-first-topological-order
-- titulo: Graph Traversal: Breadth-First Search, Depth-First Search and Topological Order
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/graph-traversal-breadth-first-depth-first-topological-order/
-- erro: nenhum
-
-### PASS hamming-codes-parity-checks-minimum-distance-single-error-correction
-- titulo: Hamming Codes: Parity Checks, Minimum Distance and Single-Error Correction
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/hamming-codes-parity-checks-minimum-distance-single-error-correction/
-- erro: nenhum
-
-### PASS huffman-coding-prefix-codes-entropy-bounds-compression-tradeoffs
-- titulo: Huffman Coding: Prefix Codes, Entropy Bounds and Compression Trade-offs
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/huffman-coding-prefix-codes-entropy-bounds-compression-tradeoffs/
-- erro: nenhum
-
-### PASS public-key-cryptography-rsa-diffie-hellman-factoring-assumptions
-- titulo: Public-Key Cryptography: RSA, Diffie-Hellman Exchange and Factoring Assumptions
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/public-key-cryptography-rsa-diffie-hellman-factoring-assumptions/
-- erro: nenhum
-
-### PASS threads-race-conditions-mutexes-deadlock-safe-shared-state
-- titulo: Threads and Race Conditions: Mutexes, Deadlock and Safe Shared State
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/threads-race-conditions-mutexes-deadlock-safe-shared-state/
-- erro: nenhum
-
-### PASS arcade-vehicle-handling-drift-physics-collision-forgiveness-track-reading
-- titulo: Arcade Vehicle Handling: Drift Physics, Collision Forgiveness and Track Reading
+### PASS badge-break-room-union-organising-quality-assurance-testers-studios
+- titulo: Badge and Break Room: Union Organising among Quality Assurance Testers in Game Studios
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/arcade-vehicle-handling-drift-physics-collision-forgiveness-track-reading/
+- url: https://andradepsa.github.io/dragonfly-game/articles/badge-break-room-union-organising-quality-assurance-testers-studios/
 - erro: nenhum
 
-### PASS character-creator-design-appearance-options-identity-expression-default-bias
-- titulo: Character Creator Design: Appearance Options, Identity Expression and Default Bias
+### PASS keys-before-launch-creator-coverage-embargoes-preview-access-marketing
+- titulo: Keys before Launch: Creator Coverage, Embargoes and Preview Access in Game Marketing
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/character-creator-design-appearance-options-identity-expression-default-bias/
+- url: https://andradepsa.github.io/dragonfly-game/articles/keys-before-launch-creator-coverage-embargoes-preview-access-marketing/
 - erro: nenhum
 
-### PASS dungeon-affix-design-rotating-modifiers-timed-runs-group-composition
-- titulo: Dungeon Affix Design: Rotating Modifiers, Timed Runs and Group Composition
+### PASS one-price-many-wallets-regional-pricing-currency-crises-access-games
+- titulo: One Price, Many Wallets: Regional Pricing, Currency Crises and Access to Games
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/dungeon-affix-design-rotating-modifiers-timed-runs-group-composition/
+- url: https://andradepsa.github.io/dragonfly-game/articles/one-price-many-wallets-regional-pricing-currency-crises-access-games/
 - erro: nenhum
 
-### PASS extraction-shooter-design-stash-risk-extraction-points-gear-fear
-- titulo: Extraction Shooter Design: Stash Risk, Extraction Points and Gear Fear
+### PASS season-ticket-battle-passes-fear-missing-out-calendar-driven-play
+- titulo: The Season Ticket: Battle Passes, Fear of Missing Out and Calendar-Driven Play
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/extraction-shooter-design-stash-risk-extraction-points-gear-fear/
+- url: https://andradepsa.github.io/dragonfly-game/articles/season-ticket-battle-passes-fear-missing-out-calendar-driven-play/
 - erro: nenhum
 
-### PASS fighting-game-wakeup-pressure-okizeme-throw-breaks-defensive-options
-- titulo: Fighting Game Wakeup Pressure: Okizeme, Throw Breaks and Defensive Options
+### PASS shirts-plush-limited-drops-merchandise-economies-fan-identity
+- titulo: Shirts, Plush and Limited Drops: Merchandise Economies and Fan Identity around Game Franchises
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/fighting-game-wakeup-pressure-okizeme-throw-breaks-defensive-options/
+- url: https://andradepsa.github.io/dragonfly-game/articles/shirts-plush-limited-drops-merchandise-economies-fan-identity/
 - erro: nenhum
 
-### PASS horde-mode-direction-spawn-budgets-special-enemies-recovery-valleys
-- titulo: Horde Mode Direction: Spawn Budgets, Special Enemies and Recovery Valleys
+### PASS trophies-livestream-award-shows-announcements-marketing-calendar-games
+- titulo: Trophies on a Livestream: Award Shows, Announcements and the Marketing Calendar of Games
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/horde-mode-direction-spawn-budgets-special-enemies-recovery-valleys/
+- url: https://andradepsa.github.io/dragonfly-game/articles/trophies-livestream-award-shows-announcements-marketing-calendar-games/
 - erro: nenhum
 
-### PASS survival-horror-sanity-systems-perception-distortion-safe-rooms-scarce-saves
-- titulo: Survival Horror Sanity Systems: Perception Distortion, Safe Rooms and Scarce Saves
+### PASS unpaid-archivists-fan-wikis-lore-documentation-community-knowledge-work
+- titulo: The Unpaid Archivists: Fan Wikis, Lore Documentation and Community Knowledge Work
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/survival-horror-sanity-systems-perception-distortion-safe-rooms-scarce-saves/
+- url: https://andradepsa.github.io/dragonfly-game/articles/unpaid-archivists-fan-wikis-lore-documentation-community-knowledge-work/
 - erro: nenhum
 
-### PASS captains-of-the-sands-pedro-bala-bahia-amado
-- titulo: Captains of the Sands and the Children the City Abandons: Pedro Bala and Bahia in Amado
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/captains-of-the-sands-pedro-bala-bahia-amado/
+### PASS english-causative-have-get-services-responsibility-instruction
+- titulo: English Causative Have and Get, Services and Responsibility in Instruction
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/english-causative-have-get-services-responsibility-instruction/
 - erro: nenhum
 
-### PASS left-hand-darkness-genly-estraven-gender-leguin
-- titulo: The Left Hand of Darkness and the Envoy Who Misreads: Genly, Estraven, and Gender in Le Guin
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/left-hand-darkness-genly-estraven-gender-leguin/
+### PASS english-demonstratives-deixis-reference-spoken-interaction
+- titulo: English Demonstratives, Deixis and Reference in Spoken Interaction
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/english-demonstratives-deixis-reference-spoken-interaction/
 - erro: nenhum
 
-### PASS name-of-the-rose-william-adso-library-eco
-- titulo: The Name of the Rose and the Library That Kills: William, Adso, and Signs in Eco
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/name-of-the-rose-william-adso-library-eco/
+### PASS english-prepositions-time-scheduling-instruction-learners
+- titulo: English Prepositions of Time and Scheduling Instruction for Learners
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/english-prepositions-time-scheduling-instruction-learners/
 - erro: nenhum
 
-### PASS arithmetic-geometric-progressions-term-formulas-series-sums-limits
-- titulo: Arithmetic and Geometric Progressions: Term Formulas, Series Sums and Growth Limits
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/arithmetic-geometric-progressions-term-formulas-series-sums-limits/
+### PASS rydberg-atom-electric-field-electrometry
+- titulo: Rydberg Atoms Measuring Weak Electric Fields Precisely
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/rydberg-atom-electric-field-electrometry/
 - erro: nenhum
 
-### PASS normal-distribution-standardisation-tail-areas-bell-curves-mislead
-- titulo: The Normal Distribution: Standardisation, Tail Areas and When Bell Curves Mislead
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/normal-distribution-standardisation-tail-areas-bell-curves-mislead/
+### PASS lake-chad-shrinkage-pastoral-mobility-fishing-livelihoods
+- titulo: Lake Chad Shrinkage, Pastoral Mobility and Fishing Livelihoods
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/lake-chad-shrinkage-pastoral-mobility-fishing-livelihoods/
 - erro: nenhum
 
-### PASS pythagorean-theorem-right-triangles-converse-distance-integer-triples
-- titulo: The Pythagorean Theorem: Right Triangles, Converse Tests, Distance and Integer Triples
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/pythagorean-theorem-right-triangles-converse-distance-integer-triples/
+### PASS sahel-farmer-managed-natural-regeneration-dryland-restoration
+- titulo: Sahel Farmer Managed Natural Regeneration and Dryland Restoration
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/sahel-farmer-managed-natural-regeneration-dryland-restoration/
 - erro: nenhum
 
-### PASS quadratic-formula-discriminant-completing-square-root-behaviour
-- titulo: The Quadratic Formula: Discriminants, Completing the Square and Root Behaviour
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/quadratic-formula-discriminant-completing-square-root-behaviour/
+### PASS yangtze-sediment-trapping-dams-delta-erosion-china
+- titulo: Yangtze Sediment Trapping by Dams and Delta Erosion in China
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/yangtze-sediment-trapping-dams-delta-erosion-china/
 - erro: nenhum
 
-### PASS vectors-dot-product-magnitude-angles-projections-work
-- titulo: Vectors and the Dot Product: Magnitude, Angles, Projections and Work
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/vectors-dot-product-magnitude-angles-projections-work/
+### PASS play-on-our-terms-indigenous-developers-decolonial-games
+- titulo: Play on Our Terms: Indigenous Developers and Decolonial Game Design
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/play-on-our-terms-indigenous-developers-decolonial-games/
 - erro: nenhum
