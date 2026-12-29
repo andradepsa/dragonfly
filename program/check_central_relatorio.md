@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-29 12:50:41 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-29 13:03:19 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 25823
+- catalogo_total: 25824
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-29 12:50:41 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 20564
+- restantes: 20540
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 20564
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 20540
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS gros-morne-tablelands-mantle-rocks-and-fjord-shores-near-woody-point
-- titulo: Gros Morne tablelands mantle rocks and fjord shores near Woody Point
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/gros-morne-tablelands-mantle-rocks-and-fjord-shores-near-woody-point/
-- erro: nenhum
-
-### PASS hortobagy-puszta-grassland-and-crane-roosts-near-debrecen
-- titulo: Hortobagy puszta grassland and crane roosts near Debrecen
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/hortobagy-puszta-grassland-and-crane-roosts-near-debrecen/
-- erro: nenhum
-
-### PASS kata-tjuta-domes-and-gorge-waterholes-near-mutitjulu
-- titulo: Kata Tjuta domes and gorge waterholes near Mutitjulu
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/kata-tjuta-domes-and-gorge-waterholes-near-mutitjulu/
-- erro: nenhum
-
-### PASS komodo-savanna-hills-and-dragon-prey-meadows-near-loh-liang
-- titulo: Komodo savanna hills and dragon prey meadows near Loh Liang
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/komodo-savanna-hills-and-dragon-prey-meadows-near-loh-liang/
-- erro: nenhum
-
-### PASS liuwa-plain-wildebeest-migration-and-pan-grasslands-near-kalabo
-- titulo: Liuwa Plain wildebeest migration and pan grasslands near Kalabo
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/liuwa-plain-wildebeest-migration-and-pan-grasslands-near-kalabo/
-- erro: nenhum
-
-### PASS loktak-phumdi-mats-and-lake-island-homes-near-moirang
-- titulo: Loktak phumdi mats and lake island homes near Moirang
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/loktak-phumdi-mats-and-lake-island-homes-near-moirang/
-- erro: nenhum
-
-### PASS meghalaya-living-root-bridges-and-limestone-gorges-near-nongriat
-- titulo: Meghalaya living root bridges and limestone gorges near Nongriat
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/meghalaya-living-root-bridges-and-limestone-gorges-near-nongriat/
-- erro: nenhum
-
-### PASS mojave-lava-tubes-and-cinder-cones-near-baker
-- titulo: Mojave lava tubes and cinder cones near Baker
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/mojave-lava-tubes-and-cinder-cones-near-baker/
-- erro: nenhum
-
-### PASS monte-roraima-tepui-summit-pools-and-quartzite-walls-near-santa-elena
-- titulo: Monte Roraima tepui summit pools and quartzite walls near Santa Elena
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/monte-roraima-tepui-summit-pools-and-quartzite-walls-near-santa-elena/
-- erro: nenhum
-
-### PASS musandam-drowned-valley-inlets-and-limestone-headlands-near-khasab
-- titulo: Musandam drowned valley inlets and limestone headlands near Khasab
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/musandam-drowned-valley-inlets-and-limestone-headlands-near-khasab/
-- erro: nenhum
-
-### PASS naeroyfjord-narrow-inlets-and-goat-pastures-near-gudvangen
-- titulo: Naeroyfjord narrow inlets and goat pastures near Gudvangen
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/naeroyfjord-narrow-inlets-and-goat-pastures-near-gudvangen/
-- erro: nenhum
-
-### PASS skeleton-coast-seal-colonies-and-gravel-plains-near-cape-cross
-- titulo: Skeleton Coast seal colonies and gravel plains near Cape Cross
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/skeleton-coast-seal-colonies-and-gravel-plains-near-cape-cross/
-- erro: nenhum
-
-### PASS taal-volcano-island-crater-lake-near-talisay
-- titulo: Taal volcano island crater lake near Talisay
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/taal-volcano-island-crater-lake-near-talisay/
-- erro: nenhum
-
-### PASS velavadar-blackbuck-grassland-and-saline-depressions-near-bhavnagar
-- titulo: Velavadar blackbuck grassland and saline depressions near Bhavnagar
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/velavadar-blackbuck-grassland-and-saline-depressions-near-bhavnagar/
-- erro: nenhum
-
-### PASS wadi-shab-travertine-pools-and-date-palm-channels-near-tiwi
-- titulo: Wadi Shab travertine pools and date palm channels near Tiwi
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/wadi-shab-travertine-pools-and-date-palm-channels-near-tiwi/
-- erro: nenhum
-
-### PASS grand-staircase-slot-canyons-and-slickrock-domes-near-escalante
-- titulo: Grand Staircase slot canyons and slickrock domes near Escalante
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/grand-staircase-slot-canyons-and-slickrock-domes-near-escalante/
-- erro: nenhum
-
-### PASS la-gomera-laurel-ravines-and-terraced-palms-near-hermigua
-- titulo: La Gomera laurel ravines and terraced palms near Hermigua
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/la-gomera-laurel-ravines-and-terraced-palms-near-hermigua/
-- erro: nenhum
-
-### PASS los-llanos-seasonal-savanna-and-capybara-lagoons-near-hato-el-cedral
-- titulo: Los Llanos seasonal savanna and capybara lagoons near Hato El Cedral
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/los-llanos-seasonal-savanna-and-capybara-lagoons-near-hato-el-cedral/
-- erro: nenhum
-
-### PASS milos-sulfur-mines-and-white-rock-coves-near-adamas
-- titulo: Milos sulfur mines and white rock coves near Adamas
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/milos-sulfur-mines-and-white-rock-coves-near-adamas/
-- erro: nenhum
-
-### PASS song-kul-jailoo-pastures-and-yurt-camps-near-naryn
-- titulo: Song Kul jailoo pastures and yurt camps near Naryn
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/song-kul-jailoo-pastures-and-yurt-camps-near-naryn/
-- erro: nenhum
-
-### PASS armoured-algal-thecal-plates-and-red-tide-toxin-production
-- titulo: Armoured algal thecal plates and red tide toxin production
+### PASS climbing-perch-opercular-chambers-surviving-overland-drought-journeys
+- titulo: Climbing perch opercular chambers surviving overland drought journeys
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/armoured-algal-thecal-plates-and-red-tide-toxin-production/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/climbing-perch-opercular-chambers-surviving-overland-drought-journeys/
 - erro: nenhum
 
-### PASS brachiopod-lophophore-feeding-inside-hinged-shell-valves-daily
-- titulo: Brachiopod lophophore feeding inside hinged shell valves daily
+### PASS clubmoss-strobili-releasing-spores-from-microphyll-axils-seasonally
+- titulo: Clubmoss strobili releasing spores from microphyll axils seasonally
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/brachiopod-lophophore-feeding-inside-hinged-shell-valves-daily/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/clubmoss-strobili-releasing-spores-from-microphyll-axils-seasonally/
 - erro: nenhum
 
-### PASS bullet-ant-venom-peptides-prolonging-pain-through-sodium-channels
-- titulo: Bullet ant venom peptides prolonging pain through sodium channels
+### PASS coelacanth-lipid-rich-swim-bladder-buoyancy-in-deep-water
+- titulo: Coelacanth lipid rich swim bladder buoyancy in deep water
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/bullet-ant-venom-peptides-prolonging-pain-through-sodium-channels/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/coelacanth-lipid-rich-swim-bladder-buoyancy-in-deep-water/
 - erro: nenhum
 
-### PASS chameleon-iridophore-crystal-lattices-tuning-skin-colour-change
-- titulo: Chameleon iridophore crystal lattices tuning skin colour change
+### PASS coral-polyp-skeleton-deposition-under-aragonite-saturation-shifts
+- titulo: Coral polyp skeleton deposition under aragonite saturation shifts
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/chameleon-iridophore-crystal-lattices-tuning-skin-colour-change/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/coral-polyp-skeleton-deposition-under-aragonite-saturation-shifts/
 - erro: nenhum
 
-### PASS cicada-tymbal-buckling-producing-loud-calling-song-pulses
-- titulo: Cicada tymbal buckling producing loud calling song pulses
+### PASS ephemeroptera-subimago-moult-enabling-brief-adult-mating-season
+- titulo: Ephemeroptera subimago moult enabling brief adult mating season
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/cicada-tymbal-buckling-producing-loud-calling-song-pulses/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/ephemeroptera-subimago-moult-enabling-brief-adult-mating-season/
+- erro: nenhum
+
+### PASS giant-sequoia-bark-insulating-cambium-during-crown-blazes
+- titulo: Giant sequoia bark insulating cambium during crown blazes
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/giant-sequoia-bark-insulating-cambium-during-crown-blazes/
+- erro: nenhum
+
+### PASS horsetail-silica-ridged-stems-resisting-herbivore-grazing-damage
+- titulo: Horsetail silica ridged stems resisting herbivore grazing damage
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/horsetail-silica-ridged-stems-resisting-herbivore-grazing-damage/
+- erro: nenhum
+
+### PASS kissing-bug-gut-symbionts-provisioning-b-vitamins-to-hosts
+- titulo: Kissing bug gut symbionts provisioning B vitamins to hosts
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/kissing-bug-gut-symbionts-provisioning-b-vitamins-to-hosts/
+- erro: nenhum
+
+### PASS lamprey-oral-disc-suction-rasping-host-tissue-for-blood
+- titulo: Lamprey oral disc suction rasping host tissue for blood
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/lamprey-oral-disc-suction-rasping-host-tissue-for-blood/
+- erro: nenhum
+
+### PASS lancelet-notochord-swimming-burrowing-in-coarse-sand-beds
+- titulo: Lancelet notochord swimming burrowing in coarse sand beds
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/lancelet-notochord-swimming-burrowing-in-coarse-sand-beds/
+- erro: nenhum
+
+### PASS lantern-photophore-countershading-erasing-silhouettes-viewed-from-below
+- titulo: Lantern photophore countershading erasing silhouettes viewed from below
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/lantern-photophore-countershading-erasing-silhouettes-viewed-from-below/
+- erro: nenhum
+
+### PASS mantis-raptorial-forelegs-folding-spines-around-captured-prey
+- titulo: Mantis raptorial forelegs folding spines around captured prey
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/mantis-raptorial-forelegs-folding-spines-around-captured-prey/
+- erro: nenhum
+
+### PASS monarch-cardenolide-sequestration-deterring-vertebrate-predator-attacks
+- titulo: Monarch cardenolide sequestration deterring vertebrate predator attacks
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/monarch-cardenolide-sequestration-deterring-vertebrate-predator-attacks/
+- erro: nenhum
+
+### PASS moss-protonema-threads-colonising-bare-damp-soil-surfaces
+- titulo: Moss protonema threads colonising bare damp soil surfaces
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/moss-protonema-threads-colonising-bare-damp-soil-surfaces/
+- erro: nenhum
+
+### PASS moth-ear-ultrasound-evasion-triggering-diving-escape-responses
+- titulo: Moth ear ultrasound evasion triggering diving escape responses
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/moth-ear-ultrasound-evasion-triggering-diving-escape-responses/
+- erro: nenhum
+
+### PASS mudskipper-pelvic-appendage-crutching-across-exposed-tidal-mud
+- titulo: Mudskipper pelvic appendage crutching across exposed tidal mud
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/mudskipper-pelvic-appendage-crutching-across-exposed-tidal-mud/
+- erro: nenhum
+
+### PASS odonate-nymph-rectal-gills-pumping-water-for-respiration
+- titulo: Odonate nymph rectal gills pumping water for respiration
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/odonate-nymph-rectal-gills-pumping-water-for-respiration/
+- erro: nenhum
+
+### PASS orb-weaver-web-tension-tuning-prey-vibration-signal-transmission
+- titulo: Orb weaver web tension tuning prey vibration signal transmission
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/orb-weaver-web-tension-tuning-prey-vibration-signal-transmission/
+- erro: nenhum
+
+### PASS oyster-reef-beds-clearing-estuarine-water-column-turbidity
+- titulo: Oyster reef beds clearing estuarine water column turbidity
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/oyster-reef-beds-clearing-estuarine-water-column-turbidity/
+- erro: nenhum
+
+### PASS portuguese-man-o-war-gas-sac-sailing-across-surface-currents
+- titulo: Portuguese man o war gas sac sailing across surface currents
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/portuguese-man-o-war-gas-sac-sailing-across-surface-currents/
+- erro: nenhum
+
+### PASS powdery-mildew-conidia-chains-spreading-across-leaf-surfaces
+- titulo: Powdery mildew conidia chains spreading across leaf surfaces
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/powdery-mildew-conidia-chains-spreading-across-leaf-surfaces/
+- erro: nenhum
+
+### PASS pterois-venomous-dorsal-rays-deterring-reef-predator-attacks
+- titulo: Pterois venomous dorsal rays deterring reef predator attacks
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/pterois-venomous-dorsal-rays-deterring-reef-predator-attacks/
+- erro: nenhum
+
+### PASS rust-fungus-haustoria-siphoning-nutrients-from-living-host-cells
+- titulo: Rust fungus haustoria siphoning nutrients from living host cells
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/rust-fungus-haustoria-siphoning-nutrients-from-living-host-cells/
+- erro: nenhum
+
+### PASS saltmarsh-cordgrass-aerenchyma-oxygenating-buried-rhizome-tissues
+- titulo: Saltmarsh cordgrass aerenchyma oxygenating buried rhizome tissues
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/saltmarsh-cordgrass-aerenchyma-oxygenating-buried-rhizome-tissues/
+- erro: nenhum
+
+### PASS sargassum-air-bladders-buoying-mats-across-atlantic-gyres
+- titulo: Sargassum air bladders buoying mats across Atlantic gyres
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/sargassum-air-bladders-buoying-mats-across-atlantic-gyres/
 - erro: nenhum
