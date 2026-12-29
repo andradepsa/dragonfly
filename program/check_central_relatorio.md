@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-29 18:22:17 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-29 18:43:14 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 26131
+- catalogo_total: 26138
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-29 18:22:17 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 20472
+- restantes: 20454
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 20472
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 20454
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS anodising-of-aluminium-sheet-in-oxalic-acid-toward-porous-oxide-layers
-- titulo: Anodising of aluminium sheet in oxalic acid toward porous oxide layers
+### PASS solvay-carbonation-of-ammoniated-brine-toward-sodium-bicarbonate-crystals
+- titulo: Solvay carbonation of ammoniated brine toward sodium bicarbonate crystals
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/anodising-of-aluminium-sheet-in-oxalic-acid-toward-porous-oxide-layers/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/solvay-carbonation-of-ammoniated-brine-toward-sodium-bicarbonate-crystals/
 - erro: nenhum
 
-### PASS basic-oxygen-steelmaking-decarburisation-with-oxygen-lance-blowing
-- titulo: Basic oxygen steelmaking decarburisation with oxygen lance blowing
+### PASS thermite-reaction-between-iron-oxide-and-aluminium-powder-toward-molten-iron
+- titulo: Thermite reaction between iron oxide and aluminium powder toward molten iron
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/basic-oxygen-steelmaking-decarburisation-with-oxygen-lance-blowing/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/thermite-reaction-between-iron-oxide-and-aluminium-powder-toward-molten-iron/
 - erro: nenhum
 
-### PASS bayer-digestion-of-bauxite-ore-with-caustic-soda-toward-alumina-hydrate
-- titulo: Bayer digestion of bauxite ore with caustic soda toward alumina hydrate
+### PASS urea-synthesis-from-ammonia-and-carbon-dioxide-in-carbamate-reactors
+- titulo: Urea synthesis from ammonia and carbon dioxide in carbamate reactors
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/bayer-digestion-of-bauxite-ore-with-caustic-soda-toward-alumina-hydrate/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/urea-synthesis-from-ammonia-and-carbon-dioxide-in-carbamate-reactors/
 - erro: nenhum
 
-### PASS caprolactam-ring-opening-polymerisation-toward-nylon-six-resin-chips
-- titulo: Caprolactam ring opening polymerisation toward nylon six resin chips
+### PASS vanadium-pentoxide-oxidation-of-sulfur-dioxide-toward-sulfur-trioxide
+- titulo: Vanadium pentoxide oxidation of sulfur dioxide toward sulfur trioxide
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/caprolactam-ring-opening-polymerisation-toward-nylon-six-resin-chips/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/vanadium-pentoxide-oxidation-of-sulfur-dioxide-toward-sulfur-trioxide/
 - erro: nenhum
 
-### PASS claisen-condensation-of-ethyl-acetate-toward-ethyl-acetoacetate-under-ethoxide
-- titulo: Claisen condensation of ethyl acetate toward ethyl acetoacetate under ethoxide
+### PASS vinyl-chloride-polymerisation-in-suspension-reactors-toward-resin-grains
+- titulo: Vinyl chloride polymerisation in suspension reactors toward resin grains
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/claisen-condensation-of-ethyl-acetate-toward-ethyl-acetoacetate-under-ethoxide/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/vinyl-chloride-polymerisation-in-suspension-reactors-toward-resin-grains/
 - erro: nenhum
 
-### PASS coconut-shell-char-steam-activation-toward-microporous-activated-carbon
-- titulo: Coconut shell char steam activation toward microporous activated carbon
+### PASS watts-bath-nickel-deposition-onto-steel-bracket-hardware
+- titulo: Watts bath nickel deposition onto steel bracket hardware
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/coconut-shell-char-steam-activation-toward-microporous-activated-carbon/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/watts-bath-nickel-deposition-onto-steel-bracket-hardware/
 - erro: nenhum
 
-### PASS copper-anode-dissolution-and-cathode-deposition-in-sulfate-electrolyte-cells
-- titulo: Copper anode dissolution and cathode deposition in sulfate electrolyte cells
+### PASS zinc-electrowinning-from-sulfate-leach-liquor-onto-aluminium-cathodes
+- titulo: Zinc electrowinning from sulfate leach liquor onto aluminium cathodes
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/copper-anode-dissolution-and-cathode-deposition-in-sulfate-electrolyte-cells/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/zinc-electrowinning-from-sulfate-leach-liquor-onto-aluminium-cathodes/
 - erro: nenhum
 
-### PASS enzymatic-hydrolysis-of-lactose-in-milk-with-beta-galactosidase-dosing
-- titulo: Enzymatic hydrolysis of lactose in milk with beta galactosidase dosing
+### PASS zsm5-zeolite-crystallisation-from-aluminosilicate-gels-in-autoclaves
+- titulo: ZSM5 zeolite crystallisation from aluminosilicate gels in autoclaves
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/enzymatic-hydrolysis-of-lactose-in-milk-with-beta-galactosidase-dosing/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/zsm5-zeolite-crystallisation-from-aluminosilicate-gels-in-autoclaves/
 - erro: nenhum
 
-### PASS epoxy-resin-crosslinking-with-amine-hardeners-toward-adhesive-bond-lines
-- titulo: Epoxy resin crosslinking with amine hardeners toward adhesive bond lines
+### PASS chlorate-electrosynthesis-from-sodium-chloride-brine-in-undivided-cells
+- titulo: Chlorate electrosynthesis from sodium chloride brine in undivided cells
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/epoxy-resin-crosslinking-with-amine-hardeners-toward-adhesive-bond-lines/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/chlorate-electrosynthesis-from-sodium-chloride-brine-in-undivided-cells/
 - erro: nenhum
 
-### PASS ferric-coagulation-of-humic-river-water-toward-settled-turbidity-removal
-- titulo: Ferric coagulation of humic river water toward settled turbidity removal
+### PASS seawater-reverse-osmosis-membrane-rejection-of-dissolved-boron-species
+- titulo: Seawater reverse osmosis membrane rejection of dissolved boron species
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/ferric-coagulation-of-humic-river-water-toward-settled-turbidity-removal/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/seawater-reverse-osmosis-membrane-rejection-of-dissolved-boron-species/
 - erro: nenhum
 
-### PASS gypsum-plaster-hydration-setting-toward-calcium-sulfate-dihydrate-boards
-- titulo: Gypsum plaster hydration setting toward calcium sulfate dihydrate boards
+### PASS pinacol-coupling-of-benzophenone-with-magnesium-toward-benzopinacol-crystals
+- titulo: Pinacol coupling of benzophenone with magnesium toward benzopinacol crystals
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/gypsum-plaster-hydration-setting-toward-calcium-sulfate-dihydrate-boards/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/pinacol-coupling-of-benzophenone-with-magnesium-toward-benzopinacol-crystals/
 - erro: nenhum
 
-### PASS haloform-reaction-of-acetone-with-iodine-alkali-toward-iodoform-crystals
-- titulo: Haloform reaction of acetone with iodine alkali toward iodoform crystals
+### PASS styrene-suspension-polymerisation-toward-expandable-bead-grades
+- titulo: Styrene suspension polymerisation toward expandable bead grades
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/haloform-reaction-of-acetone-with-iodine-alkali-toward-iodoform-crystals/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/styrene-suspension-polymerisation-toward-expandable-bead-grades/
 - erro: nenhum
 
-### PASS hard-chromium-electrodeposition-from-chromic-acid-baths-onto-piston-rods
-- titulo: Hard chromium electrodeposition from chromic acid baths onto piston rods
+### PASS chloramination-of-drinking-water-with-monochloramine-residual-control
+- titulo: Chloramination of drinking water with monochloramine residual control
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/hard-chromium-electrodeposition-from-chromic-acid-baths-onto-piston-rods/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/chloramination-of-drinking-water-with-monochloramine-residual-control/
 - erro: nenhum
 
-### PASS hydrogen-peroxide-synthesis-by-anthraquinone-autoxidation-cycle
-- titulo: Hydrogen peroxide synthesis by anthraquinone autoxidation cycle
+### PASS deacon-oxidation-of-hydrogen-chloride-over-copper-chloride-toward-chlorine
+- titulo: Deacon oxidation of hydrogen chloride over copper chloride toward chlorine
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/hydrogen-peroxide-synthesis-by-anthraquinone-autoxidation-cycle/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/deacon-oxidation-of-hydrogen-chloride-over-copper-chloride-toward-chlorine/
 - erro: nenhum
 
-### PASS kraft-cooking-of-pine-chips-toward-lignin-removal-in-batch-digesters
-- titulo: Kraft cooking of pine chips toward lignin removal in batch digesters
+### PASS ethyl-acetate-synthesis-from-acetic-acid-and-ethanol-over-resin-beads
+- titulo: Ethyl acetate synthesis from acetic acid and ethanol over resin beads
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/kraft-cooking-of-pine-chips-toward-lignin-removal-in-batch-digesters/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/ethyl-acetate-synthesis-from-acetic-acid-and-ethanol-over-resin-beads/
 - erro: nenhum
 
-### PASS lithium-intercalation-into-graphite-anodes-during-cell-charging-cycles
-- titulo: Lithium intercalation into graphite anodes during cell charging cycles
+### PASS wittig-reaction-between-benzyltriphenylphosphonium-ylide-and-benzaldehyde-toward-stilbene
+- titulo: Wittig reaction between benzyltriphenylphosphonium ylide and benzaldehyde toward stilbene
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/lithium-intercalation-into-graphite-anodes-during-cell-charging-cycles/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/wittig-reaction-between-benzyltriphenylphosphonium-ylide-and-benzaldehyde-toward-stilbene/
 - erro: nenhum
 
-### PASS mond-process-nickel-carbonyl-formation-and-decomposition-toward-pure-nickel
-- titulo: Mond process nickel carbonyl formation and decomposition toward pure nickel
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/mond-process-nickel-carbonyl-formation-and-decomposition-toward-pure-nickel/
+### PASS asteroid-rotation-lightcurve-amplitude-in-binary-near-earth-systems
+- titulo: Asteroid rotation lightcurve amplitude in binary near Earth systems
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/asteroid-rotation-lightcurve-amplitude-in-binary-near-earth-systems/
 - erro: nenhum
 
-### PASS ostwald-oxidation-of-ammonia-over-platinum-gauze-toward-nitric-acid
-- titulo: Ostwald oxidation of ammonia over platinum gauze toward nitric acid
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/ostwald-oxidation-of-ammonia-over-platinum-gauze-toward-nitric-acid/
+### PASS auroral-arc-width-variation-under-substorm-onset-conditions
+- titulo: Auroral arc width variation under substorm onset conditions
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/auroral-arc-width-variation-under-substorm-onset-conditions/
 - erro: nenhum
 
-### PASS oxygen-reduction-on-platinum-carbon-cathodes-inside-membrane-fuel-cells
-- titulo: Oxygen reduction on platinum carbon cathodes inside membrane fuel cells
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/oxygen-reduction-on-platinum-carbon-cathodes-inside-membrane-fuel-cells/
+### PASS boson-sampling-output-validation-in-programmable-photonic-processors
+- titulo: Boson sampling output validation in programmable photonic processors
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/boson-sampling-output-validation-in-programmable-photonic-processors/
 - erro: nenhum
 
-### PASS ozone-treatment-of-bromide-bearing-water-and-bromate-control-strategies
-- titulo: Ozone treatment of bromide bearing water and bromate control strategies
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/ozone-treatment-of-bromide-bearing-water-and-bromate-control-strategies/
+### PASS charge-stripe-correlation-length-in-neodymium-doped-lanthanum-strontium-copper-oxide
+- titulo: Charge stripe correlation length in neodymium doped lanthanum strontium copper oxide
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/charge-stripe-correlation-length-in-neodymium-doped-lanthanum-strontium-copper-oxide/
 - erro: nenhum
 
-### PASS polyurethane-elastomer-curing-with-diisocyanate-and-polyol-blends-in-moulds
-- titulo: Polyurethane elastomer curing with diisocyanate and polyol blends in moulds
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/polyurethane-elastomer-curing-with-diisocyanate-and-polyol-blends-in-moulds/
+### PASS cosmic-ray-knee-spectrum-steepening-near-petaelectronvolt-energies
+- titulo: Cosmic ray knee spectrum steepening near petaelectronvolt energies
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/cosmic-ray-knee-spectrum-steepening-near-petaelectronvolt-energies/
 - erro: nenhum
 
-### PASS portland-cement-clinker-phase-formation-in-rotary-kiln-burning-zones
-- titulo: Portland cement clinker phase formation in rotary kiln burning zones
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/portland-cement-clinker-phase-formation-in-rotary-kiln-burning-zones/
+### PASS dust-grain-charging-current-in-radio-frequency-discharges
+- titulo: Dust grain charging current in radio frequency discharges
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/dust-grain-charging-current-in-radio-frequency-discharges/
 - erro: nenhum
 
-### PASS silicone-elastomer-crosslinking-with-platinum-hydrosilylation-catalysts
-- titulo: Silicone elastomer crosslinking with platinum hydrosilylation catalysts
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/silicone-elastomer-crosslinking-with-platinum-hydrosilylation-catalysts/
+### PASS entanglement-swapping-rate-between-remote-nitrogen-vacancy-nodes
+- titulo: Entanglement swapping rate between remote nitrogen vacancy nodes
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/entanglement-swapping-rate-between-remote-nitrogen-vacancy-nodes/
 - erro: nenhum
 
-### PASS sodium-cycle-ion-exchange-softening-of-hard-groundwater-in-resin-columns
-- titulo: Sodium cycle ion exchange softening of hard groundwater in resin columns
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/sodium-cycle-ion-exchange-softening-of-hard-groundwater-in-resin-columns/
+### PASS exoplanet-transit-depth-variation-in-rocky-planets-around-red-dwarf-stars
+- titulo: Exoplanet transit depth variation in rocky planets around red dwarf stars
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/exoplanet-transit-depth-variation-in-rocky-planets-around-red-dwarf-stars/
 - erro: nenhum
 
-### PASS sodium-metal-electrowinning-from-molten-sodium-chloride-calcium-chloride-mixtures
-- titulo: Sodium metal electrowinning from molten sodium chloride calcium chloride mixtures
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/sodium-metal-electrowinning-from-molten-sodium-chloride-calcium-chloride-mixtures/
+### PASS holographic-grating-decay-in-photorefractive-polymer-composites
+- titulo: Holographic grating decay in photorefractive polymer composites
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/holographic-grating-decay-in-photorefractive-polymer-composites/
 - erro: nenhum

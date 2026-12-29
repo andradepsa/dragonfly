@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 26131,
+  "catalog_total": 26138,
   "checked_total": 24472,
-  "failed": 18801,
-  "passed": 5671,
-  "remaining_never_checked": 1659,
-  "updated_at": "2026-12-29T21:22:17Z"
+  "failed": 18776,
+  "passed": 5696,
+  "remaining_never_checked": 1666,
+  "updated_at": "2026-12-29T21:43:14Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -23211,15 +23211,12 @@
   },
   "asteroid-rotation-lightcurve-amplitude-in-binary-near-earth-systems": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/asteroid-rotation-lightcurve-amplitude-in-binary-near-earth-systems/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T21:43:14Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/asteroid-rotation-lightcurve-amplitude-in-binary-near-earth-systems/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/asteroid-rotation-lightcurve-amplitude-in-binary-near-earth-systems/"
-   ],
+   "errors": [],
    "fingerprint": "d0eb17670e7dbb3a",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Asteroid rotation lightcurve amplitude in binary near Earth systems"
   },
   "asteroid-spin-period-change-from-yarkovsky-thermal-recoil-over-decadal-astrometry": {
@@ -25076,15 +25073,12 @@
   },
   "auroral-arc-width-variation-under-substorm-onset-conditions": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/auroral-arc-width-variation-under-substorm-onset-conditions/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T21:43:14Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/auroral-arc-width-variation-under-substorm-onset-conditions/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/auroral-arc-width-variation-under-substorm-onset-conditions/"
-   ],
+   "errors": [],
    "fingerprint": "e5ad32ba35294ecf",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Auroral arc width variation under substorm onset conditions"
   },
   "auroral-kilometric-radiation-source-cavities-and-electron-cyclotron-maser-growth": {
@@ -41055,15 +41049,12 @@
   },
   "boson-sampling-output-validation-in-programmable-photonic-processors": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/boson-sampling-output-validation-in-programmable-photonic-processors/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T21:43:14Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/boson-sampling-output-validation-in-programmable-photonic-processors/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/boson-sampling-output-validation-in-programmable-photonic-processors/"
-   ],
+   "errors": [],
    "fingerprint": "06b0f38c7d58016d",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Boson sampling output validation in programmable photonic processors"
   },
   "bosonic-cat-qubit-stabilization-in-a-superconducting-resonator-with-two-photon-drive": {
@@ -56819,15 +56810,12 @@
   },
   "charge-stripe-correlation-length-in-neodymium-doped-lanthanum-strontium-copper-oxide": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/charge-stripe-correlation-length-in-neodymium-doped-lanthanum-strontium-copper-oxide/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T21:43:14Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/charge-stripe-correlation-length-in-neodymium-doped-lanthanum-strontium-copper-oxide/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/charge-stripe-correlation-length-in-neodymium-doped-lanthanum-strontium-copper-oxide/"
-   ],
+   "errors": [],
    "fingerprint": "334e26b8190d6554",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Charge stripe correlation length in neodymium doped lanthanum strontium copper oxide"
   },
   "charged-lepton-universality-ratio-in-b-meson-decays": {
@@ -59775,15 +59763,12 @@
   },
   "chloramination-of-drinking-water-with-monochloramine-residual-control": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/chloramination-of-drinking-water-with-monochloramine-residual-control/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T21:43:14Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/chloramination-of-drinking-water-with-monochloramine-residual-control/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/chloramination-of-drinking-water-with-monochloramine-residual-control/"
-   ],
+   "errors": [],
    "fingerprint": "52c9e706fa8cb557",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Chloramination of drinking water with monochloramine residual control"
   },
   "chloramine-formation-ammonia-chlorinated-water-chemistry-review": {
@@ -59801,15 +59786,12 @@
   },
   "chlorate-electrosynthesis-from-sodium-chloride-brine-in-undivided-cells": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/chlorate-electrosynthesis-from-sodium-chloride-brine-in-undivided-cells/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T21:43:14Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/chlorate-electrosynthesis-from-sodium-chloride-brine-in-undivided-cells/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/chlorate-electrosynthesis-from-sodium-chloride-brine-in-undivided-cells/"
-   ],
+   "errors": [],
    "fingerprint": "a9ab23913476b00b",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Chlorate electrosynthesis from sodium chloride brine in undivided cells"
   },
   "chloride-bicarbonate-exchanger-red-cell-band3": {
@@ -76211,15 +76193,12 @@
   },
   "cosmic-ray-knee-spectrum-steepening-near-petaelectronvolt-energies": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/cosmic-ray-knee-spectrum-steepening-near-petaelectronvolt-energies/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T21:43:14Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/cosmic-ray-knee-spectrum-steepening-near-petaelectronvolt-energies/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/cosmic-ray-knee-spectrum-steepening-near-petaelectronvolt-energies/"
-   ],
+   "errors": [],
    "fingerprint": "84bad645489c3e93",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cosmic ray knee spectrum steepening near petaelectronvolt energies"
   },
   "cosmic-ray-muon-bundle-energy-estimation-with-deep-ice-cherenkov-detectors": {
@@ -83139,15 +83118,12 @@
   },
   "deacon-oxidation-of-hydrogen-chloride-over-copper-chloride-toward-chlorine": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/deacon-oxidation-of-hydrogen-chloride-over-copper-chloride-toward-chlorine/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T21:43:14Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/deacon-oxidation-of-hydrogen-chloride-over-copper-chloride-toward-chlorine/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/deacon-oxidation-of-hydrogen-chloride-over-copper-chloride-toward-chlorine/"
-   ],
+   "errors": [],
    "fingerprint": "5b20fd4d9fa8b280",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Deacon oxidation of hydrogen chloride over copper chloride toward chlorine"
   },
   "dead-cells-unlocking-permanent-upgrades-between-procedurally-assembled-runs": {
@@ -94184,15 +94160,12 @@
   },
   "dust-grain-charging-current-in-radio-frequency-discharges": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/dust-grain-charging-current-in-radio-frequency-discharges/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T21:43:14Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/dust-grain-charging-current-in-radio-frequency-discharges/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/dust-grain-charging-current-in-radio-frequency-discharges/"
-   ],
+   "errors": [],
    "fingerprint": "10a70cbaf47cdcc1",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Dust grain charging current in radio frequency discharges"
   },
   "dust-jacket-cover-first-mediation-picture-book": {
@@ -103255,15 +103228,12 @@
   },
   "entanglement-swapping-rate-between-remote-nitrogen-vacancy-nodes": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/entanglement-swapping-rate-between-remote-nitrogen-vacancy-nodes/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T21:43:14Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/entanglement-swapping-rate-between-remote-nitrogen-vacancy-nodes/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/entanglement-swapping-rate-between-remote-nitrogen-vacancy-nodes/"
-   ],
+   "errors": [],
    "fingerprint": "31c818f24d8e2cf9",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Entanglement swapping rate between remote nitrogen vacancy nodes"
   },
   "entao-ne-sabe-spoken-traffic-signals-review": {
@@ -105823,15 +105793,12 @@
   },
   "ethyl-acetate-synthesis-from-acetic-acid-and-ethanol-over-resin-beads": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/ethyl-acetate-synthesis-from-acetic-acid-and-ethanol-over-resin-beads/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T21:43:14Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/ethyl-acetate-synthesis-from-acetic-acid-and-ethanol-over-resin-beads/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/ethyl-acetate-synthesis-from-acetic-acid-and-ethanol-over-resin-beads/"
-   ],
+   "errors": [],
    "fingerprint": "cacd7306e703f8d3",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Ethyl acetate synthesis from acetic acid and ethanol over resin beads"
   },
   "ethylene-dichloride-oxychlorination-copper-chloride-volatility-losses": {
@@ -107542,15 +107509,12 @@
   },
   "exoplanet-transit-depth-variation-in-rocky-planets-around-red-dwarf-stars": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/exoplanet-transit-depth-variation-in-rocky-planets-around-red-dwarf-stars/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T21:43:14Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/exoplanet-transit-depth-variation-in-rocky-planets-around-red-dwarf-stars/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/exoplanet-transit-depth-variation-in-rocky-planets-around-red-dwarf-stars/"
-   ],
+   "errors": [],
    "fingerprint": "210da270106de0d1",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Exoplanet transit depth variation in rocky planets around red dwarf stars"
   },
   "exoplanet-transit-depth-variations-from-unocculted-starspot-coverage": {
@@ -139592,15 +139556,12 @@
   },
   "holographic-grating-decay-in-photorefractive-polymer-composites": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/holographic-grating-decay-in-photorefractive-polymer-composites/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T21:43:14Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/holographic-grating-decay-in-photorefractive-polymer-composites/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/holographic-grating-decay-in-photorefractive-polymer-composites/"
-   ],
+   "errors": [],
    "fingerprint": "ee9fd1f398f35af0",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Holographic grating decay in photorefractive polymer composites"
   },
   "holographic-particle-tracking-in-turbulent-channel-boundary-layers": {
@@ -208457,15 +208418,12 @@
   },
   "pinacol-coupling-of-benzophenone-with-magnesium-toward-benzopinacol-crystals": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/pinacol-coupling-of-benzophenone-with-magnesium-toward-benzopinacol-crystals/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T21:43:14Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/pinacol-coupling-of-benzophenone-with-magnesium-toward-benzopinacol-crystals/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/pinacol-coupling-of-benzophenone-with-magnesium-toward-benzopinacol-crystals/"
-   ],
+   "errors": [],
    "fingerprint": "d29b8a9e3f1fb20a",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Pinacol coupling of benzophenone with magnesium toward benzopinacol crystals"
   },
   "pinatubo-1991-stratospheric-aerosol-cooling": {
@@ -244650,15 +244608,12 @@
   },
   "seawater-reverse-osmosis-membrane-rejection-of-dissolved-boron-species": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/seawater-reverse-osmosis-membrane-rejection-of-dissolved-boron-species/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T21:43:14Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/seawater-reverse-osmosis-membrane-rejection-of-dissolved-boron-species/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/seawater-reverse-osmosis-membrane-rejection-of-dissolved-boron-species/"
-   ],
+   "errors": [],
    "fingerprint": "2881909630dd0296",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Seawater reverse osmosis membrane rejection of dissolved boron species"
   },
   "seaweed-drying-racks-and-boat-sheds-on-the-lofoten-shore": {
@@ -256489,15 +256444,12 @@
   },
   "solvay-carbonation-of-ammoniated-brine-toward-sodium-bicarbonate-crystals": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/solvay-carbonation-of-ammoniated-brine-toward-sodium-bicarbonate-crystals/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T21:43:14Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/solvay-carbonation-of-ammoniated-brine-toward-sodium-bicarbonate-crystals/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/solvay-carbonation-of-ammoniated-brine-toward-sodium-bicarbonate-crystals/"
-   ],
+   "errors": [],
    "fingerprint": "90157cfb0f857a1c",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Solvay carbonation of ammoniated brine toward sodium bicarbonate crystals"
   },
   "solvay-conferences-brussels-quantum-physics-diplomacy-1911-1927": {
@@ -265269,15 +265221,12 @@
   },
   "styrene-suspension-polymerisation-toward-expandable-bead-grades": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/styrene-suspension-polymerisation-toward-expandable-bead-grades/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T21:43:14Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/styrene-suspension-polymerisation-toward-expandable-bead-grades/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/styrene-suspension-polymerisation-toward-expandable-bead-grades/"
-   ],
+   "errors": [],
    "fingerprint": "401de7cc7f5f180e",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Styrene suspension polymerisation toward expandable bead grades"
   },
   "suape-port-industrial-complex-pernambuco-coast-brazil-1973-2010": {
@@ -275536,15 +275485,12 @@
   },
   "thermite-reaction-between-iron-oxide-and-aluminium-powder-toward-molten-iron": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/thermite-reaction-between-iron-oxide-and-aluminium-powder-toward-molten-iron/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T21:43:14Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/thermite-reaction-between-iron-oxide-and-aluminium-powder-toward-molten-iron/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/thermite-reaction-between-iron-oxide-and-aluminium-powder-toward-molten-iron/"
-   ],
+   "errors": [],
    "fingerprint": "c2b455d173509ed8",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Thermite reaction between iron oxide and aluminium powder toward molten iron"
   },
   "thermoacoustic-onset-temperature-ratio-in-a-standing-wave-prime-mover": {
@@ -286667,15 +286613,12 @@
   },
   "urea-synthesis-from-ammonia-and-carbon-dioxide-in-carbamate-reactors": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/urea-synthesis-from-ammonia-and-carbon-dioxide-in-carbamate-reactors/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T21:43:14Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/urea-synthesis-from-ammonia-and-carbon-dioxide-in-carbamate-reactors/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/urea-synthesis-from-ammonia-and-carbon-dioxide-in-carbamate-reactors/"
-   ],
+   "errors": [],
    "fingerprint": "c91c18dc8827dd31",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Urea synthesis from ammonia and carbon dioxide in carbamate reactors"
   },
   "urease-inhibitor-nbpt-urea-hydrolysis-delay-in-warm-soils": {
@@ -287708,15 +287651,12 @@
   },
   "vanadium-pentoxide-oxidation-of-sulfur-dioxide-toward-sulfur-trioxide": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/vanadium-pentoxide-oxidation-of-sulfur-dioxide-toward-sulfur-trioxide/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T21:43:14Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/vanadium-pentoxide-oxidation-of-sulfur-dioxide-toward-sulfur-trioxide/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/vanadium-pentoxide-oxidation-of-sulfur-dioxide-toward-sulfur-trioxide/"
-   ],
+   "errors": [],
    "fingerprint": "29dd783cb3595f32",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Vanadium pentoxide oxidation of sulfur dioxide toward sulfur trioxide"
   },
   "vanadium-redox-battery-electrolyte-crossover-through-ion-exchange-membranes": {
@@ -290083,15 +290023,12 @@
   },
   "vinyl-chloride-polymerisation-in-suspension-reactors-toward-resin-grains": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/vinyl-chloride-polymerisation-in-suspension-reactors-toward-resin-grains/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T21:43:14Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/vinyl-chloride-polymerisation-in-suspension-reactors-toward-resin-grains/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/vinyl-chloride-polymerisation-in-suspension-reactors-toward-resin-grains/"
-   ],
+   "errors": [],
    "fingerprint": "5db5f288f70f756c",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Vinyl chloride polymerisation in suspension reactors toward resin grains"
   },
   "viola-carrying-a-ring-back-to-olivia-while-dressed-as-cesario": {
@@ -293568,15 +293505,12 @@
   },
   "watts-bath-nickel-deposition-onto-steel-bracket-hardware": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/watts-bath-nickel-deposition-onto-steel-bracket-hardware/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T21:43:14Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/watts-bath-nickel-deposition-onto-steel-bracket-hardware/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/watts-bath-nickel-deposition-onto-steel-bracket-hardware/"
-   ],
+   "errors": [],
    "fingerprint": "d11408962ab8faf2",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Watts bath nickel deposition onto steel bracket hardware"
   },
   "wave-energy-converters-coastal-power": {
@@ -297702,15 +297636,12 @@
   },
   "wittig-reaction-between-benzyltriphenylphosphonium-ylide-and-benzaldehyde-toward-stilbene": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/wittig-reaction-between-benzyltriphenylphosphonium-ylide-and-benzaldehyde-toward-stilbene/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T21:43:14Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/wittig-reaction-between-benzyltriphenylphosphonium-ylide-and-benzaldehyde-toward-stilbene/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/wittig-reaction-between-benzyltriphenylphosphonium-ylide-and-benzaldehyde-toward-stilbene/"
-   ],
+   "errors": [],
    "fingerprint": "0dfdf2dbf184f5ee",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Wittig reaction between benzyltriphenylphosphonium ylide and benzaldehyde toward stilbene"
   },
   "witwatersrand-gold-mining-tailings-water-johannesburg-1886-1932": {
@@ -300759,15 +300690,12 @@
   },
   "zinc-electrowinning-from-sulfate-leach-liquor-onto-aluminium-cathodes": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/zinc-electrowinning-from-sulfate-leach-liquor-onto-aluminium-cathodes/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T21:43:14Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/zinc-electrowinning-from-sulfate-leach-liquor-onto-aluminium-cathodes/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/zinc-electrowinning-from-sulfate-leach-liquor-onto-aluminium-cathodes/"
-   ],
+   "errors": [],
    "fingerprint": "984478acae01f52f",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Zinc electrowinning from sulfate leach liquor onto aluminium cathodes"
   },
   "zinc-manganese-dioxide-alkaline-cell-gel-electrolyte-leakage-paths": {
@@ -301027,15 +300955,12 @@
   },
   "zsm5-zeolite-crystallisation-from-aluminosilicate-gels-in-autoclaves": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/zsm5-zeolite-crystallisation-from-aluminosilicate-gels-in-autoclaves/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T21:43:14Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/zsm5-zeolite-crystallisation-from-aluminosilicate-gels-in-autoclaves/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/zsm5-zeolite-crystallisation-from-aluminosilicate-gels-in-autoclaves/"
-   ],
+   "errors": [],
    "fingerprint": "5d7d4070253570cd",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "ZSM5 zeolite crystallisation from aluminosilicate gels in autoclaves"
   },
   "zubiri-sentient-intelligence-reality-relegation": {
