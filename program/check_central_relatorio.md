@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-29 18:08:12 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-29 18:22:17 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 26109
+- catalogo_total: 26131
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-29 18:08:12 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 20475
+- restantes: 20472
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 20475
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 20472
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS if-only-the-bridge-were-open-in-laments-from-a-stranded-bus-queue
-- titulo: If only the bridge were open in laments from a stranded bus queue
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/if-only-the-bridge-were-open-in-laments-from-a-stranded-bus-queue/
-- erro: nenhum
-
-### PASS if-you-had-saved-more-you-would-be-calm-now-in-advice-from-a-debt-counsellor
-- titulo: If you had saved more you would be calm now in advice from a debt counsellor
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/if-you-had-saved-more-you-would-be-calm-now-in-advice-from-a-debt-counsellor/
-- erro: nenhum
-
-### PASS in-order-to-catch-the-dawn-bus-in-notes-pinned-above-a-hostel-bunk
-- titulo: In order to catch the dawn bus in notes pinned above a hostel bunk
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/in-order-to-catch-the-dawn-bus-in-notes-pinned-above-a-hostel-bunk/
-- erro: nenhum
-
-### PASS looking-forward-to-seeing-you-in-postcards-from-a-seaside-guesthouse
-- titulo: Looking forward to seeing you in postcards from a seaside guesthouse
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/looking-forward-to-seeing-you-in-postcards-from-a-seaside-guesthouse/
-- erro: nenhum
-
-### PASS no-sooner-had-the-gates-opened-than-the-crowd-surged-at-a-stadium
-- titulo: No sooner had the gates opened than the crowd surged at a stadium
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/no-sooner-had-the-gates-opened-than-the-crowd-surged-at-a-stadium/
-- erro: nenhum
-
-### PASS not-only-did-the-choir-sing-but-it-also-marched-through-the-market
-- titulo: Not only did the choir sing but it also marched through the market
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/not-only-did-the-choir-sing-but-it-also-marched-through-the-market/
-- erro: nenhum
-
-### PASS not-until-the-tide-turned-did-the-boats-leave-a-muddy-estuary
-- titulo: Not until the tide turned did the boats leave a muddy estuary
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/not-until-the-tide-turned-did-the-boats-leave-a-muddy-estuary/
-- erro: nenhum
-
-### PASS ought-to-have-warned-us-in-complaints-after-a-burst-water-main
-- titulo: Ought to have warned us in complaints after a burst water main
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/ought-to-have-warned-us-in-complaints-after-a-burst-water-main/
-- erro: nenhum
-
-### PASS she-said-she-was-tired-in-a-witness-summary-read-aloud-in-court
-- titulo: She said she was tired in a witness summary read aloud in court
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/she-said-she-was-tired-in-a-witness-summary-read-aloud-in-court/
-- erro: nenhum
-
-### PASS so-do-i-and-neither-do-i-in-chat-across-a-train-compartment-table
-- titulo: So do I and neither do I in chat across a train compartment table
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/so-do-i-and-neither-do-i-in-chat-across-a-train-compartment-table/
-- erro: nenhum
-
-### PASS supposed-to-arrive-at-noon-in-a-delivery-note-taped-to-a-warehouse-door
-- titulo: Supposed to arrive at noon in a delivery note taped to a warehouse door
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/supposed-to-arrive-at-noon-in-a-delivery-note-taped-to-a-warehouse-door/
-- erro: nenhum
-
-### PASS too-heavy-to-carry-and-light-enough-to-drag-in-a-removals-van-doorway
-- titulo: Too heavy to carry and light enough to drag in a removals van doorway
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/too-heavy-to-carry-and-light-enough-to-drag-in-a-removals-van-doorway/
-- erro: nenhum
-
-### PASS will-have-been-teaching-for-decades-in-a-retirement-speech-at-a-rural-school
-- titulo: Will have been teaching for decades in a retirement speech at a rural school
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/will-have-been-teaching-for-decades-in-a-retirement-speech-at-a-rural-school/
-- erro: nenhum
-
-### PASS would-rather-stay-late-in-bakery-roster-talks-about-dawn-shifts
-- titulo: Would rather stay late in bakery roster talks about dawn shifts
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/would-rather-stay-late-in-bakery-roster-talks-about-dawn-shifts/
-- erro: nenhum
-
-### PASS you-did-lock-the-gate-did-you-not-beside-a-stable-yard-at-dusk
-- titulo: You did lock the gate did you not beside a stable yard at dusk
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/you-did-lock-the-gate-did-you-not-beside-a-stable-yard-at-dusk/
-- erro: nenhum
-
-### PASS dare-not-knock-twice-in-a-dare-whispered-outside-a-haunted-barn
-- titulo: Dare not knock twice in a dare whispered outside a haunted barn
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/dare-not-knock-twice-in-a-dare-whispered-outside-a-haunted-barn/
-- erro: nenhum
-
-### PASS i-wish-i-had-saved-the-seeds-in-a-gardener-letter-after-a-dry-summer
-- titulo: I wish I had saved the seeds in a gardener letter after a dry summer
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/i-wish-i-had-saved-the-seeds-in-a-gardener-letter-after-a-dry-summer/
-- erro: nenhum
-
-### PASS may-as-well-walk-home-in-shrugs-at-a-cancelled-night-bus-stop
-- titulo: May as well walk home in shrugs at a cancelled night bus stop
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/may-as-well-walk-home-in-shrugs-at-a-cancelled-night-bus-stop/
-- erro: nenhum
-
-### PASS the-more-clay-you-centre-the-steadier-the-bowl-grows-in-a-pottery-studio
-- titulo: The more clay you centre the steadier the bowl grows in a pottery studio
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/the-more-clay-you-centre-the-steadier-the-bowl-grows-in-a-pottery-studio/
-- erro: nenhum
-
-### PASS acetylene-hydrochlorination-over-mercuric-chloride-toward-vinyl-chloride
-- titulo: Acetylene hydrochlorination over mercuric chloride toward vinyl chloride
+### PASS anodising-of-aluminium-sheet-in-oxalic-acid-toward-porous-oxide-layers
+- titulo: Anodising of aluminium sheet in oxalic acid toward porous oxide layers
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/acetylene-hydrochlorination-over-mercuric-chloride-toward-vinyl-chloride/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/anodising-of-aluminium-sheet-in-oxalic-acid-toward-porous-oxide-layers/
 - erro: nenhum
 
-### PASS aldol-condensation-between-acetone-and-benzaldehyde-toward-dibenzalacetone-crystals
-- titulo: Aldol condensation between acetone and benzaldehyde toward dibenzalacetone crystals
+### PASS basic-oxygen-steelmaking-decarburisation-with-oxygen-lance-blowing
+- titulo: Basic oxygen steelmaking decarburisation with oxygen lance blowing
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/aldol-condensation-between-acetone-and-benzaldehyde-toward-dibenzalacetone-crystals/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/basic-oxygen-steelmaking-decarburisation-with-oxygen-lance-blowing/
 - erro: nenhum
 
-### PASS alkaline-hydrolysis-of-tallow-triglycerides-toward-sodium-soap-curd
-- titulo: Alkaline hydrolysis of tallow triglycerides toward sodium soap curd
+### PASS bayer-digestion-of-bauxite-ore-with-caustic-soda-toward-alumina-hydrate
+- titulo: Bayer digestion of bauxite ore with caustic soda toward alumina hydrate
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/alkaline-hydrolysis-of-tallow-triglycerides-toward-sodium-soap-curd/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/bayer-digestion-of-bauxite-ore-with-caustic-soda-toward-alumina-hydrate/
 - erro: nenhum
 
-### PASS alumina-electrolysis-in-cryolite-melt-toward-molten-aluminium-metal
-- titulo: Alumina electrolysis in cryolite melt toward molten aluminium metal
+### PASS caprolactam-ring-opening-polymerisation-toward-nylon-six-resin-chips
+- titulo: Caprolactam ring opening polymerisation toward nylon six resin chips
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/alumina-electrolysis-in-cryolite-melt-toward-molten-aluminium-metal/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/caprolactam-ring-opening-polymerisation-toward-nylon-six-resin-chips/
 - erro: nenhum
 
-### PASS ammonium-nitrate-melt-prilling-in-tower-granulation-systems
-- titulo: Ammonium nitrate melt prilling in tower granulation systems
+### PASS claisen-condensation-of-ethyl-acetate-toward-ethyl-acetoacetate-under-ethoxide
+- titulo: Claisen condensation of ethyl acetate toward ethyl acetoacetate under ethoxide
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/ammonium-nitrate-melt-prilling-in-tower-granulation-systems/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/claisen-condensation-of-ethyl-acetate-toward-ethyl-acetoacetate-under-ethoxide/
 - erro: nenhum
 
-### PASS anionic-polymerisation-of-styrene-with-butyllithium-toward-narrow-dispersity-chains
-- titulo: Anionic polymerisation of styrene with butyllithium toward narrow dispersity chains
+### PASS coconut-shell-char-steam-activation-toward-microporous-activated-carbon
+- titulo: Coconut shell char steam activation toward microporous activated carbon
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/anionic-polymerisation-of-styrene-with-butyllithium-toward-narrow-dispersity-chains/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/coconut-shell-char-steam-activation-toward-microporous-activated-carbon/
+- erro: nenhum
+
+### PASS copper-anode-dissolution-and-cathode-deposition-in-sulfate-electrolyte-cells
+- titulo: Copper anode dissolution and cathode deposition in sulfate electrolyte cells
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/copper-anode-dissolution-and-cathode-deposition-in-sulfate-electrolyte-cells/
+- erro: nenhum
+
+### PASS enzymatic-hydrolysis-of-lactose-in-milk-with-beta-galactosidase-dosing
+- titulo: Enzymatic hydrolysis of lactose in milk with beta galactosidase dosing
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/enzymatic-hydrolysis-of-lactose-in-milk-with-beta-galactosidase-dosing/
+- erro: nenhum
+
+### PASS epoxy-resin-crosslinking-with-amine-hardeners-toward-adhesive-bond-lines
+- titulo: Epoxy resin crosslinking with amine hardeners toward adhesive bond lines
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/epoxy-resin-crosslinking-with-amine-hardeners-toward-adhesive-bond-lines/
+- erro: nenhum
+
+### PASS ferric-coagulation-of-humic-river-water-toward-settled-turbidity-removal
+- titulo: Ferric coagulation of humic river water toward settled turbidity removal
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/ferric-coagulation-of-humic-river-water-toward-settled-turbidity-removal/
+- erro: nenhum
+
+### PASS gypsum-plaster-hydration-setting-toward-calcium-sulfate-dihydrate-boards
+- titulo: Gypsum plaster hydration setting toward calcium sulfate dihydrate boards
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/gypsum-plaster-hydration-setting-toward-calcium-sulfate-dihydrate-boards/
+- erro: nenhum
+
+### PASS haloform-reaction-of-acetone-with-iodine-alkali-toward-iodoform-crystals
+- titulo: Haloform reaction of acetone with iodine alkali toward iodoform crystals
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/haloform-reaction-of-acetone-with-iodine-alkali-toward-iodoform-crystals/
+- erro: nenhum
+
+### PASS hard-chromium-electrodeposition-from-chromic-acid-baths-onto-piston-rods
+- titulo: Hard chromium electrodeposition from chromic acid baths onto piston rods
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/hard-chromium-electrodeposition-from-chromic-acid-baths-onto-piston-rods/
+- erro: nenhum
+
+### PASS hydrogen-peroxide-synthesis-by-anthraquinone-autoxidation-cycle
+- titulo: Hydrogen peroxide synthesis by anthraquinone autoxidation cycle
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/hydrogen-peroxide-synthesis-by-anthraquinone-autoxidation-cycle/
+- erro: nenhum
+
+### PASS kraft-cooking-of-pine-chips-toward-lignin-removal-in-batch-digesters
+- titulo: Kraft cooking of pine chips toward lignin removal in batch digesters
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/kraft-cooking-of-pine-chips-toward-lignin-removal-in-batch-digesters/
+- erro: nenhum
+
+### PASS lithium-intercalation-into-graphite-anodes-during-cell-charging-cycles
+- titulo: Lithium intercalation into graphite anodes during cell charging cycles
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/lithium-intercalation-into-graphite-anodes-during-cell-charging-cycles/
+- erro: nenhum
+
+### PASS mond-process-nickel-carbonyl-formation-and-decomposition-toward-pure-nickel
+- titulo: Mond process nickel carbonyl formation and decomposition toward pure nickel
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/mond-process-nickel-carbonyl-formation-and-decomposition-toward-pure-nickel/
+- erro: nenhum
+
+### PASS ostwald-oxidation-of-ammonia-over-platinum-gauze-toward-nitric-acid
+- titulo: Ostwald oxidation of ammonia over platinum gauze toward nitric acid
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/ostwald-oxidation-of-ammonia-over-platinum-gauze-toward-nitric-acid/
+- erro: nenhum
+
+### PASS oxygen-reduction-on-platinum-carbon-cathodes-inside-membrane-fuel-cells
+- titulo: Oxygen reduction on platinum carbon cathodes inside membrane fuel cells
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/oxygen-reduction-on-platinum-carbon-cathodes-inside-membrane-fuel-cells/
+- erro: nenhum
+
+### PASS ozone-treatment-of-bromide-bearing-water-and-bromate-control-strategies
+- titulo: Ozone treatment of bromide bearing water and bromate control strategies
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/ozone-treatment-of-bromide-bearing-water-and-bromate-control-strategies/
+- erro: nenhum
+
+### PASS polyurethane-elastomer-curing-with-diisocyanate-and-polyol-blends-in-moulds
+- titulo: Polyurethane elastomer curing with diisocyanate and polyol blends in moulds
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/polyurethane-elastomer-curing-with-diisocyanate-and-polyol-blends-in-moulds/
+- erro: nenhum
+
+### PASS portland-cement-clinker-phase-formation-in-rotary-kiln-burning-zones
+- titulo: Portland cement clinker phase formation in rotary kiln burning zones
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/portland-cement-clinker-phase-formation-in-rotary-kiln-burning-zones/
+- erro: nenhum
+
+### PASS silicone-elastomer-crosslinking-with-platinum-hydrosilylation-catalysts
+- titulo: Silicone elastomer crosslinking with platinum hydrosilylation catalysts
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/silicone-elastomer-crosslinking-with-platinum-hydrosilylation-catalysts/
+- erro: nenhum
+
+### PASS sodium-cycle-ion-exchange-softening-of-hard-groundwater-in-resin-columns
+- titulo: Sodium cycle ion exchange softening of hard groundwater in resin columns
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/sodium-cycle-ion-exchange-softening-of-hard-groundwater-in-resin-columns/
+- erro: nenhum
+
+### PASS sodium-metal-electrowinning-from-molten-sodium-chloride-calcium-chloride-mixtures
+- titulo: Sodium metal electrowinning from molten sodium chloride calcium chloride mixtures
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/sodium-metal-electrowinning-from-molten-sodium-chloride-calcium-chloride-mixtures/
 - erro: nenhum
