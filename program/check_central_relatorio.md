@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-29 18:43:14 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-29 19:05:57 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 26138
+- catalogo_total: 26173
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-29 18:43:14 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 20454
+- restantes: 20464
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 20454
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 20464
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS solvay-carbonation-of-ammoniated-brine-toward-sodium-bicarbonate-crystals
-- titulo: Solvay carbonation of ammoniated brine toward sodium bicarbonate crystals
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/solvay-carbonation-of-ammoniated-brine-toward-sodium-bicarbonate-crystals/
-- erro: nenhum
-
-### PASS thermite-reaction-between-iron-oxide-and-aluminium-powder-toward-molten-iron
-- titulo: Thermite reaction between iron oxide and aluminium powder toward molten iron
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/thermite-reaction-between-iron-oxide-and-aluminium-powder-toward-molten-iron/
-- erro: nenhum
-
-### PASS urea-synthesis-from-ammonia-and-carbon-dioxide-in-carbamate-reactors
-- titulo: Urea synthesis from ammonia and carbon dioxide in carbamate reactors
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/urea-synthesis-from-ammonia-and-carbon-dioxide-in-carbamate-reactors/
-- erro: nenhum
-
-### PASS vanadium-pentoxide-oxidation-of-sulfur-dioxide-toward-sulfur-trioxide
-- titulo: Vanadium pentoxide oxidation of sulfur dioxide toward sulfur trioxide
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/vanadium-pentoxide-oxidation-of-sulfur-dioxide-toward-sulfur-trioxide/
-- erro: nenhum
-
-### PASS vinyl-chloride-polymerisation-in-suspension-reactors-toward-resin-grains
-- titulo: Vinyl chloride polymerisation in suspension reactors toward resin grains
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/vinyl-chloride-polymerisation-in-suspension-reactors-toward-resin-grains/
-- erro: nenhum
-
-### PASS watts-bath-nickel-deposition-onto-steel-bracket-hardware
-- titulo: Watts bath nickel deposition onto steel bracket hardware
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/watts-bath-nickel-deposition-onto-steel-bracket-hardware/
-- erro: nenhum
-
-### PASS zinc-electrowinning-from-sulfate-leach-liquor-onto-aluminium-cathodes
-- titulo: Zinc electrowinning from sulfate leach liquor onto aluminium cathodes
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/zinc-electrowinning-from-sulfate-leach-liquor-onto-aluminium-cathodes/
-- erro: nenhum
-
-### PASS zsm5-zeolite-crystallisation-from-aluminosilicate-gels-in-autoclaves
-- titulo: ZSM5 zeolite crystallisation from aluminosilicate gels in autoclaves
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/zsm5-zeolite-crystallisation-from-aluminosilicate-gels-in-autoclaves/
-- erro: nenhum
-
-### PASS chlorate-electrosynthesis-from-sodium-chloride-brine-in-undivided-cells
-- titulo: Chlorate electrosynthesis from sodium chloride brine in undivided cells
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/chlorate-electrosynthesis-from-sodium-chloride-brine-in-undivided-cells/
-- erro: nenhum
-
-### PASS seawater-reverse-osmosis-membrane-rejection-of-dissolved-boron-species
-- titulo: Seawater reverse osmosis membrane rejection of dissolved boron species
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/seawater-reverse-osmosis-membrane-rejection-of-dissolved-boron-species/
-- erro: nenhum
-
-### PASS pinacol-coupling-of-benzophenone-with-magnesium-toward-benzopinacol-crystals
-- titulo: Pinacol coupling of benzophenone with magnesium toward benzopinacol crystals
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/pinacol-coupling-of-benzophenone-with-magnesium-toward-benzopinacol-crystals/
-- erro: nenhum
-
-### PASS styrene-suspension-polymerisation-toward-expandable-bead-grades
-- titulo: Styrene suspension polymerisation toward expandable bead grades
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/styrene-suspension-polymerisation-toward-expandable-bead-grades/
-- erro: nenhum
-
-### PASS chloramination-of-drinking-water-with-monochloramine-residual-control
-- titulo: Chloramination of drinking water with monochloramine residual control
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/chloramination-of-drinking-water-with-monochloramine-residual-control/
-- erro: nenhum
-
-### PASS deacon-oxidation-of-hydrogen-chloride-over-copper-chloride-toward-chlorine
-- titulo: Deacon oxidation of hydrogen chloride over copper chloride toward chlorine
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/deacon-oxidation-of-hydrogen-chloride-over-copper-chloride-toward-chlorine/
-- erro: nenhum
-
-### PASS ethyl-acetate-synthesis-from-acetic-acid-and-ethanol-over-resin-beads
-- titulo: Ethyl acetate synthesis from acetic acid and ethanol over resin beads
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/ethyl-acetate-synthesis-from-acetic-acid-and-ethanol-over-resin-beads/
-- erro: nenhum
-
-### PASS wittig-reaction-between-benzyltriphenylphosphonium-ylide-and-benzaldehyde-toward-stilbene
-- titulo: Wittig reaction between benzyltriphenylphosphonium ylide and benzaldehyde toward stilbene
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/wittig-reaction-between-benzyltriphenylphosphonium-ylide-and-benzaldehyde-toward-stilbene/
-- erro: nenhum
-
-### PASS asteroid-rotation-lightcurve-amplitude-in-binary-near-earth-systems
-- titulo: Asteroid rotation lightcurve amplitude in binary near Earth systems
+### PASS magnetar-giant-eruption-quasi-periodic-oscillation-modes-in-soft-gamma-repeaters
+- titulo: Magnetar giant eruption quasi periodic oscillation modes in soft gamma repeaters
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/asteroid-rotation-lightcurve-amplitude-in-binary-near-earth-systems/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/magnetar-giant-eruption-quasi-periodic-oscillation-modes-in-soft-gamma-repeaters/
 - erro: nenhum
 
-### PASS auroral-arc-width-variation-under-substorm-onset-conditions
-- titulo: Auroral arc width variation under substorm onset conditions
+### PASS magnetic-reconnection-exhaust-speed-in-magnetotail-current-sheets
+- titulo: Magnetic reconnection exhaust speed in magnetotail current sheets
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/auroral-arc-width-variation-under-substorm-onset-conditions/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/magnetic-reconnection-exhaust-speed-in-magnetotail-current-sheets/
 - erro: nenhum
 
-### PASS boson-sampling-output-validation-in-programmable-photonic-processors
-- titulo: Boson sampling output validation in programmable photonic processors
+### PASS microcavity-polariton-condensation-threshold-in-perovskite-platelets
+- titulo: Microcavity polariton condensation threshold in perovskite platelets
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/boson-sampling-output-validation-in-programmable-photonic-processors/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/microcavity-polariton-condensation-threshold-in-perovskite-platelets/
 - erro: nenhum
 
-### PASS charge-stripe-correlation-length-in-neodymium-doped-lanthanum-strontium-copper-oxide
-- titulo: Charge stripe correlation length in neodymium doped lanthanum strontium copper oxide
+### PASS millisecond-pulsar-spin-period-derivative-in-globular-cluster-cores
+- titulo: Millisecond pulsar spin period derivative in globular cluster cores
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/charge-stripe-correlation-length-in-neodymium-doped-lanthanum-strontium-copper-oxide/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/millisecond-pulsar-spin-period-derivative-in-globular-cluster-cores/
 - erro: nenhum
 
-### PASS cosmic-ray-knee-spectrum-steepening-near-petaelectronvolt-energies
-- titulo: Cosmic ray knee spectrum steepening near petaelectronvolt energies
+### PASS optical-coherence-tomography-axial-resolution-in-swept-source-systems
+- titulo: Optical coherence tomography axial resolution in swept source systems
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/cosmic-ray-knee-spectrum-steepening-near-petaelectronvolt-energies/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/optical-coherence-tomography-axial-resolution-in-swept-source-systems/
 - erro: nenhum
 
-### PASS dust-grain-charging-current-in-radio-frequency-discharges
-- titulo: Dust grain charging current in radio frequency discharges
+### PASS optical-parametric-oscillation-threshold-in-periodically-poled-potassium-titanyl-phosphate
+- titulo: Optical parametric oscillation threshold in periodically poled potassium titanyl phosphate
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/dust-grain-charging-current-in-radio-frequency-discharges/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/optical-parametric-oscillation-threshold-in-periodically-poled-potassium-titanyl-phosphate/
 - erro: nenhum
 
-### PASS entanglement-swapping-rate-between-remote-nitrogen-vacancy-nodes
-- titulo: Entanglement swapping rate between remote nitrogen vacancy nodes
+### PASS photon-avalanche-threshold-in-thulium-doped-nanocrystals-under-near-infrared-pumping
+- titulo: Photon avalanche threshold in thulium doped nanocrystals under near infrared pumping
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/entanglement-swapping-rate-between-remote-nitrogen-vacancy-nodes/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/photon-avalanche-threshold-in-thulium-doped-nanocrystals-under-near-infrared-pumping/
 - erro: nenhum
 
-### PASS exoplanet-transit-depth-variation-in-rocky-planets-around-red-dwarf-stars
-- titulo: Exoplanet transit depth variation in rocky planets around red dwarf stars
+### PASS photonic-crystal-cavity-quality-factor-in-diamond-membranes
+- titulo: Photonic crystal cavity quality factor in diamond membranes
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/exoplanet-transit-depth-variation-in-rocky-planets-around-red-dwarf-stars/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/photonic-crystal-cavity-quality-factor-in-diamond-membranes/
 - erro: nenhum
 
-### PASS holographic-grating-decay-in-photorefractive-polymer-composites
-- titulo: Holographic grating decay in photorefractive polymer composites
+### PASS pickup-ion-ring-distribution-evolution-in-the-outer-heliosphere
+- titulo: Pickup ion ring distribution evolution in the outer heliosphere
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/holographic-grating-decay-in-photorefractive-polymer-composites/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/pickup-ion-ring-distribution-evolution-in-the-outer-heliosphere/
+- erro: nenhum
+
+### PASS plasma-sheath-thickness-in-low-pressure-capacitive-discharges
+- titulo: Plasma sheath thickness in low pressure capacitive discharges
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/plasma-sheath-thickness-in-low-pressure-capacitive-discharges/
+- erro: nenhum
+
+### PASS plasmonic-resonance-wavelength-in-gold-nanorod-arrays-under-refractive-index-changes
+- titulo: Plasmonic resonance wavelength in gold nanorod arrays under refractive index changes
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/plasmonic-resonance-wavelength-in-gold-nanorod-arrays-under-refractive-index-changes/
+- erro: nenhum
+
+### PASS quantum-memory-storage-time-in-europium-doped-yttrium-orthosilicate-crystals
+- titulo: Quantum memory storage time in europium doped yttrium orthosilicate crystals
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/quantum-memory-storage-time-in-europium-doped-yttrium-orthosilicate-crystals/
+- erro: nenhum
+
+### PASS quasar-absorption-line-metallicity-in-damped-lyman-alpha-systems
+- titulo: Quasar absorption line metallicity in damped Lyman alpha systems
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/quasar-absorption-line-metallicity-in-damped-lyman-alpha-systems/
+- erro: nenhum
+
+### PASS reactor-antineutrino-spectral-bump-origin-in-pressurized-water-cores
+- titulo: Reactor antineutrino spectral bump origin in pressurized water cores
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/reactor-antineutrino-spectral-bump-origin-in-pressurized-water-cores/
+- erro: nenhum
+
+### PASS runaway-electron-avalanche-growth-in-tokamak-disruptions
+- titulo: Runaway electron avalanche growth in tokamak disruptions
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/runaway-electron-avalanche-growth-in-tokamak-disruptions/
+- erro: nenhum
+
+### PASS rydberg-blockade-radius-in-caesium-vapour-cells-under-doppler-broadening
+- titulo: Rydberg blockade radius in caesium vapour cells under Doppler broadening
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/rydberg-blockade-radius-in-caesium-vapour-cells-under-doppler-broadening/
+- erro: nenhum
+
+### PASS solar-corona-temperature-inversion-in-polar-coronal-holes
+- titulo: Solar corona temperature inversion in polar coronal holes
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/solar-corona-temperature-inversion-in-polar-coronal-holes/
+- erro: nenhum
+
+### PASS stellar-wind-mass-loss-rate-in-red-supergiant-stars
+- titulo: Stellar wind mass loss rate in red supergiant stars
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/stellar-wind-mass-loss-rate-in-red-supergiant-stars/
+- erro: nenhum
+
+### PASS strange-quark-matter-stability-in-compact-star-cores
+- titulo: Strange quark matter stability in compact star cores
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/strange-quark-matter-stability-in-compact-star-cores/
+- erro: nenhum
+
+### PASS superconducting-gap-anisotropy-in-iron-selenide-monolayers-on-strontium-titanate
+- titulo: Superconducting gap anisotropy in iron selenide monolayers on strontium titanate
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/superconducting-gap-anisotropy-in-iron-selenide-monolayers-on-strontium-titanate/
+- erro: nenhum
+
+### PASS turbulent-transport-barrier-height-in-reversed-shear-tokamak-plasmas
+- titulo: Turbulent transport barrier height in reversed shear tokamak plasmas
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/turbulent-transport-barrier-height-in-reversed-shear-tokamak-plasmas/
+- erro: nenhum
+
+### PASS two-mode-squeezing-entanglement-witness-in-superconducting-microwave-circuits
+- titulo: Two mode squeezing entanglement witness in superconducting microwave circuits
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/two-mode-squeezing-entanglement-witness-in-superconducting-microwave-circuits/
+- erro: nenhum
+
+### PASS type-ia-supernova-peak-luminosity-scatter-in-host-galaxy-environments
+- titulo: Type Ia supernova peak luminosity scatter in host galaxy environments
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/type-ia-supernova-peak-luminosity-scatter-in-host-galaxy-environments/
+- erro: nenhum
+
+### PASS unconventional-superconductivity-pairing-symmetry-in-uranium-ditelluride-crystals
+- titulo: Unconventional superconductivity pairing symmetry in uranium ditelluride crystals
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/unconventional-superconductivity-pairing-symmetry-in-uranium-ditelluride-crystals/
+- erro: nenhum
+
+### PASS weak-lensing-shear-peak-counts-in-galaxy-cluster-survey-maps
+- titulo: Weak lensing shear peak counts in galaxy cluster survey maps
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/weak-lensing-shear-peak-counts-in-galaxy-cluster-survey-maps/
 - erro: nenhum

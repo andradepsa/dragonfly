@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-29 18:43:14 -03",
+  "gerado_em": "2026-12-29 19:05:57 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 26138,
+    "catalogo_total": 26173,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,259 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 20454
+    "restantes": 20464
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 20454",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 20464",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "solvay-carbonation-of-ammoniated-brine-toward-sodium-bicarbonate-crystals",
-      "title": "Solvay carbonation of ammoniated brine toward sodium bicarbonate crystals",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/solvay-carbonation-of-ammoniated-brine-toward-sodium-bicarbonate-crystals/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "thermite-reaction-between-iron-oxide-and-aluminium-powder-toward-molten-iron",
-      "title": "Thermite reaction between iron oxide and aluminium powder toward molten iron",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/thermite-reaction-between-iron-oxide-and-aluminium-powder-toward-molten-iron/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "urea-synthesis-from-ammonia-and-carbon-dioxide-in-carbamate-reactors",
-      "title": "Urea synthesis from ammonia and carbon dioxide in carbamate reactors",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/urea-synthesis-from-ammonia-and-carbon-dioxide-in-carbamate-reactors/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "vanadium-pentoxide-oxidation-of-sulfur-dioxide-toward-sulfur-trioxide",
-      "title": "Vanadium pentoxide oxidation of sulfur dioxide toward sulfur trioxide",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/vanadium-pentoxide-oxidation-of-sulfur-dioxide-toward-sulfur-trioxide/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "vinyl-chloride-polymerisation-in-suspension-reactors-toward-resin-grains",
-      "title": "Vinyl chloride polymerisation in suspension reactors toward resin grains",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/vinyl-chloride-polymerisation-in-suspension-reactors-toward-resin-grains/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "watts-bath-nickel-deposition-onto-steel-bracket-hardware",
-      "title": "Watts bath nickel deposition onto steel bracket hardware",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/watts-bath-nickel-deposition-onto-steel-bracket-hardware/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "zinc-electrowinning-from-sulfate-leach-liquor-onto-aluminium-cathodes",
-      "title": "Zinc electrowinning from sulfate leach liquor onto aluminium cathodes",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/zinc-electrowinning-from-sulfate-leach-liquor-onto-aluminium-cathodes/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "zsm5-zeolite-crystallisation-from-aluminosilicate-gels-in-autoclaves",
-      "title": "ZSM5 zeolite crystallisation from aluminosilicate gels in autoclaves",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/zsm5-zeolite-crystallisation-from-aluminosilicate-gels-in-autoclaves/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "chlorate-electrosynthesis-from-sodium-chloride-brine-in-undivided-cells",
-      "title": "Chlorate electrosynthesis from sodium chloride brine in undivided cells",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/chlorate-electrosynthesis-from-sodium-chloride-brine-in-undivided-cells/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "seawater-reverse-osmosis-membrane-rejection-of-dissolved-boron-species",
-      "title": "Seawater reverse osmosis membrane rejection of dissolved boron species",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/seawater-reverse-osmosis-membrane-rejection-of-dissolved-boron-species/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "pinacol-coupling-of-benzophenone-with-magnesium-toward-benzopinacol-crystals",
-      "title": "Pinacol coupling of benzophenone with magnesium toward benzopinacol crystals",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/pinacol-coupling-of-benzophenone-with-magnesium-toward-benzopinacol-crystals/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "styrene-suspension-polymerisation-toward-expandable-bead-grades",
-      "title": "Styrene suspension polymerisation toward expandable bead grades",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/styrene-suspension-polymerisation-toward-expandable-bead-grades/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "chloramination-of-drinking-water-with-monochloramine-residual-control",
-      "title": "Chloramination of drinking water with monochloramine residual control",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/chloramination-of-drinking-water-with-monochloramine-residual-control/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "deacon-oxidation-of-hydrogen-chloride-over-copper-chloride-toward-chlorine",
-      "title": "Deacon oxidation of hydrogen chloride over copper chloride toward chlorine",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/deacon-oxidation-of-hydrogen-chloride-over-copper-chloride-toward-chlorine/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "ethyl-acetate-synthesis-from-acetic-acid-and-ethanol-over-resin-beads",
-      "title": "Ethyl acetate synthesis from acetic acid and ethanol over resin beads",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/ethyl-acetate-synthesis-from-acetic-acid-and-ethanol-over-resin-beads/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "wittig-reaction-between-benzyltriphenylphosphonium-ylide-and-benzaldehyde-toward-stilbene",
-      "title": "Wittig reaction between benzyltriphenylphosphonium ylide and benzaldehyde toward stilbene",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/wittig-reaction-between-benzyltriphenylphosphonium-ylide-and-benzaldehyde-toward-stilbene/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "asteroid-rotation-lightcurve-amplitude-in-binary-near-earth-systems",
-      "title": "Asteroid rotation lightcurve amplitude in binary near Earth systems",
+      "slug": "magnetar-giant-eruption-quasi-periodic-oscillation-modes-in-soft-gamma-repeaters",
+      "title": "Magnetar giant eruption quasi periodic oscillation modes in soft gamma repeaters",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/asteroid-rotation-lightcurve-amplitude-in-binary-near-earth-systems/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/magnetar-giant-eruption-quasi-periodic-oscillation-modes-in-soft-gamma-repeaters/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -278,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "auroral-arc-width-variation-under-substorm-onset-conditions",
-      "title": "Auroral arc width variation under substorm onset conditions",
+      "slug": "magnetic-reconnection-exhaust-speed-in-magnetotail-current-sheets",
+      "title": "Magnetic reconnection exhaust speed in magnetotail current sheets",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/auroral-arc-width-variation-under-substorm-onset-conditions/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/magnetic-reconnection-exhaust-speed-in-magnetotail-current-sheets/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -293,10 +53,10 @@
       "erros": []
     },
     {
-      "slug": "boson-sampling-output-validation-in-programmable-photonic-processors",
-      "title": "Boson sampling output validation in programmable photonic processors",
+      "slug": "microcavity-polariton-condensation-threshold-in-perovskite-platelets",
+      "title": "Microcavity polariton condensation threshold in perovskite platelets",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/boson-sampling-output-validation-in-programmable-photonic-processors/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/microcavity-polariton-condensation-threshold-in-perovskite-platelets/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,10 +68,10 @@
       "erros": []
     },
     {
-      "slug": "charge-stripe-correlation-length-in-neodymium-doped-lanthanum-strontium-copper-oxide",
-      "title": "Charge stripe correlation length in neodymium doped lanthanum strontium copper oxide",
+      "slug": "millisecond-pulsar-spin-period-derivative-in-globular-cluster-cores",
+      "title": "Millisecond pulsar spin period derivative in globular cluster cores",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/charge-stripe-correlation-length-in-neodymium-doped-lanthanum-strontium-copper-oxide/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/millisecond-pulsar-spin-period-derivative-in-globular-cluster-cores/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,10 +83,10 @@
       "erros": []
     },
     {
-      "slug": "cosmic-ray-knee-spectrum-steepening-near-petaelectronvolt-energies",
-      "title": "Cosmic ray knee spectrum steepening near petaelectronvolt energies",
+      "slug": "optical-coherence-tomography-axial-resolution-in-swept-source-systems",
+      "title": "Optical coherence tomography axial resolution in swept source systems",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/cosmic-ray-knee-spectrum-steepening-near-petaelectronvolt-energies/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/optical-coherence-tomography-axial-resolution-in-swept-source-systems/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,10 +98,10 @@
       "erros": []
     },
     {
-      "slug": "dust-grain-charging-current-in-radio-frequency-discharges",
-      "title": "Dust grain charging current in radio frequency discharges",
+      "slug": "optical-parametric-oscillation-threshold-in-periodically-poled-potassium-titanyl-phosphate",
+      "title": "Optical parametric oscillation threshold in periodically poled potassium titanyl phosphate",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/dust-grain-charging-current-in-radio-frequency-discharges/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/optical-parametric-oscillation-threshold-in-periodically-poled-potassium-titanyl-phosphate/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +113,10 @@
       "erros": []
     },
     {
-      "slug": "entanglement-swapping-rate-between-remote-nitrogen-vacancy-nodes",
-      "title": "Entanglement swapping rate between remote nitrogen vacancy nodes",
+      "slug": "photon-avalanche-threshold-in-thulium-doped-nanocrystals-under-near-infrared-pumping",
+      "title": "Photon avalanche threshold in thulium doped nanocrystals under near infrared pumping",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/entanglement-swapping-rate-between-remote-nitrogen-vacancy-nodes/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/photon-avalanche-threshold-in-thulium-doped-nanocrystals-under-near-infrared-pumping/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +128,10 @@
       "erros": []
     },
     {
-      "slug": "exoplanet-transit-depth-variation-in-rocky-planets-around-red-dwarf-stars",
-      "title": "Exoplanet transit depth variation in rocky planets around red dwarf stars",
+      "slug": "photonic-crystal-cavity-quality-factor-in-diamond-membranes",
+      "title": "Photonic crystal cavity quality factor in diamond membranes",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/exoplanet-transit-depth-variation-in-rocky-planets-around-red-dwarf-stars/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/photonic-crystal-cavity-quality-factor-in-diamond-membranes/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +143,250 @@
       "erros": []
     },
     {
-      "slug": "holographic-grating-decay-in-photorefractive-polymer-composites",
-      "title": "Holographic grating decay in photorefractive polymer composites",
+      "slug": "pickup-ion-ring-distribution-evolution-in-the-outer-heliosphere",
+      "title": "Pickup ion ring distribution evolution in the outer heliosphere",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/holographic-grating-decay-in-photorefractive-polymer-composites/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/pickup-ion-ring-distribution-evolution-in-the-outer-heliosphere/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "plasma-sheath-thickness-in-low-pressure-capacitive-discharges",
+      "title": "Plasma sheath thickness in low pressure capacitive discharges",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/plasma-sheath-thickness-in-low-pressure-capacitive-discharges/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "plasmonic-resonance-wavelength-in-gold-nanorod-arrays-under-refractive-index-changes",
+      "title": "Plasmonic resonance wavelength in gold nanorod arrays under refractive index changes",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/plasmonic-resonance-wavelength-in-gold-nanorod-arrays-under-refractive-index-changes/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "quantum-memory-storage-time-in-europium-doped-yttrium-orthosilicate-crystals",
+      "title": "Quantum memory storage time in europium doped yttrium orthosilicate crystals",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/quantum-memory-storage-time-in-europium-doped-yttrium-orthosilicate-crystals/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "quasar-absorption-line-metallicity-in-damped-lyman-alpha-systems",
+      "title": "Quasar absorption line metallicity in damped Lyman alpha systems",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/quasar-absorption-line-metallicity-in-damped-lyman-alpha-systems/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "reactor-antineutrino-spectral-bump-origin-in-pressurized-water-cores",
+      "title": "Reactor antineutrino spectral bump origin in pressurized water cores",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/reactor-antineutrino-spectral-bump-origin-in-pressurized-water-cores/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "runaway-electron-avalanche-growth-in-tokamak-disruptions",
+      "title": "Runaway electron avalanche growth in tokamak disruptions",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/runaway-electron-avalanche-growth-in-tokamak-disruptions/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "rydberg-blockade-radius-in-caesium-vapour-cells-under-doppler-broadening",
+      "title": "Rydberg blockade radius in caesium vapour cells under Doppler broadening",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/rydberg-blockade-radius-in-caesium-vapour-cells-under-doppler-broadening/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "solar-corona-temperature-inversion-in-polar-coronal-holes",
+      "title": "Solar corona temperature inversion in polar coronal holes",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/solar-corona-temperature-inversion-in-polar-coronal-holes/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "stellar-wind-mass-loss-rate-in-red-supergiant-stars",
+      "title": "Stellar wind mass loss rate in red supergiant stars",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/stellar-wind-mass-loss-rate-in-red-supergiant-stars/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "strange-quark-matter-stability-in-compact-star-cores",
+      "title": "Strange quark matter stability in compact star cores",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/strange-quark-matter-stability-in-compact-star-cores/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "superconducting-gap-anisotropy-in-iron-selenide-monolayers-on-strontium-titanate",
+      "title": "Superconducting gap anisotropy in iron selenide monolayers on strontium titanate",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/superconducting-gap-anisotropy-in-iron-selenide-monolayers-on-strontium-titanate/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "turbulent-transport-barrier-height-in-reversed-shear-tokamak-plasmas",
+      "title": "Turbulent transport barrier height in reversed shear tokamak plasmas",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/turbulent-transport-barrier-height-in-reversed-shear-tokamak-plasmas/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "two-mode-squeezing-entanglement-witness-in-superconducting-microwave-circuits",
+      "title": "Two mode squeezing entanglement witness in superconducting microwave circuits",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/two-mode-squeezing-entanglement-witness-in-superconducting-microwave-circuits/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "type-ia-supernova-peak-luminosity-scatter-in-host-galaxy-environments",
+      "title": "Type Ia supernova peak luminosity scatter in host galaxy environments",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/type-ia-supernova-peak-luminosity-scatter-in-host-galaxy-environments/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "unconventional-superconductivity-pairing-symmetry-in-uranium-ditelluride-crystals",
+      "title": "Unconventional superconductivity pairing symmetry in uranium ditelluride crystals",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/unconventional-superconductivity-pairing-symmetry-in-uranium-ditelluride-crystals/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "weak-lensing-shear-peak-counts-in-galaxy-cluster-survey-maps",
+      "title": "Weak lensing shear peak counts in galaxy cluster survey maps",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/weak-lensing-shear-peak-counts-in-galaxy-cluster-survey-maps/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
