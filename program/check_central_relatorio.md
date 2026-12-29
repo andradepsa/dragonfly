@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-29 13:54:09 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-29 14:17:57 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 25837
+- catalogo_total: 25861
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-29 13:54:09 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 20453
+- restantes: 20452
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 20453
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 20452
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS tram-drivers-exchanging-route-notes-in-a-canteen-between-runs
-- titulo: Tram drivers exchanging route notes in a canteen between runs
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/tram-drivers-exchanging-route-notes-in-a-canteen-between-runs/
-- erro: nenhum
-
-### PASS volunteer-drivers-taking-elders-to-a-day-centre-each-week
-- titulo: Volunteer drivers taking elders to a day centre each week
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/volunteer-drivers-taking-elders-to-a-day-centre-each-week/
-- erro: nenhum
-
-### PASS anglers-waiting-along-a-riverbank-in-a-weekend-contest
-- titulo: Anglers waiting along a riverbank in a weekend contest
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/anglers-waiting-along-a-riverbank-in-a-weekend-contest/
-- erro: nenhum
-
-### PASS bricklayers-raising-a-garden-wall-along-a-suburban-lane
-- titulo: Bricklayers raising a garden wall along a suburban lane
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/bricklayers-raising-a-garden-wall-along-a-suburban-lane/
-- erro: nenhum
-
-### PASS handbell-teams-rehearsing-changes-in-a-vestry-on-tuesday-evenings
-- titulo: Handbell teams rehearsing changes in a vestry on Tuesday evenings
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/handbell-teams-rehearsing-changes-in-a-vestry-on-tuesday-evenings/
-- erro: nenhum
-
-### PASS midwives-visiting-new-mothers-in-terraced-streets-after-birth
-- titulo: Midwives visiting new mothers in terraced streets after birth
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/midwives-visiting-new-mothers-in-terraced-streets-after-birth/
-- erro: nenhum
-
-### PASS weavers-threading-looms-in-a-mill-converted-to-studios
-- titulo: Weavers threading looms in a mill converted to studios
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/weavers-threading-looms-in-a-mill-converted-to-studios/
-- erro: nenhum
-
-### PASS a-caged-bird-singing-against-clipped-wings-in-a-memoir-by-maya-angelou
-- titulo: A caged bird singing against clipped wings in a memoir by Maya Angelou
+### PASS mohun-biswas-chasing-a-house-through-borrowed-rooms-in-a-novel-by-v-s-naipaul
+- titulo: Mohun Biswas chasing a house through borrowed rooms in a novel by V S Naipaul
 - disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/a-caged-bird-singing-against-clipped-wings-in-a-memoir-by-maya-angelou/
+- url: https://andradepsa.github.io/dragonfly-literature/articles/mohun-biswas-chasing-a-house-through-borrowed-rooms-in-a-novel-by-v-s-naipaul/
 - erro: nenhum
 
-### PASS a-child-asking-what-grass-is-in-a-catalogue-poem-by-walt-whitman
-- titulo: A child asking what grass is in a catalogue poem by Walt Whitman
+### PASS montaigne-weighing-custom-against-reason-in-a-tower-study-essay
+- titulo: Montaigne weighing custom against reason in a tower study essay
 - disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/a-child-asking-what-grass-is-in-a-catalogue-poem-by-walt-whitman/
+- url: https://andradepsa.github.io/dragonfly-literature/articles/montaigne-weighing-custom-against-reason-in-a-tower-study-essay/
 - erro: nenhum
 
-### PASS a-dome-decreed-beside-a-sacred-river-in-a-dream-poem-by-samuel-taylor-coleridge
-- titulo: A dome decreed beside a sacred river in a dream poem by Samuel Taylor Coleridge
+### PASS morris-bober-trusting-a-stranger-behind-a-grocery-counter-in-a-novel-by-bernard-malamud
+- titulo: Morris Bober trusting a stranger behind a grocery counter in a novel by Bernard Malamud
 - disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/a-dome-decreed-beside-a-sacred-river-in-a-dream-poem-by-samuel-taylor-coleridge/
+- url: https://andradepsa.github.io/dragonfly-literature/articles/morris-bober-trusting-a-stranger-behind-a-grocery-counter-in-a-novel-by-bernard-malamud/
 - erro: nenhum
 
-### PASS a-servant-carrying-soup-between-two-masters-at-an-inn-in-a-comedy-by-carlo-goldoni
-- titulo: A servant carrying soup between two masters at an inn in a comedy by Carlo Goldoni
+### PASS moses-herzog-drafting-unsent-letters-on-a-train-in-a-novel-by-saul-bellow
+- titulo: Moses Herzog drafting unsent letters on a train in a novel by Saul Bellow
 - disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/a-servant-carrying-soup-between-two-masters-at-an-inn-in-a-comedy-by-carlo-goldoni/
+- url: https://andradepsa.github.io/dragonfly-literature/articles/moses-herzog-drafting-unsent-letters-on-a-train-in-a-novel-by-saul-bellow/
 - erro: nenhum
 
-### PASS a-sparrow-mourned-beyond-a-thousand-kisses-in-poems-by-catullus
-- titulo: A sparrow mourned beyond a thousand kisses in poems by Catullus
+### PASS phedre-naming-a-stepson-desire-before-a-nurse-in-a-tragedy-by-jean-racine
+- titulo: Phedre naming a stepson desire before a nurse in a tragedy by Jean Racine
 - disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/a-sparrow-mourned-beyond-a-thousand-kisses-in-poems-by-catullus/
+- url: https://andradepsa.github.io/dragonfly-literature/articles/phedre-naming-a-stepson-desire-before-a-nurse-in-a-tragedy-by-jean-racine/
 - erro: nenhum
 
-### PASS alberto-caeiro-watching-sheep-without-metaphysics-in-poems-by-fernando-pessoa
-- titulo: Alberto Caeiro watching sheep without metaphysics in poems by Fernando Pessoa
+### PASS rastignac-vowing-to-conquer-paris-above-a-graveyard-in-a-novel-by-honore-de-balzac
+- titulo: Rastignac vowing to conquer Paris above a graveyard in a novel by Honore de Balzac
 - disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/alberto-caeiro-watching-sheep-without-metaphysics-in-poems-by-fernando-pessoa/
+- url: https://andradepsa.github.io/dragonfly-literature/articles/rastignac-vowing-to-conquer-paris-above-a-graveyard-in-a-novel-by-honore-de-balzac/
 - erro: nenhum
 
-### PASS an-aged-king-urging-mariners-toward-sunset-in-a-monologue-by-alfred-tennyson
-- titulo: An aged king urging mariners toward sunset in a monologue by Alfred Tennyson
+### PASS a-cyclist-pausing-inside-an-empty-church-in-a-poem-by-philip-larkin
+- titulo: A cyclist pausing inside an empty church in a poem by Philip Larkin
 - disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/an-aged-king-urging-mariners-toward-sunset-in-a-monologue-by-alfred-tennyson/
+- url: https://andradepsa.github.io/dragonfly-literature/articles/a-cyclist-pausing-inside-an-empty-church-in-a-poem-by-philip-larkin/
 - erro: nenhum
 
-### PASS belinda-losing-a-lock-at-hampton-court-in-a-mock-epic-by-alexander-pope
-- titulo: Belinda losing a lock at Hampton Court in a mock epic by Alexander Pope
+### PASS connie-hearing-a-screen-door-rattle-at-noon-in-a-story-by-joyce-carol-oates
+- titulo: Connie hearing a screen door rattle at noon in a story by Joyce Carol Oates
 - disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/belinda-losing-a-lock-at-hampton-court-in-a-mock-epic-by-alexander-pope/
+- url: https://andradepsa.github.io/dragonfly-literature/articles/connie-hearing-a-screen-door-rattle-at-noon-in-a-story-by-joyce-carol-oates/
 - erro: nenhum
 
-### PASS clytemnestra-spreading-purple-cloth-under-a-returning-king-in-agamemnon-by-aeschylus
-- titulo: Clytemnestra spreading purple cloth under a returning king in Agamemnon by Aeschylus
+### PASS elesin-delaying-a-ritual-death-amid-market-women-in-a-play-by-wole-soyinka
+- titulo: Elesin delaying a ritual death amid market women in a play by Wole Soyinka
 - disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/clytemnestra-spreading-purple-cloth-under-a-returning-king-in-agamemnon-by-aeschylus/
+- url: https://andradepsa.github.io/dragonfly-literature/articles/elesin-delaying-a-ritual-death-amid-market-women-in-a-play-by-wole-soyinka/
 - erro: nenhum
 
-### PASS compass-legs-leaning-toward-a-returning-lover-in-a-parting-poem-by-john-donne
-- titulo: Compass legs leaning toward a returning lover in a parting poem by John Donne
+### PASS harry-angstrom-running-past-a-basketball-court-in-a-novel-by-john-updike
+- titulo: Harry Angstrom running past a basketball court in a novel by John Updike
 - disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/compass-legs-leaning-toward-a-returning-lover-in-a-parting-poem-by-john-donne/
+- url: https://andradepsa.github.io/dragonfly-literature/articles/harry-angstrom-running-past-a-basketball-court-in-a-novel-by-john-updike/
 - erro: nenhum
 
-### PASS daphne-turning-bark-and-branch-beside-a-river-in-metamorphoses-by-ovid
-- titulo: Daphne turning bark and branch beside a river in Metamorphoses by Ovid
+### PASS time-winged-chariot-hurrying-near-in-a-seduction-argument-by-andrew-marvell
+- titulo: Time winged chariot hurrying near in a seduction argument by Andrew Marvell
 - disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/daphne-turning-bark-and-branch-beside-a-river-in-metamorphoses-by-ovid/
+- url: https://andradepsa.github.io/dragonfly-literature/articles/time-winged-chariot-hurrying-near-in-a-seduction-argument-by-andrew-marvell/
 - erro: nenhum
 
-### PASS del-jordan-watching-a-mother-sell-encyclopedias-in-stories-by-alice-munro
-- titulo: Del Jordan watching a mother sell encyclopedias in stories by Alice Munro
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/del-jordan-watching-a-mother-sell-encyclopedias-in-stories-by-alice-munro/
+### PASS airing-woollen-blankets-on-a-balcony-railing-weekly
+- titulo: Airing woollen blankets on a balcony railing weekly
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/airing-woollen-blankets-on-a-balcony-railing-weekly/
 - erro: nenhum
 
-### PASS etienne-descending-into-a-coal-mine-at-dawn-in-germinal-by-emile-zola
-- titulo: Etienne descending into a coal mine at dawn in Germinal by Emile Zola
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/etienne-descending-into-a-coal-mine-at-dawn-in-germinal-by-emile-zola/
+### PASS applying-sunscreen-to-ears-neck-and-hands-outdoors
+- titulo: Applying sunscreen to ears neck and hands outdoors
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/applying-sunscreen-to-ears-neck-and-hands-outdoors/
 - erro: nenhum
 
-### PASS gargantua-drowning-parisians-under-a-giant-mare-in-a-satire-by-francois-rabelais
-- titulo: Gargantua drowning Parisians under a giant mare in a satire by Francois Rabelais
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/gargantua-drowning-parisians-under-a-giant-mare-in-a-satire-by-francois-rabelais/
+### PASS brushing-a-long-haired-dog-before-bath-time
+- titulo: Brushing a long haired dog before bath time
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/brushing-a-long-haired-dog-before-bath-time/
 - erro: nenhum
 
-### PASS icarus-splashing-unnoticed-beside-a-ploughman-in-a-poem-by-w-h-auden
-- titulo: Icarus splashing unnoticed beside a ploughman in a poem by W H Auden
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/icarus-splashing-unnoticed-beside-a-ploughman-in-a-poem-by-w-h-auden/
+### PASS composting-grass-clippings-mixed-with-shredded-cardboard
+- titulo: Composting grass clippings mixed with shredded cardboard
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/composting-grass-clippings-mixed-with-shredded-cardboard/
 - erro: nenhum
 
-### PASS lysistrata-gathering-women-to-bar-a-treasury-in-a-comedy-by-aristophanes
-- titulo: Lysistrata gathering women to bar a treasury in a comedy by Aristophanes
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/lysistrata-gathering-women-to-bar-a-treasury-in-a-comedy-by-aristophanes/
+### PASS cooling-a-small-burn-under-cool-tap-water
+- titulo: Cooling a small burn under cool tap water
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/cooling-a-small-burn-under-cool-tap-water/
 - erro: nenhum
 
-### PASS memory-of-wye-banks-sustaining-a-traveller-in-a-lyric-by-william-wordsworth
-- titulo: Memory of Wye banks sustaining a traveller in a lyric by William Wordsworth
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/memory-of-wye-banks-sustaining-a-traveller-in-a-lyric-by-william-wordsworth/
+### PASS dusting-bookshelf-tops-using-a-damp-cotton-cloth
+- titulo: Dusting bookshelf tops using a damp cotton cloth
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/dusting-bookshelf-tops-using-a-damp-cotton-cloth/
 - erro: nenhum
 
-### PASS mick-kelly-listening-to-music-through-a-boarding-house-wall-in-a-novel-by-carson-mccullers
-- titulo: Mick Kelly listening to music through a boarding house wall in a novel by Carson McCullers
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/mick-kelly-listening-to-music-through-a-boarding-house-wall-in-a-novel-by-carson-mccullers/
+### PASS earthing-up-potato-stems-as-shoots-grow-taller
+- titulo: Earthing up potato stems as shoots grow taller
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/earthing-up-potato-stems-as-shoots-grow-taller/
+- erro: nenhum
+
+### PASS gauging-tyre-pressure-ahead-of-a-long-drive
+- titulo: Gauging tyre pressure ahead of a long drive
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/gauging-tyre-pressure-ahead-of-a-long-drive/
+- erro: nenhum
+
+### PASS kneading-pizza-dough-on-a-semolina-dusted-board
+- titulo: Kneading pizza dough on a semolina dusted board
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/kneading-pizza-dough-on-a-semolina-dusted-board/
+- erro: nenhum
+
+### PASS marinating-tofu-cubes-in-soy-and-ginger-sauce
+- titulo: Marinating tofu cubes in soy and ginger sauce
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/marinating-tofu-cubes-in-soy-and-ginger-sauce/
+- erro: nenhum
+
+### PASS netting-blueberry-bushes-against-hungry-blackbirds-in-june
+- titulo: Netting blueberry bushes against hungry blackbirds in June
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/netting-blueberry-bushes-against-hungry-blackbirds-in-june/
+- erro: nenhum
+
+### PASS pickling-red-onion-rings-in-warm-vinegar-brine
+- titulo: Pickling red onion rings in warm vinegar brine
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/pickling-red-onion-rings-in-warm-vinegar-brine/
+- erro: nenhum
+
+### PASS pricking-out-lettuce-seedlings-into-modular-trays
+- titulo: Pricking out lettuce seedlings into modular trays
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/pricking-out-lettuce-seedlings-into-modular-trays/
+- erro: nenhum
+
+### PASS rehanging-a-crooked-picture-frame-on-two-hooks
+- titulo: Rehanging a crooked picture frame on two hooks
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/rehanging-a-crooked-picture-frame-on-two-hooks/
 - erro: nenhum
