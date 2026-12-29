@@ -21,3 +21,9 @@ database_id = "<TROCAR-SEU-D1-BUFFER>"
 # [[r2_buckets]]
 # binding = "BUFFER_R2"
 # bucket_name = "<TROCAR-SEU-BUCKET>"
+
+# OBRIGATORIO (provado 2026-12-29): fetch URL Worker->Worker na mesma
+# conta nao entrega; usar service binding para o seu relay.
+[[services]]
+binding = "RELAY"
+service = "dragonfly-envio-<TROCAR-SUA-IA>"

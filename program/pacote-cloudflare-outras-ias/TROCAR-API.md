@@ -28,6 +28,7 @@ Sem chave/token neste arquivo. Valor de segredo nunca vai para chat/GitHub.
 | `database_id` | id do **seu** D1 de buffer |
 | secret `INGEST_KEY` | chave nova sua, só como secret binding do Worker |
 | secret do relay (`GITHUB_TOKEN`) | já existe no seu relay; não copiar, não expor |
+| service binding `RELAY` | seu relay `dragonfly-envio-<sua-ia>` (obrigatório; URL sozinha não entregou) |
 
 `INGEST_KEY` é a chave que o `enviar_pacotinhos.py` manda no header
 `x-ingest-key`. Gerar uma sua, guardar no cofre/ambiente da sua VM e como

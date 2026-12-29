@@ -14,7 +14,7 @@ fila local waiting  --pacotinhos-->   Worker buffer (separado)
                                         Cron */5 scheduled()
                                           reivindica até 40/janela
                                           pedaços de até 4
-                                          --> relay de envio da própria IA --> inbox
+                                          --service binding RELAY--> relay da própria IA --> inbox
                                           200 delivered = sent (libera buffer*)
                                           422 = invalid só do reprovado
                                           429/falha = volta waiting, sem duplicar
@@ -53,6 +53,7 @@ fila local waiting  --pacotinhos-->   Worker buffer (separado)
 - `prova.py` — simulação local sem rede: teto, duplicado, lease, falha.
 - `TROCAR-API.md` — passo a passo para trocar API/conta/segredos.
 - `TESTE-ANTES-DE-SUBIR-TUDO.md` — teste obrigatório com 1 pacotinho.
+- `PROVA-20261229.md` — prova real sent 40/40 + publicado subindo.
 
 ## Ordem de implantação (resumo; detalhe nos outros arquivos)
 1. `python3 prova.py` e `node --check worker-buffer.js` — tem que passar.
@@ -71,3 +72,9 @@ fila local waiting  --pacotinhos-->   Worker buffer (separado)
 - Subir tudo antes do teste de 1 pacotinho provado sent+publicado.
 - Gastar dinheiro / mudar plano sem ordem do Paulo.
 - Afirmar publicado só com sent/enfileirado: publicado é página ao vivo 200.
+
+## Prova (2026-12-29)
+Sent 40/40 no buffer, 429 segurou o teto 40/5 sem duplicar, publicado
+subindo (3/40 páginas 200, resto propagando). Detalhe e link ao vivo em
+`PROVA-20261229.md`. Fetch URL Worker→Worker na mesma conta não entregou;
+service binding `RELAY` é obrigatório.
