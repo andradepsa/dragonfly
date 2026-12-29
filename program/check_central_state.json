@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 24842,
+  "catalog_total": 24846,
   "checked_total": 24472,
-  "failed": 20788,
-  "passed": 3684,
-  "remaining_never_checked": 370,
-  "updated_at": "2026-12-29T02:11:24Z"
+  "failed": 20763,
+  "passed": 3709,
+  "remaining_never_checked": 374,
+  "updated_at": "2026-12-29T02:14:15Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -71917,145 +71917,112 @@
   },
   "computer-science-accessibility-learning-project-weeks-challenges-and-responses-105": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/computer-science-accessibility-learning-project-weeks-challenges-and-responses-105/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:14:15Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/computer-science-accessibility-learning-project-weeks-challenges-and-responses-105/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/computer-science-accessibility-learning-project-weeks-challenges-and-responses-105/"
-   ],
+   "errors": [],
    "fingerprint": "2e9e9903e3339d2e",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Accessibility and Learning in Project Weeks: Challenges And Responses"
   },
   "computer-science-algorithms-artificial-community-workshops-evidence-and-practice-0": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/computer-science-algorithms-artificial-community-workshops-evidence-and-practice-0/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:14:15Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/computer-science-algorithms-artificial-community-workshops-evidence-and-practice-0/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/computer-science-algorithms-artificial-community-workshops-evidence-and-practice-0/"
-   ],
+   "errors": [],
    "fingerprint": "7d43354a940707f6",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Algorithms and Artificial in Community Workshops: Evidence And Practice"
   },
   "computer-science-algorithms-mining-public-libraries-observation-and-reflection-493": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/computer-science-algorithms-mining-public-libraries-observation-and-reflection-493/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:14:15Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/computer-science-algorithms-mining-public-libraries-observation-and-reflection-493/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/computer-science-algorithms-mining-public-libraries-observation-and-reflection-493/"
-   ],
+   "errors": [],
    "fingerprint": "c91620f5e531e68f",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Algorithms and Mining in Public Libraries: Observation And Reflection"
   },
   "computer-science-automation-machine-summer-schools-history-and-development-80": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/computer-science-automation-machine-summer-schools-history-and-development-80/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:14:15Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/computer-science-automation-machine-summer-schools-history-and-development-80/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/computer-science-automation-machine-summer-schools-history-and-development-80/"
-   ],
+   "errors": [],
    "fingerprint": "b8e35c4e57fd3218",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Automation and Machine in Summer Schools: History And Development"
   },
   "computer-science-data-intelligence-urban-neighbourhoods-motivation-and-engagement-52": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/computer-science-data-intelligence-urban-neighbourhoods-motivation-and-engagement-52/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:14:15Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/computer-science-data-intelligence-urban-neighbourhoods-motivation-and-engagement-52/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/computer-science-data-intelligence-urban-neighbourhoods-motivation-and-engagement-52/"
-   ],
+   "errors": [],
    "fingerprint": "1eb7c816bda5e751",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Data and Intelligence in Urban Neighbourhoods: Motivation And Engagement"
   },
   "computer-science-databases-mining-blended-courses-comparison-and-synthesis-496": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/computer-science-databases-mining-blended-courses-comparison-and-synthesis-496/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:14:15Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/computer-science-databases-mining-blended-courses-comparison-and-synthesis-496/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/computer-science-databases-mining-blended-courses-comparison-and-synthesis-496/"
-   ],
+   "errors": [],
    "fingerprint": "7e66e44e395f9cd0",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Databases and Mining in Blended Courses: Comparison And Synthesis"
   },
   "computer-science-debugging-artificial-family-learning-assessment-and-feedback-27": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/computer-science-debugging-artificial-family-learning-assessment-and-feedback-27/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:14:15Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/computer-science-debugging-artificial-family-learning-assessment-and-feedback-27/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/computer-science-debugging-artificial-family-learning-assessment-and-feedback-27/"
-   ],
+   "errors": [],
    "fingerprint": "64c4a32099622e2c",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Debugging and Artificial in Family Learning: Assessment And Feedback"
   },
   "computer-science-engineering-intelligence-reading-circles-equity-and-access-41": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/computer-science-engineering-intelligence-reading-circles-equity-and-access-41/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:14:15Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/computer-science-engineering-intelligence-reading-circles-equity-and-access-41/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/computer-science-engineering-intelligence-reading-circles-equity-and-access-41/"
-   ],
+   "errors": [],
    "fingerprint": "86b5afeb3ce90270",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Engineering and Intelligence in Reading Circles: Equity And Access"
   },
   "computer-science-intelligence-machine-study-groups-methods-and-evidence-66": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/computer-science-intelligence-machine-study-groups-methods-and-evidence-66/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:14:15Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/computer-science-intelligence-machine-study-groups-methods-and-evidence-66/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/computer-science-intelligence-machine-study-groups-methods-and-evidence-66/"
-   ],
+   "errors": [],
    "fingerprint": "6f284dbddc7c9a6c",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Intelligence and Machine in Study Groups: Methods And Evidence"
   },
   "computer-science-networks-learning-vocational-training-theory-and-application-91": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/computer-science-networks-learning-vocational-training-theory-and-application-91/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:14:15Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/computer-science-networks-learning-vocational-training-theory-and-application-91/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/computer-science-networks-learning-vocational-training-theory-and-application-91/"
-   ],
+   "errors": [],
    "fingerprint": "0af2a7aa44b7ce5c",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Networks and Learning in Vocational Training: Theory And Application"
   },
   "computer-science-operating-artificial-public-libraries-concepts-and-misconceptions-13": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/computer-science-operating-artificial-public-libraries-concepts-and-misconceptions-13/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:14:15Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/computer-science-operating-artificial-public-libraries-concepts-and-misconceptions-13/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/computer-science-operating-artificial-public-libraries-concepts-and-misconceptions-13/"
-   ],
+   "errors": [],
    "fingerprint": "fdb735d82664b7ce",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Operating and Artificial in Public Libraries: Concepts And Misconceptions"
   },
   "computer-simulation-epistemology-models-experiments": {
@@ -124074,15 +124041,12 @@
   },
   "game-aesthetics-economy-public-lectures-motivation-and-engagement-312": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/game-aesthetics-economy-public-lectures-motivation-and-engagement-312/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:14:15Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/game-aesthetics-economy-public-lectures-motivation-and-engagement-312/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/game-aesthetics-economy-public-lectures-motivation-and-engagement-312/"
-   ],
+   "errors": [],
    "fingerprint": "ef4eff7f1bf8d1b4",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Aesthetics and Economy in Public Lectures: Motivation And Engagement"
   },
   "game-avatar-economy-extension-programmes-methods-and-evidence-325": {
@@ -124165,15 +124129,12 @@
   },
   "game-competition-avatar-teacher-training-concepts-and-misconceptions-275": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/game-competition-avatar-teacher-training-concepts-and-misconceptions-275/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:14:15Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/game-competition-avatar-teacher-training-concepts-and-misconceptions-275/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/game-competition-avatar-teacher-training-concepts-and-misconceptions-275/"
-   ],
+   "errors": [],
    "fingerprint": "8300c6ee81db911a",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Competition and Avatar in Teacher Training: Concepts And Misconceptions"
   },
   "game-credits-and-attribution-disputes-contractors-omitted-and-credit-rolls-as-records": {
@@ -124230,15 +124191,12 @@
   },
   "game-exploration-quest-peer-mentoring-equity-and-access-299": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/game-exploration-quest-peer-mentoring-equity-and-access-299/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:14:15Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/game-exploration-quest-peer-mentoring-equity-and-access-299/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/game-exploration-quest-peer-mentoring-equity-and-access-299/"
-   ],
+   "errors": [],
    "fingerprint": "63541b4b68e47cad",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Exploration and Quest in Peer Mentoring: Equity And Access"
   },
   "game-jams-and-prototype-culture-themes-forty-eight-hours-and-post-jam-releases": {
@@ -124269,15 +124227,12 @@
   },
   "game-platforming-avatar-community-workshops-evidence-and-practice-270": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/game-platforming-avatar-community-workshops-evidence-and-practice-270/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:14:15Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/game-platforming-avatar-community-workshops-evidence-and-practice-270/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/game-platforming-avatar-community-workshops-evidence-and-practice-270/"
-   ],
+   "errors": [],
    "fingerprint": "475d8b0d50648cdc",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Platforming and Avatar in Community Workshops: Evidence And Practice"
   },
   "game-preservation-and-delisting-licence-expiry-server-shutdowns-and-lost-media": {
@@ -124308,15 +124263,12 @@
   },
   "game-progression-quest-blended-courses-assessment-and-feedback-286": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/game-progression-quest-blended-courses-assessment-and-feedback-286/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:14:15Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/game-progression-quest-blended-courses-assessment-and-feedback-286/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/game-progression-quest-blended-courses-assessment-and-feedback-286/"
-   ],
+   "errors": [],
    "fingerprint": "78bbb75d0b8b606b",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Progression and Quest in Blended Courses: Assessment And Feedback"
   },
   "game-ratings-history-and-moral-panics-arcade-warnings-congressional-hearings-and-rating-boar": {
@@ -126087,80 +126039,62 @@
   },
   "general-knowledge-citizenship-food-secondary-schools-creativity-and-problem-solving-171": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/general-knowledge-citizenship-food-secondary-schools-creativity-and-problem-solving-171/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:14:15Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/general-knowledge-citizenship-food-secondary-schools-creativity-and-problem-solving-171/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/general-knowledge-citizenship-food-secondary-schools-creativity-and-problem-solving-171/"
-   ],
+   "errors": [],
    "fingerprint": "fb331aa52a88b730",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Citizenship and Food in Secondary Schools: Creativity And Problem Solving"
   },
   "general-knowledge-citizenship-media-family-learning-design-and-evaluation-117": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/general-knowledge-citizenship-media-family-learning-design-and-evaluation-117/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:14:15Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/general-knowledge-citizenship-media-family-learning-design-and-evaluation-117/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/general-knowledge-citizenship-media-family-learning-design-and-evaluation-117/"
-   ],
+   "errors": [],
    "fingerprint": "b73d39048a802f5d",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Citizenship and Media in Family Learning: Design And Evaluation"
   },
   "general-knowledge-citizenship-transport-maker-spaces-data-and-interpretation-144": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/general-knowledge-citizenship-transport-maker-spaces-data-and-interpretation-144/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:14:15Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/general-knowledge-citizenship-transport-maker-spaces-data-and-interpretation-144/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/general-knowledge-citizenship-transport-maker-spaces-data-and-interpretation-144/"
-   ],
+   "errors": [],
    "fingerprint": "c04ec4a890ca0751",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Citizenship and Transport in Maker Spaces: Data And Interpretation"
   },
   "general-knowledge-consumption-media-vocational-training-theory-and-application-91": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/general-knowledge-consumption-media-vocational-training-theory-and-application-91/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:14:15Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/general-knowledge-consumption-media-vocational-training-theory-and-application-91/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/general-knowledge-consumption-media-vocational-training-theory-and-application-91/"
-   ],
+   "errors": [],
    "fingerprint": "c314941624b258b1",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Consumption and Media in Vocational Training: Theory And Application"
   },
   "general-knowledge-democracy-citizenship-adult-education-history-and-development-78": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/general-knowledge-democracy-citizenship-adult-education-history-and-development-78/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:14:15Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/general-knowledge-democracy-citizenship-adult-education-history-and-development-78/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/general-knowledge-democracy-citizenship-adult-education-history-and-development-78/"
-   ],
+   "errors": [],
    "fingerprint": "e1f05cb80bb9f212",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Democracy and Citizenship in Adult Education: History And Development"
   },
   "general-knowledge-democracy-consumption-project-weeks-challenges-and-responses-105": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/general-knowledge-democracy-consumption-project-weeks-challenges-and-responses-105/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:14:15Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/general-knowledge-democracy-consumption-project-weeks-challenges-and-responses-105/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/general-knowledge-democracy-consumption-project-weeks-challenges-and-responses-105/"
-   ],
+   "errors": [],
    "fingerprint": "2060fc607bf6d077",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Democracy and Consumption in Project Weeks: Challenges And Responses"
   },
   "general-knowledge-diversity-science-museums-assessment-and-feedback-26": {
@@ -126195,15 +126129,12 @@
   },
   "general-knowledge-heritage-transport-study-groups-collaboration-and-dialogue-156": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/general-knowledge-heritage-transport-study-groups-collaboration-and-dialogue-156/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:14:15Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/general-knowledge-heritage-transport-study-groups-collaboration-and-dialogue-156/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/general-knowledge-heritage-transport-study-groups-collaboration-and-dialogue-156/"
-   ],
+   "errors": [],
    "fingerprint": "df384956371d7922",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Heritage and Transport in Study Groups: Collaboration And Dialogue"
   },
   "general-knowledge-rights-environment-urban-neighbourhoods-motivation-and-engagement-52": {
@@ -126218,28 +126149,22 @@
   },
   "general-knowledge-sustainability-media-reading-circles-language-and-representation-131": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/general-knowledge-sustainability-media-reading-circles-language-and-representation-131/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:14:15Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/general-knowledge-sustainability-media-reading-circles-language-and-representation-131/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/general-knowledge-sustainability-media-reading-circles-language-and-representation-131/"
-   ],
+   "errors": [],
    "fingerprint": "858ff7082b109643",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sustainability and Media in Reading Circles: Language And Representation"
   },
   "general-knowledge-tourism-citizenship-youth-programmes-methods-and-evidence-74": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/general-knowledge-tourism-citizenship-youth-programmes-methods-and-evidence-74/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:14:15Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/general-knowledge-tourism-citizenship-youth-programmes-methods-and-evidence-74/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/general-knowledge-tourism-citizenship-youth-programmes-methods-and-evidence-74/"
-   ],
+   "errors": [],
    "fingerprint": "b1575c2214c498d5",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Tourism and Citizenship in Youth Programmes: Methods And Evidence"
   },
   "general-knowledge-transport-environment-rural-communities-equity-and-access-39": {
