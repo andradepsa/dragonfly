@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 25520,
+  "catalog_total": 25526,
   "checked_total": 24472,
-  "failed": 19535,
-  "passed": 4937,
-  "remaining_never_checked": 1048,
-  "updated_at": "2026-12-29T10:34:10Z"
+  "failed": 19517,
+  "passed": 4955,
+  "remaining_never_checked": 1054,
+  "updated_at": "2026-12-29T10:43:51Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -13647,7 +13647,7 @@
   },
   "ambient-npc-barks-reactive-dialogue-open-world-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/ambient-npc-barks-reactive-dialogue-open-world-games/",
-   "checked_at": "2026-12-29T10:34:10Z",
+   "checked_at": "2026-12-29T10:43:51Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of ambient NPC barks and reactive dialogue with examples, ris']"
@@ -31464,7 +31464,7 @@
   },
   "battle-royale-shrinking-zone-rotation-loot-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/battle-royale-shrinking-zone-rotation-loot-games/",
-   "checked_at": "2026-12-29T10:34:10Z",
+   "checked_at": "2026-12-29T10:43:51Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of shrinking zones and rotation in battle royale games with e']"
@@ -38170,15 +38170,12 @@
   },
   "blocking-a-knitted-gauge-swatch-with-pins-and-steam": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/blocking-a-knitted-gauge-swatch-with-pins-and-steam/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:43:51Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/blocking-a-knitted-gauge-swatch-with-pins-and-steam/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/blocking-a-knitted-gauge-swatch-with-pins-and-steam/"
-   ],
+   "errors": [],
    "fingerprint": "1f31b34e30c8e8cb",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Blocking a knitted gauge swatch with pins and steam"
   },
   "blocking-highs-heat-drought-europe": {
@@ -66631,15 +66628,12 @@
   },
   "coiling-a-climbing-rope-in-butterfly-loops-for-carrying": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/coiling-a-climbing-rope-in-butterfly-loops-for-carrying/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:43:51Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/coiling-a-climbing-rope-in-butterfly-loops-for-carrying/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/coiling-a-climbing-rope-in-butterfly-loops-for-carrying/"
-   ],
+   "errors": [],
    "fingerprint": "08b403f53547f850",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Coiling a climbing rope in butterfly loops for carrying"
   },
   "coimbra-academic-latinate-stress-graduation-speeches": {
@@ -110961,7 +110955,7 @@
   },
   "farming-simulation-seasons-crop-rotation-economy-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/farming-simulation-seasons-crop-rotation-economy-games/",
-   "checked_at": "2026-12-29T10:34:10Z",
+   "checked_at": "2026-12-29T10:43:51Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of seasons and crop rotation in farming simulation games with']"
@@ -174658,7 +174652,7 @@
   },
   "match-three-cascades-board-readability-puzzle-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/match-three-cascades-board-readability-puzzle-games/",
-   "checked_at": "2026-12-29T10:34:10Z",
+   "checked_at": "2026-12-29T10:43:51Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of cascades and board readability in match-three puzzle games']"
@@ -213195,15 +213189,12 @@
   },
   "polishing-a-copper-pan-with-lemon-and-coarse-salt": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/polishing-a-copper-pan-with-lemon-and-coarse-salt/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:43:51Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/polishing-a-copper-pan-with-lemon-and-coarse-salt/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/polishing-a-copper-pan-with-lemon-and-coarse-salt/"
-   ],
+   "errors": [],
    "fingerprint": "30a8f83d28e72471",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Polishing a copper pan with lemon and coarse salt"
   },
   "polishing-brass-door-handles-with-a-soft-cotton-rag": {
@@ -230752,15 +230743,12 @@
   },
   "replacing-a-bicycle-gear-cable-and-indexing-the-derailleur": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/replacing-a-bicycle-gear-cable-and-indexing-the-derailleur/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:43:51Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/replacing-a-bicycle-gear-cable-and-indexing-the-derailleur/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/replacing-a-bicycle-gear-cable-and-indexing-the-derailleur/"
-   ],
+   "errors": [],
    "fingerprint": "f1275c5526a50d93",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Replacing a bicycle gear cable and indexing the derailleur"
   },
   "replacing-a-car-headlamp-bulb-without-touching-the-glass": {
@@ -230869,15 +230857,12 @@
   },
   "replacing-the-pull-cord-on-a-petrol-mower-starter": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/replacing-the-pull-cord-on-a-petrol-mower-starter/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:43:51Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/replacing-the-pull-cord-on-a-petrol-mower-starter/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/replacing-the-pull-cord-on-a-petrol-mower-starter/"
-   ],
+   "errors": [],
    "fingerprint": "e6eab026e881d704",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Replacing the pull cord on a petrol mower starter"
   },
   "replacing-worn-ferrules-on-walking-poles-for-hill-paths": {
@@ -249409,15 +249394,12 @@
   },
   "setting-a-plane-blade-and-cap-iron-for-fine-shavings": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/setting-a-plane-blade-and-cap-iron-for-fine-shavings/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:43:51Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/setting-a-plane-blade-and-cap-iron-for-fine-shavings/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/setting-a-plane-blade-and-cap-iron-for-fine-shavings/"
-   ],
+   "errors": [],
    "fingerprint": "28898277de925bef",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Setting a plane blade and cap iron for fine shavings"
   },
   "setting-a-theodolite-over-a-benchmark-on-a-windy-ridge": {
@@ -249667,15 +249649,12 @@
   },
   "sewing-a-shank-button-with-a-thread-wrap-stem": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/sewing-a-shank-button-with-a-thread-wrap-stem/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:43:51Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/sewing-a-shank-button-with-a-thread-wrap-stem/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/sewing-a-shank-button-with-a-thread-wrap-stem/"
-   ],
+   "errors": [],
    "fingerprint": "00d0dd91e5b58ccc",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sewing a shank button with a thread wrap stem"
   },
   "sewing-machines-installment-credit-crediario-brazil-1888-1960": {
@@ -250309,15 +250288,12 @@
   },
   "shaping-baguettes-and-proofing-them-in-a-linen-couche": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/shaping-baguettes-and-proofing-them-in-a-linen-couche/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:43:51Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/shaping-baguettes-and-proofing-them-in-a-linen-couche/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/shaping-baguettes-and-proofing-them-in-a-linen-couche/"
-   ],
+   "errors": [],
    "fingerprint": "a6d4d3b4dae1ae7e",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Shaping baguettes and proofing them in a linen couche"
   },
   "shapiro-delay-planetary-radar": {
@@ -250819,15 +250795,12 @@
   },
   "sharpening-ice-skate-blades-with-a-hand-edging-tool": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/sharpening-ice-skate-blades-with-a-hand-edging-tool/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:43:51Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/sharpening-ice-skate-blades-with-a-hand-edging-tool/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/sharpening-ice-skate-blades-with-a-hand-edging-tool/"
-   ],
+   "errors": [],
    "fingerprint": "0ca88aab1156edd2",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sharpening ice skate blades with a hand edging tool"
   },
   "sharpening-kitchen-knives-on-a-whetstone-soaked-before-use": {
@@ -258002,15 +257975,12 @@
   },
   "soldering-a-stained-glass-panel-with-copper-foil-seams": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/soldering-a-stained-glass-panel-with-copper-foil-seams/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:43:51Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/soldering-a-stained-glass-panel-with-copper-foil-seams/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/soldering-a-stained-glass-panel-with-copper-foil-seams/"
-   ],
+   "errors": [],
    "fingerprint": "44801d37a413c1e7",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Soldering a stained glass panel with copper foil seams"
   },
   "soldering-iron-tip-temperature-recovery-after-touching-a-large-ground-plane": {
@@ -259661,15 +259631,12 @@
   },
   "sowing-carrot-seed-mixed-with-sand-in-shallow-furrows": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/sowing-carrot-seed-mixed-with-sand-in-shallow-furrows/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:43:51Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/sowing-carrot-seed-mixed-with-sand-in-shallow-furrows/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/sowing-carrot-seed-mixed-with-sand-in-shallow-furrows/"
-   ],
+   "errors": [],
    "fingerprint": "fffcf4b3f2365c74",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sowing carrot seed mixed with sand in shallow furrows"
   },
   "sowing-green-manure-on-empty-beds-to-protect-winter-soil": {
@@ -261189,15 +261156,12 @@
   },
   "spinning-yarn-on-a-drop-spindle-with-park-and-draft": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/spinning-yarn-on-a-drop-spindle-with-park-and-draft/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:43:51Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/spinning-yarn-on-a-drop-spindle-with-park-and-draft/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/spinning-yarn-on-a-drop-spindle-with-park-and-draft/"
-   ],
+   "errors": [],
    "fingerprint": "d22ff0b9f7377fe2",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Spinning yarn on a drop spindle with park and draft"
   },
   "spinoloricus-cinziae-anoxic-loriciferan": {
@@ -263746,15 +263710,12 @@
   },
   "steam-bending-a-thin-ash-strip-around-a-former": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/steam-bending-a-thin-ash-strip-around-a-former/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:43:51Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/steam-bending-a-thin-ash-strip-around-a-former/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/steam-bending-a-thin-ash-strip-around-a-former/"
-   ],
+   "errors": [],
    "fingerprint": "6618e51d91793318",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Steam bending a thin ash strip around a former"
   },
   "steam-dealumination-of-zeolite-y-and-mesopore-acidity-in-vacuum-gas-oil-cracking": {
@@ -266520,15 +266481,12 @@
   },
   "stretching-new-upholstery-webbing-across-a-chair-frame": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/stretching-new-upholstery-webbing-across-a-chair-frame/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:43:51Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/stretching-new-upholstery-webbing-across-a-chair-frame/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/stretching-new-upholstery-webbing-across-a-chair-frame/"
-   ],
+   "errors": [],
    "fingerprint": "df819a2e0eae21f0",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Stretching new upholstery webbing across a chair frame"
   },
   "stretching-tight-calves-against-a-wall-after-running": {
@@ -277866,15 +277824,12 @@
   },
   "thinning-clustered-apple-fruitlets-to-single-fruits": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/thinning-clustered-apple-fruitlets-to-single-fruits/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:43:51Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/thinning-clustered-apple-fruitlets-to-single-fruits/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/thinning-clustered-apple-fruitlets-to-single-fruits/"
-   ],
+   "errors": [],
    "fingerprint": "b48942ad7b86b523",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Thinning clustered apple fruitlets to single fruits"
   },
   "thioglycolate-permanent-wave-keratin-disulfide-reduction-neutralisation-kinetics": {
@@ -281300,7 +281255,7 @@
   },
   "tower-defense-wave-pacing-path-placement-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/tower-defense-wave-pacing-path-placement-games/",
-   "checked_at": "2026-12-29T10:34:10Z",
+   "checked_at": "2026-12-29T10:43:51Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of tower defense wave pacing and path placement with examples']"
@@ -283925,15 +283880,12 @@
   },
   "trimming-a-leather-hard-pot-foot-with-a-loop-tool": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/trimming-a-leather-hard-pot-foot-with-a-loop-tool/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:43:51Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/trimming-a-leather-hard-pot-foot-with-a-loop-tool/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/trimming-a-leather-hard-pot-foot-with-a-loop-tool/"
-   ],
+   "errors": [],
    "fingerprint": "5292e29d741376de",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Trimming a leather hard pot foot with a loop tool"
   },
   "trimming-dog-nails-without-cutting-the-quick": {
@@ -285344,7 +285296,7 @@
   },
   "turn-based-tactics-action-points-overwatch-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/turn-based-tactics-action-points-overwatch-games/",
-   "checked_at": "2026-12-29T10:34:10Z",
+   "checked_at": "2026-12-29T10:43:51Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of action points and overwatch in turn-based tactics with exa']"
@@ -294868,15 +294820,12 @@
   },
   "warping-a-rigid-heddle-loom-for-a-plain-weave-scarf": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/warping-a-rigid-heddle-loom-for-a-plain-weave-scarf/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:43:51Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/warping-a-rigid-heddle-loom-for-a-plain-weave-scarf/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/warping-a-rigid-heddle-loom-for-a-plain-weave-scarf/"
-   ],
+   "errors": [],
    "fingerprint": "f315b36ec1a7d8f4",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Warping a rigid heddle loom for a plain weave scarf"
   },
   "warrant-transmission-across-deduction-without-begging-the-question": {
@@ -296040,7 +295989,7 @@
   },
   "weapon-recoil-spread-gun-feel-shooter-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/",
-   "checked_at": "2026-12-29T10:34:10Z",
+   "checked_at": "2026-12-29T10:43:51Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of recoil, spread and gun feel in shooter games with examples']"
@@ -300890,15 +300839,12 @@
   },
   "wrapping-drop-handlebar-tape-from-the-ends-upward": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/wrapping-drop-handlebar-tape-from-the-ends-upward/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T10:43:51Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/wrapping-drop-handlebar-tape-from-the-ends-upward/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/wrapping-drop-handlebar-tape-from-the-ends-upward/"
-   ],
+   "errors": [],
    "fingerprint": "c3a5f54949281433",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Wrapping drop handlebar tape from the ends upward"
   },
   "wrapping-hands-before-boxing-training-at-a-community-gym": {
