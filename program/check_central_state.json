@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 24753,
+  "catalog_total": 24764,
   "checked_total": 24472,
-  "failed": 20913,
-  "passed": 3559,
-  "remaining_never_checked": 281,
-  "updated_at": "2026-12-29T01:33:34Z"
+  "failed": 20888,
+  "passed": 3584,
+  "remaining_never_checked": 292,
+  "updated_at": "2026-12-29T01:40:13Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -59103,15 +59103,12 @@
   },
   "chemistry-bases-bonding-vocational-training-evidence-and-practice-1": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-bases-bonding-vocational-training-evidence-and-practice-1/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:40:13Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-bases-bonding-vocational-training-evidence-and-practice-1/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-bases-bonding-vocational-training-evidence-and-practice-1/"
-   ],
+   "errors": [],
    "fingerprint": "ee4ce5a32b48dddb",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bases and Bonding in Vocational Training: Evidence And Practice"
   },
   "chemistry-bonding-titration-reading-circles-language-and-representation-131": {
@@ -59142,15 +59139,12 @@
   },
   "chemistry-catalysis-bonding-youth-programmes-concepts-and-misconceptions-14": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-catalysis-bonding-youth-programmes-concepts-and-misconceptions-14/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:40:13Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-catalysis-bonding-youth-programmes-concepts-and-misconceptions-14/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-catalysis-bonding-youth-programmes-concepts-and-misconceptions-14/"
-   ],
+   "errors": [],
    "fingerprint": "2f94d7e4480529dd",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Catalysis and Bonding in Youth Programmes: Concepts And Misconceptions"
   },
   "chemistry-catalysis-solutions-online-courses-challenges-and-responses-107": {
@@ -59207,15 +59201,12 @@
   },
   "chemistry-enthalpy-bonding-peer-mentoring-assessment-and-feedback-29": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-enthalpy-bonding-peer-mentoring-assessment-and-feedback-29/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:40:13Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-enthalpy-bonding-peer-mentoring-assessment-and-feedback-29/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-enthalpy-bonding-peer-mentoring-assessment-and-feedback-29/"
-   ],
+   "errors": [],
    "fingerprint": "60218517c235dc07",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Enthalpy and Bonding in Peer Mentoring: Assessment And Feedback"
   },
   "chemistry-entropy-catalysis-evening-classes-future-directions-247": {
@@ -59259,15 +59250,12 @@
   },
   "chemistry-equilibrium-stoichiometry-study-groups-methods-and-evidence-66": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-equilibrium-stoichiometry-study-groups-methods-and-evidence-66/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:40:13Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-equilibrium-stoichiometry-study-groups-methods-and-evidence-66/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-equilibrium-stoichiometry-study-groups-methods-and-evidence-66/"
-   ],
+   "errors": [],
    "fingerprint": "a0821af23289c2a2",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Equilibrium and Stoichiometry in Study Groups: Methods And Evidence"
   },
   "chemistry-forces-solutions-science-fairs-design-and-evaluation-118": {
@@ -59298,15 +59286,12 @@
   },
   "chemistry-geometry-orbitals-maker-spaces-motivation-and-engagement-54": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-geometry-orbitals-maker-spaces-motivation-and-engagement-54/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:40:13Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-geometry-orbitals-maker-spaces-motivation-and-engagement-54/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-geometry-orbitals-maker-spaces-motivation-and-engagement-54/"
-   ],
+   "errors": [],
    "fingerprint": "2698a4bfd810166c",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Geometry and Orbitals in Maker Spaces: Motivation And Engagement"
   },
   "chemistry-kinetics-electrochemistry-workplace-training-collaboration-and-dialogue-160": {
@@ -59337,15 +59322,12 @@
   },
   "chemistry-orbitals-stoichiometry-rural-communities-equity-and-access-39": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-orbitals-stoichiometry-rural-communities-equity-and-access-39/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:40:13Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-orbitals-stoichiometry-rural-communities-equity-and-access-39/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-orbitals-stoichiometry-rural-communities-equity-and-access-39/"
-   ],
+   "errors": [],
    "fingerprint": "9af0a612566ac190",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Orbitals and Stoichiometry in Rural Communities: Equity And Access"
   },
   "chemistry-periodicity-titration-open-courses-data-and-interpretation-143": {
@@ -177167,15 +177149,12 @@
   },
   "mathematics-angles-trigonometry-project-weeks-challenges-and-responses-105": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/mathematics-angles-trigonometry-project-weeks-challenges-and-responses-105/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:40:13Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/mathematics-angles-trigonometry-project-weeks-challenges-and-responses-105/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/mathematics-angles-trigonometry-project-weeks-challenges-and-responses-105/"
-   ],
+   "errors": [],
    "fingerprint": "e488f39413efe3e1",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Angles and Trigonometry in Project Weeks: Challenges And Responses"
   },
   "mathematics-area-statistics-rural-communities-equity-and-access-39": {
@@ -177190,28 +177169,22 @@
   },
   "mathematics-circles-logarithms-study-groups-methods-and-evidence-66": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/mathematics-circles-logarithms-study-groups-methods-and-evidence-66/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:40:13Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/mathematics-circles-logarithms-study-groups-methods-and-evidence-66/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/mathematics-circles-logarithms-study-groups-methods-and-evidence-66/"
-   ],
+   "errors": [],
    "fingerprint": "f07cd60025ecb80d",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Circles and Logarithms in Study Groups: Methods And Evidence"
   },
   "mathematics-exponents-logarithms-adult-education-history-and-development-78": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/mathematics-exponents-logarithms-adult-education-history-and-development-78/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:40:13Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/mathematics-exponents-logarithms-adult-education-history-and-development-78/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/mathematics-exponents-logarithms-adult-education-history-and-development-78/"
-   ],
+   "errors": [],
    "fingerprint": "ffe927e41e3722d3",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Exponents and Logarithms in Adult Education: History And Development"
   },
   "mathematics-fractions-statistics-community-workshops-evidence-and-practice-0": {
@@ -177236,28 +177209,22 @@
   },
   "mathematics-matrices-logarithms-urban-neighbourhoods-motivation-and-engagement-52": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/mathematics-matrices-logarithms-urban-neighbourhoods-motivation-and-engagement-52/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:40:13Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/mathematics-matrices-logarithms-urban-neighbourhoods-motivation-and-engagement-52/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/mathematics-matrices-logarithms-urban-neighbourhoods-motivation-and-engagement-52/"
-   ],
+   "errors": [],
    "fingerprint": "05a0de2588556a98",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Matrices and Logarithms in Urban Neighbourhoods: Motivation And Engagement"
   },
   "mathematics-matrices-trigonometry-distance-learning-theory-and-application-93": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/mathematics-matrices-trigonometry-distance-learning-theory-and-application-93/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:40:13Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/mathematics-matrices-trigonometry-distance-learning-theory-and-application-93/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/mathematics-matrices-trigonometry-distance-learning-theory-and-application-93/"
-   ],
+   "errors": [],
    "fingerprint": "069cc837ff0698b1",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Matrices and Trigonometry in Distance Learning: Theory And Application"
   },
   "mathematics-polygons-statistics-museums-assessment-and-feedback-26": {
@@ -218070,80 +218037,62 @@
   },
   "portuguese-accentuation-argumentation-rural-communities-methods-and-evidence-69": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/portuguese-accentuation-argumentation-rural-communities-methods-and-evidence-69/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:40:13Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/portuguese-accentuation-argumentation-rural-communities-methods-and-evidence-69/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/portuguese-accentuation-argumentation-rural-communities-methods-and-evidence-69/"
-   ],
+   "errors": [],
    "fingerprint": "b74d2bef2a218895",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Accentuation and Argumentation in Rural Communities: Methods And Evidence"
   },
   "portuguese-accentuation-cohesion-youth-programmes-challenges-and-responses-104": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/portuguese-accentuation-cohesion-youth-programmes-challenges-and-responses-104/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:40:13Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/portuguese-accentuation-cohesion-youth-programmes-challenges-and-responses-104/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/portuguese-accentuation-cohesion-youth-programmes-challenges-and-responses-104/"
-   ],
+   "errors": [],
    "fingerprint": "0a064663d3f22913",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Accentuation and Cohesion in Youth Programmes: Challenges And Responses"
   },
   "portuguese-agreement-narrative-vocational-training-assessment-and-feedback-31": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/portuguese-agreement-narrative-vocational-training-assessment-and-feedback-31/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:40:13Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/portuguese-agreement-narrative-vocational-training-assessment-and-feedback-31/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/portuguese-agreement-narrative-vocational-training-assessment-and-feedback-31/"
-   ],
+   "errors": [],
    "fingerprint": "5538de1559ac7a2c",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Agreement and Narrative in Vocational Training: Assessment And Feedback"
   },
   "portuguese-anaphora-coherence-reading-circles-language-and-representation-131": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/portuguese-anaphora-coherence-reading-circles-language-and-representation-131/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:40:13Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/portuguese-anaphora-coherence-reading-circles-language-and-representation-131/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/portuguese-anaphora-coherence-reading-circles-language-and-representation-131/"
-   ],
+   "errors": [],
    "fingerprint": "e776e5619fb4d6af",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Anaphora and Coherence in Reading Circles: Language And Representation"
   },
   "portuguese-anaphora-cohesion-study-groups-theory-and-application-96": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/portuguese-anaphora-cohesion-study-groups-theory-and-application-96/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:40:13Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/portuguese-anaphora-cohesion-study-groups-theory-and-application-96/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/portuguese-anaphora-cohesion-study-groups-theory-and-application-96/"
-   ],
+   "errors": [],
    "fingerprint": "5bbf57d6b7c85f26",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Anaphora and Cohesion in Study Groups: Theory And Application"
   },
   "portuguese-argumentation-cohesion-adult-education-history-and-development-78": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/portuguese-argumentation-cohesion-adult-education-history-and-development-78/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:40:13Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/portuguese-argumentation-cohesion-adult-education-history-and-development-78/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/portuguese-argumentation-cohesion-adult-education-history-and-development-78/"
-   ],
+   "errors": [],
    "fingerprint": "17acbf7319389cd1",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Argumentation and Cohesion in Adult Education: History And Development"
   },
   "portuguese-birth-announcement-card-names-newborn-weight-visiting-hours": {
@@ -218181,15 +218130,12 @@
   },
   "portuguese-discourse-argumentation-workplace-training-equity-and-access-40": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/portuguese-discourse-argumentation-workplace-training-equity-and-access-40/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:40:13Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/portuguese-discourse-argumentation-workplace-training-equity-and-access-40/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/portuguese-discourse-argumentation-workplace-training-equity-and-access-40/"
-   ],
+   "errors": [],
    "fingerprint": "e5a48a8b9ca98ac5",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Discourse and Argumentation in Workplace Training: Equity And Access"
   },
   "portuguese-emigrant-poem-letter-distant-family-literature-review": {
@@ -218263,15 +218209,12 @@
   },
   "portuguese-irony-argumentation-family-learning-motivation-and-engagement-57": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/portuguese-irony-argumentation-family-learning-motivation-and-engagement-57/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:40:13Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/portuguese-irony-argumentation-family-learning-motivation-and-engagement-57/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/portuguese-irony-argumentation-family-learning-motivation-and-engagement-57/"
-   ],
+   "errors": [],
    "fingerprint": "58021d78015bb619",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Irony and Argumentation in Family Learning: Motivation And Engagement"
   },
   "portuguese-lottery-ticket-seller-promise-dream-numbers": {
@@ -218322,54 +218265,42 @@
   },
   "portuguese-orthography-coherence-science-fairs-design-and-evaluation-118": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/portuguese-orthography-coherence-science-fairs-design-and-evaluation-118/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:40:13Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/portuguese-orthography-coherence-science-fairs-design-and-evaluation-118/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/portuguese-orthography-coherence-science-fairs-design-and-evaluation-118/"
-   ],
+   "errors": [],
    "fingerprint": "e7c2de2f7668955e",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Orthography and Coherence in Science Fairs: Design And Evaluation"
   },
   "portuguese-orthography-narrative-public-libraries-concepts-and-misconceptions-13": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/portuguese-orthography-narrative-public-libraries-concepts-and-misconceptions-13/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:40:13Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/portuguese-orthography-narrative-public-libraries-concepts-and-misconceptions-13/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/portuguese-orthography-narrative-public-libraries-concepts-and-misconceptions-13/"
-   ],
+   "errors": [],
    "fingerprint": "20786480b8a9ea88",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Orthography and Narrative in Public Libraries: Concepts And Misconceptions"
   },
   "portuguese-phonology-register-open-courses-data-and-interpretation-143": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/portuguese-phonology-register-open-courses-data-and-interpretation-143/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:40:13Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/portuguese-phonology-register-open-courses-data-and-interpretation-143/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/portuguese-phonology-register-open-courses-data-and-interpretation-143/"
-   ],
+   "errors": [],
    "fingerprint": "25501812a40d12d4",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Phonology and Register in Open Courses: Data And Interpretation"
   },
   "portuguese-pragmatics-narrative-examination-preparation-evidence-and-practice-2": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/portuguese-pragmatics-narrative-examination-preparation-evidence-and-practice-2/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:40:13Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/portuguese-pragmatics-narrative-examination-preparation-evidence-and-practice-2/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/portuguese-pragmatics-narrative-examination-preparation-evidence-and-practice-2/"
-   ],
+   "errors": [],
    "fingerprint": "a5ce275e9e5906e8",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Pragmatics and Narrative in Examination Preparation: Evidence And Practice"
   },
   "portuguese-reading-cabinet-recife-immigrant-reading-1850-1930": {
@@ -218430,15 +218361,12 @@
   },
   "portuguese-tense-register-tutoring-programmes-creativity-and-problem-solving-169": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/portuguese-tense-register-tutoring-programmes-creativity-and-problem-solving-169/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:40:13Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/portuguese-tense-register-tutoring-programmes-creativity-and-problem-solving-169/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/portuguese-tense-register-tutoring-programmes-creativity-and-problem-solving-169/"
-   ],
+   "errors": [],
    "fingerprint": "dbce6adc78f28a5d",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Tense and Register in Tutoring Programmes: Creativity And Problem Solving"
   },
   "portuguese-tetun-contact-timor-leste-official-bilingualism-education": {
@@ -218473,15 +218401,12 @@
   },
   "portuguese-writing-register-evening-classes-collaboration-and-dialogue-157": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/portuguese-writing-register-evening-classes-collaboration-and-dialogue-157/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:40:13Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/portuguese-writing-register-evening-classes-collaboration-and-dialogue-157/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/portuguese-writing-register-evening-classes-collaboration-and-dialogue-157/"
-   ],
+   "errors": [],
    "fingerprint": "54721cb5a64022f3",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Writing and Register in Evening Classes: Collaboration And Dialogue"
   },
   "portunhol-at-the-brazilian-uruguayan-border": {
