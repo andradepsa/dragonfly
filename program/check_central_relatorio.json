@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-29 01:24:36 -03",
+  "gerado_em": "2026-12-29 01:29:38 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 25168,
+    "catalogo_total": 25179,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 18,
     "falharam": 7,
-    "restantes": 21028
+    "restantes": 21021
   },
   "prova": {
-    "resultado": "RESULT: 18/25 passed, 7 failed, remaining needing check: 21028",
+    "resultado": "RESULT: 18/25 passed, 7 failed, remaining needing check: 21021",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -142,40 +142,10 @@
       ]
     },
     {
-      "slug": "sealed-box-speculation-retro-game-collecting-grading-markets",
-      "title": "Sealed in Plastic: Retro Collecting, Grading and Speculative Game Markets",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/sealed-box-speculation-retro-game-collecting-grading-markets/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "voices-behind-heroes-voice-actors-unions-strikes-game-industry",
-      "title": "Voices Behind the Heroes: Voice Actors, Unions and the Price of Performance",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/voices-behind-heroes-voice-actors-unions-strikes-game-industry/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "addis-ababa-urban-expansion-highlands",
-      "title": "Addis Ababa Expansion across Highland Rivers and Eucalyptus Hills",
+      "slug": "lima-coastal-desert-water",
+      "title": "Lima in a Coastal Desert: Water Geography of a Rainless Capital",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/addis-ababa-urban-expansion-highlands/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/lima-coastal-desert-water/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -187,10 +157,10 @@
       "erros": []
     },
     {
-      "slug": "amsterdam-canal-heritage-water",
-      "title": "Amsterdam Canals, Peat Subsidence and Heritage under Rising Water",
+      "slug": "lyon-rhone-saone-confluence",
+      "title": "Lyon Rhone-Saone Confluence and the Geography of a River Crossroads",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/amsterdam-canal-heritage-water/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/lyon-rhone-saone-confluence/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -202,10 +172,10 @@
       "erros": []
     },
     {
-      "slug": "bangkok-delta-flooding-subsidence",
-      "title": "Bangkok in the Chao Phraya Delta: Flooding a Subsiding Capital",
+      "slug": "marseille-mediterranean-port-urban",
+      "title": "Marseille Mediterranean Port and the Segregated Geography of a Gateway City",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/bangkok-delta-flooding-subsidence/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/marseille-mediterranean-port-urban/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -217,10 +187,10 @@
       "erros": []
     },
     {
-      "slug": "bogota-sabana-urban-wetlands",
-      "title": "Bogotá Sabana Wetlands and Urban Expansion on a High Andean Plain",
+      "slug": "mexico-city-lacustrine-subsidence",
+      "title": "Mexico City on a Drained Lakebed: Subsidence and Water Geography",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/bogota-sabana-urban-wetlands/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/mexico-city-lacustrine-subsidence/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -232,10 +202,10 @@
       "erros": []
     },
     {
-      "slug": "bordeaux-garonne-estuary-urban",
-      "title": "Bordeaux Garonne Estuary, Wine Landscapes and Flood Risk",
+      "slug": "mumbai-monsoon-coastal-megacity",
+      "title": "Mumbai Monsoon Flooding on a Narrow Coastal Peninsula",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/bordeaux-garonne-estuary-urban/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/mumbai-monsoon-coastal-megacity/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -247,10 +217,10 @@
       "erros": []
     },
     {
-      "slug": "cairo-nile-delta-urban-expansion",
-      "title": "Cairo and the Nile Delta Fringe: Urban Expansion over Farmland",
+      "slug": "nantes-loire-estuary-wetlands",
+      "title": "Nantes Loire Estuary Wetlands and the Remaking of an Atlantic Port",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/cairo-nile-delta-urban-expansion/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/nantes-loire-estuary-wetlands/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -262,10 +232,10 @@
       "erros": []
     },
     {
-      "slug": "cape-town-water-crisis-geography",
-      "title": "Cape Town Water Scarcity and the Geography of a Drought Crisis",
+      "slug": "new-orleans-levee-subsidence",
+      "title": "New Orleans Levees, Subsidence and Unequal Flood Risk",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/cape-town-water-crisis-geography/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/new-orleans-levee-subsidence/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -277,10 +247,10 @@
       "erros": []
     },
     {
-      "slug": "copenhagen-cloudburst-adaptation",
-      "title": "Copenhagen Cloudburst Adaptation and the Design of a Wetter Capital",
+      "slug": "oslo-fjord-urban-waterfront",
+      "title": "Oslo Fjord Waterfront Regeneration and Public Access to the Sea",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/copenhagen-cloudburst-adaptation/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/oslo-fjord-urban-waterfront/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -292,10 +262,10 @@
       "erros": []
     },
     {
-      "slug": "dhaka-delta-urban-flooding",
-      "title": "Dhaka in the Bengal Delta: Urban Growth on Flood-Prone Lowlands",
+      "slug": "palermo-sicily-water-scarcity-urban",
+      "title": "Palermo Water Scarcity and Urban Geography in Western Sicily",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/dhaka-delta-urban-flooding/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/palermo-sicily-water-scarcity-urban/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -307,10 +277,10 @@
       "erros": []
     },
     {
-      "slug": "dublin-liffey-flood-urban",
-      "title": "Dublin Liffey Flooding, Docklands Growth and Coastal Risk",
+      "slug": "porto-douro-river-urban-terraces",
+      "title": "Porto Douro Terraces, Port Wine and a River City Facing Tourism",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/dublin-liffey-flood-urban/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/porto-douro-river-urban-terraces/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -322,10 +292,10 @@
       "erros": []
     },
     {
-      "slug": "glasgow-clyde-postindustrial-waterfront",
-      "title": "Glasgow Clyde Waterfront and Post-Industrial River Regeneration",
+      "slug": "quito-volcanic-hazard-urban",
+      "title": "Quito Volcanic and Landslide Hazards in an Andean Capital",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/glasgow-clyde-postindustrial-waterfront/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/quito-volcanic-hazard-urban/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -337,10 +307,10 @@
       "erros": []
     },
     {
-      "slug": "helsinki-archipelago-urban-coast",
-      "title": "Helsinki Archipelago Coast and Growth of a Northern Capital",
+      "slug": "rotterdam-port-flood-adaptation",
+      "title": "Rotterdam Port and the Geography of Living with River and Sea Floods",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/helsinki-archipelago-urban-coast/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/rotterdam-port-flood-adaptation/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -352,10 +322,10 @@
       "erros": []
     },
     {
-      "slug": "istanbul-seismic-urban-renewal",
-      "title": "Istanbul Seismic Risk and Urban Renewal across the Bosphorus",
+      "slug": "santiago-air-pollution-basin",
+      "title": "Santiago Air Pollution in an Andean Basin City",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/istanbul-seismic-urban-renewal/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/santiago-air-pollution-basin/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -367,10 +337,10 @@
       "erros": []
     },
     {
-      "slug": "jakarta-groundwater-subsidence",
-      "title": "Jakarta Groundwater Subsidence and the Sinking North Coast",
+      "slug": "seville-guadalquivir-heat-river",
+      "title": "Seville Guadalquivir River, Extreme Heat and Urban Adaptation",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/jakarta-groundwater-subsidence/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/seville-guadalquivir-heat-river/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -382,10 +352,10 @@
       "erros": []
     },
     {
-      "slug": "karachi-heat-urban-vulnerability",
-      "title": "Karachi Heat, Water Scarcity and Urban Vulnerability on the Arabian Sea",
+      "slug": "stockholm-archipelago-urban-water",
+      "title": "Stockholm Archipelago, Lake Malaren and the Geography of Clean Urban Water",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/karachi-heat-urban-vulnerability/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/stockholm-archipelago-urban-water/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -397,10 +367,40 @@
       "erros": []
     },
     {
-      "slug": "lagos-coastal-erosion-informal-settlements",
-      "title": "Lagos Coastal Erosion and Informal Settlements on a Barrier Lagoon",
+      "slug": "tokyo-earthquake-urban-resilience",
+      "title": "Tokyo Earthquake Resilience in a Dense Bay Metropolis",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/lagos-coastal-erosion-informal-settlements/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/tokyo-earthquake-urban-resilience/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "valencia-turia-floodplain-urban",
+      "title": "Valencia Turia Floodplain, the Dried Riverbed Park and Mediterranean Floods",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/valencia-turia-floodplain-urban/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "venice-lagoon-subsidence-tourism",
+      "title": "Venice Lagoon Subsidence, Flooding and the Geography of Mass Tourism",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/venice-lagoon-subsidence-tourism/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
