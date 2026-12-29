@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 24743,
+  "catalog_total": 24744,
   "checked_total": 24472,
-  "failed": 21038,
-  "passed": 3434,
-  "remaining_never_checked": 271,
-  "updated_at": "2026-12-29T01:08:13Z"
+  "failed": 21013,
+  "passed": 3459,
+  "remaining_never_checked": 272,
+  "updated_at": "2026-12-29T01:13:46Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -5940,15 +5940,12 @@
   },
   "achievement-point-leaderboard-trivial-farming-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/achievement-point-leaderboard-trivial-farming-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:13:46Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/achievement-point-leaderboard-trivial-farming-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/achievement-point-leaderboard-trivial-farming-design/"
-   ],
+   "errors": [],
    "fingerprint": "b5f31c8fbb0aa05f",
    "published_at": "2026-12-25T11:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Achievement point leaderboards and trivial farming: difficulty weighting, category caps and rarity scoring design"
   },
   "achilles-wrath-and-the-funeral-games-in-the-iliad-of-homer": {
@@ -42026,15 +42023,12 @@
   },
   "botting-detection-economy-enforcement-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/botting-detection-economy-enforcement-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:13:46Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/botting-detection-economy-enforcement-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/botting-detection-economy-enforcement-design/"
-   ],
+   "errors": [],
    "fingerprint": "d44028bcfa9aec5a",
    "published_at": "2026-12-25T11:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Botting, Gold Farming and Enforcement Economics: Detection Waves, False Positives and Price Effects in MMORPG Economies"
   },
   "bottle-collectors-reuse-glass-street-commerce-brazil-1900-1970": {
@@ -57719,15 +57713,12 @@
   },
   "character-name-release-inactive-policy-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/character-name-release-inactive-policy-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:13:46Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/character-name-release-inactive-policy-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/character-name-release-inactive-policy-design/"
-   ],
+   "errors": [],
    "fingerprint": "c89438d9033080f0",
    "published_at": "2026-12-25T11:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Character name release for inactive MMORPG accounts: squatting, returner identity loss, notice periods and lottery allocation design"
   },
   "character-transfer-server-queues-guild-migration-design": {
@@ -58225,15 +58216,12 @@
   },
   "chat-slow-mode-spam-moderation-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/chat-slow-mode-spam-moderation-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:13:46Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/chat-slow-mode-spam-moderation-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/chat-slow-mode-spam-moderation-design/"
-   ],
+   "errors": [],
    "fingerprint": "6e9310dbdaf97e36",
    "published_at": "2026-12-25T11:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Chat slow-mode and rate-limit design against spam and gold-seller flooding in MMORPG public channels: newcomer friction, adaptive limits and shadow filtering"
   },
   "chatbot-answers-epistemic-dependence-students": {
@@ -82571,15 +82559,12 @@
   },
   "daily-quest-cap-reputation-pacing-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/daily-quest-cap-reputation-pacing-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:13:46Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/daily-quest-cap-reputation-pacing-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/daily-quest-cap-reputation-pacing-design/"
-   ],
+   "errors": [],
    "fingerprint": "bd955fefde78aeb6",
    "published_at": "2026-12-25T11:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Daily quest caps and reputation pacing in MMORPGs: cap size, catch-up pools, alt characters and the weekly reset"
   },
   "daily-quest-reset-clocks-streaks-appointment-design": {
@@ -95982,15 +95967,12 @@
   },
   "dungeon-vote-kick-abuse-deserter-penalty-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/dungeon-vote-kick-abuse-deserter-penalty-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:13:46Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/dungeon-vote-kick-abuse-deserter-penalty-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/dungeon-vote-kick-abuse-deserter-penalty-design/"
-   ],
+   "errors": [],
    "fingerprint": "1db5046f4f502e46",
    "published_at": "2026-12-25T11:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Dungeon vote-kick abuse and deserter penalties: voting thresholds, protected windows, escalating sanctions and immunity design"
   },
   "dunhuang-cave-mural-donors-and-silk-banner-gifts": {
@@ -101709,15 +101691,12 @@
   },
   "emote-spam-cooldowns-crowded-hubs-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/emote-spam-cooldowns-crowded-hubs-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:13:46Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/emote-spam-cooldowns-crowded-hubs-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/emote-spam-cooldowns-crowded-hubs-design/"
-   ],
+   "errors": [],
    "fingerprint": "16d84e0387ed437c",
    "published_at": "2026-12-25T11:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Emote spam cooldowns in crowded hubs: token buckets, duplicate suppression, density scaling and rendering relevance design"
   },
   "emote-wheels-nonverbal-communication-multiplayer-expression-design": {
@@ -116608,15 +116587,12 @@
   },
   "fishing-bait-economy-rare-catch-announcements-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/fishing-bait-economy-rare-catch-announcements-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:13:46Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/fishing-bait-economy-rare-catch-announcements-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/fishing-bait-economy-rare-catch-announcements-design/"
-   ],
+   "errors": [],
    "fingerprint": "c7e439f2511250a7",
    "published_at": "2026-12-25T11:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bait, rarity and applause: fishing bait economies and rare catch announcements in online games"
   },
   "fishing-boat-cook-turns-epic-voyage-poem-recipe-verses-crew-meals": {
@@ -135133,28 +135109,22 @@
   },
   "guild-master-succession-inactive-leader-transfer-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/guild-master-succession-inactive-leader-transfer-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:13:46Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/guild-master-succession-inactive-leader-transfer-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/guild-master-succession-inactive-leader-transfer-design/"
-   ],
+   "errors": [],
    "fingerprint": "d4e7e37a4b280d38",
    "published_at": "2026-12-25T11:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Guild master succession and inactive leader transfer: caretaker authority, member votes, asset locks and returning founder design"
   },
   "guild-recruitment-board-matching-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/guild-recruitment-board-matching-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:13:46Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/guild-recruitment-board-matching-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/guild-recruitment-board-matching-design/"
-   ],
+   "errors": [],
    "fingerprint": "635df37120ec214c",
    "published_at": "2026-12-25T11:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Guild recruitment boards as matching systems: schedule, language and goal filters, stale listings, trials and churn"
   },
   "guilherme-almeida-raca-1925-verse-nation": {
@@ -148936,15 +148906,12 @@
   },
   "in-game-wedding-ceremony-capacity-gift-registries-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/in-game-wedding-ceremony-capacity-gift-registries-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:13:46Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/in-game-wedding-ceremony-capacity-gift-registries-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/in-game-wedding-ceremony-capacity-gift-registries-design/"
-   ],
+   "errors": [],
    "fingerprint": "4a3716f05dc15785",
    "published_at": "2026-12-25T11:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "In-game wedding ceremony capacity and gift registries: layered instancing, overflow guests, duplicate presents and griefing prevention design"
   },
   "in-medias-res-beginning-middle-things-horace": {
@@ -152674,15 +152641,12 @@
   },
   "inventory-sorting-auto-stack-accidental-deletion-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/inventory-sorting-auto-stack-accidental-deletion-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:13:46Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/inventory-sorting-auto-stack-accidental-deletion-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/inventory-sorting-auto-stack-accidental-deletion-design/"
-   ],
+   "errors": [],
    "fingerprint": "452c7a9b0900a401",
    "published_at": "2026-12-25T11:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Inventory sorting, auto-stack rules and accidental deletion: item locks, bulk-sale previews, undo and buyback recovery design"
   },
   "inventory-weight-encumbrance-decision-pressure": {
@@ -170372,28 +170336,22 @@
   },
   "loot-council-distribution-fairness-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/loot-council-distribution-fairness-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:13:46Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/loot-council-distribution-fairness-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/loot-council-distribution-fairness-design/"
-   ],
+   "errors": [],
    "fingerprint": "3558d585eb91f115",
    "published_at": "2026-12-25T11:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Loot council, DKP and personal loot: distribution fairness, transparency, attendance and trust in MMORPG raids"
   },
   "loot-drop-pity-timers-perceived-fairness-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/loot-drop-pity-timers-perceived-fairness-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:13:46Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/loot-drop-pity-timers-perceived-fairness-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/loot-drop-pity-timers-perceived-fairness-design/"
-   ],
+   "errors": [],
    "fingerprint": "4174cf649e75d7d3",
    "published_at": "2026-12-25T11:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Loot drop pity timers and perceived fairness: hard guarantees, soft probability ramps, visible tokens and the price of bounding the worst case"
   },
   "loot-rarity-drop-rates-pity-systems-player-trust-monetisation": {
@@ -177271,15 +177229,12 @@
   },
   "matchmaking-role-shortage-incentives-tanks-healers-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/matchmaking-role-shortage-incentives-tanks-healers-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:13:46Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/matchmaking-role-shortage-incentives-tanks-healers-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/matchmaking-role-shortage-incentives-tanks-healers-design/"
-   ],
+   "errors": [],
    "fingerprint": "54d1a47ea3331684",
    "published_at": "2026-12-25T11:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Matchmaking queue role shortage incentives for tanks and healers: dynamic bonuses, flex credit, farming and durable flex capability design"
   },
   "mate-choice-good-genes-parasite-resistance-signals": {
@@ -186887,15 +186842,12 @@
   },
   "mount-racing-checkpoints-shortcut-policing-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/mount-racing-checkpoints-shortcut-policing-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:13:46Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/mount-racing-checkpoints-shortcut-policing-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/mount-racing-checkpoints-shortcut-policing-design/"
-   ],
+   "errors": [],
    "fingerprint": "9d438d67961e4923",
    "published_at": "2026-12-25T11:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Mount racing checkpoints and shortcut policing: ordered validation corridors, legitimate shortcut windows and lag-tolerant exploit detection"
   },
   "mount-stable-boarding-fees-offline-care": {
@@ -211230,15 +211182,12 @@
   },
   "photo-mode-contest-voting-brigades-screenshot-authenticity-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/photo-mode-contest-voting-brigades-screenshot-authenticity-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:13:46Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/photo-mode-contest-voting-brigades-screenshot-authenticity-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/photo-mode-contest-voting-brigades-screenshot-authenticity-design/"
-   ],
+   "errors": [],
    "fingerprint": "e507eb75d768e974",
    "published_at": "2026-12-25T11:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Photo mode contest voting brigades and screenshot authenticity: blind categories, anti-brigade weighting and capture verification design"
   },
   "photo-mode-virtual-photography-free-camera-composition-community": {
@@ -215123,15 +215072,12 @@
   },
   "player-housing-plot-lottery-scarcity-neighbourhood-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/player-housing-plot-lottery-scarcity-neighbourhood-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:13:46Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/player-housing-plot-lottery-scarcity-neighbourhood-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/player-housing-plot-lottery-scarcity-neighbourhood-design/"
-   ],
+   "errors": [],
    "fingerprint": "8e1a588118b6b996",
    "published_at": "2026-12-25T11:20:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Player housing plot lottery scarcity and neighbourhood design: instancing, resale, abandonment and access"
   },
   "player-run-tavern-seating-capacity-roleplay-etiquette": {
@@ -215146,15 +215092,12 @@
   },
   "player-shop-stall-placement-market-square-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/player-shop-stall-placement-market-square-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:13:46Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/player-shop-stall-placement-market-square-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/player-shop-stall-placement-market-square-design/"
-   ],
+   "errors": [],
    "fingerprint": "70e78131ade7fefe",
    "published_at": "2026-12-25T11:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Player shop stall placement in market squares: free placement, fixed plots, category zoning, rotation and congestion pricing in persistent online worlds"
   },
   "players-as-makers-modding-communities-total-conversions-ownership": {
@@ -224229,15 +224172,12 @@
   },
   "public-crafting-station-queues-workshop-congestion-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/public-crafting-station-queues-workshop-congestion-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:13:46Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/public-crafting-station-queues-workshop-congestion-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/public-crafting-station-queues-workshop-congestion-design/"
-   ],
+   "errors": [],
    "fingerprint": "7fd80fdacc0ee174",
    "published_at": "2026-12-25T11:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Public crafting station queues and workshop congestion in MMORPGs: shared forges, idle blocking, overflow instancing and priority access design"
   },
   "public-defibrillators-aed-placement-registration-readiness-chain": {
@@ -225195,15 +225135,12 @@
   },
   "pvp-arena-rating-decay-inactivity-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/pvp-arena-rating-decay-inactivity-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:13:46Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/pvp-arena-rating-decay-inactivity-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/pvp-arena-rating-decay-inactivity-design/"
-   ],
+   "errors": [],
    "fingerprint": "20fa019483b6cce9",
    "published_at": "2026-12-25T11:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "PvP arena rating decay during inactivity: grace periods, tier floors, visible versus hidden rating and the cost of returning"
   },
   "pygmy-hippopotamus-forest-streams-secretive-grazing-west-africa": {
@@ -228230,15 +228167,12 @@
   },
   "raid-signup-bench-rotation-fairness-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/raid-signup-bench-rotation-fairness-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:13:46Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/raid-signup-bench-rotation-fairness-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/raid-signup-bench-rotation-fairness-design/"
-   ],
+   "errors": [],
    "fingerprint": "24eb3b3cddb9912a",
    "published_at": "2026-12-25T11:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Raid signup calendars and bench rotation fairness in guilds: roster size, role coverage, standby rewards and burnout"
   },
   "raiffeisen-rural-cooperative-credit-german-villages-1864-1888": {
@@ -269528,15 +269462,12 @@
   },
   "streamer-mode-privacy-masking-ranked-play-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/streamer-mode-privacy-masking-ranked-play-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:13:46Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/streamer-mode-privacy-masking-ranked-play-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/streamer-mode-privacy-masking-ranked-play-design/"
-   ],
+   "errors": [],
    "fingerprint": "da3520ff777b21e1",
    "published_at": "2026-12-25T11:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Streamer mode privacy masking in ranked play: identity concealment, chat and notification control, lobby security and fair viewer interaction design"
   },
   "streaming-algorithms-sketching-summaries": {
@@ -289877,15 +289808,12 @@
   },
   "tutorial-skip-returning-player-onboarding-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/tutorial-skip-returning-player-onboarding-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:13:46Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/tutorial-skip-returning-player-onboarding-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/tutorial-skip-returning-player-onboarding-design/"
-   ],
+   "errors": [],
    "fingerprint": "86f44a43bf164e09",
    "published_at": "2026-12-25T11:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Tutorial skip options and returning player onboarding: adaptive diagnostics, stale knowledge, smurf placement and accessibility design"
   },
   "tutorial-voice-arrives-late-new-players-watching-hands": {
@@ -300665,15 +300593,12 @@
   },
   "weather-sailing-routes-cargo-spoilage-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/weather-sailing-routes-cargo-spoilage-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:13:46Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/weather-sailing-routes-cargo-spoilage-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/weather-sailing-routes-cargo-spoilage-design/"
-   ],
+   "errors": [],
    "fingerprint": "b2924258f93d92b8",
    "published_at": "2026-12-25T11:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Weather on the chart: forecastable storms, sailing route choice and cargo spoilage design in trading games"
   },
   "weather-satellites-mechanisms-general-knowledge": {
