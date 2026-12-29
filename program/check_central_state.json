@@ -2,10 +2,10 @@
  "_summary": {
   "catalog_total": 24842,
   "checked_total": 24472,
-  "failed": 20813,
-  "passed": 3659,
+  "failed": 20788,
+  "passed": 3684,
   "remaining_never_checked": 370,
-  "updated_at": "2026-12-29T02:10:17Z"
+  "updated_at": "2026-12-29T02:11:24Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -126165,41 +126165,32 @@
   },
   "general-knowledge-diversity-science-museums-assessment-and-feedback-26": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/general-knowledge-diversity-science-museums-assessment-and-feedback-26/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:11:24Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/general-knowledge-diversity-science-museums-assessment-and-feedback-26/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/general-knowledge-diversity-science-museums-assessment-and-feedback-26/"
-   ],
+   "errors": [],
    "fingerprint": "7ca0d456694ed52f",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Diversity and Science in Museums: Assessment And Feedback"
   },
   "general-knowledge-economy-science-distance-learning-evidence-and-practice-3": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/general-knowledge-economy-science-distance-learning-evidence-and-practice-3/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:11:24Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/general-knowledge-economy-science-distance-learning-evidence-and-practice-3/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/general-knowledge-economy-science-distance-learning-evidence-and-practice-3/"
-   ],
+   "errors": [],
    "fingerprint": "12f628f3d723f184",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Economy and Science in Distance Learning: Evidence And Practice"
   },
   "general-knowledge-education-science-online-courses-concepts-and-misconceptions-17": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/general-knowledge-education-science-online-courses-concepts-and-misconceptions-17/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:11:24Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/general-knowledge-education-science-online-courses-concepts-and-misconceptions-17/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/general-knowledge-education-science-online-courses-concepts-and-misconceptions-17/"
-   ],
+   "errors": [],
    "fingerprint": "81fe0865feb6a2ff",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Education and Science in Online Courses: Concepts And Misconceptions"
   },
   "general-knowledge-heritage-transport-study-groups-collaboration-and-dialogue-156": {
@@ -126217,15 +126208,12 @@
   },
   "general-knowledge-rights-environment-urban-neighbourhoods-motivation-and-engagement-52": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/general-knowledge-rights-environment-urban-neighbourhoods-motivation-and-engagement-52/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:11:24Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/general-knowledge-rights-environment-urban-neighbourhoods-motivation-and-engagement-52/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/general-knowledge-rights-environment-urban-neighbourhoods-motivation-and-engagement-52/"
-   ],
+   "errors": [],
    "fingerprint": "498aecee66016bf9",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Rights and Environment in Urban Neighbourhoods: Motivation And Engagement"
   },
   "general-knowledge-sustainability-media-reading-circles-language-and-representation-131": {
@@ -126256,15 +126244,12 @@
   },
   "general-knowledge-transport-environment-rural-communities-equity-and-access-39": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/general-knowledge-transport-environment-rural-communities-equity-and-access-39/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:11:24Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/general-knowledge-transport-environment-rural-communities-equity-and-access-39/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/general-knowledge-transport-environment-rural-communities-equity-and-access-39/"
-   ],
+   "errors": [],
    "fingerprint": "f536d07931491982",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Transport and Environment in Rural Communities: Equity And Access"
   },
   "general-order-progress-suspending-municipal-elections-history-review": {
@@ -167955,67 +167940,52 @@
   },
   "literature-allegory-essay-project-weeks-concepts-and-misconceptions-15": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/literature-allegory-essay-project-weeks-concepts-and-misconceptions-15/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:11:24Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/literature-allegory-essay-project-weeks-concepts-and-misconceptions-15/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/literature-allegory-essay-project-weeks-concepts-and-misconceptions-15/"
-   ],
+   "errors": [],
    "fingerprint": "b0c3ab7d65a9d265",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Allegory and Essay in Project Weeks: Concepts And Misconceptions"
   },
   "literature-drama-essay-examination-preparation-evidence-and-practice-2": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/literature-drama-essay-examination-preparation-evidence-and-practice-2/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:11:24Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/literature-drama-essay-examination-preparation-evidence-and-practice-2/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/literature-drama-essay-examination-preparation-evidence-and-practice-2/"
-   ],
+   "errors": [],
    "fingerprint": "44690f678ae8ff6b",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Drama and Essay in Examination Preparation: Evidence And Practice"
   },
   "literature-narrator-canon-public-libraries-observation-and-reflection-493": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/literature-narrator-canon-public-libraries-observation-and-reflection-493/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:11:24Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/literature-narrator-canon-public-libraries-observation-and-reflection-493/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/literature-narrator-canon-public-libraries-observation-and-reflection-493/"
-   ],
+   "errors": [],
    "fingerprint": "c0a774d19a647d6f",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Narrator and Canon in Public Libraries: Observation And Reflection"
   },
   "literature-realism-tragedy-rural-communities-equity-and-access-39": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/literature-realism-tragedy-rural-communities-equity-and-access-39/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:11:24Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/literature-realism-tragedy-rural-communities-equity-and-access-39/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/literature-realism-tragedy-rural-communities-equity-and-access-39/"
-   ],
+   "errors": [],
    "fingerprint": "c67cd0dbb877eb6b",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Realism and Tragedy in Rural Communities: Equity And Access"
   },
   "literature-reception-tragedy-open-courses-motivation-and-engagement-53": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/literature-reception-tragedy-open-courses-motivation-and-engagement-53/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:11:24Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/literature-reception-tragedy-open-courses-motivation-and-engagement-53/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/literature-reception-tragedy-open-courses-motivation-and-engagement-53/"
-   ],
+   "errors": [],
    "fingerprint": "5e046b921468fae0",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Reception and Tragedy in Open Courses: Motivation And Engagement"
   },
   "literature-review-gap-statements-english-doctoral-proposals": {
@@ -168033,15 +168003,12 @@
   },
   "literature-translation-essay-museums-assessment-and-feedback-26": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/literature-translation-essay-museums-assessment-and-feedback-26/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:11:24Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/literature-translation-essay-museums-assessment-and-feedback-26/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/literature-translation-essay-museums-assessment-and-feedback-26/"
-   ],
+   "errors": [],
    "fingerprint": "44a5c148556a7930",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Translation and Essay in Museums: Assessment And Feedback"
   },
   "lithium-brine-atacama-salt-flats-water-indigenous-territory": {
@@ -259996,184 +259963,142 @@
   },
   "sociology-ageing-deviance-adult-education-history-and-development-78": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/sociology-ageing-deviance-adult-education-history-and-development-78/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:11:24Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/sociology-ageing-deviance-adult-education-history-and-development-78/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/sociology-ageing-deviance-adult-education-history-and-development-78/"
-   ],
+   "errors": [],
    "fingerprint": "bc136a7eb908e092",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Ageing and Deviance in Adult Education: History And Development"
   },
   "sociology-ageing-institutions-public-lectures-language-and-representation-132": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/sociology-ageing-institutions-public-lectures-language-and-representation-132/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:11:24Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/sociology-ageing-institutions-public-lectures-language-and-representation-132/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/sociology-ageing-institutions-public-lectures-language-and-representation-132/"
-   ],
+   "errors": [],
    "fingerprint": "2d15ea7b8319ede2",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Ageing and Institutions in Public Lectures: Language And Representation"
   },
   "sociology-class-religion-vocational-training-evidence-and-practice-1": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/sociology-class-religion-vocational-training-evidence-and-practice-1/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:11:24Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/sociology-class-religion-vocational-training-evidence-and-practice-1/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/sociology-class-religion-vocational-training-evidence-and-practice-1/"
-   ],
+   "errors": [],
    "fingerprint": "c89347c5154ab36c",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Class and Religion in Vocational Training: Evidence And Practice"
   },
   "sociology-consumption-culture-evening-classes-collaboration-and-dialogue-157": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/sociology-consumption-culture-evening-classes-collaboration-and-dialogue-157/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:11:24Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/sociology-consumption-culture-evening-classes-collaboration-and-dialogue-157/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/sociology-consumption-culture-evening-classes-collaboration-and-dialogue-157/"
-   ],
+   "errors": [],
    "fingerprint": "4fedd1d4574ec0f2",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Consumption and Culture in Evening Classes: Collaboration And Dialogue"
   },
   "sociology-culture-deviance-study-groups-methods-and-evidence-66": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/sociology-culture-deviance-study-groups-methods-and-evidence-66/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:11:24Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/sociology-culture-deviance-study-groups-methods-and-evidence-66/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/sociology-culture-deviance-study-groups-methods-and-evidence-66/"
-   ],
+   "errors": [],
    "fingerprint": "354f51d7ca2b1e9a",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Culture and Deviance in Study Groups: Methods And Evidence"
   },
   "sociology-culture-institutions-community-workshops-design-and-evaluation-120": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/sociology-culture-institutions-community-workshops-design-and-evaluation-120/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:11:24Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/sociology-culture-institutions-community-workshops-design-and-evaluation-120/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/sociology-culture-institutions-community-workshops-design-and-evaluation-120/"
-   ],
+   "errors": [],
    "fingerprint": "07a03c824b9de62d",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Culture and Institutions in Community Workshops: Design And Evaluation"
   },
   "sociology-deviance-power-distance-learning-motivation-and-engagement-63": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/sociology-deviance-power-distance-learning-motivation-and-engagement-63/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:11:24Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/sociology-deviance-power-distance-learning-motivation-and-engagement-63/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/sociology-deviance-power-distance-learning-motivation-and-engagement-63/"
-   ],
+   "errors": [],
    "fingerprint": "65bf131f80dfc00c",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Deviance and Power in Distance Learning: Motivation And Engagement"
   },
   "sociology-globalisation-religion-project-weeks-concepts-and-misconceptions-15": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/sociology-globalisation-religion-project-weeks-concepts-and-misconceptions-15/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:11:24Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/sociology-globalisation-religion-project-weeks-concepts-and-misconceptions-15/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/sociology-globalisation-religion-project-weeks-concepts-and-misconceptions-15/"
-   ],
+   "errors": [],
    "fingerprint": "d237660c3570bb63",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Globalisation and Religion in Project Weeks: Concepts And Misconceptions"
   },
   "sociology-health-power-youth-programmes-challenges-and-responses-104": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/sociology-health-power-youth-programmes-challenges-and-responses-104/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:11:24Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/sociology-health-power-youth-programmes-challenges-and-responses-104/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/sociology-health-power-youth-programmes-challenges-and-responses-104/"
-   ],
+   "errors": [],
    "fingerprint": "bf93cf5d749bee39",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Health and Power in Youth Programmes: Challenges And Responses"
   },
   "sociology-identity-urbanisation-workplace-training-equity-and-access-40": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/sociology-identity-urbanisation-workplace-training-equity-and-access-40/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:11:24Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/sociology-identity-urbanisation-workplace-training-equity-and-access-40/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/sociology-identity-urbanisation-workplace-training-equity-and-access-40/"
-   ],
+   "errors": [],
    "fingerprint": "90bc7b88dde033e8",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Identity and Urbanisation in Workplace Training: Equity And Access"
   },
   "sociology-inequality-urbanisation-family-learning-assessment-and-feedback-27": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/sociology-inequality-urbanisation-family-learning-assessment-and-feedback-27/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:11:24Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/sociology-inequality-urbanisation-family-learning-assessment-and-feedback-27/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/sociology-inequality-urbanisation-family-learning-assessment-and-feedback-27/"
-   ],
+   "errors": [],
    "fingerprint": "ec459048682ba069",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Inequality and Urbanisation in Family Learning: Assessment And Feedback"
   },
   "sociology-institutions-power-examination-preparation-theory-and-application-92": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/sociology-institutions-power-examination-preparation-theory-and-application-92/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:11:24Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/sociology-institutions-power-examination-preparation-theory-and-application-92/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/sociology-institutions-power-examination-preparation-theory-and-application-92/"
-   ],
+   "errors": [],
    "fingerprint": "22c47afb715b65ef",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Institutions and Power in Examination Preparation: Theory And Application"
   },
   "sociology-religion-identity-tutoring-programmes-creativity-and-problem-solving-169": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/sociology-religion-identity-tutoring-programmes-creativity-and-problem-solving-169/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:11:24Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/sociology-religion-identity-tutoring-programmes-creativity-and-problem-solving-169/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/sociology-religion-identity-tutoring-programmes-creativity-and-problem-solving-169/"
-   ],
+   "errors": [],
    "fingerprint": "bbd2dfb5a1477c26",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Religion and Identity in Tutoring Programmes: Creativity And Problem Solving"
   },
   "sociology-urbanisation-culture-open-courses-data-and-interpretation-143": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/sociology-urbanisation-culture-open-courses-data-and-interpretation-143/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T02:11:24Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/sociology-urbanisation-culture-open-courses-data-and-interpretation-143/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/sociology-urbanisation-culture-open-courses-data-and-interpretation-143/"
-   ],
+   "errors": [],
    "fingerprint": "ae00d526cce71e69",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Urbanisation and Culture in Open Courses: Data And Interpretation"
   },
   "socket-grounding-leakage-current": {
