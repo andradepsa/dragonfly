@@ -42,9 +42,14 @@
    "ultimo_relatorio": "2026-12-28"
   }
  },
- "impressao": "aae3aa1e35fa6ad5e484b561d2b61bde5e4baf513bb4cddd0a24fac2fbc31009",
- "impressao_anterior": "459192ac3b5e520da29288df10f3f317caeda82c4a948fa845a852368593c8ab",
- "quarentena": {},
+ "impressao": "f6ebfd8a566b85618fa99d2672af4fdc7965e566b0b8a661b2b1480c25b8af5c",
+ "impressao_anterior": "aae3aa1e35fa6ad5e484b561d2b61bde5e4baf513bb4cddd0a24fac2fbc31009",
+ "quarentena": {
+  "2e9da659ce458f6a": {
+   "regra": "headers-cache-curto",
+   "top": 26
+  }
+ },
  "resumo": {
   "1": [
    true,
@@ -137,7 +142,7 @@
    true
   ],
   "26": [
-   true,
+   null,
    true,
    true
   ],
