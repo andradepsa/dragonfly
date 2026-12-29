@@ -17,12 +17,6 @@
    "top": 35,
    "ultimo_relatorio": "2026-12-28"
   },
-  "a96c8f4ab9375cdf": {
-   "primeiro": "2026-12-29",
-   "regra": "pages-fecha-build",
-   "top": 30,
-   "ultimo_relatorio": "2026-12-29"
-  },
   "e21b1f3d7449c8ca": {
    "primeiro": "2026-12-29",
    "regra": "ultimo-lote-recente",
@@ -46,26 +40,11 @@
    "regra": "repo-abaixo-1gb",
    "top": 30,
    "ultimo_relatorio": "2026-12-28"
-  },
-  "ffee20a0771e4925": {
-   "primeiro": "2026-12-29",
-   "regra": "pages-fecha",
-   "top": 12,
-   "ultimo_relatorio": "2026-12-29"
   }
  },
- "impressao": "075717a3b5610c92bc81cbdbee423ee0e38126c56463e8ffba995c9618a1ec46",
- "impressao_anterior": "f6ebfd8a566b85618fa99d2672af4fdc7965e566b0b8a661b2b1480c25b8af5c",
- "quarentena": {
-  "2e9da659ce458f6a": {
-   "regra": "headers-cache-curto",
-   "top": 26
-  },
-  "82b8bccc2a067835": {
-   "regra": "home-unica-aviso",
-   "top": 34
-  }
- },
+ "impressao": "a6aadb3f2493732b1fcb3b02b8e75bfa665d603750d30fd0871f3fde60dd6fc9",
+ "impressao_anterior": "075717a3b5610c92bc81cbdbee423ee0e38126c56463e8ffba995c9618a1ec46",
+ "quarentena": {},
  "resumo": {
   "1": [
    true,
@@ -84,7 +63,7 @@
   ],
   "12": [
    true,
-   false,
+   true,
    true
   ],
   "13": [
@@ -158,7 +137,7 @@
    true
   ],
   "26": [
-   null,
+   true,
    true,
    true
   ],
@@ -185,7 +164,7 @@
   "30": [
    true,
    false,
-   false
+   true
   ],
   "31": [
    true,
@@ -203,7 +182,7 @@
    true
   ],
   "34": [
-   null,
+   true,
    true,
    true
   ],
