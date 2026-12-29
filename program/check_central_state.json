@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 25473,
+  "catalog_total": 25481,
   "checked_total": 24472,
-  "failed": 19859,
-  "passed": 4613,
-  "remaining_never_checked": 1001,
-  "updated_at": "2026-12-29T07:45:35Z"
+  "failed": 19841,
+  "passed": 4631,
+  "remaining_never_checked": 1009,
+  "updated_at": "2026-12-29T08:11:27Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -13665,7 +13665,7 @@
   },
   "ambient-npc-barks-reactive-dialogue-open-world-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/ambient-npc-barks-reactive-dialogue-open-world-games/",
-   "checked_at": "2026-12-29T07:45:35Z",
+   "checked_at": "2026-12-29T08:11:27Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of ambient NPC barks and reactive dialogue with examples, ris']"
@@ -31539,7 +31539,7 @@
   },
   "battle-royale-shrinking-zone-rotation-loot-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/battle-royale-shrinking-zone-rotation-loot-games/",
-   "checked_at": "2026-12-29T07:45:35Z",
+   "checked_at": "2026-12-29T08:11:27Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of shrinking zones and rotation in battle royale games with e']"
@@ -111231,7 +111231,7 @@
   },
   "farming-simulation-seasons-crop-rotation-economy-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/farming-simulation-seasons-crop-rotation-economy-games/",
-   "checked_at": "2026-12-29T07:45:35Z",
+   "checked_at": "2026-12-29T08:11:27Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of seasons and crop rotation in farming simulation games with']"
@@ -137154,15 +137154,12 @@
   },
   "headspace-gas-chromatography-residual-solvent-measurement-pharmaceutical-tablets": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/headspace-gas-chromatography-residual-solvent-measurement-pharmaceutical-tablets/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:11:27Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/headspace-gas-chromatography-residual-solvent-measurement-pharmaceutical-tablets/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/headspace-gas-chromatography-residual-solvent-measurement-pharmaceutical-tablets/"
-   ],
+   "errors": [],
    "fingerprint": "9c502e7c0b81b355",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Headspace gas chromatography residual solvent measurement pharmaceutical tablets"
   },
   "health-app-data-ownership-secondary-use-and-consent-fatigue": {
@@ -142595,15 +142592,12 @@
   },
   "hot-dip-galvanizing-of-steel-strip-through-zinc-aluminium-bath": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/hot-dip-galvanizing-of-steel-strip-through-zinc-aluminium-bath/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:11:27Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/hot-dip-galvanizing-of-steel-strip-through-zinc-aluminium-bath/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/hot-dip-galvanizing-of-steel-strip-through-zinc-aluminium-bath/"
-   ],
+   "errors": [],
    "fingerprint": "ba8e08b049c41ce7",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Hot dip galvanizing of steel strip through zinc aluminium bath"
   },
   "hot-wire-anemometer-cooling-curve-and-turbulence-intensity-in-a-duct": {
@@ -144368,15 +144362,12 @@
   },
   "hunsdiecker-bromination-of-silver-carboxylate-toward-alkyl-bromide-product": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/hunsdiecker-bromination-of-silver-carboxylate-toward-alkyl-bromide-product/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:11:27Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/hunsdiecker-bromination-of-silver-carboxylate-toward-alkyl-bromide-product/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/hunsdiecker-bromination-of-silver-carboxylate-toward-alkyl-bromide-product/"
-   ],
+   "errors": [],
    "fingerprint": "b76f78e4ee791793",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Hunsdiecker bromination of silver carboxylate toward alkyl bromide product"
   },
   "hunt-saboteurs-field-confrontations-moral-claims-animal-suffering": {
@@ -158000,15 +157991,12 @@
   },
   "kolbe-schmitt-carboxylation-of-phenol-with-carbon-dioxide-toward-salicylic-acid": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/kolbe-schmitt-carboxylation-of-phenol-with-carbon-dioxide-toward-salicylic-acid/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:11:27Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/kolbe-schmitt-carboxylation-of-phenol-with-carbon-dioxide-toward-salicylic-acid/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/kolbe-schmitt-carboxylation-of-phenol-with-carbon-dioxide-toward-salicylic-acid/"
-   ],
+   "errors": [],
    "fingerprint": "42710f5743c8ddb8",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Kolbe Schmitt carboxylation of phenol with carbon dioxide toward salicylic acid"
   },
   "kolkata-hand-pulled-rickshaw-wallahs-union": {
@@ -159160,15 +159148,12 @@
   },
   "lactic-acid-fermentation-of-glucose-by-lactobacillus-with-calcium-carbonate-neutralisation": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/lactic-acid-fermentation-of-glucose-by-lactobacillus-with-calcium-carbonate-neutralisation/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:11:27Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/lactic-acid-fermentation-of-glucose-by-lactobacillus-with-calcium-carbonate-neutralisation/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/lactic-acid-fermentation-of-glucose-by-lactobacillus-with-calcium-carbonate-neutralisation/"
-   ],
+   "errors": [],
    "fingerprint": "393fc57305fb807f",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Lactic acid fermentation of glucose by lactobacillus with calcium carbonate neutralisation"
   },
   "lactic-fermentation-brine-pickled-cucumbers-chemistry-review": {
@@ -160547,15 +160532,12 @@
   },
   "larock-indole-synthesis-ortho-iodoaniline-alkyne-palladium-annulation": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/larock-indole-synthesis-ortho-iodoaniline-alkyne-palladium-annulation/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:11:27Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/larock-indole-synthesis-ortho-iodoaniline-alkyne-palladium-annulation/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/larock-indole-synthesis-ortho-iodoaniline-alkyne-palladium-annulation/"
-   ],
+   "errors": [],
    "fingerprint": "90fda2e0f7fb2cf7",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Larock indole synthesis ortho iodoaniline alkyne palladium annulation"
   },
   "larval-dispersal-connectivity-marine-reserve-design": {
@@ -175153,7 +175135,7 @@
   },
   "match-three-cascades-board-readability-puzzle-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/match-three-cascades-board-readability-puzzle-games/",
-   "checked_at": "2026-12-29T07:45:35Z",
+   "checked_at": "2026-12-29T08:11:27Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of cascades and board readability in match-three puzzle games']"
@@ -181870,15 +181852,12 @@
   },
   "mitsunobu-inversion-of-secondary-alcohol-with-phthalimide-azodicarboxylate-reagent": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/mitsunobu-inversion-of-secondary-alcohol-with-phthalimide-azodicarboxylate-reagent/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:11:27Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/mitsunobu-inversion-of-secondary-alcohol-with-phthalimide-azodicarboxylate-reagent/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/mitsunobu-inversion-of-secondary-alcohol-with-phthalimide-azodicarboxylate-reagent/"
-   ],
+   "errors": [],
    "fingerprint": "8221bbd975ffd4a5",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Mitsunobu inversion of secondary alcohol with phthalimide azodicarboxylate reagent"
   },
   "mixed-methods-saddle-point-structure-and-inf-sup-stability-conditions": {
@@ -190707,15 +190686,12 @@
   },
   "nickel-sulfamate-electroplating-toward-low-stress-deposits-on-steel-parts": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/nickel-sulfamate-electroplating-toward-low-stress-deposits-on-steel-parts/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:11:27Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/nickel-sulfamate-electroplating-toward-low-stress-deposits-on-steel-parts/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/nickel-sulfamate-electroplating-toward-low-stress-deposits-on-steel-parts/"
-   ],
+   "errors": [],
    "fingerprint": "44de83b4deda56cd",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Nickel sulfamate electroplating toward low stress deposits on steel parts"
   },
   "nickel-sulphate-crystallisation-impurity-entrainment-in-battery-grade-salts": {
@@ -204216,15 +204192,12 @@
   },
   "pauson-khand-cycloaddition-of-enyne-with-carbon-monoxide-toward-cyclopentenone": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/pauson-khand-cycloaddition-of-enyne-with-carbon-monoxide-toward-cyclopentenone/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:11:27Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/pauson-khand-cycloaddition-of-enyne-with-carbon-monoxide-toward-cyclopentenone/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/pauson-khand-cycloaddition-of-enyne-with-carbon-monoxide-toward-cyclopentenone/"
-   ],
+   "errors": [],
    "fingerprint": "d76a806d6ff418d6",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Pauson Khand cycloaddition of enyne with carbon monoxide toward cyclopentenone"
   },
   "paved-road-monkey-groups-canopy-bridge-isolation-audit": {
@@ -210108,15 +210081,12 @@
   },
   "pictet-spengler-cyclisation-of-tryptamine-with-aldehyde-toward-tetrahydroisoquinoline-analogue": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/pictet-spengler-cyclisation-of-tryptamine-with-aldehyde-toward-tetrahydroisoquinoline-analogue/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:11:27Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/pictet-spengler-cyclisation-of-tryptamine-with-aldehyde-toward-tetrahydroisoquinoline-analogue/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/pictet-spengler-cyclisation-of-tryptamine-with-aldehyde-toward-tetrahydroisoquinoline-analogue/"
-   ],
+   "errors": [],
    "fingerprint": "adb59fc6a03e9d68",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Pictet Spengler cyclisation of tryptamine with aldehyde toward tetrahydroisoquinoline analogue"
   },
   "pictograms-universal-signage-meaning": {
@@ -214638,15 +214608,12 @@
   },
   "polyurethane-foam-formation-from-toluene-diisocyanate-and-polyol-blend": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/polyurethane-foam-formation-from-toluene-diisocyanate-and-polyol-blend/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:11:27Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/polyurethane-foam-formation-from-toluene-diisocyanate-and-polyol-blend/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/polyurethane-foam-formation-from-toluene-diisocyanate-and-polyol-blend/"
-   ],
+   "errors": [],
    "fingerprint": "2133a01861dd366a",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Polyurethane foam formation from toluene diisocyanate and polyol blend"
   },
   "polyurethane-foam-mattress-yellowing-crumbling-chemistry-review": {
@@ -220437,15 +220404,12 @@
   },
   "propylene-oxide-production-through-chlorohydrin-route-with-lime-treatment": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/propylene-oxide-production-through-chlorohydrin-route-with-lime-treatment/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:11:27Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/propylene-oxide-production-through-chlorohydrin-route-with-lime-treatment/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/propylene-oxide-production-through-chlorohydrin-route-with-lime-treatment/"
-   ],
+   "errors": [],
    "fingerprint": "fd5630894d0698c2",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Propylene oxide production through chlorohydrin route with lime treatment"
   },
   "prospective-retrospective-duration-paradox-waiting": {
@@ -229279,15 +229243,12 @@
   },
   "reformatsky-reaction-of-ethyl-bromoacetate-with-benzaldehyde-toward-hydroxy-ester": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/reformatsky-reaction-of-ethyl-bromoacetate-with-benzaldehyde-toward-hydroxy-ester/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:11:27Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/reformatsky-reaction-of-ethyl-bromoacetate-with-benzaldehyde-toward-hydroxy-ester/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/reformatsky-reaction-of-ethyl-bromoacetate-with-benzaldehyde-toward-hydroxy-ester/"
-   ],
+   "errors": [],
    "fingerprint": "b5270821b29cae53",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Reformatsky reaction of ethyl bromoacetate with benzaldehyde toward hydroxy ester"
   },
   "reformed-epistemology-sensus-divinitatis-basicality": {
@@ -229980,15 +229941,12 @@
   },
   "reimer-tiemann-formylation-of-phenol-with-chloroform-toward-salicylaldehyde": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/reimer-tiemann-formylation-of-phenol-with-chloroform-toward-salicylaldehyde/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:11:27Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/reimer-tiemann-formylation-of-phenol-with-chloroform-toward-salicylaldehyde/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/reimer-tiemann-formylation-of-phenol-with-chloroform-toward-salicylaldehyde/"
-   ],
+   "errors": [],
    "fingerprint": "ba401ed268140a43",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Reimer Tiemann formylation of phenol with chloroform toward salicylaldehyde"
   },
   "reinach-social-acts-promising-apriori-foundations": {
@@ -235442,15 +235400,12 @@
   },
   "ritter-reaction-of-tert-butyl-alcohol-with-acetonitrile-toward-acetamide-product": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/ritter-reaction-of-tert-butyl-alcohol-with-acetonitrile-toward-acetamide-product/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:11:27Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/ritter-reaction-of-tert-butyl-alcohol-with-acetonitrile-toward-acetamide-product/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/ritter-reaction-of-tert-butyl-alcohol-with-acetonitrile-toward-acetamide-product/"
-   ],
+   "errors": [],
    "fingerprint": "d9fed6777a8e4882",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Ritter reaction of tert butyl alcohol with acetonitrile toward acetamide product"
   },
   "ritual-habit-community-meaning-and-belonging": {
@@ -236065,15 +236020,12 @@
   },
   "robinson-annulation-of-cyclohexanone-with-methyl-vinyl-ketone-toward-octalone": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/robinson-annulation-of-cyclohexanone-with-methyl-vinyl-ketone-toward-octalone/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:11:27Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/robinson-annulation-of-cyclohexanone-with-methyl-vinyl-ketone-toward-octalone/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/robinson-annulation-of-cyclohexanone-with-methyl-vinyl-ketone-toward-octalone/"
-   ],
+   "errors": [],
    "fingerprint": "2813135483e13d62",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Robinson annulation of cyclohexanone with methyl vinyl ketone toward octalone"
   },
   "robinson-crusoe-island-stores-goats-and-friday-arrival": {
@@ -238555,15 +238507,12 @@
   },
   "rubottom-oxidation-of-silyl-enol-ether-toward-alpha-hydroxy-ketone": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/rubottom-oxidation-of-silyl-enol-ether-toward-alpha-hydroxy-ketone/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:11:27Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/rubottom-oxidation-of-silyl-enol-ether-toward-alpha-hydroxy-ketone/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/rubottom-oxidation-of-silyl-enol-ether-toward-alpha-hydroxy-ketone/"
-   ],
+   "errors": [],
    "fingerprint": "725aee43ee2c51d4",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Rubottom oxidation of silyl enol ether toward alpha hydroxy ketone"
   },
   "rubric-descriptor-language-in-new-year-resolution-posts": {
@@ -251640,15 +251589,12 @@
   },
   "sharpless-dihydroxylation-of-alkene-osmium-tetroxide-chiral-ligand-diol": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/sharpless-dihydroxylation-of-alkene-osmium-tetroxide-chiral-ligand-diol/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T08:11:27Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/sharpless-dihydroxylation-of-alkene-osmium-tetroxide-chiral-ligand-diol/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/sharpless-dihydroxylation-of-alkene-osmium-tetroxide-chiral-ligand-diol/"
-   ],
+   "errors": [],
    "fingerprint": "4ce12eed09cfdc94",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sharpless dihydroxylation of alkene osmium tetroxide chiral ligand diol"
   },
   "shattered-pellet-injection-and-runaway-electron-mitigation-in-tokamaks": {
@@ -282212,7 +282158,7 @@
   },
   "tower-defense-wave-pacing-path-placement-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/tower-defense-wave-pacing-path-placement-games/",
-   "checked_at": "2026-12-29T07:45:35Z",
+   "checked_at": "2026-12-29T08:11:27Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of tower defense wave pacing and path placement with examples']"
@@ -286265,7 +286211,7 @@
   },
   "turn-based-tactics-action-points-overwatch-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/turn-based-tactics-action-points-overwatch-games/",
-   "checked_at": "2026-12-29T07:45:35Z",
+   "checked_at": "2026-12-29T08:11:27Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of action points and overwatch in turn-based tactics with exa']"
@@ -296979,7 +296925,7 @@
   },
   "weapon-recoil-spread-gun-feel-shooter-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/",
-   "checked_at": "2026-12-29T07:45:35Z",
+   "checked_at": "2026-12-29T08:11:27Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of recoil, spread and gun feel in shooter games with examples']"

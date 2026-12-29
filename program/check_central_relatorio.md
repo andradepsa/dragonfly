@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-29 04:45:35 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-29 05:11:27 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 25473
+- catalogo_total: 25481
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-29 04:45:35 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 18
 - falharam: 7
-- restantes: 20865
+- restantes: 20855
 
 ## Prova
-- resultado: RESULT: 18/25 passed, 7 failed, remaining needing check: 20865
+- resultado: RESULT: 18/25 passed, 7 failed, remaining needing check: 20855
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -64,110 +64,110 @@ Data/hora: 2026-12-29 04:45:35 -03 (America/Sao_Paulo)
 - url: https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/
 - erro: JSON duplicated tables captions: ['Six further facets of recoil, spread and gun feel in shooter games with examples']
 
-### PASS acetone-butanol-ethanol-fermentation-by-clostridium-from-starch-hydrolysate
-- titulo: Acetone butanol ethanol fermentation by Clostridium from starch hydrolysate
+### PASS headspace-gas-chromatography-residual-solvent-measurement-pharmaceutical-tablets
+- titulo: Headspace gas chromatography residual solvent measurement pharmaceutical tablets
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/acetone-butanol-ethanol-fermentation-by-clostridium-from-starch-hydrolysate/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/headspace-gas-chromatography-residual-solvent-measurement-pharmaceutical-tablets/
 - erro: nenhum
 
-### PASS appel-bromination-of-primary-alcohol-carbon-tetrabromide-triphenylphosphine-system
-- titulo: Appel bromination of primary alcohol carbon tetrabromide triphenylphosphine system
+### PASS hot-dip-galvanizing-of-steel-strip-through-zinc-aluminium-bath
+- titulo: Hot dip galvanizing of steel strip through zinc aluminium bath
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/appel-bromination-of-primary-alcohol-carbon-tetrabromide-triphenylphosphine-system/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/hot-dip-galvanizing-of-steel-strip-through-zinc-aluminium-bath/
 - erro: nenhum
 
-### PASS baylis-hillman-coupling-aldehyde-acrylate-dabco-allylic-alcohol-product
-- titulo: Baylis Hillman coupling aldehyde acrylate DABCO allylic alcohol product
+### PASS hunsdiecker-bromination-of-silver-carboxylate-toward-alkyl-bromide-product
+- titulo: Hunsdiecker bromination of silver carboxylate toward alkyl bromide product
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/baylis-hillman-coupling-aldehyde-acrylate-dabco-allylic-alcohol-product/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/hunsdiecker-bromination-of-silver-carboxylate-toward-alkyl-bromide-product/
 - erro: nenhum
 
-### PASS biginelli-dihydropyrimidinone-condensation-aldehyde-urea-beta-keto-ester
-- titulo: Biginelli dihydropyrimidinone condensation aldehyde urea beta keto ester
+### PASS kolbe-schmitt-carboxylation-of-phenol-with-carbon-dioxide-toward-salicylic-acid
+- titulo: Kolbe Schmitt carboxylation of phenol with carbon dioxide toward salicylic acid
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/biginelli-dihydropyrimidinone-condensation-aldehyde-urea-beta-keto-ester/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/kolbe-schmitt-carboxylation-of-phenol-with-carbon-dioxide-toward-salicylic-acid/
 - erro: nenhum
 
-### PASS chan-lam-coupling-of-phenylboronic-acid-with-phenol-copper-acetate
-- titulo: Chan Lam coupling of phenylboronic acid with phenol copper acetate
+### PASS lactic-acid-fermentation-of-glucose-by-lactobacillus-with-calcium-carbonate-neutralisation
+- titulo: Lactic acid fermentation of glucose by lactobacillus with calcium carbonate neutralisation
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/chan-lam-coupling-of-phenylboronic-acid-with-phenol-copper-acetate/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/lactic-acid-fermentation-of-glucose-by-lactobacillus-with-calcium-carbonate-neutralisation/
 - erro: nenhum
 
-### PASS citric-acid-fermentation-of-molasses-by-aspergillus-niger-under-aeration
-- titulo: Citric acid fermentation of molasses by Aspergillus niger under aeration
+### PASS larock-indole-synthesis-ortho-iodoaniline-alkyne-palladium-annulation
+- titulo: Larock indole synthesis ortho iodoaniline alkyne palladium annulation
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/citric-acid-fermentation-of-molasses-by-aspergillus-niger-under-aeration/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/larock-indole-synthesis-ortho-iodoaniline-alkyne-palladium-annulation/
 - erro: nenhum
 
-### PASS colorimetric-phosphate-measurement-molybdenum-blue-ascorbic-acid-reagent
-- titulo: Colorimetric phosphate measurement molybdenum blue ascorbic acid reagent
+### PASS mitsunobu-inversion-of-secondary-alcohol-with-phthalimide-azodicarboxylate-reagent
+- titulo: Mitsunobu inversion of secondary alcohol with phthalimide azodicarboxylate reagent
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/colorimetric-phosphate-measurement-molybdenum-blue-ascorbic-acid-reagent/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/mitsunobu-inversion-of-secondary-alcohol-with-phthalimide-azodicarboxylate-reagent/
 - erro: nenhum
 
-### PASS coprecipitation-magnetite-particles-iron-salts-ammonia-controlled-oxidation
-- titulo: Coprecipitation magnetite particles iron salts ammonia controlled oxidation
+### PASS nickel-sulfamate-electroplating-toward-low-stress-deposits-on-steel-parts
+- titulo: Nickel sulfamate electroplating toward low stress deposits on steel parts
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/coprecipitation-magnetite-particles-iron-salts-ammonia-controlled-oxidation/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/nickel-sulfamate-electroplating-toward-low-stress-deposits-on-steel-parts/
 - erro: nenhum
 
-### PASS corey-fuchs-conversion-of-aldehyde-through-dibromoalkene-toward-terminal-alkyne
-- titulo: Corey Fuchs conversion of aldehyde through dibromoalkene toward terminal alkyne
+### PASS pauson-khand-cycloaddition-of-enyne-with-carbon-monoxide-toward-cyclopentenone
+- titulo: Pauson Khand cycloaddition of enyne with carbon monoxide toward cyclopentenone
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/corey-fuchs-conversion-of-aldehyde-through-dibromoalkene-toward-terminal-alkyne/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/pauson-khand-cycloaddition-of-enyne-with-carbon-monoxide-toward-cyclopentenone/
 - erro: nenhum
 
-### PASS darzen-glycidic-ester-condensation-aldehyde-alpha-chloro-ester-base
-- titulo: Darzen glycidic ester condensation aldehyde alpha chloro ester base
+### PASS pictet-spengler-cyclisation-of-tryptamine-with-aldehyde-toward-tetrahydroisoquinoline-analogue
+- titulo: Pictet Spengler cyclisation of tryptamine with aldehyde toward tetrahydroisoquinoline analogue
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/darzen-glycidic-ester-condensation-aldehyde-alpha-chloro-ester-base/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/pictet-spengler-cyclisation-of-tryptamine-with-aldehyde-toward-tetrahydroisoquinoline-analogue/
 - erro: nenhum
 
-### PASS dess-martin-periodinane-oxidation-of-secondary-alcohol-toward-ketone-product
-- titulo: Dess Martin periodinane oxidation of secondary alcohol toward ketone product
+### PASS polyurethane-foam-formation-from-toluene-diisocyanate-and-polyol-blend
+- titulo: Polyurethane foam formation from toluene diisocyanate and polyol blend
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/dess-martin-periodinane-oxidation-of-secondary-alcohol-toward-ketone-product/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/polyurethane-foam-formation-from-toluene-diisocyanate-and-polyol-blend/
 - erro: nenhum
 
-### PASS dieckmann-cyclisation-of-diethyl-adipate-toward-cyclic-beta-keto-ester
-- titulo: Dieckmann cyclisation of diethyl adipate toward cyclic beta keto ester
+### PASS propylene-oxide-production-through-chlorohydrin-route-with-lime-treatment
+- titulo: Propylene oxide production through chlorohydrin route with lime treatment
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/dieckmann-cyclisation-of-diethyl-adipate-toward-cyclic-beta-keto-ester/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/propylene-oxide-production-through-chlorohydrin-route-with-lime-treatment/
 - erro: nenhum
 
-### PASS epoxy-resin-synthesis-from-bisphenol-a-and-epichlorohydrin-under-alkali
-- titulo: Epoxy resin synthesis from bisphenol A and epichlorohydrin under alkali
+### PASS reformatsky-reaction-of-ethyl-bromoacetate-with-benzaldehyde-toward-hydroxy-ester
+- titulo: Reformatsky reaction of ethyl bromoacetate with benzaldehyde toward hydroxy ester
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/epoxy-resin-synthesis-from-bisphenol-a-and-epichlorohydrin-under-alkali/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/reformatsky-reaction-of-ethyl-bromoacetate-with-benzaldehyde-toward-hydroxy-ester/
 - erro: nenhum
 
-### PASS gabriel-phthalimide-route-toward-primary-amine-through-alkylation-and-hydrazinolysis
-- titulo: Gabriel phthalimide route toward primary amine through alkylation and hydrazinolysis
+### PASS reimer-tiemann-formylation-of-phenol-with-chloroform-toward-salicylaldehyde
+- titulo: Reimer Tiemann formylation of phenol with chloroform toward salicylaldehyde
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/gabriel-phthalimide-route-toward-primary-amine-through-alkylation-and-hydrazinolysis/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/reimer-tiemann-formylation-of-phenol-with-chloroform-toward-salicylaldehyde/
 - erro: nenhum
 
-### PASS gattermann-koch-formylation-of-toluene-toward-tolualdehyde-under-carbon-monoxide
-- titulo: Gattermann Koch formylation of toluene toward tolualdehyde under carbon monoxide
+### PASS ritter-reaction-of-tert-butyl-alcohol-with-acetonitrile-toward-acetamide-product
+- titulo: Ritter reaction of tert butyl alcohol with acetonitrile toward acetamide product
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/gattermann-koch-formylation-of-toluene-toward-tolualdehyde-under-carbon-monoxide/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/ritter-reaction-of-tert-butyl-alcohol-with-acetonitrile-toward-acetamide-product/
 - erro: nenhum
 
-### PASS gewald-aminothiophene-synthesis-ketone-nitrile-sulfur-morpholine-system
-- titulo: Gewald aminothiophene synthesis ketone nitrile sulfur morpholine system
+### PASS robinson-annulation-of-cyclohexanone-with-methyl-vinyl-ketone-toward-octalone
+- titulo: Robinson annulation of cyclohexanone with methyl vinyl ketone toward octalone
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/gewald-aminothiophene-synthesis-ketone-nitrile-sulfur-morpholine-system/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/robinson-annulation-of-cyclohexanone-with-methyl-vinyl-ketone-toward-octalone/
 - erro: nenhum
 
-### PASS glaser-oxidative-coupling-of-terminal-alkyne-toward-conjugated-diyne-product
-- titulo: Glaser oxidative coupling of terminal alkyne toward conjugated diyne product
+### PASS rubottom-oxidation-of-silyl-enol-ether-toward-alpha-hydroxy-ketone
+- titulo: Rubottom oxidation of silyl enol ether toward alpha hydroxy ketone
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/glaser-oxidative-coupling-of-terminal-alkyne-toward-conjugated-diyne-product/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/rubottom-oxidation-of-silyl-enol-ether-toward-alpha-hydroxy-ketone/
 - erro: nenhum
 
-### PASS haloform-cleavage-of-acetophenone-with-bromine-toward-benzoate-and-bromoform
-- titulo: Haloform cleavage of acetophenone with bromine toward benzoate and bromoform
+### PASS sharpless-dihydroxylation-of-alkene-osmium-tetroxide-chiral-ligand-diol
+- titulo: Sharpless dihydroxylation of alkene osmium tetroxide chiral ligand diol
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/haloform-cleavage-of-acetophenone-with-bromine-toward-benzoate-and-bromoform/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/sharpless-dihydroxylation-of-alkene-osmium-tetroxide-chiral-ligand-diol/
 - erro: nenhum
