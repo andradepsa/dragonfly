@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-29 01:34:56 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-29 01:43:10 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 25185
+- catalogo_total: 25186
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-29 01:34:56 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 18
 - falharam: 7
-- restantes: 21009
+- restantes: 20992
 
 ## Prova
-- resultado: RESULT: 18/25 passed, 7 failed, remaining needing check: 21009
+- resultado: RESULT: 18/25 passed, 7 failed, remaining needing check: 20992
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -64,110 +64,110 @@ Data/hora: 2026-12-29 01:34:56 -03 (America/Sao_Paulo)
 - url: https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/
 - erro: JSON duplicated tables captions: ['Six further facets of recoil, spread and gun feel in shooter games with examples']
 
-### PASS zurich-lake-urban-waterfront
-- titulo: Zurich Lake Waterfront, Housing Pressure and a Financial City by Water
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/zurich-lake-urban-waterfront/
+### PASS date-and-time-pronunciation-conventions-in-international-meeting-recordings
+- titulo: Date and Time Pronunciation Conventions in International Meeting Recordings
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/date-and-time-pronunciation-conventions-in-international-meeting-recordings/
 - erro: nenhum
 
-### PASS companion-characters-ai-trust-banter-combat-support-games
-- titulo: Companion Characters: Trust, Banter and Combat Support in Party Games
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/companion-characters-ai-trust-banter-combat-support-games/
+### PASS number-reading-and-digit-grouping-in-telephone-and-account-dictation
+- titulo: Number Reading and Digit Grouping in Telephone and Account Dictation
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/number-reading-and-digit-grouping-in-telephone-and-account-dictation/
 - erro: nenhum
 
-### PASS grappling-hook-traversal-momentum-swing-physics-platformers
-- titulo: Grappling Hooks and Swing Physics: Momentum Traversal in Platform Games
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/grappling-hook-traversal-momentum-swing-physics-platformers/
+### PASS 1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate
+- titulo: 1-pentanol conversion to pentanal using pyridinium chlorochromate
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate/
 - erro: nenhum
 
-### PASS destructible-environments-physics-puzzles-emergent-solutions-games
-- titulo: Destructible Environments and Physics Puzzles: Emergent Solutions in Games
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/destructible-environments-physics-puzzles-emergent-solutions-games/
-- erro: nenhum
-
-### PASS aim-assist-hitbox-design-shooter-input-fairness-controller-mouse
-- titulo: Aim Assist and Hitbox Design: Input Fairness Between Controller and Mouse in Shooters
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/aim-assist-hitbox-design-shooter-input-fairness-controller-mouse/
-- erro: nenhum
-
-### PASS dryland-salinisation-irrigation-groundwater-central-asia
-- titulo: Dryland Salinisation, Irrigation and Groundwater Decline in Central Asia
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/dryland-salinisation-irrigation-groundwater-central-asia/
-- erro: nenhum
-
-### PASS glacial-lake-outburst-flood-risk-himalayan-communities
-- titulo: Glacial Lake Outburst Flood Risk for Himalayan Mountain Communities
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/glacial-lake-outburst-flood-risk-himalayan-communities/
-- erro: nenhum
-
-### PASS concert-hall-reverberation-occupied-seating
-- titulo: Occupied Seating Shortening Concert Hall Reverberation
+### PASS diesel-cycle-cutoff-ratio-efficiency-tradeoffs
+- titulo: Cutoff Ratio Tradeoffs in Diesel Cycle Efficiency
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/concert-hall-reverberation-occupied-seating/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/diesel-cycle-cutoff-ratio-efficiency-tradeoffs/
 - erro: nenhum
 
-### PASS violin-soundpost-bridge-tone-coupling
-- titulo: Soundpost Position Coupling Violin Bridge Tone
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/violin-soundpost-bridge-tone-coupling/
+### PASS dune-slack-wetlands-between-parabolic-dunes-at-merthyr-mawr
+- titulo: Dune Slack Wetlands Between Parabolic Dunes at Merthyr Mawr
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/dune-slack-wetlands-between-parabolic-dunes-at-merthyr-mawr/
 - erro: nenhum
 
-### PASS barren-lives-fabiano-drought-baleia-silence-ramos
-- titulo: Barren Lives in the Backlands: Fabiano, Drought, Baleia, and the Language of Silence
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/barren-lives-fabiano-drought-baleia-silence-ramos/
+### PASS snowpatch-vegetation-and-late-lying-snowbeds-in-the-scottish-highlands
+- titulo: Snowpatch Vegetation and Late Lying Snowbeds in the Scottish Highlands
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/snowpatch-vegetation-and-late-lying-snowbeds-in-the-scottish-highlands/
 - erro: nenhum
 
-### PASS hamlet-ghost-evidence-delay-revenge-elsinore-shakespeare
-- titulo: Hamlet at Elsinore: The Ghost, Contested Evidence, and the Ethics of Delayed Revenge
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/hamlet-ghost-evidence-delay-revenge-elsinore-shakespeare/
+### PASS cycling-superhighways-and-commuter-catchments-in-copenhagen
+- titulo: Cycling Superhighways and Commuter Catchments in Copenhagen
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/cycling-superhighways-and-commuter-catchments-in-copenhagen/
 - erro: nenhum
 
-### PASS pride-prejudice-free-indirect-letters-entail-austen
-- titulo: Pride and Prejudice: Free Indirect Style, Letters, and the Economics of the Entail
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/pride-prejudice-free-indirect-letters-entail-austen/
+### PASS turlough-flooding-rhythms-in-the-limestone-lowlands-of-galway
+- titulo: Turlough Flooding Rhythms in the Limestone Lowlands of Galway
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/turlough-flooding-rhythms-in-the-limestone-lowlands-of-galway/
 - erro: nenhum
 
-### PASS waiting-for-godot-vladimir-estragon-absurd-repetition-beckett
-- titulo: Waiting for Godot: Vladimir, Estragon, and the Comedy of Repetition Without Arrival
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/waiting-for-godot-vladimir-estragon-absurd-repetition-beckett/
+### PASS groundwater-sapping-alcoves-in-the-colorado-plateau
+- titulo: Groundwater Sapping Alcoves in the Colorado Plateau
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/groundwater-sapping-alcoves-in-the-colorado-plateau/
 - erro: nenhum
 
-### PASS circle-theorems-inscribed-angles-subtending-the-same-chord
-- titulo: Circle Theorems: Inscribed Angles Subtending the Same Chord
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/circle-theorems-inscribed-angles-subtending-the-same-chord/
+### PASS quarry-restoration-and-calcareous-grassland-creation-in-the-mendips
+- titulo: Quarry Restoration and Calcareous Grassland Creation in the Mendips
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/quarry-restoration-and-calcareous-grassland-creation-in-the-mendips/
 - erro: nenhum
 
-### PASS newsletter-welcome-sequences-onboarding-subscribers-and-setting-expectations-clearly
-- titulo: Newsletter Welcome Sequences Onboarding Subscribers and Setting Expectations Clearly
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/newsletter-welcome-sequences-onboarding-subscribers-and-setting-expectations-clearly/
+### PASS heritage-shophouse-conservation-and-rent-pressure-in-george-town
+- titulo: Heritage Shophouse Conservation and Rent Pressure in George Town
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/heritage-shophouse-conservation-and-rent-pressure-in-george-town/
 - erro: nenhum
 
-### PASS pen-pal-letter-exchanges-and-audience-awareness-in-school-partnerships
-- titulo: Pen Pal Letter Exchanges and Audience Awareness in School Partnerships
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/pen-pal-letter-exchanges-and-audience-awareness-in-school-partnerships/
+### PASS suburban-retrofit-and-cul-de-sac-connectivity-in-canberra
+- titulo: Suburban Retrofit and Cul-de-Sac Connectivity in Canberra
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/suburban-retrofit-and-cul-de-sac-connectivity-in-canberra/
 - erro: nenhum
 
-### PASS breathiness-and-voice-quality-in-meditation-app-narration-recordings
-- titulo: Breathiness and Voice Quality in Meditation App Narration Recordings
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/breathiness-and-voice-quality-in-meditation-app-narration-recordings/
+### PASS wind-excavated-hollows-and-natterjack-pools-behind-formby-foredunes
+- titulo: Wind-Excavated Hollows and Natterjack Pools Behind Formby Foredunes
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/wind-excavated-hollows-and-natterjack-pools-behind-formby-foredunes/
 - erro: nenhum
 
-### PASS dark-l-and-clear-l-distribution-in-british-broadcast-pronunciation
-- titulo: Dark L and Clear L Distribution in British Broadcast Pronunciation
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/dark-l-and-clear-l-distribution-in-british-broadcast-pronunciation/
+### PASS artificial-snow-release-keeping-high-alpine-roads-open
+- titulo: Artificial Snow Release Keeping High Alpine Roads Open
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/artificial-snow-release-keeping-high-alpine-roads-open/
+- erro: nenhum
+
+### PASS raised-beach-notches-recording-former-shorelines-on-islay
+- titulo: Raised Beach Notches Recording Former Shorelines on Islay
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/raised-beach-notches-recording-former-shorelines-on-islay/
+- erro: nenhum
+
+### PASS sluice-calendars-balancing-shrimp-ponds-against-paddy-in-coastal-vietnam
+- titulo: Sluice Calendars Balancing Shrimp Ponds Against Paddy in Coastal Vietnam
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/sluice-calendars-balancing-shrimp-ponds-against-paddy-in-coastal-vietnam/
+- erro: nenhum
+
+### PASS solifluction-lobes-creeping-across-cairngorm-plateau-margins
+- titulo: Solifluction Lobes Creeping Across Cairngorm Plateau Margins
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/solifluction-lobes-creeping-across-cairngorm-plateau-margins/
+- erro: nenhum
+
+### PASS winter-vacancy-and-school-rolls-in-cornish-holiday-towns
+- titulo: Winter Vacancy and School Rolls in Cornish Holiday Towns
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/winter-vacancy-and-school-rolls-in-cornish-holiday-towns/
 - erro: nenhum

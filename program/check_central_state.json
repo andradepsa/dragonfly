@@ -1,24 +1,21 @@
 {
  "_summary": {
-  "catalog_total": 25185,
+  "catalog_total": 25186,
   "checked_total": 24472,
-  "failed": 20291,
-  "passed": 4181,
-  "remaining_never_checked": 713,
-  "updated_at": "2026-12-29T04:34:56Z"
+  "failed": 20273,
+  "passed": 4199,
+  "remaining_never_checked": 714,
+  "updated_at": "2026-12-29T04:43:10Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:43:10Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate/"
-   ],
+   "errors": [],
    "fingerprint": "3ceee57d5ee721ef",
    "published_at": "2026-12-24T21:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "1-pentanol conversion to pentanal using pyridinium chlorochromate"
   },
   "17776-jon-bois-web-narrative-scroll-football": {
@@ -13722,7 +13719,7 @@
   },
   "ambient-npc-barks-reactive-dialogue-open-world-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/ambient-npc-barks-reactive-dialogue-open-world-games/",
-   "checked_at": "2026-12-29T04:34:56Z",
+   "checked_at": "2026-12-29T04:43:10Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of ambient NPC barks and reactive dialogue with examples, ris']"
@@ -22179,15 +22176,12 @@
   },
   "artificial-snow-release-keeping-high-alpine-roads-open": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/artificial-snow-release-keeping-high-alpine-roads-open/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:43:10Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/artificial-snow-release-keeping-high-alpine-roads-open/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/artificial-snow-release-keeping-high-alpine-roads-open/"
-   ],
+   "errors": [],
    "fingerprint": "72810ecb48c31071",
    "published_at": "2026-12-24T21:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Artificial Snow Release Keeping High Alpine Roads Open"
   },
   "artisan-bakers-english-fermentation-timing-flour-variability-wholesale-orders": {
@@ -31671,7 +31665,7 @@
   },
   "battle-royale-shrinking-zone-rotation-loot-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/battle-royale-shrinking-zone-rotation-loot-games/",
-   "checked_at": "2026-12-29T04:34:56Z",
+   "checked_at": "2026-12-29T04:43:10Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of shrinking zones and rotation in battle royale games with e']"
@@ -81598,15 +81592,12 @@
   },
   "cycling-superhighways-and-commuter-catchments-in-copenhagen": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/cycling-superhighways-and-commuter-catchments-in-copenhagen/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:43:10Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/cycling-superhighways-and-commuter-catchments-in-copenhagen/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/cycling-superhighways-and-commuter-catchments-in-copenhagen/"
-   ],
+   "errors": [],
    "fingerprint": "d7c004b386106907",
    "published_at": "2026-12-24T21:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cycling Superhighways and Commuter Catchments in Copenhagen"
   },
   "cycling-time-trial-start-sheets-and-the-minute-gaps-that-separate-riders": {
@@ -83599,15 +83590,12 @@
   },
   "date-and-time-pronunciation-conventions-in-international-meeting-recordings": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/date-and-time-pronunciation-conventions-in-international-meeting-recordings/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:43:10Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/date-and-time-pronunciation-conventions-in-international-meeting-recordings/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/date-and-time-pronunciation-conventions-in-international-meeting-recordings/"
-   ],
+   "errors": [],
    "fingerprint": "1f6c3218a336203d",
    "published_at": "2026-12-24T21:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Date and Time Pronunciation Conventions in International Meeting Recordings"
   },
   "dating-profile-self-presentation-in-fieldwork-diary-entries": {
@@ -89296,15 +89284,12 @@
   },
   "diesel-cycle-cutoff-ratio-efficiency-tradeoffs": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/diesel-cycle-cutoff-ratio-efficiency-tradeoffs/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:43:10Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/diesel-cycle-cutoff-ratio-efficiency-tradeoffs/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/diesel-cycle-cutoff-ratio-efficiency-tradeoffs/"
-   ],
+   "errors": [],
    "fingerprint": "86df9a7dfe2638c1",
    "published_at": "2026-12-24T21:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cutoff Ratio Tradeoffs in Diesel Cycle Efficiency"
   },
   "diesel-spill-groundwater-contamination-remediation-chemistry-review": {
@@ -95269,15 +95254,12 @@
   },
   "dune-slack-wetlands-between-parabolic-dunes-at-merthyr-mawr": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/dune-slack-wetlands-between-parabolic-dunes-at-merthyr-mawr/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:43:10Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/dune-slack-wetlands-between-parabolic-dunes-at-merthyr-mawr/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/dune-slack-wetlands-between-parabolic-dunes-at-merthyr-mawr/"
-   ],
+   "errors": [],
    "fingerprint": "fc1358504ebb5513",
    "published_at": "2026-12-24T21:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Dune Slack Wetlands Between Parabolic Dunes at Merthyr Mawr"
   },
   "dunedin-frozen-meat-voyage-refrigerated-shipping-1882": {
@@ -111696,7 +111678,7 @@
   },
   "farming-simulation-seasons-crop-rotation-economy-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/farming-simulation-seasons-crop-rotation-economy-games/",
-   "checked_at": "2026-12-29T04:34:56Z",
+   "checked_at": "2026-12-29T04:43:10Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of seasons and crop rotation in farming simulation games with']"
@@ -133435,15 +133417,12 @@
   },
   "groundwater-sapping-alcoves-in-the-colorado-plateau": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/groundwater-sapping-alcoves-in-the-colorado-plateau/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:43:10Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/groundwater-sapping-alcoves-in-the-colorado-plateau/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/groundwater-sapping-alcoves-in-the-colorado-plateau/"
-   ],
+   "errors": [],
    "fingerprint": "06ee7e9d0e73a58e",
    "published_at": "2026-12-24T21:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Groundwater Sapping Alcoves in the Colorado Plateau"
   },
   "group-agency-collective-persons-social-ontology": {
@@ -139595,15 +139574,12 @@
   },
   "heritage-shophouse-conservation-and-rent-pressure-in-george-town": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/heritage-shophouse-conservation-and-rent-pressure-in-george-town/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:43:10Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/heritage-shophouse-conservation-and-rent-pressure-in-george-town/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/heritage-shophouse-conservation-and-rent-pressure-in-george-town/"
-   ],
+   "errors": [],
    "fingerprint": "2b4b34c0a8919833",
    "published_at": "2026-12-24T21:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Heritage Shophouse Conservation and Rent Pressure in George Town"
   },
   "heritage-steam-launch-coal-use-against-passenger-load-on-a-river-run": {
@@ -175930,7 +175906,7 @@
   },
   "match-three-cascades-board-readability-puzzle-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/match-three-cascades-board-readability-puzzle-games/",
-   "checked_at": "2026-12-29T04:34:56Z",
+   "checked_at": "2026-12-29T04:43:10Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of cascades and board readability in match-three puzzle games']"
@@ -194779,15 +194755,12 @@
   },
   "number-reading-and-digit-grouping-in-telephone-and-account-dictation": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/number-reading-and-digit-grouping-in-telephone-and-account-dictation/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:43:10Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/number-reading-and-digit-grouping-in-telephone-and-account-dictation/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/number-reading-and-digit-grouping-in-telephone-and-account-dictation/"
-   ],
+   "errors": [],
    "fingerprint": "3d0ff74b592cd097",
    "published_at": "2026-12-24T21:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Number Reading and Digit Grouping in Telephone and Account Dictation"
   },
   "numerical-linear-algebra-for-voting-system-design-under-convergence-diagnostics-and-stopping-rules": {
@@ -224580,15 +224553,12 @@
   },
   "quarry-restoration-and-calcareous-grassland-creation-in-the-mendips": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/quarry-restoration-and-calcareous-grassland-creation-in-the-mendips/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:43:10Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/quarry-restoration-and-calcareous-grassland-creation-in-the-mendips/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/quarry-restoration-and-calcareous-grassland-creation-in-the-mendips/"
-   ],
+   "errors": [],
    "fingerprint": "4d29de03bee018db",
    "published_at": "2026-12-24T21:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Quarry Restoration and Calcareous Grassland Creation in the Mendips"
   },
   "quarry-truck-drivers-queue-at-a-weighbridge-before-dawn-on-a-mountain-road": {
@@ -227002,15 +226972,12 @@
   },
   "raised-beach-notches-recording-former-shorelines-on-islay": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/raised-beach-notches-recording-former-shorelines-on-islay/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:43:10Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/raised-beach-notches-recording-former-shorelines-on-islay/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/raised-beach-notches-recording-former-shorelines-on-islay/"
-   ],
+   "errors": [],
    "fingerprint": "f442162a2022d410",
    "published_at": "2026-12-24T21:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Raised Beach Notches Recording Former Shorelines on Islay"
   },
   "raised-beach-ridges-and-seal-wallows-along-south-georgia-bays": {
@@ -257007,15 +256974,12 @@
   },
   "sluice-calendars-balancing-shrimp-ponds-against-paddy-in-coastal-vietnam": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/sluice-calendars-balancing-shrimp-ponds-against-paddy-in-coastal-vietnam/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:43:10Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/sluice-calendars-balancing-shrimp-ponds-against-paddy-in-coastal-vietnam/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/sluice-calendars-balancing-shrimp-ponds-against-paddy-in-coastal-vietnam/"
-   ],
+   "errors": [],
    "fingerprint": "b8439594398f76f8",
    "published_at": "2026-12-24T21:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sluice Calendars Balancing Shrimp Ponds Against Paddy in Coastal Vietnam"
   },
   "sluicing-wh-remnant-antecedent-recoverability-english-ellipsis": {
@@ -258093,15 +258057,12 @@
   },
   "snowpatch-vegetation-and-late-lying-snowbeds-in-the-scottish-highlands": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/snowpatch-vegetation-and-late-lying-snowbeds-in-the-scottish-highlands/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:43:10Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/snowpatch-vegetation-and-late-lying-snowbeds-in-the-scottish-highlands/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/snowpatch-vegetation-and-late-lying-snowbeds-in-the-scottish-highlands/"
-   ],
+   "errors": [],
    "fingerprint": "fc24f6611582a6fe",
    "published_at": "2026-12-24T21:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Snowpatch Vegetation and Late Lying Snowbeds in the Scottish Highlands"
   },
   "snowplow-gritting-residual-salt-refreeze-pavement-temperature-winter-road-game-design": {
@@ -260091,15 +260052,12 @@
   },
   "solifluction-lobes-creeping-across-cairngorm-plateau-margins": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/solifluction-lobes-creeping-across-cairngorm-plateau-margins/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:43:10Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/solifluction-lobes-creeping-across-cairngorm-plateau-margins/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/solifluction-lobes-creeping-across-cairngorm-plateau-margins/"
-   ],
+   "errors": [],
    "fingerprint": "b3803e5ad786bfc9",
    "published_at": "2026-12-24T21:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Solifluction Lobes Creeping Across Cairngorm Plateau Margins"
   },
   "solifuge-camel-spider-jaws-desert": {
@@ -269660,15 +269618,12 @@
   },
   "suburban-retrofit-and-cul-de-sac-connectivity-in-canberra": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/suburban-retrofit-and-cul-de-sac-connectivity-in-canberra/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:43:10Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/suburban-retrofit-and-cul-de-sac-connectivity-in-canberra/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/suburban-retrofit-and-cul-de-sac-connectivity-in-canberra/"
-   ],
+   "errors": [],
    "fingerprint": "b91528657a8a9ebf",
    "published_at": "2026-12-24T21:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Suburban Retrofit and Cul-de-Sac Connectivity in Canberra"
   },
   "suburban-station-telegraph-operators-train-orders-brazil-1870-1960": {
@@ -283412,7 +283367,7 @@
   },
   "tower-defense-wave-pacing-path-placement-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/tower-defense-wave-pacing-path-placement-games/",
-   "checked_at": "2026-12-29T04:34:56Z",
+   "checked_at": "2026-12-29T04:43:10Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of tower defense wave pacing and path placement with examples']"
@@ -287421,15 +287376,12 @@
   },
   "turlough-flooding-rhythms-in-the-limestone-lowlands-of-galway": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/turlough-flooding-rhythms-in-the-limestone-lowlands-of-galway/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:43:10Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/turlough-flooding-rhythms-in-the-limestone-lowlands-of-galway/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/turlough-flooding-rhythms-in-the-limestone-lowlands-of-galway/"
-   ],
+   "errors": [],
    "fingerprint": "c5af98771466a49d",
    "published_at": "2026-12-24T21:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Turlough Flooding Rhythms in the Limestone Lowlands of Galway"
   },
   "turmeric-stain-turning-reddish-brown-soap-suds-cotton-shirt": {
@@ -287480,7 +287432,7 @@
   },
   "turn-based-tactics-action-points-overwatch-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/turn-based-tactics-action-points-overwatch-games/",
-   "checked_at": "2026-12-29T04:34:56Z",
+   "checked_at": "2026-12-29T04:43:10Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of action points and overwatch in turn-based tactics with exa']"
@@ -298236,7 +298188,7 @@
   },
   "weapon-recoil-spread-gun-feel-shooter-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/",
-   "checked_at": "2026-12-29T04:34:56Z",
+   "checked_at": "2026-12-29T04:43:10Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of recoil, spread and gun feel in shooter games with examples']"
@@ -301505,15 +301457,12 @@
   },
   "wind-excavated-hollows-and-natterjack-pools-behind-formby-foredunes": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/wind-excavated-hollows-and-natterjack-pools-behind-formby-foredunes/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:43:10Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/wind-excavated-hollows-and-natterjack-pools-behind-formby-foredunes/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/wind-excavated-hollows-and-natterjack-pools-behind-formby-foredunes/"
-   ],
+   "errors": [],
    "fingerprint": "238838c82487cdc9",
    "published_at": "2026-12-24T21:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Wind-Excavated Hollows and Natterjack Pools Behind Formby Foredunes"
   },
   "wind-pollination-grasses-pollen-aerodynamics": {
@@ -301893,15 +301842,12 @@
   },
   "winter-vacancy-and-school-rolls-in-cornish-holiday-towns": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/winter-vacancy-and-school-rolls-in-cornish-holiday-towns/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T04:43:10Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/winter-vacancy-and-school-rolls-in-cornish-holiday-towns/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/winter-vacancy-and-school-rolls-in-cornish-holiday-towns/"
-   ],
+   "errors": [],
    "fingerprint": "6ceda0a061a6c569",
    "published_at": "2026-12-24T21:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Winter Vacancy and School Rolls in Cornish Holiday Towns"
   },
   "wiping-morning-condensation-from-bedroom-window-panes": {
