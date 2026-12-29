@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-29 12:22:37 -03",
+  "gerado_em": "2026-12-29 12:38:31 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 25742,
+    "catalogo_total": 25812,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,199 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 20533
+    "restantes": 20578
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 20533",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 20578",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "terahertz-emission-amplitude-in-zinc-telluride-electro-optic-crystals",
-      "title": "Terahertz emission amplitude in zinc telluride electro optic crystals",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/terahertz-emission-amplitude-in-zinc-telluride-electro-optic-crystals/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "topological-insulator-surface-state-spin-texture-in-bismuth-selenide",
-      "title": "Topological insulator surface state spin texture in bismuth selenide",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/topological-insulator-surface-state-spin-texture-in-bismuth-selenide/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "trapped-ion-gate-error-scaling-in-calcium-ion-chains",
-      "title": "Trapped ion gate error scaling in calcium ion chains",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/trapped-ion-gate-error-scaling-in-calcium-ion-chains/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "w-boson-mass-measurement-tension-in-hadron-collider-datasets",
-      "title": "W boson mass measurement tension in hadron collider datasets",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/w-boson-mass-measurement-tension-in-hadron-collider-datasets/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "white-dwarf-crystallisation-onset-in-old-stellar-populations",
-      "title": "White dwarf crystallisation onset in old stellar populations",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/white-dwarf-crystallisation-onset-in-old-stellar-populations/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "black-hole-shadow-diameter-in-m87-horizon-scale-imaging",
-      "title": "Black hole shadow diameter in M87 horizon scale imaging",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/black-hole-shadow-diameter-in-m87-horizon-scale-imaging/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "brownian-motion-tracking-accuracy-in-holographic-tweezer-arrays",
-      "title": "Brownian motion tracking accuracy in holographic tweezer arrays",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/brownian-motion-tracking-accuracy-in-holographic-tweezer-arrays/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "protoplanetary-disk-gap-opening-by-embedded-giant-planets",
-      "title": "Protoplanetary disk gap opening by embedded giant planets",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/protoplanetary-disk-gap-opening-by-embedded-giant-planets/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "rotation-curve-mass-modelling-in-low-surface-brightness-galaxies",
-      "title": "Rotation curve mass modelling in low surface brightness galaxies",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/rotation-curve-mass-modelling-in-low-surface-brightness-galaxies/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "switchback-occurrence-rate-in-parker-solar-probe-perihelion-passes",
-      "title": "Switchback occurrence rate in Parker Solar Probe perihelion passes",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/switchback-occurrence-rate-in-parker-solar-probe-perihelion-passes/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "vortex-lattice-melting-boundary-in-niobium-titanium-superconducting-wires",
-      "title": "Vortex lattice melting boundary in niobium titanium superconducting wires",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/vortex-lattice-melting-boundary-in-niobium-titanium-superconducting-wires/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "weak-value-gain-sensitivity-in-optical-beam-displacement-sensors",
-      "title": "Weak value gain sensitivity in optical beam displacement sensors",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/weak-value-gain-sensitivity-in-optical-beam-displacement-sensors/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "acehnese-pepper-customs-and-port-captain-fees-near-banda-aceh",
-      "title": "Acehnese pepper customs and port captain fees near Banda Aceh",
+      "slug": "marquesan-valley-chiefdoms-and-breadfruit-pit-stores-near-taiohae",
+      "title": "Marquesan valley chiefdoms and breadfruit pit stores near Taiohae",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/acehnese-pepper-customs-and-port-captain-fees-near-banda-aceh/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/marquesan-valley-chiefdoms-and-breadfruit-pit-stores-near-taiohae/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -218,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "albanian-clan-kanun-compensation-and-blood-feud-mediation-near-shkoder",
-      "title": "Albanian clan kanun compensation and blood feud mediation near Shkoder",
+      "slug": "mexican-hacienda-peon-debt-ledgers-and-tienda-accounts-near-merida",
+      "title": "Mexican hacienda peon debt ledgers and tienda accounts near Merida",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/albanian-clan-kanun-compensation-and-blood-feud-mediation-near-shkoder/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/mexican-hacienda-peon-debt-ledgers-and-tienda-accounts-near-merida/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -233,10 +53,10 @@
       "erros": []
     },
     {
-      "slug": "apache-ration-tickets-and-scout-pay-rolls-near-san-carlos",
-      "title": "Apache ration tickets and scout pay rolls near San Carlos",
+      "slug": "mysore-rocket-corps-pay-rolls-and-arsenal-stores-near-seringapatam",
+      "title": "Mysore rocket corps pay rolls and arsenal stores near Seringapatam",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/apache-ration-tickets-and-scout-pay-rolls-near-san-carlos/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/mysore-rocket-corps-pay-rolls-and-arsenal-stores-near-seringapatam/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -248,10 +68,10 @@
       "erros": []
     },
     {
-      "slug": "boer-republic-landdrost-court-records-and-commando-levies-near-potchefstroom",
-      "title": "Boer republic landdrost court records and commando levies near Potchefstroom",
+      "slug": "north-west-company-canoe-brigade-wages-and-pemmican-stores-near-fort-william",
+      "title": "North West Company canoe brigade wages and pemmican stores near Fort William",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/boer-republic-landdrost-court-records-and-commando-levies-near-potchefstroom/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/north-west-company-canoe-brigade-wages-and-pemmican-stores-near-fort-william/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -263,10 +83,10 @@
       "erros": []
     },
     {
-      "slug": "burmese-ahmudan-service-groups-and-royal-granary-issues-near-ava",
-      "title": "Burmese ahmudan service groups and royal granary issues near Ava",
+      "slug": "paraguayan-yerba-mate-obraje-labour-advances-near-asuncion",
+      "title": "Paraguayan yerba mate obraje labour advances near Asuncion",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/burmese-ahmudan-service-groups-and-royal-granary-issues-near-ava/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/paraguayan-yerba-mate-obraje-labour-advances-near-asuncion/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -278,10 +98,10 @@
       "erros": []
     },
     {
-      "slug": "cheyenne-dog-soldier-society-camp-police-rosters-near-lame-deer",
-      "title": "Cheyenne dog soldier society camp police rosters near Lame Deer",
+      "slug": "pohnpei-nan-madol-islet-clan-titles-and-feast-tribute-near-kolonia",
+      "title": "Pohnpei Nan Madol islet clan titles and feast tribute near Kolonia",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/cheyenne-dog-soldier-society-camp-police-rosters-near-lame-deer/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/pohnpei-nan-madol-islet-clan-titles-and-feast-tribute-near-kolonia/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -293,10 +113,10 @@
       "erros": []
     },
     {
-      "slug": "choctaw-annuity-goods-distributions-and-district-chief-accounts-near-doaksville",
-      "title": "Choctaw annuity goods distributions and district chief accounts near Doaksville",
+      "slug": "scottish-burgh-tolbooth-accounts-and-guild-merchant-dues-near-perth",
+      "title": "Scottish burgh tolbooth accounts and guild merchant dues near Perth",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/choctaw-annuity-goods-distributions-and-district-chief-accounts-near-doaksville/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/scottish-burgh-tolbooth-accounts-and-guild-merchant-dues-near-perth/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,10 +128,10 @@
       "erros": []
     },
     {
-      "slug": "guatemalan-cochineal-growers-and-indigo-vat-accounts-near-antigua",
-      "title": "Guatemalan cochineal growers and indigo vat accounts near Antigua",
+      "slug": "sepik-spirit-house-carvers-and-yam-feast-levies-near-wewak",
+      "title": "Sepik spirit house carvers and yam feast levies near Wewak",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/guatemalan-cochineal-growers-and-indigo-vat-accounts-near-antigua/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/sepik-spirit-house-carvers-and-yam-feast-levies-near-wewak/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,10 +143,10 @@
       "erros": []
     },
     {
-      "slug": "iroquois-wampum-belt-records-and-council-protocols-near-onondaga",
-      "title": "Iroquois wampum belt records and council protocols near Onondaga",
+      "slug": "trobriand-kula-shell-exchange-and-yam-house-stores-near-losuia",
+      "title": "Trobriand kula shell exchange and yam house stores near Losuia",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/iroquois-wampum-belt-records-and-council-protocols-near-onondaga/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/trobriand-kula-shell-exchange-and-yam-house-stores-near-losuia/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,10 +158,10 @@
       "erros": []
     },
     {
-      "slug": "kazakh-zhuz-tribute-herds-and-fort-trade-permits-near-orenburg",
-      "title": "Kazakh zhuz tribute herds and fort trade permits near Orenburg",
+      "slug": "vanuatu-pig-tusk-wealth-grades-and-nakamal-levies-near-port-vila",
+      "title": "Vanuatu pig tusk wealth grades and nakamal levies near Port Vila",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/kazakh-zhuz-tribute-herds-and-fort-trade-permits-near-orenburg/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/vanuatu-pig-tusk-wealth-grades-and-nakamal-levies-near-port-vila/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +173,10 @@
       "erros": []
     },
     {
-      "slug": "kurdish-emirate-fortress-stores-and-tribal-tribute-near-rawandiz",
-      "title": "Kurdish emirate fortress stores and tribal tribute near Rawandiz",
+      "slug": "venezuelan-cacao-hacienda-labour-and-port-customs-near-puerto-cabello",
+      "title": "Venezuelan cacao hacienda labour and port customs near Puerto Cabello",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/kurdish-emirate-fortress-stores-and-tribal-tribute-near-rawandiz/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/venezuelan-cacao-hacienda-labour-and-port-customs-near-puerto-cabello/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +188,10 @@
       "erros": []
     },
     {
-      "slug": "makassarese-prau-trade-licences-and-debt-pledges-near-gowa",
-      "title": "Makassarese prau trade licences and debt pledges near Gowa",
+      "slug": "bavarian-beer-purity-inspections-and-hop-tithe-near-munich",
+      "title": "Bavarian beer purity inspections and hop tithe near Munich",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/makassarese-prau-trade-licences-and-debt-pledges-near-gowa/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/bavarian-beer-purity-inspections-and-hop-tithe-near-munich/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +203,190 @@
       "erros": []
     },
     {
-      "slug": "malay-sultanate-shahbandar-customs-and-tin-pledges-near-malacca",
-      "title": "Malay sultanate shahbandar customs and tin pledges near Malacca",
+      "slug": "bohemian-mining-town-silver-mint-accounts-near-kutna-hora",
+      "title": "Bohemian mining town silver mint accounts near Kutna Hora",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/malay-sultanate-shahbandar-customs-and-tin-pledges-near-malacca/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/bohemian-mining-town-silver-mint-accounts-near-kutna-hora/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "hungarian-county-noble-levies-and-wine-tithe-cellars-near-eger",
+      "title": "Hungarian county noble levies and wine tithe cellars near Eger",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/hungarian-county-noble-levies-and-wine-tithe-cellars-near-eger/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "lower-canada-parish-fabrique-accounts-and-tithe-barn-receipts-near-trois-rivieres",
+      "title": "Lower Canada parish fabrique accounts and tithe barn receipts near Trois Rivieres",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/lower-canada-parish-fabrique-accounts-and-tithe-barn-receipts-near-trois-rivieres/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "oklahoma-allotment-lease-royalties-and-townsite-lot-sales-near-muskogee",
+      "title": "Oklahoma allotment lease royalties and townsite lot sales near Muskogee",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/oklahoma-allotment-lease-royalties-and-townsite-lot-sales-near-muskogee/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "auyuittuq-granite-fjords-and-glacier-tongues-near-pangnirtung",
+      "title": "Auyuittuq granite fjords and glacier tongues near Pangnirtung",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/auyuittuq-granite-fjords-and-glacier-tongues-near-pangnirtung/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "bangweulu-swamp-papyrus-channels-and-shoebill-nesting-mounds-near-samfya",
+      "title": "Bangweulu swamp papyrus channels and shoebill nesting mounds near Samfya",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/bangweulu-swamp-papyrus-channels-and-shoebill-nesting-mounds-near-samfya/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "blyde-river-canyon-potholes-and-grassland-rims-near-graskop",
+      "title": "Blyde River Canyon potholes and grassland rims near Graskop",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/blyde-river-canyon-potholes-and-grassland-rims-near-graskop/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "carlsbad-cavern-chambers-and-bat-roosts-near-whites-city",
+      "title": "Carlsbad cavern chambers and bat roosts near Whites City",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/carlsbad-cavern-chambers-and-bat-roosts-near-whites-city/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "chiribiquete-tepui-rock-art-and-jungle-rivers-near-san-jose-del-guaviare",
+      "title": "Chiribiquete tepui rock art and jungle rivers near San Jose del Guaviare",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/chiribiquete-tepui-rock-art-and-jungle-rivers-near-san-jose-del-guaviare/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "corcovado-rainforest-and-tapir-wallows-near-puerto-jimenez",
+      "title": "Corcovado rainforest and tapir wallows near Puerto Jimenez",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/corcovado-rainforest-and-tapir-wallows-near-puerto-jimenez/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "dartmoor-granite-tors-and-blanket-bog-near-princetown",
+      "title": "Dartmoor granite tors and blanket bog near Princetown",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/dartmoor-granite-tors-and-blanket-bog-near-princetown/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "dovrefjell-musk-ox-tundra-and-birch-scrub-near-dombas",
+      "title": "Dovrefjell musk ox tundra and birch scrub near Dombas",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/dovrefjell-musk-ox-tundra-and-birch-scrub-near-dombas/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "fernando-de-noronha-volcanic-islets-and-turtle-bays-near-vila-dos-remedios",
+      "title": "Fernando de Noronha volcanic islets and turtle bays near Vila dos Remedios",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/fernando-de-noronha-volcanic-islets-and-turtle-bays-near-vila-dos-remedios/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
