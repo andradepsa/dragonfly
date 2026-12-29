@@ -2,10 +2,10 @@
  "_summary": {
   "catalog_total": 24736,
   "checked_total": 24472,
-  "failed": 21138,
-  "passed": 3334,
+  "failed": 21113,
+  "passed": 3359,
   "remaining_never_checked": 264,
-  "updated_at": "2026-12-29T00:09:03Z"
+  "updated_at": "2026-12-29T00:15:21Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -4514,15 +4514,12 @@
   },
   "ability-exam-boss-design-metroidvania-new-ability-gating": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/ability-exam-boss-design-metroidvania-new-ability-gating/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T00:15:21Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/ability-exam-boss-design-metroidvania-new-ability-gating/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/ability-exam-boss-design-metroidvania-new-ability-gating/"
-   ],
+   "errors": [],
    "fingerprint": "4184d052b9cfebbd",
    "published_at": "2026-12-25T12:44:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The ability-exam boss in metroidvania design: arenas that teach, test and gate the newest power"
   },
   "ability-grouping-tracking-justice-learning": {
@@ -22329,15 +22326,12 @@
   },
   "artisan-processing-queue-machine-margin-farming-life-sim-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/artisan-processing-queue-machine-margin-farming-life-sim-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T00:15:21Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/artisan-processing-queue-machine-margin-farming-life-sim-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/artisan-processing-queue-machine-margin-farming-life-sim-design/"
-   ],
+   "errors": [],
    "fingerprint": "d7e5f41275fe90b4",
    "published_at": "2026-12-25T12:43:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Artisan processing queues and machine margins in farming life simulation design"
   },
   "artisan-roastery-two-coffee-blend-simultaneous-equations-game": {
@@ -25860,15 +25854,12 @@
   },
   "auto-battler-interest-economy-saving-rolling-level-timing-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/auto-battler-interest-economy-saving-rolling-level-timing-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T00:15:21Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/auto-battler-interest-economy-saving-rolling-level-timing-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/auto-battler-interest-economy-saving-rolling-level-timing-design/"
-   ],
+   "errors": [],
    "fingerprint": "c6169a3d660245ec",
    "published_at": "2026-12-25T12:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Interest thresholds and the save-versus-roll decision in auto-battler economy design"
   },
   "auto-battler-positioning-hex-board-backline-protection-design": {
@@ -25886,28 +25877,22 @@
   },
   "auto-battler-shop-odds-shared-pool-contested-units-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/auto-battler-shop-odds-shared-pool-contested-units-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T00:15:21Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/auto-battler-shop-odds-shared-pool-contested-units-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/auto-battler-shop-odds-shared-pool-contested-units-design/"
-   ],
+   "errors": [],
    "fingerprint": "67f203d77755e481",
    "published_at": "2026-12-25T12:39:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Shop odds and the shared unit pool: contested drafts and pivot timing in auto-battlers"
   },
   "auto-battler-synergy-breakpoints-faction-class-splash-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/auto-battler-synergy-breakpoints-faction-class-splash-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T00:15:21Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/auto-battler-synergy-breakpoints-faction-class-splash-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/auto-battler-synergy-breakpoints-faction-class-splash-design/"
-   ],
+   "errors": [],
    "fingerprint": "d476036bf3d1fa1a",
    "published_at": "2026-12-25T12:38:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Synergy breakpoints in auto-battlers: going vertical, splashing traits and the bridge unit"
   },
   "auto-darkening-welding-helmet-sensor-shade-and-the-arc-flash-response-time": {
@@ -52143,15 +52128,12 @@
   },
   "card-removal-deck-thinning-starter-cards-roguelite-deckbuilder-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/card-removal-deck-thinning-starter-cards-roguelite-deckbuilder-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T00:15:21Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/card-removal-deck-thinning-starter-cards-roguelite-deckbuilder-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/card-removal-deck-thinning-starter-cards-roguelite-deckbuilder-design/"
-   ],
+   "errors": [],
    "fingerprint": "b74a1b06f990c930",
    "published_at": "2026-12-25T12:41:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Card removal and deck thinning: when deleting starter cards beats adding power"
   },
   "card-upgrade-branching-smith-choice-deckbuilder-design": {
@@ -68395,15 +68377,12 @@
   },
   "colonist-need-decay-scheduling-work-rest-recreation-colony-sim-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/colonist-need-decay-scheduling-work-rest-recreation-colony-sim-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T00:15:21Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/colonist-need-decay-scheduling-work-rest-recreation-colony-sim-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/colonist-need-decay-scheduling-work-rest-recreation-colony-sim-design/"
-   ],
+   "errors": [],
    "fingerprint": "d2b2ce7d9c1a4d34",
    "published_at": "2026-12-25T12:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Scheduling colonist needs before they break: decay, thresholds and morale in colony simulation design"
   },
   "color-purple-dialect-letters-translation": {
@@ -86405,15 +86384,12 @@
   },
   "delayed-consequences-branching-narrative-echo-payoff-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/delayed-consequences-branching-narrative-echo-payoff-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T00:15:21Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/delayed-consequences-branching-narrative-echo-payoff-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/delayed-consequences-branching-narrative-echo-payoff-design/"
-   ],
+   "errors": [],
    "fingerprint": "a7c5db478728d15f",
    "published_at": "2026-12-25T12:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Delayed consequences in branching narrative: budgeting lag, reminders and echo payoffs"
   },
   "delayed-mimic-rival-copies-player-inputs-tutorial-boss-game-design": {
@@ -94321,15 +94297,12 @@
   },
   "draft-rarity-slots-bomb-frequency-card-draft-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/draft-rarity-slots-bomb-frequency-card-draft-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T00:15:21Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/draft-rarity-slots-bomb-frequency-card-draft-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/draft-rarity-slots-bomb-frequency-card-draft-design/"
-   ],
+   "errors": [],
    "fingerprint": "1c94325e363d0a3f",
    "published_at": "2026-12-25T12:42:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Draft rarity slots and bomb frequency: designing rare-card variance in card drafts"
   },
   "drafting-and-hate-picking-taking-cards-to-deny-opponents": {
@@ -102059,15 +102032,12 @@
   },
   "enabler-payoff-synergy-density-deckbuilding-card-battler-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/enabler-payoff-synergy-density-deckbuilding-card-battler-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T00:15:21Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/enabler-payoff-synergy-density-deckbuilding-card-battler-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/enabler-payoff-synergy-density-deckbuilding-card-battler-design/"
-   ],
+   "errors": [],
    "fingerprint": "8d300181544fed45",
    "published_at": "2026-12-25T12:43:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Enabler-payoff synergy density: how many activators each reward card needs"
   },
   "enac-aldosterone-sodium-channel-trafficking-collecting-duct": {
@@ -102573,15 +102543,12 @@
   },
   "energy-curve-breakpoints-opening-hand-keep-decisions-card-battler-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/energy-curve-breakpoints-opening-hand-keep-decisions-card-battler-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T00:15:21Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/energy-curve-breakpoints-opening-hand-keep-decisions-card-battler-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/energy-curve-breakpoints-opening-hand-keep-decisions-card-battler-design/"
-   ],
+   "errors": [],
    "fingerprint": "7dca5b80eb7f4684",
    "published_at": "2026-12-25T12:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Energy curve breakpoints and opening-hand keep decisions in card battler design"
   },
   "energy-history-coal-oil-transitions": {
@@ -105809,15 +105776,12 @@
   },
   "environmental-storytelling-prop-clusters-inference-narrative-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/environmental-storytelling-prop-clusters-inference-narrative-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T00:15:21Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/environmental-storytelling-prop-clusters-inference-narrative-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/environmental-storytelling-prop-clusters-inference-narrative-design/"
-   ],
+   "errors": [],
    "fingerprint": "aa0d653654f724ba",
    "published_at": "2026-12-25T12:43:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Environmental storytelling through prop clusters: redundancy, player inference and optional discovery in narrative game design"
   },
   "enzymatic-hydrolysis-of-lactose-in-milk-with-beta-galactosidase-dosing": {
@@ -107935,15 +107899,12 @@
   },
   "ethical-monetisation-rewarded-time-skips-dark-patterns-idle-incremental-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/ethical-monetisation-rewarded-time-skips-dark-patterns-idle-incremental-game-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T00:15:21Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/ethical-monetisation-rewarded-time-skips-dark-patterns-idle-incremental-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/ethical-monetisation-rewarded-time-skips-dark-patterns-idle-incremental-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "03b977627f5fff3a",
    "published_at": "2026-12-25T12:43:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Ethical monetisation in idle games: rewarded time-skips, temporary multipliers and dark patterns to avoid"
   },
   "ethics-listening-silence-uptake-voice-answerability-philosophy": {
@@ -110290,15 +110251,12 @@
   },
   "exponential-cost-curves-generator-tiers-automation-unlocks-idle-incremental-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/exponential-cost-curves-generator-tiers-automation-unlocks-idle-incremental-game-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T00:15:21Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/exponential-cost-curves-generator-tiers-automation-unlocks-idle-incremental-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/exponential-cost-curves-generator-tiers-automation-unlocks-idle-incremental-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "26edc6603a15daf4",
    "published_at": "2026-12-25T12:42:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Exponential cost curves, generator tiers and automation unlocks in idle incremental game design"
   },
   "exponential-histograms-approximating-sliding-window-counts-for-air-quality-alerts": {
@@ -117345,15 +117303,12 @@
   },
   "flee-or-fight-encounter-choice-survival-horror-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/flee-or-fight-encounter-choice-survival-horror-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T00:15:21Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/flee-or-fight-encounter-choice-survival-horror-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/flee-or-fight-encounter-choice-survival-horror-design/"
-   ],
+   "errors": [],
    "fingerprint": "634def627388a601",
    "published_at": "2026-12-25T12:42:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Flee or fight in survival horror: pricing ammunition, health and escape routes so neither choice dominates"
   },
   "fleming-penicillin-laboratory-observation-1928-1945": {
@@ -144815,15 +144770,12 @@
   },
   "household-formation-population-growth-housing-density-city-builder-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/household-formation-population-growth-housing-density-city-builder-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T00:15:21Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/household-formation-population-growth-housing-density-city-builder-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/household-formation-population-growth-housing-density-city-builder-design/"
-   ],
+   "errors": [],
    "fingerprint": "80acd371a7cd9022",
    "published_at": "2026-12-25T12:43:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Household Formation, Population Growth and Housing Density in Colony Simulation and City Builder Design"
   },
   "household-monthly-water-consumption-street-frequency-mathematics-review": {
@@ -170408,15 +170360,12 @@
   },
   "loop-closing-shortcut-placement-metroidvania-interconnected-map-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/loop-closing-shortcut-placement-metroidvania-interconnected-map-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T00:15:21Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/loop-closing-shortcut-placement-metroidvania-interconnected-map-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/loop-closing-shortcut-placement-metroidvania-interconnected-map-design/"
-   ],
+   "errors": [],
    "fingerprint": "19fd2ca7a0464892",
    "published_at": "2026-12-25T12:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Loop-closing shortcuts in metroidvania maps: placement, saved distance and the limits of convenience"
   },
   "loop-drawing-one-hundred-squares-review": {
@@ -186017,15 +185966,12 @@
   },
   "moral-choices-no-dominant-option-cost-symmetry-narrative-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/moral-choices-no-dominant-option-cost-symmetry-narrative-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T00:15:21Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/moral-choices-no-dominant-option-cost-symmetry-narrative-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/moral-choices-no-dominant-option-cost-symmetry-narrative-design/"
-   ],
+   "errors": [],
    "fingerprint": "fe0011038221a4af",
    "published_at": "2026-12-25T12:42:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Moral choices with no dominant option: cost symmetry, disclosure and regret in narrative game design"
   },
   "moral-courage-bystander-intervention-training": {
@@ -188119,15 +188065,12 @@
   },
   "multiple-endings-modular-epilogue-ending-distribution-narrative-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/multiple-endings-modular-epilogue-ending-distribution-narrative-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T00:15:21Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/multiple-endings-modular-epilogue-ending-distribution-narrative-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/multiple-endings-modular-epilogue-ending-distribution-narrative-design/"
-   ],
+   "errors": [],
    "fingerprint": "52f881b048064ca3",
    "published_at": "2026-12-25T12:41:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Multiple endings and modular epilogues: distributing narrative outcomes players actually reach"
   },
   "multiple-endings-replay-value-canon": {
@@ -221034,15 +220977,12 @@
   },
   "prestige-reset-timing-soft-currency-multiplier-idle-incremental-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/prestige-reset-timing-soft-currency-multiplier-idle-incremental-game-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T00:15:21Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/prestige-reset-timing-soft-currency-multiplier-idle-incremental-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/prestige-reset-timing-soft-currency-multiplier-idle-incremental-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "5ce7ae93a51eff9a",
    "published_at": "2026-12-25T12:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Prestige reset timing in idle incremental games: square-root soft currency and permanent multipliers"
   },
   "prestin-electromotility-outer-hair-cell-cochlear-amplification": {
@@ -249057,15 +248997,12 @@
   },
   "scouting-report-uncertainty-ranges-sports-manager-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/scouting-report-uncertainty-ranges-sports-manager-game-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T00:15:21Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/scouting-report-uncertainty-ranges-sports-manager-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/scouting-report-uncertainty-ranges-sports-manager-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "5b9d03dc9d6597d3",
    "published_at": "2026-12-25T12:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Scouting report uncertainty ranges for signing decisions in sports manager games"
   },
   "scoville-heat-units-capsaicin-dilution-hplc-pungency-census": {
@@ -256699,15 +256636,12 @@
   },
   "silence-audio-absence-dread-survival-horror-sound-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/silence-audio-absence-dread-survival-horror-sound-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T00:15:21Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/silence-audio-absence-dread-survival-horror-sound-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/silence-audio-absence-dread-survival-horror-sound-design/"
-   ],
+   "errors": [],
    "fingerprint": "79c07126ae9ee926",
    "published_at": "2026-12-25T12:41:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Silence as a mechanic: designing dread through the absence of sound in survival horror games"
   },
   "silence-consent-complicity-speaking-up-moral-responsibility-philosophy": {
@@ -266530,15 +266464,12 @@
   },
   "squad-morale-chemistry-networks-sports-manager-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/squad-morale-chemistry-networks-sports-manager-game-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T00:15:21Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/squad-morale-chemistry-networks-sports-manager-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/squad-morale-chemistry-networks-sports-manager-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "430ef6095b9a2206",
    "published_at": "2026-12-25T12:41:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Squad morale and chemistry networks in sports manager game design"
   },
   "square-mesh-panels-let-young-fish-escape-a-trawling-net-game": {
@@ -268246,15 +268177,12 @@
   },
   "steering-braking-assists-accessibility-racing-games-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/steering-braking-assists-accessibility-racing-games-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T00:15:21Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/steering-braking-assists-accessibility-racing-games-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/steering-braking-assists-accessibility-racing-games-design/"
-   ],
+   "errors": [],
    "fingerprint": "7deaf90f877a50fc",
    "published_at": "2026-12-25T12:43:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Graduated steering, braking and throttle assists for accessible racing games that keep the driver in charge"
   },
   "stegodyphus-dumicola-social-velvet-spiders": {
@@ -290839,15 +290767,12 @@
   },
   "tyre-wear-degradation-pit-stop-strategy-racing-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/tyre-wear-degradation-pit-stop-strategy-racing-game-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T00:15:21Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/tyre-wear-degradation-pit-stop-strategy-racing-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/tyre-wear-degradation-pit-stop-strategy-racing-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "f919741f27ce0e2e",
    "published_at": "2026-12-25T12:42:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Tyre wear, degradation cliffs and pit-stop strategy in racing games: making stints readable and worth planning"
   },
   "tyrosinase-melanin-synthesis-albinism": {
