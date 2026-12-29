@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-28 22:13:46 -03",
+  "gerado_em": "2026-12-28 22:17:09 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 24744,
+    "catalogo_total": 24749,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,19 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 21297
+    "restantes": 21277
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 21297",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 21277",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "emote-spam-cooldowns-crowded-hubs-design",
-      "title": "Emote spam cooldowns in crowded hubs: token buckets, duplicate suppression, density scaling and rendering relevance design",
+      "slug": "server-merge-realm-population-identity-design",
+      "title": "Server merges and realm population: identity, guilds, and economy in MMORPG design",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/emote-spam-cooldowns-crowded-hubs-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/server-merge-realm-population-identity-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -38,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "fishing-bait-economy-rare-catch-announcements-design",
-      "title": "Bait, rarity and applause: fishing bait economies and rare catch announcements in online games",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/fishing-bait-economy-rare-catch-announcements-design/",
+      "slug": "night-market-vendors-saturday-library-hours-bus-terminal",
+      "title": "Night market vendors arguing for Saturday library hours near the bus terminal",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/night-market-vendors-saturday-library-hours-bus-terminal/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -53,10 +53,10 @@
       "erros": []
     },
     {
-      "slug": "guild-master-succession-inactive-leader-transfer-design",
-      "title": "Guild master succession and inactive leader transfer: caretaker authority, member votes, asset locks and returning founder design",
+      "slug": "character-creation-race-class-restriction-design",
+      "title": "Character creation as a population policy: race and class restrictions, faction locks, appearance, names and starting zones in MMORPGs",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/guild-master-succession-inactive-leader-transfer-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/character-creation-race-class-restriction-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -68,10 +68,10 @@
       "erros": []
     },
     {
-      "slug": "in-game-wedding-ceremony-capacity-gift-registries-design",
-      "title": "In-game wedding ceremony capacity and gift registries: layered instancing, overflow guests, duplicate presents and griefing prevention design",
+      "slug": "rested-experience-offline-accrual-design",
+      "title": "Rested Experience and Offline Accrual Bonuses in MMORPGs: Saturation Thresholds, Catch-Up Ratios, and Absolute Progression Gaps",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/in-game-wedding-ceremony-capacity-gift-registries-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/rested-experience-offline-accrual-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -83,10 +83,10 @@
       "erros": []
     },
     {
-      "slug": "inventory-sorting-auto-stack-accidental-deletion-design",
-      "title": "Inventory sorting, auto-stack rules and accidental deletion: item locks, bulk-sale previews, undo and buyback recovery design",
+      "slug": "caravan-trade-route-risk-reward-design",
+      "title": "Caravan Trade Routes in MMORPGs: Cargo Value, Ambush Risk, Escort Labour, and Player-Driven Logistics",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/inventory-sorting-auto-stack-accidental-deletion-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/caravan-trade-route-risk-reward-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -98,10 +98,10 @@
       "erros": []
     },
     {
-      "slug": "loot-drop-pity-timers-perceived-fairness-design",
-      "title": "Loot drop pity timers and perceived fairness: hard guarantees, soft probability ramps, visible tokens and the price of bounding the worst case",
+      "slug": "holiday-event-design-limited-time-mmorpg",
+      "title": "Holiday Events in MMORPGs: Limited-Time Currency, Daily Caps, Catch-Up Routes, and the Fear of Missing Out",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/loot-drop-pity-timers-perceived-fairness-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/holiday-event-design-limited-time-mmorpg/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -113,10 +113,10 @@
       "erros": []
     },
     {
-      "slug": "matchmaking-role-shortage-incentives-tanks-healers-design",
-      "title": "Matchmaking queue role shortage incentives for tanks and healers: dynamic bonuses, flex credit, farming and durable flex capability design",
+      "slug": "mount-systems-speed-flying-collection-design",
+      "title": "Mount Systems in MMORPGs: Ground Speed, Flying Unlocks, Collection Prestige, and the Shrinking World",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/matchmaking-role-shortage-incentives-tanks-healers-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/mount-systems-speed-flying-collection-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -128,10 +128,10 @@
       "erros": []
     },
     {
-      "slug": "mount-racing-checkpoints-shortcut-policing-design",
-      "title": "Mount racing checkpoints and shortcut policing: ordered validation corridors, legitimate shortcut windows and lag-tolerant exploit detection",
+      "slug": "attunement-questline-access-design",
+      "title": "Attunement Questlines as Access Design in MMORPGs: Chain Length, Account-Wide Unlocks, and Recruitment Friction",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/mount-racing-checkpoints-shortcut-policing-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/attunement-questline-access-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -143,10 +143,10 @@
       "erros": []
     },
     {
-      "slug": "photo-mode-contest-voting-brigades-screenshot-authenticity-design",
-      "title": "Photo mode contest voting brigades and screenshot authenticity: blind categories, anti-brigade weighting and capture verification design",
+      "slug": "auction-house-market-design",
+      "title": "Auction House Market Design in MMORPGs: Deposits, Fees, Undercutting, Price History, and Cross-Realm Pooling",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/photo-mode-contest-voting-brigades-screenshot-authenticity-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/auction-house-market-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -158,10 +158,10 @@
       "erros": []
     },
     {
-      "slug": "public-crafting-station-queues-workshop-congestion-design",
-      "title": "Public crafting station queues and workshop congestion in MMORPGs: shared forges, idle blocking, overflow instancing and priority access design",
+      "slug": "set-bonus-tier-gear-design",
+      "title": "Breakpoint Economics in MMORPG Gear Design: Two-Piece and Four-Piece Tier Set Bonuses, Off-Set Pieces, and Catalyst Conversion",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/public-crafting-station-queues-workshop-congestion-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/set-bonus-tier-gear-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -173,10 +173,10 @@
       "erros": []
     },
     {
-      "slug": "pvp-arena-rating-decay-inactivity-design",
-      "title": "PvP arena rating decay during inactivity: grace periods, tier floors, visible versus hidden rating and the cost of returning",
+      "slug": "gathering-node-respawn-competition-design",
+      "title": "Sharing the herb patch: gathering node respawn, competition, phasing and personal nodes, herb and ore routes, bots, and shared tapping in MMORPG design",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/pvp-arena-rating-decay-inactivity-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/gathering-node-respawn-competition-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -188,10 +188,10 @@
       "erros": []
     },
     {
-      "slug": "streamer-mode-privacy-masking-ranked-play-design",
-      "title": "Streamer mode privacy masking in ranked play: identity concealment, chat and notification control, lobby security and fair viewer interaction design",
+      "slug": "pet-battle-team-composition-design",
+      "title": "Three pets, one queue: pet battle team composition, type counters, breeds and stats, ability cooldowns, and PvP queue meta in MMORPG collector design",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/streamer-mode-privacy-masking-ranked-play-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/pet-battle-team-composition-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -203,10 +203,10 @@
       "erros": []
     },
     {
-      "slug": "tutorial-skip-returning-player-onboarding-design",
-      "title": "Tutorial skip options and returning player onboarding: adaptive diagnostics, stale knowledge, smurf placement and accessibility design",
+      "slug": "stat-squish-item-level-compression-design",
+      "title": "Smaller numbers, same hero: stat squish, item level compression, exponential growth curves, legacy soloing, and number readability in MMORPG design",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/tutorial-skip-returning-player-onboarding-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/stat-squish-item-level-compression-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -218,10 +218,10 @@
       "erros": []
     },
     {
-      "slug": "achievement-point-leaderboard-trivial-farming-design",
-      "title": "Achievement point leaderboards and trivial farming: difficulty weighting, category caps and rarity scoring design",
+      "slug": "timewalking-legacy-dungeon-scaling-design",
+      "title": "Timewalking scaled legacy dungeons: gear scaling templates, reward currencies, queue incentives, and nostalgia rotation in MMORPG design",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/achievement-point-leaderboard-trivial-farming-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/timewalking-legacy-dungeon-scaling-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -233,10 +233,10 @@
       "erros": []
     },
     {
-      "slug": "dungeon-vote-kick-abuse-deserter-penalty-design",
-      "title": "Dungeon vote-kick abuse and deserter penalties: voting thresholds, protected windows, escalating sanctions and immunity design",
+      "slug": "crowd-control-diminishing-returns-pvp-design",
+      "title": "Budgeting helplessness: crowd control diminishing returns, category sharing, trinket cooldowns, and counterplay windows in PvP",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/dungeon-vote-kick-abuse-deserter-penalty-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/crowd-control-diminishing-returns-pvp-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -248,10 +248,10 @@
       "erros": []
     },
     {
-      "slug": "player-shop-stall-placement-market-square-design",
-      "title": "Player shop stall placement in market squares: free placement, fixed plots, category zoning, rotation and congestion pricing in persistent online worlds",
+      "slug": "interrupt-dispel-rotation-coordination-design",
+      "title": "Whose interrupt is it: cast bars, cooldown ladders, dispel priority, and backup discipline in group PvE design",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/player-shop-stall-placement-market-square-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/interrupt-dispel-rotation-coordination-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -263,10 +263,10 @@
       "erros": []
     },
     {
-      "slug": "weather-sailing-routes-cargo-spoilage-design",
-      "title": "Weather on the chart: forecastable storms, sailing route choice and cargo spoilage design in trading games",
+      "slug": "threat-table-taunt-swap-tank-design",
+      "title": "Holding the line by numbers: threat tables, taunt fixates, and tank-swap windows in MMORPG encounter design",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/weather-sailing-routes-cargo-spoilage-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/threat-table-taunt-swap-tank-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -278,10 +278,10 @@
       "erros": []
     },
     {
-      "slug": "character-name-release-inactive-policy-design",
-      "title": "Character name release for inactive MMORPG accounts: squatting, returner identity loss, notice periods and lottery allocation design",
+      "slug": "world-sharding-phasing-population-layer-design",
+      "title": "One zone, many worlds: sharding, phasing, population layers, and social visibility in MMORPG design",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/character-name-release-inactive-policy-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/world-sharding-phasing-population-layer-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -293,10 +293,10 @@
       "erros": []
     },
     {
-      "slug": "chat-slow-mode-spam-moderation-design",
-      "title": "Chat slow-mode and rate-limit design against spam and gold-seller flooding in MMORPG public channels: newcomer friction, adaptive limits and shadow filtering",
+      "slug": "heirloom-scaling-account-bound-gear-design",
+      "title": "Heirloom Scaling and Account-Bound Leveling Gear in MMORPGs: Experience Bonuses, Upgrade Tiers, and Quest-Reward Value",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/chat-slow-mode-spam-moderation-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/heirloom-scaling-account-bound-gear-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,10 +308,10 @@
       "erros": []
     },
     {
-      "slug": "guild-recruitment-board-matching-design",
-      "title": "Guild recruitment boards as matching systems: schedule, language and goal filters, stale listings, trials and churn",
+      "slug": "world-quest-emissary-rotation-design",
+      "title": "Rotating without obligating: world quest emissary bundles, expiration timers, map density, and anti-burnout caps in MMORPGs",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/guild-recruitment-board-matching-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/world-quest-emissary-rotation-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,10 +323,10 @@
       "erros": []
     },
     {
-      "slug": "raid-signup-bench-rotation-fairness-design",
-      "title": "Raid signup calendars and bench rotation fairness in guilds: roster size, role coverage, standby rewards and burnout",
+      "slug": "battleground-objective-scoring-team-pvp-design",
+      "title": "Battleground Objective Scoring in Team PvP: Capture-the-Flag, Node Control, Comebacks, Premades, and Anti-AFK Design",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/raid-signup-bench-rotation-fairness-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/battleground-objective-scoring-team-pvp-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,10 +338,10 @@
       "erros": []
     },
     {
-      "slug": "player-housing-plot-lottery-scarcity-neighbourhood-design",
-      "title": "Player housing plot lottery scarcity and neighbourhood design: instancing, resale, abandonment and access",
+      "slug": "faction-renown-reputation-progression-design",
+      "title": "Faction Renown and Reputation Progression Design in MMORPGs: Unlock Pacing, Account-Wide Trust, Paragon Caches, Catch-Up Mechanics, and Alt Friendliness",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/player-housing-plot-lottery-scarcity-neighbourhood-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/faction-renown-reputation-progression-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +353,10 @@
       "erros": []
     },
     {
-      "slug": "botting-detection-economy-enforcement-design",
-      "title": "Botting, Gold Farming and Enforcement Economics: Detection Waves, False Positives and Price Effects in MMORPG Economies",
+      "slug": "mythic-keystone-timed-dungeon-scaling-design",
+      "title": "Mythic Keystone Timed Dungeon Scaling Design in MMORPGs: Key Levels, Weekly Affixes, Timers, Death Penalties, Loot Scaling, Routes, Rating, and Leavers",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/botting-detection-economy-enforcement-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/mythic-keystone-timed-dungeon-scaling-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +368,10 @@
       "erros": []
     },
     {
-      "slug": "daily-quest-cap-reputation-pacing-design",
-      "title": "Daily quest caps and reputation pacing in MMORPGs: cap size, catch-up pools, alt characters and the weekly reset",
+      "slug": "world-boss-spawn-tagging-loot-design",
+      "title": "World Boss Design in MMORPGs: Spawn Windows, Tagging and Faction Credit, Scaling, Griefing, Loot, and Weekly Lockouts",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/daily-quest-cap-reputation-pacing-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/world-boss-spawn-tagging-loot-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +383,10 @@
       "erros": []
     },
     {
-      "slug": "loot-council-distribution-fairness-design",
-      "title": "Loot council, DKP and personal loot: distribution fairness, transparency, attendance and trust in MMORPG raids",
+      "slug": "crafting-orders-commission-market-design",
+      "title": "Crafting Orders and Commission Markets in MMORPGs: Public, Personal, and Guild Orders, Quality Tiers, Recrafting, and Crafter Reputation",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/loot-council-distribution-fairness-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/crafting-orders-commission-market-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

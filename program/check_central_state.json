@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 24744,
+  "catalog_total": 24749,
   "checked_total": 24472,
-  "failed": 21013,
-  "passed": 3459,
-  "remaining_never_checked": 272,
-  "updated_at": "2026-12-29T01:13:46Z"
+  "failed": 20988,
+  "passed": 3484,
+  "remaining_never_checked": 277,
+  "updated_at": "2026-12-29T01:17:09Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -24853,15 +24853,12 @@
   },
   "attunement-questline-access-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/attunement-questline-access-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:17:09Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/attunement-questline-access-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/attunement-questline-access-design/"
-   ],
+   "errors": [],
    "fingerprint": "f215fc02c335d549",
    "published_at": "2026-12-25T10:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Attunement Questlines as Access Design in MMORPGs: Chain Length, Account-Wide Unlocks, and Recruitment Friction"
   },
   "atumpan-akan-talking-drums-proverb-ghana": {
@@ -24970,15 +24967,12 @@
   },
   "auction-house-market-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/auction-house-market-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:17:09Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/auction-house-market-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/auction-house-market-design/"
-   ],
+   "errors": [],
    "fingerprint": "0755760bbb083355",
    "published_at": "2026-12-25T10:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Auction House Market Design in MMORPGs: Deposits, Fees, Undercutting, Price History, and Cross-Realm Pooling"
   },
   "auction-house-undercutting-bots-listing-fee-design": {
@@ -31840,15 +31834,12 @@
   },
   "battleground-objective-scoring-team-pvp-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/battleground-objective-scoring-team-pvp-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:17:09Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/battleground-objective-scoring-team-pvp-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/battleground-objective-scoring-team-pvp-design/"
-   ],
+   "errors": [],
    "fingerprint": "1fda227c7fa30119",
    "published_at": "2026-12-25T10:15:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Battleground Objective Scoring in Team PvP: Capture-the-Flag, Node Control, Comebacks, Premades, and Anti-AFK Design"
   },
   "battleship-search-patterns-hunting-targeting-and-probability-density-maps": {
@@ -51763,15 +51754,12 @@
   },
   "caravan-trade-route-risk-reward-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/caravan-trade-route-risk-reward-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:17:09Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/caravan-trade-route-risk-reward-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/caravan-trade-route-risk-reward-design/"
-   ],
+   "errors": [],
    "fingerprint": "27684f1c786503bf",
    "published_at": "2026-12-25T10:55:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Caravan Trade Routes in MMORPGs: Cargo Value, Ambush Risk, Escort Labour, and Player-Driven Logistics"
   },
   "caravan-well-fees-and-salt-slab-taxes-in-ghadames": {
@@ -57635,15 +57623,12 @@
   },
   "character-creation-race-class-restriction-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/character-creation-race-class-restriction-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:17:09Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/character-creation-race-class-restriction-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/character-creation-race-class-restriction-design/"
-   ],
+   "errors": [],
    "fingerprint": "4cbd1e258c50c41d",
    "published_at": "2026-12-25T11:05:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Character creation as a population policy: race and class restrictions, faction locks, appearance, names and starting zones in MMORPGs"
   },
   "character-creator-design-appearance-options-identity-expression-default-bias": {
@@ -78961,15 +78946,12 @@
   },
   "crafting-orders-commission-market-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/crafting-orders-commission-market-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:17:09Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/crafting-orders-commission-market-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/crafting-orders-commission-market-design/"
-   ],
+   "errors": [],
    "fingerprint": "e2c9b6d3814e19d3",
    "published_at": "2026-12-25T10:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Crafting Orders and Commission Markets in MMORPGs: Public, Personal, and Guild Orders, Quality Tiers, Recrafting, and Crafter Reputation"
   },
   "crafting-systems-resource-sinks-survival-games": {
@@ -80211,15 +80193,12 @@
   },
   "crowd-control-diminishing-returns-pvp-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/crowd-control-diminishing-returns-pvp-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:17:09Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/crowd-control-diminishing-returns-pvp-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/crowd-control-diminishing-returns-pvp-design/"
-   ],
+   "errors": [],
    "fingerprint": "8e0d9c9963411c2a",
    "published_at": "2026-12-25T10:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Budgeting helplessness: crowd control diminishing returns, category sharing, trinket cooldowns, and counterplay windows in PvP"
   },
   "crowd-energy-arena-esports-live-events": {
@@ -110894,15 +110873,12 @@
   },
   "faction-renown-reputation-progression-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/faction-renown-reputation-progression-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:17:09Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/faction-renown-reputation-progression-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/faction-renown-reputation-progression-design/"
-   ],
+   "errors": [],
    "fingerprint": "676e4efdfd973a1a",
    "published_at": "2026-12-25T10:15:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Faction Renown and Reputation Progression Design in MMORPGs: Unlock Pacing, Account-Wide Trust, Paragon Caches, Catch-Up Mechanics, and Alt Friendliness"
   },
   "factor-h-complement-regulation-alternative-pathway-host-surfaces": {
@@ -125620,15 +125596,12 @@
   },
   "gathering-node-respawn-competition-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/gathering-node-respawn-competition-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:17:09Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/gathering-node-respawn-competition-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/gathering-node-respawn-competition-design/"
-   ],
+   "errors": [],
    "fingerprint": "d8feac9e12eab50e",
    "published_at": "2026-12-25T10:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sharing the herb patch: gathering node respawn, competition, phasing and personal nodes, herb and ore routes, bots, and shared tapping in MMORPG design"
   },
   "gating-backtracking-metroidvania-level-design-ability-keys-memory": {
@@ -139862,15 +139835,12 @@
   },
   "heirloom-scaling-account-bound-gear-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/heirloom-scaling-account-bound-gear-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:17:09Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/heirloom-scaling-account-bound-gear-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/heirloom-scaling-account-bound-gear-design/"
-   ],
+   "errors": [],
    "fingerprint": "5cce5015fa05bcae",
    "published_at": "2026-12-25T10:25:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Heirloom Scaling and Account-Bound Leveling Gear in MMORPGs: Experience Bonuses, Upgrade Tiers, and Quest-Reward Value"
   },
   "heist-mission-design-casing-alarms-loot-escape-coordination": {
@@ -142458,15 +142428,12 @@
   },
   "holiday-event-design-limited-time-mmorpg": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/holiday-event-design-limited-time-mmorpg/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:17:09Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/holiday-event-design-limited-time-mmorpg/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/holiday-event-design-limited-time-mmorpg/"
-   ],
+   "errors": [],
    "fingerprint": "b445540db0d6b44c",
    "published_at": "2026-12-25T10:55:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Holiday Events in MMORPGs: Limited-Time Currency, Daily Caps, Catch-Up Routes, and the Fear of Missing Out"
   },
   "hollerith-tabulators-mechanised-census-1890": {
@@ -152166,15 +152133,12 @@
   },
   "interrupt-dispel-rotation-coordination-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/interrupt-dispel-rotation-coordination-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:17:09Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/interrupt-dispel-rotation-coordination-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/interrupt-dispel-rotation-coordination-design/"
-   ],
+   "errors": [],
    "fingerprint": "68254b555d02091f",
    "published_at": "2026-12-25T10:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Whose interrupt is it: cast bars, cooldown ladders, dispel priority, and backup discipline in group PvE design"
   },
   "intersex-adults-childhood-surgeries-campaigns-bodily-autonomy": {
@@ -186862,15 +186826,12 @@
   },
   "mount-systems-speed-flying-collection-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/mount-systems-speed-flying-collection-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:17:09Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/mount-systems-speed-flying-collection-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/mount-systems-speed-flying-collection-design/"
-   ],
+   "errors": [],
    "fingerprint": "4c8a6b1bad249d9d",
    "published_at": "2026-12-25T10:55:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Mount Systems in MMORPGs: Ground Speed, Flying Unlocks, Collection Prestige, and the Shrinking World"
   },
   "mountain-bothies-walker-shelters-and-the-volunteers-who-carry-in-coal": {
@@ -189440,15 +189401,12 @@
   },
   "mythic-keystone-timed-dungeon-scaling-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/mythic-keystone-timed-dungeon-scaling-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:17:09Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/mythic-keystone-timed-dungeon-scaling-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/mythic-keystone-timed-dungeon-scaling-design/"
-   ],
+   "errors": [],
    "fingerprint": "f6ba9db22db57f46",
    "published_at": "2026-12-25T10:15:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Mythic Keystone Timed Dungeon Scaling Design in MMORPGs: Key Levels, Weekly Affixes, Timers, Death Penalties, Loot Scaling, Routes, Rating, and Leavers"
   },
   "mythology-systems-and-god-characters-pantheons-boons-and-divine-rivalries": {
@@ -193534,15 +193492,12 @@
   },
   "night-market-vendors-saturday-library-hours-bus-terminal": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/night-market-vendors-saturday-library-hours-bus-terminal/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:17:09Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/night-market-vendors-saturday-library-hours-bus-terminal/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/night-market-vendors-saturday-library-hours-bus-terminal/"
-   ],
+   "errors": [],
    "fingerprint": "b96f5d5db73f5fc4",
    "published_at": "2026-12-25T11:07:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Night market vendors arguing for Saturday library hours near the bus terminal"
   },
   "night-market-vendors-share-generator-argue-fuel-money": {
@@ -209510,15 +209465,12 @@
   },
   "pet-battle-team-composition-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/pet-battle-team-composition-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:17:09Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/pet-battle-team-composition-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/pet-battle-team-composition-design/"
-   ],
+   "errors": [],
    "fingerprint": "9ca3920c17ccba14",
    "published_at": "2026-12-25T10:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Three pets, one queue: pet battle team composition, type counters, breeds and stats, ability cooldowns, and PvP queue meta in MMORPG collector design"
   },
   "pet-bottle-acetaldehyde-generation-during-preform-injection-moulding": {
@@ -235619,15 +235571,12 @@
   },
   "rested-experience-offline-accrual-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/rested-experience-offline-accrual-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:17:09Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/rested-experience-offline-accrual-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/rested-experience-offline-accrual-design/"
-   ],
+   "errors": [],
    "fingerprint": "586b629f457ebb60",
    "published_at": "2026-12-25T11:05:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Rested Experience and Offline Accrual Bonuses in MMORPGs: Saturation Thresholds, Catch-Up Ratios, and Absolute Progression Gaps"
   },
   "resting-eyes-by-gazing-toward-distant-rooftops-hourly": {
@@ -252876,15 +252825,12 @@
   },
   "server-merge-realm-population-identity-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/server-merge-realm-population-identity-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:17:09Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/server-merge-realm-population-identity-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/server-merge-realm-population-identity-design/"
-   ],
+   "errors": [],
    "fingerprint": "2d32d14eeb709f36",
    "published_at": "2026-12-25T11:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Server merges and realm population: identity, guilds, and economy in MMORPG design"
   },
   "server-shutdowns-and-always-online-endings-sunset-announcements-and-offline-patches": {
@@ -253049,15 +252995,12 @@
   },
   "set-bonus-tier-gear-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/set-bonus-tier-gear-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:17:09Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/set-bonus-tier-gear-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/set-bonus-tier-gear-design/"
-   ],
+   "errors": [],
    "fingerprint": "c0d78f22e5342c1f",
    "published_at": "2026-12-25T10:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Breakpoint Economics in MMORPG Gear Design: Two-Piece and Four-Piece Tier Set Bonuses, Off-Set Pieces, and Catalyst Conversion"
   },
   "set-collection-and-majority-bonuses-gathering-colours-symbols-or-suits": {
@@ -267302,15 +267245,12 @@
   },
   "stat-squish-item-level-compression-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/stat-squish-item-level-compression-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:17:09Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/stat-squish-item-level-compression-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/stat-squish-item-level-compression-design/"
-   ],
+   "errors": [],
    "fingerprint": "ff985b8b5dd738fd",
    "published_at": "2026-12-25T10:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Smaller numbers, same hero: stat squish, item level compression, exponential growth curves, legacy soloing, and number readability in MMORPG design"
   },
   "state-lotteries-regressive-revenue": {
@@ -282294,15 +282234,12 @@
   },
   "threat-table-taunt-swap-tank-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/threat-table-taunt-swap-tank-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:17:09Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/threat-table-taunt-swap-tank-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/threat-table-taunt-swap-tank-design/"
-   ],
+   "errors": [],
    "fingerprint": "ae674b40685c4c13",
    "published_at": "2026-12-25T10:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Holding the line by numbers: threat tables, taunt fixates, and tank-swap windows in MMORPG encounter design"
   },
   "three-body-problem-chaos": {
@@ -283575,15 +283512,12 @@
   },
   "timewalking-legacy-dungeon-scaling-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/timewalking-legacy-dungeon-scaling-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:17:09Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/timewalking-legacy-dungeon-scaling-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/timewalking-legacy-dungeon-scaling-design/"
-   ],
+   "errors": [],
    "fingerprint": "19347e46a60a06fb",
    "published_at": "2026-12-25T10:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Timewalking scaled legacy dungeons: gear scaling templates, reward currencies, queue incentives, and nostalgia rotation in MMORPG design"
   },
   "timimoun-foggara-galleries-and-palm-grove-water-shares-in-algeria": {
@@ -305083,15 +305017,12 @@
   },
   "world-boss-spawn-tagging-loot-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/world-boss-spawn-tagging-loot-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:17:09Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/world-boss-spawn-tagging-loot-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/world-boss-spawn-tagging-loot-design/"
-   ],
+   "errors": [],
    "fingerprint": "9e9ecd4d5ac84968",
    "published_at": "2026-12-25T10:15:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "World Boss Design in MMORPGs: Spawn Windows, Tagging and Faction Credit, Scaling, Griefing, Loot, and Weekly Lockouts"
   },
   "world-economic-conference-london-1933-currency-trade-failure": {
@@ -305178,28 +305109,22 @@
   },
   "world-quest-emissary-rotation-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/world-quest-emissary-rotation-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:17:09Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/world-quest-emissary-rotation-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/world-quest-emissary-rotation-design/"
-   ],
+   "errors": [],
    "fingerprint": "70eb93ed5d7e680a",
    "published_at": "2026-12-25T10:25:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Rotating without obligating: world quest emissary bundles, expiration timers, map density, and anti-burnout caps in MMORPGs"
   },
   "world-sharding-phasing-population-layer-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/world-sharding-phasing-population-layer-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:17:09Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/world-sharding-phasing-population-layer-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/world-sharding-phasing-population-layer-design/"
-   ],
+   "errors": [],
    "fingerprint": "9a7f054fc1c61758",
    "published_at": "2026-12-25T10:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "One zone, many worlds: sharding, phasing, population layers, and social visibility in MMORPG design"
   },
   "world-wide-web-cern-1989-1993-hypertext-open-release": {
