@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 24911,
+  "catalog_total": 24914,
   "checked_total": 24472,
-  "failed": 20638,
-  "passed": 3834,
-  "remaining_never_checked": 439,
-  "updated_at": "2026-12-29T02:39:10Z"
+  "failed": 20738,
+  "passed": 3734,
+  "remaining_never_checked": 442,
+  "updated_at": "2026-12-29T02:41:22Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -5663,12 +5663,15 @@
   },
   "accra-susu-collectors-daily-deposit-trust": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/accra-susu-collectors-daily-deposit-trust/",
-   "checked_at": "2026-12-29T02:36:00Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/accra-susu-collectors-daily-deposit-trust/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/accra-susu-collectors-daily-deposit-trust/"
+   ],
    "fingerprint": "05d15512c299b4db",
    "published_at": "2026-12-24T21:47:03Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Susu Collectors and Daily Deposit Trust in Accra Markets"
   },
   "accretion-column-luminosity-oscillation-in-x-ray-pulsars": {
@@ -12723,12 +12726,15 @@
   },
   "altai-mountain-steppe-nomadism": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/altai-mountain-steppe-nomadism/",
-   "checked_at": "2026-12-29T02:39:10Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Geography",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/altai-mountain-steppe-nomadism/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/altai-mountain-steppe-nomadism/"
+   ],
    "fingerprint": "aba926d53b8ce9d4",
    "published_at": "2026-12-24T21:45:19Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Altai Mountain Steppe and Nomadic Pastoral Geographies"
   },
   "altair-martins-parede-escuro-gaucho-prose": {
@@ -14472,12 +14478,15 @@
   },
   "amsterdam-houseboat-mooring-rights-canals": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/amsterdam-houseboat-mooring-rights-canals/",
-   "checked_at": "2026-12-29T02:36:00Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/amsterdam-houseboat-mooring-rights-canals/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/amsterdam-houseboat-mooring-rights-canals/"
+   ],
    "fingerprint": "c31539781f0d0a1b",
    "published_at": "2026-12-24T21:47:03Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Houseboat Residents and Mooring Rights on Amsterdam Canals"
   },
   "amsterdam-spice-auction-rooms-and-company-warehouse-receipts": {
@@ -16059,12 +16068,15 @@
   },
   "angular-momentum-roller-coaster-spatial-heterogeneity": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/angular-momentum-roller-coaster-spatial-heterogeneity/",
-   "checked_at": "2026-12-29T02:29:03Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Physics",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/angular-momentum-roller-coaster-spatial-heterogeneity/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/angular-momentum-roller-coaster-spatial-heterogeneity/"
+   ],
    "fingerprint": "9fa556fdf82df2e6",
    "published_at": "2026-12-25T00:36:00Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Angular momentum in roller coaster: spatial heterogeneity"
   },
   "anharmonic-oscillator-amplitude-period": {
@@ -18359,12 +18371,15 @@
   },
   "aotearoa-marae-tangihanga-funeral-gatherings": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/aotearoa-marae-tangihanga-funeral-gatherings/",
-   "checked_at": "2026-12-29T02:36:00Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/aotearoa-marae-tangihanga-funeral-gatherings/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/aotearoa-marae-tangihanga-funeral-gatherings/"
+   ],
    "fingerprint": "e4c36b3c0e9adb05",
    "published_at": "2026-12-24T21:47:03Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Marae Tangihanga and Funeral Gatherings in Aotearoa"
   },
   "apache-ration-tickets-and-scout-pay-rolls-near-san-carlos": {
@@ -19278,12 +19293,15 @@
   },
   "appalachia-coal-camp-company-stores-scrip": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/appalachia-coal-camp-company-stores-scrip/",
-   "checked_at": "2026-12-29T02:36:00Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/appalachia-coal-camp-company-stores-scrip/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/appalachia-coal-camp-company-stores-scrip/"
+   ],
    "fingerprint": "5a26af30a194d0a5",
    "published_at": "2026-12-24T21:47:03Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Coal Camp Company Stores and Scrip Debt in Appalachia"
   },
   "appalachian-mountaintop-mining-reclamation": {
@@ -20190,12 +20208,15 @@
   },
   "arabian-rub-al-khali-oasis-groundwater": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/arabian-rub-al-khali-oasis-groundwater/",
-   "checked_at": "2026-12-29T02:39:10Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Geography",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/arabian-rub-al-khali-oasis-groundwater/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/arabian-rub-al-khali-oasis-groundwater/"
+   ],
    "fingerprint": "f0d94e1b32257ea5",
    "published_at": "2026-12-24T21:45:19Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Rub al Khali Oases and Fossil Groundwater Frontiers"
   },
   "arabic-loanwords-and-the-al-prefix-fossil": {
@@ -20535,12 +20556,15 @@
   },
   "archaeology-excavation-design-stratigraphy-fragile-artefacts-site-ethics": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/archaeology-excavation-design-stratigraphy-fragile-artefacts-site-ethics/",
-   "checked_at": "2026-12-29T02:34:18Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Game",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/archaeology-excavation-design-stratigraphy-fragile-artefacts-site-ethics/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/archaeology-excavation-design-stratigraphy-fragile-artefacts-site-ethics/"
+   ],
    "fingerprint": "68175951deab8140",
    "published_at": "2026-12-24T21:53:46Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Archaeology Excavation Design: Stratigraphy, Fragile Artefacts and Site Ethics"
   },
   "archaic-language-fictional-will-humour-tale-review": {
@@ -21928,12 +21952,15 @@
   },
   "arrows-in-the-local-pub-darts-leagues-team-culture": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/arrows-in-the-local-pub-darts-leagues-team-culture/",
-   "checked_at": "2026-12-29T02:34:18Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Game",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/arrows-in-the-local-pub-darts-leagues-team-culture/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/arrows-in-the-local-pub-darts-leagues-team-culture/"
+   ],
    "fingerprint": "6c7d6c36f444b11c",
    "published_at": "2026-12-24T21:53:41Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Arrows in the Local: Pub Darts Leagues, Team Nights and the Social Life of a Throwing Game"
   },
   "arroz-feijao-e-carne-called-at-a-market-stall-and-melody-across-a-shopping-list": {
@@ -24579,7 +24606,7 @@
   },
   "atomic-spectra-telescope-mirror-detection-limits": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/atomic-spectra-telescope-mirror-detection-limits/",
-   "checked_at": "2026-12-29T02:23:50Z",
+   "checked_at": "2026-12-29T02:41:22Z",
    "discipline": "Dragonfly Physics",
    "errors": [],
    "fingerprint": "d0079c1c98aadbfc",
@@ -25520,12 +25547,15 @@
   },
   "austral-patagonia-kelp-forest-coast": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/austral-patagonia-kelp-forest-coast/",
-   "checked_at": "2026-12-29T02:39:10Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Geography",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/austral-patagonia-kelp-forest-coast/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/austral-patagonia-kelp-forest-coast/"
+   ],
    "fingerprint": "9f312211b4bbbacf",
    "published_at": "2026-12-24T21:45:19Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Austral Patagonian Kelp Forests and a Cold-Water Coast"
   },
   "australia-compulsory-voting-1924-preferential-ballot-turnout": {
@@ -27053,12 +27083,15 @@
   },
   "azores-caldera-lakes-agriculture": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/azores-caldera-lakes-agriculture/",
-   "checked_at": "2026-12-29T02:39:10Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Geography",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/azores-caldera-lakes-agriculture/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/azores-caldera-lakes-agriculture/"
+   ],
    "fingerprint": "b25af0f9b0ffb0ac",
    "published_at": "2026-12-24T21:45:19Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Azores Caldera Lakes, Dairy Farming and Volcanic Water Quality"
   },
   "azores-caldera-lakes-and-pasture-runoff-on-flores-island": {
@@ -28908,12 +28941,15 @@
   },
   "bali-subak-irrigation-temples-rice-terraces": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/bali-subak-irrigation-temples-rice-terraces/",
-   "checked_at": "2026-12-29T02:36:00Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/bali-subak-irrigation-temples-rice-terraces/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/bali-subak-irrigation-temples-rice-terraces/"
+   ],
    "fingerprint": "4026f18ae2d7b39d",
    "published_at": "2026-12-24T21:47:03Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Subak Irrigation Temples and Rice Terraces in Bali"
   },
   "balinese-subak-water-temple-irrigation-pest-synchrony-game-design": {
@@ -29488,12 +29524,15 @@
   },
   "bandeirantes-interior-expansion-expeditions-development-dictatorship-and-democratization": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/bandeirantes-interior-expansion-expeditions-development-dictatorship-and-democratization/",
-   "checked_at": "2026-12-29T02:29:03Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly History",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/bandeirantes-interior-expansion-expeditions-development-dictatorship-and-democratization/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/bandeirantes-interior-expansion-expeditions-development-dictatorship-and-democratization/"
+   ],
    "fingerprint": "94de243d89b82c90",
    "published_at": "2026-12-24T22:30:00Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Bandeirantes interior expansion expeditions: development dictatorship and democratization"
   },
   "bandersnatch-interactive-black-mirror-choice-television": {
@@ -29550,12 +29589,15 @@
   },
   "bangkok-motorcycle-taxi-vests-soi-queues": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/bangkok-motorcycle-taxi-vests-soi-queues/",
-   "checked_at": "2026-12-29T02:36:00Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/bangkok-motorcycle-taxi-vests-soi-queues/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/bangkok-motorcycle-taxi-vests-soi-queues/"
+   ],
    "fingerprint": "c338dd2622da199d",
    "published_at": "2026-12-24T21:47:03Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Motorcycle Taxi Vests and Soi Queues in Bangkok"
   },
   "bangladesh-char-island-ferry-landings-and-erosion-marker-stakes": {
@@ -30055,12 +30097,15 @@
   },
   "barbagia-sardinia-centenarian-shepherds-care": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/barbagia-sardinia-centenarian-shepherds-care/",
-   "checked_at": "2026-12-29T02:36:00Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/barbagia-sardinia-centenarian-shepherds-care/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/barbagia-sardinia-centenarian-shepherds-care/"
+   ],
    "fingerprint": "a252abd1334f07e5",
    "published_at": "2026-12-24T21:47:03Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Centenarian Shepherds and Village Care in Barbagia, Sardinia"
   },
   "barbarism-and-recorde-stress-shouted-by-sports-broadcasters": {
@@ -34568,12 +34613,15 @@
   },
   "berlin-kleingarten-allotment-colony-rules": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/berlin-kleingarten-allotment-colony-rules/",
-   "checked_at": "2026-12-29T02:36:00Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/berlin-kleingarten-allotment-colony-rules/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/berlin-kleingarten-allotment-colony-rules/"
+   ],
    "fingerprint": "fcecb9a24bbdef4e",
    "published_at": "2026-12-24T21:47:03Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Kleingarten Allotment Colonies and Rules in Berlin"
   },
   "berlin-wall-fall-leipzig-monday-demonstrations-1989": {
@@ -34676,17 +34724,20 @@
   },
   "bernoulli-flow-guitar-string-modelling-assumptions": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/bernoulli-flow-guitar-string-modelling-assumptions/",
-   "checked_at": "2026-12-29T02:29:03Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Physics",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/bernoulli-flow-guitar-string-modelling-assumptions/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/bernoulli-flow-guitar-string-modelling-assumptions/"
+   ],
    "fingerprint": "c3b0145175c14456",
    "published_at": "2026-12-25T00:40:40Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Bernoulli flow in guitar string: modelling assumptions"
   },
   "bernoulli-flow-weather-balloon-temporal-variability": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/bernoulli-flow-weather-balloon-temporal-variability/",
-   "checked_at": "2026-12-29T02:23:50Z",
+   "checked_at": "2026-12-29T02:41:22Z",
    "discipline": "Dragonfly Physics",
    "errors": [],
    "fingerprint": "a87eb7bd4d60c00e",
@@ -37876,7 +37927,7 @@
   },
   "blackbody-radiation-telescope-mirror-sensitivity-analysis": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/blackbody-radiation-telescope-mirror-sensitivity-analysis/",
-   "checked_at": "2026-12-29T02:23:50Z",
+   "checked_at": "2026-12-29T02:41:22Z",
    "discipline": "Dragonfly Physics",
    "errors": [],
    "fingerprint": "f43a4abf1071c20c",
@@ -37971,12 +38022,15 @@
   },
   "blacksmithing-forge-design-heat-control-hammer-work-quenching-quality": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/blacksmithing-forge-design-heat-control-hammer-work-quenching-quality/",
-   "checked_at": "2026-12-29T02:34:18Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Game",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/blacksmithing-forge-design-heat-control-hammer-work-quenching-quality/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/blacksmithing-forge-design-heat-control-hammer-work-quenching-quality/"
+   ],
    "fingerprint": "752015db7d2b4820",
    "published_at": "2026-12-24T21:53:46Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Blacksmithing Forge Design: Heat Control, Hammer Work and Quenching Quality"
   },
   "blacksmiths-repair-iron-ploughshares-beside-a-village-forge-before-spring-sowing": {
@@ -39631,12 +39685,15 @@
   },
   "bodies-in-dots-motion-capture-performers-digital-doubles": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/bodies-in-dots-motion-capture-performers-digital-doubles/",
-   "checked_at": "2026-12-29T02:34:18Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Game",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/bodies-in-dots-motion-capture-performers-digital-doubles/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/bodies-in-dots-motion-capture-performers-digital-doubles/"
+   ],
    "fingerprint": "342116713303fdf0",
    "published_at": "2026-12-24T21:53:41Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Bodies in Dots: Motion-Capture Performers, Digital Doubles and the Labour Behind Game Characters"
   },
   "bodin-sovereignty-indivisible-commonwealth": {
@@ -39820,12 +39877,15 @@
   },
   "bogota-transmilenio-vendors-bus-aisle-selling": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/bogota-transmilenio-vendors-bus-aisle-selling/",
-   "checked_at": "2026-12-29T02:36:00Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/bogota-transmilenio-vendors-bus-aisle-selling/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/bogota-transmilenio-vendors-bus-aisle-selling/"
+   ],
    "fingerprint": "5f70f0ddd4a1f84b",
    "published_at": "2026-12-24T21:47:03Z",
-   "status": "pass",
+   "status": "fail",
    "title": "TransMilenio Aisle Vendors and Informal Selling in Bogota"
   },
   "bohai-spartina-invasion-mudflat": {
@@ -45270,12 +45330,15 @@
   },
   "budapest-ruin-bars-jewish-quarter-nightlife": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/budapest-ruin-bars-jewish-quarter-nightlife/",
-   "checked_at": "2026-12-29T02:36:00Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/budapest-ruin-bars-jewish-quarter-nightlife/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/budapest-ruin-bars-jewish-quarter-nightlife/"
+   ],
    "fingerprint": "a4acfd0b7a31e44c",
    "published_at": "2026-12-24T21:47:03Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Ruin Bars and Nightlife Claims in the Budapest Jewish Quarter"
   },
   "buddenbrooks-a-grain-firm-music-and-four-generations-of-decline": {
@@ -45990,7 +46053,7 @@
   },
   "buoyancy-nuclear-reactor-core-spatial-heterogeneity": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/buoyancy-nuclear-reactor-core-spatial-heterogeneity/",
-   "checked_at": "2026-12-29T02:23:50Z",
+   "checked_at": "2026-12-29T02:41:22Z",
    "discipline": "Dragonfly Physics",
    "errors": [],
    "fingerprint": "d885f66273e90eef",
@@ -48401,12 +48464,15 @@
   },
   "cairo-zabbaleen-garbage-collectors-manshiyat-nasir": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/cairo-zabbaleen-garbage-collectors-manshiyat-nasir/",
-   "checked_at": "2026-12-29T02:36:00Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/cairo-zabbaleen-garbage-collectors-manshiyat-nasir/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/cairo-zabbaleen-garbage-collectors-manshiyat-nasir/"
+   ],
    "fingerprint": "a1a894aa6e15d50e",
    "published_at": "2026-12-24T21:47:03Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Zabbaleen Garbage Collectors of Manshiyat Nasir in Cairo"
   },
   "caixa-exame-proximo-and-texto-in-the-many-sounds-of-letter-x": {
@@ -49885,12 +49951,15 @@
   },
   "canadian-shield-peatland-carbon": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/canadian-shield-peatland-carbon/",
-   "checked_at": "2026-12-29T02:39:10Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Geography",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/canadian-shield-peatland-carbon/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/canadian-shield-peatland-carbon/"
+   ],
    "fingerprint": "23c5d28dde453d93",
    "published_at": "2026-12-24T21:45:19Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Canadian Shield Peatlands and Boreal Carbon Geography"
   },
   "canal-boat-diesel-consumption-and-lock-flight-transit-times": {
@@ -50136,12 +50205,15 @@
   },
   "canary-islands-desalination-tourism-water": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/canary-islands-desalination-tourism-water/",
-   "checked_at": "2026-12-29T02:39:10Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Geography",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/canary-islands-desalination-tourism-water/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/canary-islands-desalination-tourism-water/"
+   ],
    "fingerprint": "71b946a3637b3fe3",
    "published_at": "2026-12-24T21:45:19Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Canary Islands Desalination, Tourism and Arid Island Water"
   },
   "canary-releases-of-a-timetable-update-across-a-bus-depot-network": {
@@ -52706,7 +52778,7 @@
   },
   "carnot-efficiency-electric-motor-modelling-assumptions": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/carnot-efficiency-electric-motor-modelling-assumptions/",
-   "checked_at": "2026-12-29T02:23:50Z",
+   "checked_at": "2026-12-29T02:41:22Z",
    "discipline": "Dragonfly Physics",
    "errors": [],
    "fingerprint": "90cdbd3702f1008b",
@@ -53276,12 +53348,15 @@
   },
   "cartography-design-surveying-landmarks-incomplete-charts-exploration": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/cartography-design-surveying-landmarks-incomplete-charts-exploration/",
-   "checked_at": "2026-12-29T02:36:00Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Game",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/cartography-design-surveying-landmarks-incomplete-charts-exploration/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/cartography-design-surveying-landmarks-incomplete-charts-exploration/"
+   ],
    "fingerprint": "161de287d751e83d",
    "published_at": "2026-12-24T21:48:43Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Cartography Design: Surveying, Landmarks, Incomplete Charts and Exploration"
   },
   "cartography-maps-power-territory": {
@@ -61738,12 +61813,15 @@
   },
   "chronicle-death-foretold-santiago-vicario-garcia-marquez": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/chronicle-death-foretold-santiago-vicario-garcia-marquez/",
-   "checked_at": "2026-12-29T02:34:18Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Literature",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/chronicle-death-foretold-santiago-vicario-garcia-marquez/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/chronicle-death-foretold-santiago-vicario-garcia-marquez/"
+   ],
    "fingerprint": "cbdd9debe7a4fcef",
    "published_at": "2026-12-24T21:51:00Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Chronicle of a Death Foretold and the Town That Watched: Honour, Warning, and Collective Guilt"
   },
   "chronicle-grandmother-proverb-narrator-review": {
@@ -75639,12 +75717,15 @@
   },
   "copenhagen-christiania-consensus-meetings-commune": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/copenhagen-christiania-consensus-meetings-commune/",
-   "checked_at": "2026-12-29T02:36:00Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/copenhagen-christiania-consensus-meetings-commune/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/copenhagen-christiania-consensus-meetings-commune/"
+   ],
    "fingerprint": "bc3cc2b3e79ee561",
    "published_at": "2026-12-24T21:47:03Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Christiania Consensus Meetings and Commune Governance in Copenhagen"
   },
   "copenhagen-cloudburst-adaptation": {
@@ -79118,12 +79199,15 @@
   },
   "creator-codes-checkout-influencer-commissions-affiliate-game-storefronts": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/creator-codes-checkout-influencer-commissions-affiliate-game-storefronts/",
-   "checked_at": "2026-12-29T02:34:18Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Game",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/creator-codes-checkout-influencer-commissions-affiliate-game-storefronts/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/creator-codes-checkout-influencer-commissions-affiliate-game-storefronts/"
+   ],
    "fingerprint": "08841e784f4daec5",
    "published_at": "2026-12-24T21:48:52Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Creator Codes at Checkout: Influencer Commissions, Affiliate Storefronts and the Selling of Games by Streamers"
   },
   "creature-taming-design-trust-building-feeding-rituals-mount-bonding": {
@@ -82337,12 +82421,15 @@
   },
   "dakar-tontine-market-women-rotating-savings": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/dakar-tontine-market-women-rotating-savings/",
-   "checked_at": "2026-12-29T02:36:00Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/dakar-tontine-market-women-rotating-savings/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/dakar-tontine-market-women-rotating-savings/"
+   ],
    "fingerprint": "86db350ba884362d",
    "published_at": "2026-12-24T21:47:03Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Tontine Rotating Savings among Market Women in Dakar"
   },
   "dalcidio-jurandir-chove-campos-cachoeira": {
@@ -82465,7 +82552,7 @@
   },
   "damping-seismometer-ageing-and-degradation": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/damping-seismometer-ageing-and-degradation/",
-   "checked_at": "2026-12-29T02:23:50Z",
+   "checked_at": "2026-12-29T02:41:22Z",
    "discipline": "Dragonfly Physics",
    "errors": [],
    "fingerprint": "74da36ad9153106d",
@@ -82485,12 +82572,15 @@
   },
   "danakil-depression-salt-caravans": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/danakil-depression-salt-caravans/",
-   "checked_at": "2026-12-29T02:39:10Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Geography",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/danakil-depression-salt-caravans/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/danakil-depression-salt-caravans/"
+   ],
    "fingerprint": "5244e8b2b1c16d23",
    "published_at": "2026-12-24T21:45:19Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Danakil Depression Salt Caravans and Extreme Heat Livelihoods"
   },
   "danakil-salt-pan-crust-growth-and-brine-pools-near-dallol": {
@@ -85218,12 +85308,15 @@
   },
   "decipherment-design-glyphs-grammar-translation-puzzles-ancient-languages": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/decipherment-design-glyphs-grammar-translation-puzzles-ancient-languages/",
-   "checked_at": "2026-12-29T02:36:00Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Game",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/decipherment-design-glyphs-grammar-translation-puzzles-ancient-languages/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/decipherment-design-glyphs-grammar-translation-puzzles-ancient-languages/"
+   ],
    "fingerprint": "cd0e101be8987da0",
    "published_at": "2026-12-24T21:48:43Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Decipherment Design: Glyphs, Grammar, Translation Puzzles and Ancient Languages"
   },
   "decision-fatigue-judges-parole-hearings": {
@@ -88296,12 +88389,15 @@
   },
   "detroit-vacant-lot-gardeners-neighborhood-claims": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/detroit-vacant-lot-gardeners-neighborhood-claims/",
-   "checked_at": "2026-12-29T02:36:00Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/detroit-vacant-lot-gardeners-neighborhood-claims/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/detroit-vacant-lot-gardeners-neighborhood-claims/"
+   ],
    "fingerprint": "1220aa5d9c6115e9",
    "published_at": "2026-12-24T21:47:03Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Vacant Lot Gardeners and Neighbourhood Claims in Detroit"
   },
   "deve-ter-chegado-epistemic-dever-inference-evidence-brazilian-portuguese": {
@@ -88531,12 +88627,15 @@
   },
   "dhaka-rickshaw-pullers-mahajan-debt-garages": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/dhaka-rickshaw-pullers-mahajan-debt-garages/",
-   "checked_at": "2026-12-29T02:36:00Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/dhaka-rickshaw-pullers-mahajan-debt-garages/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/dhaka-rickshaw-pullers-mahajan-debt-garages/"
+   ],
    "fingerprint": "85634da32f7584da",
    "published_at": "2026-12-24T21:47:03Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Rickshaw Pullers, Mahajan Debt and Garage Life in Dhaka"
   },
   "dhcp-lease-renewal-jitter-in-student-residence-networks-at-term-start": {
@@ -90683,12 +90782,15 @@
   },
   "diplomacy-treaty-design-concessions-credible-trust-enforcement": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/diplomacy-treaty-design-concessions-credible-trust-enforcement/",
-   "checked_at": "2026-12-29T02:34:18Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Game",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/diplomacy-treaty-design-concessions-credible-trust-enforcement/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/diplomacy-treaty-design-concessions-credible-trust-enforcement/"
+   ],
    "fingerprint": "6901e23a357ebdbf",
    "published_at": "2026-12-24T21:53:46Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Diplomacy and Treaty Design: Concessions, Credible Trust and Enforcement"
   },
   "diplomatic-communiques-english-deliberate-ambiguity-commitment": {
@@ -98772,7 +98874,7 @@
   },
   "elasticity-hydroelectric-dam-calibration-strategy": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/elasticity-hydroelectric-dam-calibration-strategy/",
-   "checked_at": "2026-12-29T02:23:50Z",
+   "checked_at": "2026-12-29T02:41:22Z",
    "discipline": "Dragonfly Physics",
    "errors": [],
    "fingerprint": "0613eb371eb7f013",
@@ -102352,12 +102454,15 @@
   },
   "english-although-even-though-despite-concession-contrast": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/english-although-even-though-despite-concession-contrast/",
-   "checked_at": "2026-12-29T02:34:18Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly English",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/english-although-even-though-despite-concession-contrast/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/english-although-even-though-despite-concession-contrast/"
+   ],
    "fingerprint": "a34c9b78eaa1fde6",
    "published_at": "2026-12-24T21:52:00Z",
-   "status": "pass",
+   "status": "fail",
    "title": "English Although Even Though and Despite for Concession Contrast"
   },
   "english-annotated-bibliographies-evaluative-annotations-source-selection": {
@@ -103347,12 +103452,15 @@
   },
   "english-hardly-scarcely-no-sooner-inversion-sequence": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/english-hardly-scarcely-no-sooner-inversion-sequence/",
-   "checked_at": "2026-12-29T02:34:18Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly English",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/english-hardly-scarcely-no-sooner-inversion-sequence/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/english-hardly-scarcely-no-sooner-inversion-sequence/"
+   ],
    "fingerprint": "b82fe94bb14719c6",
    "published_at": "2026-12-24T21:52:00Z",
-   "status": "pass",
+   "status": "fail",
    "title": "English Hardly Scarcely and No Sooner for Inversion Sequence"
   },
   "english-headlinese-article-omission-present-tense-headline-grammar": {
@@ -104145,12 +104253,15 @@
   },
   "english-rather-than-instead-of-preference-contrast": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/english-rather-than-instead-of-preference-contrast/",
-   "checked_at": "2026-12-29T02:34:18Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly English",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/english-rather-than-instead-of-preference-contrast/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/english-rather-than-instead-of-preference-contrast/"
+   ],
    "fingerprint": "b6893eeadf6a4b51",
    "published_at": "2026-12-24T21:52:00Z",
-   "status": "pass",
+   "status": "fail",
    "title": "English Rather Than and Instead Of for Preference Contrast"
   },
   "english-recipe-exchange-amateur-cooks-forum-ingredient-voice-thread-table": {
@@ -104696,12 +104807,15 @@
   },
   "english-whatever-whenever-wherever-free-choice-concession": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/english-whatever-whenever-wherever-free-choice-concession/",
-   "checked_at": "2026-12-29T02:39:10Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly English",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/english-whatever-whenever-wherever-free-choice-concession/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/english-whatever-whenever-wherever-free-choice-concession/"
+   ],
    "fingerprint": "93fde2a34b1e592e",
    "published_at": "2026-12-24T21:46:00Z",
-   "status": "pass",
+   "status": "fail",
    "title": "English Whatever Whenever and Wherever for Free Choice and Concession"
   },
   "english-wish-if-only-regret-unreal-present-past": {
@@ -105136,7 +105250,7 @@
   },
   "entropy-change-bicycle-wheel-temporal-variability": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/entropy-change-bicycle-wheel-temporal-variability/",
-   "checked_at": "2026-12-29T02:23:50Z",
+   "checked_at": "2026-12-29T02:41:22Z",
    "discipline": "Dragonfly Physics",
    "errors": [],
    "fingerprint": "bcbe912a67e0aab9",
@@ -105146,7 +105260,7 @@
   },
   "entropy-change-led-lamp-concentration-dependence": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/entropy-change-led-lamp-concentration-dependence/",
-   "checked_at": "2026-12-29T02:23:50Z",
+   "checked_at": "2026-12-29T02:41:22Z",
    "discipline": "Dragonfly Physics",
    "errors": [],
    "fingerprint": "13160e6c0c0531a6",
@@ -106878,12 +106992,15 @@
   },
   "espionage-network-design-handlers-dead-drops-double-agents": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/espionage-network-design-handlers-dead-drops-double-agents/",
-   "checked_at": "2026-12-29T02:34:18Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Game",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/espionage-network-design-handlers-dead-drops-double-agents/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/espionage-network-design-handlers-dead-drops-double-agents/"
+   ],
    "fingerprint": "43bf39586692266e",
    "published_at": "2026-12-24T21:53:46Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Espionage Network Design: Handlers, Dead Drops and Double Agents"
   },
   "esports-arenas-and-urban-development-venues-tourism-and-city-branding": {
@@ -115711,12 +115828,15 @@
   },
   "firefighting-simulation-design-water-pressure-backdraft-risk-crew-safety": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/firefighting-simulation-design-water-pressure-backdraft-risk-crew-safety/",
-   "checked_at": "2026-12-29T02:34:18Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Game",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/firefighting-simulation-design-water-pressure-backdraft-risk-crew-safety/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/firefighting-simulation-design-water-pressure-backdraft-risk-crew-safety/"
+   ],
    "fingerprint": "c1fcecc46056084f",
    "published_at": "2026-12-24T21:53:46Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Firefighting Simulation Design: Water Pressure, Backdraft Risk and Crew Safety"
   },
   "firefly-flash-synchrony-emerging-from-coupled-oscillators": {
@@ -117666,22 +117786,28 @@
   },
   "fluid-viscosity-guitar-string-pressure-dependence": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/fluid-viscosity-guitar-string-pressure-dependence/",
-   "checked_at": "2026-12-29T02:29:03Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Physics",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/fluid-viscosity-guitar-string-pressure-dependence/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/fluid-viscosity-guitar-string-pressure-dependence/"
+   ],
    "fingerprint": "ca215147b8765b3d",
    "published_at": "2026-12-25T00:46:00Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Fluid viscosity in guitar string: pressure dependence"
   },
   "fluid-viscosity-satellite-orbit-temporal-variability": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/fluid-viscosity-satellite-orbit-temporal-variability/",
-   "checked_at": "2026-12-29T02:29:03Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Physics",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/fluid-viscosity-satellite-orbit-temporal-variability/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/fluid-viscosity-satellite-orbit-temporal-variability/"
+   ],
    "fingerprint": "c4c0453c2bde4b72",
    "published_at": "2026-12-25T00:42:00Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Fluid viscosity in satellite orbit: temporal variability"
   },
   "fluorescein-dye-tracing-a-leak-through-a-cracked-aquarium-seal": {
@@ -117866,12 +117992,15 @@
   },
   "foam-swords-real-fields-live-action-roleplay-festivals": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/foam-swords-real-fields-live-action-roleplay-festivals/",
-   "checked_at": "2026-12-29T02:34:18Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Game",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/foam-swords-real-fields-live-action-roleplay-festivals/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/foam-swords-real-fields-live-action-roleplay-festivals/"
+   ],
    "fingerprint": "187921f722239ee6",
    "published_at": "2026-12-24T21:53:41Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Foam Swords, Real Fields: Live-Action Roleplay Festivals, Costume Towns and Immersive Play"
   },
   "focal-loss-for-rare-bird-call-detection-in-dawn-chorus-recordings": {
@@ -121456,12 +121585,15 @@
   },
   "french-fifth-republic-de-gaulle-constitution-welfare-integration-and-contested-memory": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/french-fifth-republic-de-gaulle-constitution-welfare-integration-and-contested-memory/",
-   "checked_at": "2026-12-29T02:29:03Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly History",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/french-fifth-republic-de-gaulle-constitution-welfare-integration-and-contested-memory/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/french-fifth-republic-de-gaulle-constitution-welfare-integration-and-contested-memory/"
+   ],
    "fingerprint": "5e5eeb80e7ebd91a",
    "published_at": "2026-12-24T22:30:00Z",
-   "status": "pass",
+   "status": "fail",
    "title": "French Fifth Republic de Gaulle constitution: welfare integration and contested memory"
   },
   "french-gabelle-salt-tax-monopoly-smuggling-fiscal-revolt-1548-1790": {
@@ -121854,12 +121986,15 @@
   },
   "friedmann-equations-matter-radiation-eras-cosmological-parameters-degeneracies-and-survey-evidence": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/friedmann-equations-matter-radiation-eras-cosmological-parameters-degeneracies-and-survey-evidence/",
-   "checked_at": "2026-12-29T02:29:03Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Physics",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/friedmann-equations-matter-radiation-eras-cosmological-parameters-degeneracies-and-survey-evidence/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/friedmann-equations-matter-radiation-eras-cosmological-parameters-degeneracies-and-survey-evidence/"
+   ],
    "fingerprint": "f5fda922a2085b5e",
    "published_at": "2026-12-24T22:00:00Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Friedmann equations matter radiation eras: cosmological parameters degeneracies and survey evidence"
   },
   "friel-dancing-lughnasa-mundy-sisters-radio": {
@@ -122181,12 +122316,15 @@
   },
   "front-line-community-managers-official-discords-patch-communication-trust": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/front-line-community-managers-official-discords-patch-communication-trust/",
-   "checked_at": "2026-12-29T02:34:18Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Game",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/front-line-community-managers-official-discords-patch-communication-trust/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/front-line-community-managers-official-discords-patch-communication-trust/"
+   ],
    "fingerprint": "b1ef9999fbcd754f",
    "published_at": "2026-12-24T21:48:52Z",
-   "status": "pass",
+   "status": "fail",
    "title": "On the Front Line: Community Managers, Official Discords and Patch Communication in Live Games"
   },
   "fronted-negative-phrases-auxiliary-reversal-and-rhetorical-emphasis-in-oratory": {
@@ -123886,7 +124024,7 @@
   },
   "game-avatar-economy-extension-programmes-methods-and-evidence-325": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/game-avatar-economy-extension-programmes-methods-and-evidence-325/",
-   "checked_at": "2026-12-29T02:23:50Z",
+   "checked_at": "2026-12-29T02:41:22Z",
    "discipline": "Dragonfly Game",
    "errors": [],
    "fingerprint": "af683501e3cf16d7",
@@ -123948,7 +124086,7 @@
   },
   "game-challenge-crafting-secondary-schools-theory-and-application-351": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/game-challenge-crafting-secondary-schools-theory-and-application-351/",
-   "checked_at": "2026-12-29T02:23:50Z",
+   "checked_at": "2026-12-29T02:41:22Z",
    "discipline": "Dragonfly Game",
    "errors": [],
    "fingerprint": "38121c1734c56492",
@@ -123994,7 +124132,7 @@
   },
   "game-difficulty-combat-adult-education-design-and-evaluation-378": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/game-difficulty-combat-adult-education-design-and-evaluation-378/",
-   "checked_at": "2026-12-29T02:23:50Z",
+   "checked_at": "2026-12-29T02:41:22Z",
    "discipline": "Dragonfly Game",
    "errors": [],
    "fingerprint": "4ae5b183125e3104",
@@ -124112,7 +124250,7 @@
   },
   "game-simulation-crafting-university-classrooms-challenges-and-responses-364": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/game-simulation-crafting-university-classrooms-challenges-and-responses-364/",
-   "checked_at": "2026-12-29T02:23:50Z",
+   "checked_at": "2026-12-29T02:41:22Z",
    "discipline": "Dragonfly Game",
    "errors": [],
    "fingerprint": "90d4ce8f314c183a",
@@ -124161,7 +124299,7 @@
   },
   "game-tutorial-economy-independent-study-history-and-development-338": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/game-tutorial-economy-independent-study-history-and-development-338/",
-   "checked_at": "2026-12-29T02:23:50Z",
+   "checked_at": "2026-12-29T02:41:22Z",
    "discipline": "Dragonfly Game",
    "errors": [],
    "fingerprint": "56fe3b8de6a5c30a",
@@ -127377,12 +127515,15 @@
   },
   "ghost-racing-asynchronous-rivals-time-trial-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/ghost-racing-asynchronous-rivals-time-trial-design/",
-   "checked_at": "2026-12-29T02:34:18Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Game",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/ghost-racing-asynchronous-rivals-time-trial-design/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/ghost-racing-asynchronous-rivals-time-trial-design/"
+   ],
    "fingerprint": "aea4fcd4b2f64489",
    "published_at": "2026-12-24T21:51:08Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Racing a recording: ghost rivals, stored laps, and honest time trials"
   },
   "ghost-replay-rival-distance-delta-feedback-restart-economy-racing-game-design": {
@@ -128580,12 +128721,15 @@
   },
   "glasgow-tenement-close-cleaning-rotas": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/glasgow-tenement-close-cleaning-rotas/",
-   "checked_at": "2026-12-29T02:36:00Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/glasgow-tenement-close-cleaning-rotas/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/glasgow-tenement-close-cleaning-rotas/"
+   ],
    "fingerprint": "d4fac879d8e4b8de",
    "published_at": "2026-12-24T21:47:03Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Tenement Close Cleaning Rotas and Neighbour Obligation in Glasgow"
   },
   "glass-eel-fishers-setting-fyke-nets-where-a-tidal-creek-narrows-at-night": {
@@ -132245,12 +132389,15 @@
   },
   "gravity-flipping-puzzles-in-location-based-mobile-games-when-mastery-plateaus-invite": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/gravity-flipping-puzzles-in-location-based-mobile-games-when-mastery-plateaus-invite/",
-   "checked_at": "2026-12-29T02:29:03Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Game",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/gravity-flipping-puzzles-in-location-based-mobile-games-when-mastery-plateaus-invite/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/gravity-flipping-puzzles-in-location-based-mobile-games-when-mastery-plateaus-invite/"
+   ],
    "fingerprint": "000b4bf80dc7ee79",
    "published_at": "2026-12-24T23:40:00Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Gravity flipping puzzles in location based mobile games: When mastery plateaus invite experimentation"
   },
   "gravity-surveys-subsurface-density-mapping": {
@@ -137447,7 +137594,7 @@
   },
   "harmonic-oscillation-medical-ultrasound-probe-frequency-response": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/harmonic-oscillation-medical-ultrasound-probe-frequency-response/",
-   "checked_at": "2026-12-29T02:23:50Z",
+   "checked_at": "2026-12-29T02:41:22Z",
    "discipline": "Dragonfly Physics",
    "errors": [],
    "fingerprint": "adaa66f6ed327364",
@@ -137457,7 +137604,7 @@
   },
   "harmonic-oscillation-power-transformer-detection-limits": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/harmonic-oscillation-power-transformer-detection-limits/",
-   "checked_at": "2026-12-29T02:23:50Z",
+   "checked_at": "2026-12-29T02:41:22Z",
    "discipline": "Dragonfly Physics",
    "errors": [],
    "fingerprint": "b0d88d0762ad16c7",
@@ -137904,12 +138051,15 @@
   },
   "havana-bicitaxi-drivers-tourist-routes-licences": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/havana-bicitaxi-drivers-tourist-routes-licences/",
-   "checked_at": "2026-12-29T02:36:00Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/havana-bicitaxi-drivers-tourist-routes-licences/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/havana-bicitaxi-drivers-tourist-routes-licences/"
+   ],
    "fingerprint": "f310bde5a3061d36",
    "published_at": "2026-12-24T21:47:03Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Bicitaxi Drivers, Tourist Routes and Licences in Havana"
   },
   "having-the-roof-mended-before-winter-in-arrangements-with-local-builders": {
@@ -137940,12 +138090,15 @@
   },
   "hawaii-outrigger-canoe-clubs-ohana-crews": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/hawaii-outrigger-canoe-clubs-ohana-crews/",
-   "checked_at": "2026-12-29T02:36:00Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/hawaii-outrigger-canoe-clubs-ohana-crews/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/hawaii-outrigger-canoe-clubs-ohana-crews/"
+   ],
    "fingerprint": "cfc80bcbcb70c9ed",
    "published_at": "2026-12-24T21:47:03Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Outrigger Canoe Clubs and Ohana Crews in Hawaii"
   },
   "hawaiian-ahupuaa-land-divisions-and-fishpond-labour-at-heeia": {
@@ -138908,12 +139061,15 @@
   },
   "hedda-gabler-pistols-lovborg-manuscript-ibsen": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/hedda-gabler-pistols-lovborg-manuscript-ibsen/",
-   "checked_at": "2026-12-29T02:34:18Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Literature",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/hedda-gabler-pistols-lovborg-manuscript-ibsen/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/hedda-gabler-pistols-lovborg-manuscript-ibsen/"
+   ],
    "fingerprint": "2c1f64bf485c844f",
    "published_at": "2026-12-24T21:51:00Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Hedda Gabler and the Aesthetics of Destruction: Pistols, Manuscripts, and a Beautiful Death"
   },
   "hedeby-birka-emporia-baltic-trade-800-1050": {
@@ -141508,12 +141664,15 @@
   },
   "hitbox-visualisation-tools-in-game-jam-prototypes-how-tutorial-design-transfers-to-mastery": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/hitbox-visualisation-tools-in-game-jam-prototypes-how-tutorial-design-transfers-to-mastery/",
-   "checked_at": "2026-12-29T02:29:03Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Game",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/hitbox-visualisation-tools-in-game-jam-prototypes-how-tutorial-design-transfers-to-mastery/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/hitbox-visualisation-tools-in-game-jam-prototypes-how-tutorial-design-transfers-to-mastery/"
+   ],
    "fingerprint": "ad21306913e9b0d4",
    "published_at": "2026-12-24T22:27:00Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Hitbox visualisation tools in game jam prototypes: How tutorial design transfers to mastery"
   },
   "hitchin-system-geometry-and-support-theorems-over-unitary-groups": {
@@ -147328,12 +147487,15 @@
   },
   "iceland-knitting-circles-lopapeysa-sweaters": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/iceland-knitting-circles-lopapeysa-sweaters/",
-   "checked_at": "2026-12-29T02:39:10Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/iceland-knitting-circles-lopapeysa-sweaters/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/iceland-knitting-circles-lopapeysa-sweaters/"
+   ],
    "fingerprint": "fe177af70601da52",
    "published_at": "2026-12-24T21:47:03Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Knitting Circles and Lopapeysa Sweaters in Iceland"
   },
   "iceland-volcanic-eruptions-ash-aviation-tourism-hazard-management": {
@@ -153577,12 +153739,15 @@
   },
   "istanbul-hamam-attendants-tellak-bathing-rituals": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/istanbul-hamam-attendants-tellak-bathing-rituals/",
-   "checked_at": "2026-12-29T02:39:10Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/istanbul-hamam-attendants-tellak-bathing-rituals/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/istanbul-hamam-attendants-tellak-bathing-rituals/"
+   ],
    "fingerprint": "34ea8f8db3c7b7ce",
    "published_at": "2026-12-24T21:47:03Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Hamam Attendants and Bathing Rituals in Istanbul"
   },
   "istanbul-seismic-urban-renewal": {
@@ -154046,12 +154211,15 @@
   },
   "jakarta-ojek-online-basecamp-driver-shelter": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/jakarta-ojek-online-basecamp-driver-shelter/",
-   "checked_at": "2026-12-29T02:39:10Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/jakarta-ojek-online-basecamp-driver-shelter/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/jakarta-ojek-online-basecamp-driver-shelter/"
+   ],
    "fingerprint": "b279b996dac92e12",
    "published_at": "2026-12-24T21:47:03Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Ojek Online Basecamps and Driver Shelter in Jakarta"
   },
   "jake-barnes-and-brett-ashley-parting-in-a-taxi-through-madrid-streets": {
@@ -154316,12 +154484,15 @@
   },
   "japan-village-ko-funeral-mutual-aid": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/japan-village-ko-funeral-mutual-aid/",
-   "checked_at": "2026-12-29T02:39:10Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/japan-village-ko-funeral-mutual-aid/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/japan-village-ko-funeral-mutual-aid/"
+   ],
    "fingerprint": "6f9ffa0d2a5bf7ba",
    "published_at": "2026-12-24T21:47:03Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Village Ko Associations and Funeral Mutual Aid in Japan"
   },
   "japanese-american-internment": {
@@ -154889,12 +155060,15 @@
   },
   "johannesburg-minibus-taxi-rank-marshals-queues": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/johannesburg-minibus-taxi-rank-marshals-queues/",
-   "checked_at": "2026-12-29T02:39:10Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/johannesburg-minibus-taxi-rank-marshals-queues/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/johannesburg-minibus-taxi-rank-marshals-queues/"
+   ],
    "fingerprint": "19599e7622cb2031",
    "published_at": "2026-12-24T21:47:03Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Minibus Taxi Rank Marshals and Queue Order in Johannesburg"
   },
   "john-damascene-icons-dialectic-knowledge": {
@@ -156593,12 +156767,15 @@
   },
   "karachi-edhi-ambulance-drivers-volunteer-network": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/karachi-edhi-ambulance-drivers-volunteer-network/",
-   "checked_at": "2026-12-29T02:39:10Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/karachi-edhi-ambulance-drivers-volunteer-network/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/karachi-edhi-ambulance-drivers-volunteer-network/"
+   ],
    "fingerprint": "0486aa69033c9236",
    "published_at": "2026-12-24T21:47:03Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Edhi Ambulance Drivers and Volunteer Welfare in Karachi"
   },
   "karachi-heat-urban-vulnerability": {
@@ -157199,12 +157376,15 @@
   },
   "keeping-cabinets-alive-arcade-repair-technicians-spare-parts-maintenance": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/keeping-cabinets-alive-arcade-repair-technicians-spare-parts-maintenance/",
-   "checked_at": "2026-12-29T02:34:18Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Game",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/keeping-cabinets-alive-arcade-repair-technicians-spare-parts-maintenance/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/keeping-cabinets-alive-arcade-repair-technicians-spare-parts-maintenance/"
+   ],
    "fingerprint": "d0e72b6e2710d80c",
    "published_at": "2026-12-24T21:48:52Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Keeping Cabinets Alive: Arcade Repair Technicians, Spare Parts and the Maintenance Economy of Retro Play"
   },
   "keeping-houseplants-alive-for-a-travelling-friend-and-reporting-a-death": {
@@ -157897,22 +158077,28 @@
   },
   "kibbutz-children-houses-communal-sleeping-israel": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/kibbutz-children-houses-communal-sleeping-israel/",
-   "checked_at": "2026-12-29T02:39:10Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/kibbutz-children-houses-communal-sleeping-israel/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/kibbutz-children-houses-communal-sleeping-israel/"
+   ],
    "fingerprint": "15c00adeefa717d9",
    "published_at": "2026-12-24T21:47:03Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Kibbutz Children Houses and Communal Sleeping in Israel"
   },
   "kibera-merry-go-round-savings-groups-nairobi": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/kibera-merry-go-round-savings-groups-nairobi/",
-   "checked_at": "2026-12-29T02:39:10Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/kibera-merry-go-round-savings-groups-nairobi/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/kibera-merry-go-round-savings-groups-nairobi/"
+   ],
    "fingerprint": "4f1d4fcd7ef05322",
    "published_at": "2026-12-24T21:47:03Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Merry-Go-Round Savings Groups in Kibera, Nairobi"
   },
   "kibo-summit-ice-cap-thinning-and-crater-ash-on-kilimanjaro": {
@@ -158392,12 +158578,15 @@
   },
   "kingston-sound-system-selectors-dancehall-credibility": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/kingston-sound-system-selectors-dancehall-credibility/",
-   "checked_at": "2026-12-29T02:39:10Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/kingston-sound-system-selectors-dancehall-credibility/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/kingston-sound-system-selectors-dancehall-credibility/"
+   ],
    "fingerprint": "2d8a2a36b7ef0989",
    "published_at": "2026-12-24T21:47:03Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Sound System Selectors and Dancehall Credibility in Kingston"
   },
   "kinkajou-night-canopy-nectar-pollination-and-seed-dispersal": {
@@ -159282,12 +159471,15 @@
   },
   "kolkata-hand-pulled-rickshaw-wallahs-union": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/kolkata-hand-pulled-rickshaw-wallahs-union/",
-   "checked_at": "2026-12-29T02:39:10Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/kolkata-hand-pulled-rickshaw-wallahs-union/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/kolkata-hand-pulled-rickshaw-wallahs-union/"
+   ],
    "fingerprint": "352bc0d4369b4ab6",
    "published_at": "2026-12-24T21:47:03Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Hand-Pulled Rickshaw Wallahs and Union Politics in Kolkata"
   },
   "kolmogorov-cascade-turbulent-energy-spectrum": {
@@ -159458,12 +159650,15 @@
   },
   "korea-gye-rotating-credit-associations-trust": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/korea-gye-rotating-credit-associations-trust/",
-   "checked_at": "2026-12-29T02:39:10Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/korea-gye-rotating-credit-associations-trust/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/korea-gye-rotating-credit-associations-trust/"
+   ],
    "fingerprint": "fff4a2d8451d1c67",
    "published_at": "2026-12-24T21:47:03Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Gye Rotating Credit Associations and Trust in Korea"
   },
   "korean-armistice-panmunjom-1953-prisoner-repatriation-divided-peninsula": {
@@ -159823,12 +160018,15 @@
   },
   "kuala-lumpur-mamak-stalls-night-sociability": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/kuala-lumpur-mamak-stalls-night-sociability/",
-   "checked_at": "2026-12-29T02:39:10Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/kuala-lumpur-mamak-stalls-night-sociability/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/kuala-lumpur-mamak-stalls-night-sociability/"
+   ],
    "fingerprint": "96bd453a6ca61719",
    "published_at": "2026-12-24T21:47:03Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Mamak Stalls and Night Sociability in Kuala Lumpur"
   },
   "kubota-leopoldt-interpolation-and-bernoulli-numbers-at-negative-integers": {
@@ -160546,12 +160744,15 @@
   },
   "lagos-danfo-conductors-agbero-park-touts": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/lagos-danfo-conductors-agbero-park-touts/",
-   "checked_at": "2026-12-29T02:39:10Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/lagos-danfo-conductors-agbero-park-touts/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/lagos-danfo-conductors-agbero-park-touts/"
+   ],
    "fingerprint": "ad615c25eee72b56",
    "published_at": "2026-12-24T21:47:03Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Danfo Conductors, Agbero and Motor Park Order in Lagos"
   },
   "lagrangian-mechanics-action-principle": {
@@ -160569,12 +160770,15 @@
   },
   "lahore-akhara-wrestlers-pahalwan-diet-discipline": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/lahore-akhara-wrestlers-pahalwan-diet-discipline/",
-   "checked_at": "2026-12-29T02:39:10Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/lahore-akhara-wrestlers-pahalwan-diet-discipline/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/lahore-akhara-wrestlers-pahalwan-diet-discipline/"
+   ],
    "fingerprint": "953a14f8624f5d79",
    "published_at": "2026-12-24T21:47:03Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Akhara Wrestlers and Pahalwan Discipline in Lahore"
   },
   "lake-baikal-warming-endemic-species-shoreline-development": {
@@ -160931,12 +161135,15 @@
   },
   "lancaster-amish-rumspringa-youth-choices": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/lancaster-amish-rumspringa-youth-choices/",
-   "checked_at": "2026-12-29T02:39:10Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/lancaster-amish-rumspringa-youth-choices/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/lancaster-amish-rumspringa-youth-choices/"
+   ],
    "fingerprint": "11f9a66ab2ea24f2",
    "published_at": "2026-12-24T21:47:03Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Amish Rumspringa and Youth Choices in Lancaster County"
   },
   "lancaster-house-agreement-1979-rhodesia-zimbabwe-transition": {
@@ -161886,12 +162093,15 @@
   },
   "las-vegas-casino-dealers-tip-pooling-control": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/las-vegas-casino-dealers-tip-pooling-control/",
-   "checked_at": "2026-12-29T02:39:10Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/las-vegas-casino-dealers-tip-pooling-control/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/las-vegas-casino-dealers-tip-pooling-control/"
+   ],
    "fingerprint": "e85e337ecf8b51df",
    "published_at": "2026-12-24T21:47:03Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Casino Dealers, Tip Pooling and Emotional Control in Las Vegas"
   },
   "laser-absorption-atmospheric-monitoring": {
@@ -164675,7 +164885,7 @@
   },
   "lens-imaging-telescope-mirror-concentration-dependence": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/lens-imaging-telescope-mirror-concentration-dependence/",
-   "checked_at": "2026-12-29T02:23:50Z",
+   "checked_at": "2026-12-29T02:41:22Z",
    "discipline": "Dragonfly Physics",
    "errors": [],
    "fingerprint": "4db88e648f659720",
@@ -171864,12 +172074,15 @@
   },
   "magnetic-induction-heat-engine-scale-up-constraints": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/magnetic-induction-heat-engine-scale-up-constraints/",
-   "checked_at": "2026-12-29T02:29:03Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Physics",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/magnetic-induction-heat-engine-scale-up-constraints/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/magnetic-induction-heat-engine-scale-up-constraints/"
+   ],
    "fingerprint": "2d0f17d9a43942f0",
    "published_at": "2026-12-25T00:45:00Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Magnetic induction in heat engine: scale-up constraints"
   },
   "magnetic-knife-strip-holding-blade-friction-kitchen-wall": {
@@ -177623,7 +177836,7 @@
   },
   "mechanical-resonance-heat-engine-modelling-assumptions": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/mechanical-resonance-heat-engine-modelling-assumptions/",
-   "checked_at": "2026-12-29T02:23:50Z",
+   "checked_at": "2026-12-29T02:41:22Z",
    "discipline": "Dragonfly Physics",
    "errors": [],
    "fingerprint": "330c3cce0cffa655",
@@ -177633,7 +177846,7 @@
   },
   "mechanical-resonance-optical-fibre-measurement-uncertainty": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/mechanical-resonance-optical-fibre-measurement-uncertainty/",
-   "checked_at": "2026-12-29T02:23:50Z",
+   "checked_at": "2026-12-29T02:41:22Z",
    "discipline": "Dragonfly Physics",
    "errors": [],
    "fingerprint": "2ee1343d1f537daf",
@@ -178750,12 +178963,15 @@
   },
   "memoirs-militia-sergeant-leonardo-rio-almeida": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/memoirs-militia-sergeant-leonardo-rio-almeida/",
-   "checked_at": "2026-12-29T02:34:18Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Literature",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/memoirs-militia-sergeant-leonardo-rio-almeida/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/memoirs-militia-sergeant-leonardo-rio-almeida/"
+   ],
    "fingerprint": "1f4a8a717001fe4a",
    "published_at": "2026-12-24T21:51:00Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Memoirs of a Militia Sergeant and the Rio of Favours: Leonardo, Patronage, and the Comic Picaresque"
   },
   "memorial-gardeners-planting-choices-care-places-loss": {
@@ -182539,12 +182755,15 @@
   },
   "minesweeper-chord-clicking-in-tabletop-miniature-wargames-how-scoring-systems-reward-cautious-play": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/minesweeper-chord-clicking-in-tabletop-miniature-wargames-how-scoring-systems-reward-cautious-play/",
-   "checked_at": "2026-12-29T02:29:03Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Game",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/minesweeper-chord-clicking-in-tabletop-miniature-wargames-how-scoring-systems-reward-cautious-play/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/minesweeper-chord-clicking-in-tabletop-miniature-wargames-how-scoring-systems-reward-cautious-play/"
+   ],
    "fingerprint": "1cf1a81ec2e5055b",
    "published_at": "2026-12-24T23:59:00Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Minesweeper chord clicking in tabletop miniature wargames: How scoring systems reward cautious play"
   },
   "ming-dynasty-porcelain-kilns-cobalt-imports-and-export-crates-at-jingdezhen": {
@@ -185551,12 +185770,15 @@
   },
   "morte-vida-severina-severino-drought-cabral": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/morte-vida-severina-severino-drought-cabral/",
-   "checked_at": "2026-12-29T02:29:03Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Literature",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/morte-vida-severina-severino-drought-cabral/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/morte-vida-severina-severino-drought-cabral/"
+   ],
    "fingerprint": "b10c0b2792b742bd",
    "published_at": "2026-12-24T21:55:28Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Morte e Vida Severina and the River of Death: Severino, Drought, and Birth in Joao Cabral"
   },
   "mortgage-loans-mechanisms-general-knowledge": {
@@ -187810,12 +188032,15 @@
   },
   "museum-curation-design-exhibition-loans-visitor-attention-institutional-prestige": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/museum-curation-design-exhibition-loans-visitor-attention-institutional-prestige/",
-   "checked_at": "2026-12-29T02:34:18Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Game",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/museum-curation-design-exhibition-loans-visitor-attention-institutional-prestige/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/museum-curation-design-exhibition-loans-visitor-attention-institutional-prestige/"
+   ],
    "fingerprint": "d034f06f8ac44a62",
    "published_at": "2026-12-24T21:53:46Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Museum Curation Design: Exhibition Loans, Visitor Attention and Institutional Prestige"
   },
   "museum-curators-colonial-objects-labels-that-admit-violent-histories": {
@@ -189426,12 +189651,15 @@
   },
   "napoleonic-code-legal-export-revolution-reform-and-counter-revolution": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/napoleonic-code-legal-export-revolution-reform-and-counter-revolution/",
-   "checked_at": "2026-12-29T02:29:03Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly History",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/napoleonic-code-legal-export-revolution-reform-and-counter-revolution/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/napoleonic-code-legal-export-revolution-reform-and-counter-revolution/"
+   ],
    "fingerprint": "66e3ca2924a49c68",
    "published_at": "2026-12-24T22:30:00Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Napoleonic code legal export: revolution reform and counter-revolution"
   },
   "narcissistic-numbers-digit-multiset-census-ten-digits": {
@@ -190251,12 +190479,15 @@
   },
   "necromancy-summoning-design-minion-control-corpse-economy-command-limits": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/necromancy-summoning-design-minion-control-corpse-economy-command-limits/",
-   "checked_at": "2026-12-29T02:36:00Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Game",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/necromancy-summoning-design-minion-control-corpse-economy-command-limits/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/necromancy-summoning-design-minion-control-corpse-economy-command-limits/"
+   ],
    "fingerprint": "8c6b8184482f57c0",
    "published_at": "2026-12-24T21:48:43Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Necromancy Summoning Design: Minion Control, Corpse Economy and Command Limits"
   },
   "necroposting-revived-old-posts-portuguese-forums": {
@@ -195063,12 +195294,15 @@
   },
   "nuclear-binding-heat-engine-kinetic-versus-thermodynamic-control": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/nuclear-binding-heat-engine-kinetic-versus-thermodynamic-control/",
-   "checked_at": "2026-12-29T02:29:03Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Physics",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/nuclear-binding-heat-engine-kinetic-versus-thermodynamic-control/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/nuclear-binding-heat-engine-kinetic-versus-thermodynamic-control/"
+   ],
    "fingerprint": "69f06e12e6092c7b",
    "published_at": "2026-12-25T00:28:40Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Nuclear binding energy in heat engine: kinetic versus thermodynamic control"
   },
   "nuclear-breakup-fragment-angular-momentum-and-isomeric-yield-ratios": {
@@ -196695,12 +196929,15 @@
   },
   "oedipus-rex-oracle-investigation-blindness-sophocles": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/oedipus-rex-oracle-investigation-blindness-sophocles/",
-   "checked_at": "2026-12-29T02:39:10Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Literature",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/oedipus-rex-oracle-investigation-blindness-sophocles/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/oedipus-rex-oracle-investigation-blindness-sophocles/"
+   ],
    "fingerprint": "3cb9b105934104c0",
    "published_at": "2026-12-24T21:46:25Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Oedipus Rex and the Investigation That Convicts the King: Oracle, Evidence, and Blindness in Sophocles"
   },
   "oeste-de-minas-railway-narrow-gauge-interior-brazil-1881-1930": {
@@ -198906,12 +199143,15 @@
   },
   "opportunity-attacks-in-melee-in-farming-simulation-games-how-narrative-framing-colours-mechanical": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/opportunity-attacks-in-melee-in-farming-simulation-games-how-narrative-framing-colours-mechanical/",
-   "checked_at": "2026-12-29T02:29:03Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Game",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/opportunity-attacks-in-melee-in-farming-simulation-games-how-narrative-framing-colours-mechanical/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/opportunity-attacks-in-melee-in-farming-simulation-games-how-narrative-framing-colours-mechanical/"
+   ],
    "fingerprint": "84f402fa2e840035",
    "published_at": "2026-12-24T22:26:00Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Opportunity attacks in melee in farming simulation games: How narrative framing colours mechanical choices"
   },
   "opposition-connective-editorial-argument-pivot-review": {
@@ -202541,12 +202781,15 @@
   },
   "painting-tables-miniature-wargaming-model-shops-hobby-economy": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/painting-tables-miniature-wargaming-model-shops-hobby-economy/",
-   "checked_at": "2026-12-29T02:34:18Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Game",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/painting-tables-miniature-wargaming-model-shops-hobby-economy/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/painting-tables-miniature-wargaming-model-shops-hobby-economy/"
+   ],
    "fingerprint": "f1b622be05e09585",
    "published_at": "2026-12-24T21:48:52Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Painting Tables: Miniature Wargaming, Model Shops and the Hobby Economy of Tiny Armies"
   },
   "painting-the-fence-red-in-resultative-clauses-on-a-home-repair-show": {
@@ -210495,7 +210738,7 @@
   },
   "photoelectric-effect-battery-charger-energy-cost": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/photoelectric-effect-battery-charger-energy-cost/",
-   "checked_at": "2026-12-29T02:23:50Z",
+   "checked_at": "2026-12-29T02:41:22Z",
    "discipline": "Dragonfly Physics",
    "errors": [],
    "fingerprint": "cb504cda755a0bc9",
@@ -220697,12 +220940,15 @@
   },
   "prison-management-design-cell-blocks-rehabilitation-programmes-riot-risk": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/prison-management-design-cell-blocks-rehabilitation-programmes-riot-risk/",
-   "checked_at": "2026-12-29T02:34:18Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Game",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/prison-management-design-cell-blocks-rehabilitation-programmes-riot-risk/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/prison-management-design-cell-blocks-rehabilitation-programmes-riot-risk/"
+   ],
    "fingerprint": "be7d0d95e3f49d79",
    "published_at": "2026-12-24T21:53:46Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Prison Management Design: Cell Blocks, Rehabilitation Programmes and Riot Risk"
   },
   "prison-visiting-hall-table-allocation-kinship-surveillance-sociology": {
@@ -221479,12 +221725,15 @@
   },
   "projectile-motion-aircraft-wing-energy-cost": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/projectile-motion-aircraft-wing-energy-cost/",
-   "checked_at": "2026-12-29T02:29:03Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Physics",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/projectile-motion-aircraft-wing-energy-cost/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/projectile-motion-aircraft-wing-energy-cost/"
+   ],
    "fingerprint": "bbe2e79731a9b65c",
    "published_at": "2026-12-25T00:39:40Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Projectile motion in aircraft wing: energy cost"
   },
   "projectionists-rewinding-burnt-reels-after-the-last-show-empties-stalls": {
@@ -228186,12 +228435,15 @@
   },
   "random-encounter-tables-in-real-time-strategy-matches-how-sound-design-signals-danger-and-reward": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/random-encounter-tables-in-real-time-strategy-matches-how-sound-design-signals-danger-and-reward/",
-   "checked_at": "2026-12-29T02:29:03Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Game",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/random-encounter-tables-in-real-time-strategy-matches-how-sound-design-signals-danger-and-reward/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/random-encounter-tables-in-real-time-strategy-matches-how-sound-design-signals-danger-and-reward/"
+   ],
    "fingerprint": "66d9d3d93108017e",
    "published_at": "2026-12-24T23:26:00Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Random encounter tables in real time strategy matches: How sound design signals danger and reward"
   },
   "random-forests-predicting-machine-breakdowns-from-vibration-and-temperature-features": {
@@ -228248,12 +228500,15 @@
   },
   "random-treasure-generation-in-third-person-action-adventures-when-cooperation-masks-individual": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/random-treasure-generation-in-third-person-action-adventures-when-cooperation-masks-individual/",
-   "checked_at": "2026-12-29T02:29:03Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Game",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/random-treasure-generation-in-third-person-action-adventures-when-cooperation-masks-individual/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/random-treasure-generation-in-third-person-action-adventures-when-cooperation-masks-individual/"
+   ],
    "fingerprint": "543b01c70867f7a3",
    "published_at": "2026-12-24T22:49:00Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Random treasure generation in third person action adventures: When cooperation masks individual contribution"
   },
   "randomness-input-versus-output-luck-random-setup-against-random-resolution": {
@@ -229483,12 +229738,15 @@
   },
   "reading-the-board-backwards-reverse-planning-cooperative-puzzle-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/reading-the-board-backwards-reverse-planning-cooperative-puzzle-games/",
-   "checked_at": "2026-12-29T02:29:03Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Game",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/reading-the-board-backwards-reverse-planning-cooperative-puzzle-games/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/reading-the-board-backwards-reverse-planning-cooperative-puzzle-games/"
+   ],
    "fingerprint": "b39cd9931e8d546d",
    "published_at": "2026-12-24T23:51:37Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Reading the Board Backwards: Reverse Planning in Cooperative Puzzle Games"
   },
   "reading-the-patch-notes-version-histories-as-primary-sources-for-the": {
@@ -231032,12 +231290,15 @@
   },
   "reflection-optics-led-lamp-temporal-variability": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/reflection-optics-led-lamp-temporal-variability/",
-   "checked_at": "2026-12-29T02:29:03Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Physics",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/reflection-optics-led-lamp-temporal-variability/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/reflection-optics-led-lamp-temporal-variability/"
+   ],
    "fingerprint": "3a77dcc0bbf40556",
    "published_at": "2026-12-25T00:30:20Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Optical reflection in LED lamp: temporal variability"
   },
   "reflective-road-studs-retroreflection-and-night-guidance-at-pedestrian-crossings": {
@@ -231133,7 +231394,7 @@
   },
   "refraction-ship-hull-interference-effects": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/refraction-ship-hull-interference-effects/",
-   "checked_at": "2026-12-29T02:23:50Z",
+   "checked_at": "2026-12-29T02:41:22Z",
    "discipline": "Dragonfly Physics",
    "errors": [],
    "fingerprint": "314b2d397d0b818b",
@@ -234398,7 +234659,7 @@
   },
   "resistance-heating-solar-panel-detection-limits": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/resistance-heating-solar-panel-detection-limits/",
-   "checked_at": "2026-12-29T02:23:50Z",
+   "checked_at": "2026-12-29T02:41:22Z",
    "discipline": "Dragonfly Physics",
    "errors": [],
    "fingerprint": "d1c30b015b7f4f19",
@@ -250933,12 +251194,15 @@
   },
   "semiconductor-conduction-electric-motor-temperature-dependence": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/semiconductor-conduction-electric-motor-temperature-dependence/",
-   "checked_at": "2026-12-29T02:29:03Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Physics",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/semiconductor-conduction-electric-motor-temperature-dependence/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/semiconductor-conduction-electric-motor-temperature-dependence/"
+   ],
    "fingerprint": "941b1ef1549ac636",
    "published_at": "2026-12-25T00:49:00Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Semiconductor conduction in electric motor: temperature dependence"
   },
   "seminar-discussion-english-turn-taking-interruption-yielding-university": {
@@ -253045,12 +253309,15 @@
   },
   "shapeshifting-design-forms-abilities-identity-constraints-transformation": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/shapeshifting-design-forms-abilities-identity-constraints-transformation/",
-   "checked_at": "2026-12-29T02:36:00Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Game",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/shapeshifting-design-forms-abilities-identity-constraints-transformation/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/shapeshifting-design-forms-abilities-identity-constraints-transformation/"
+   ],
    "fingerprint": "7a4edaf9bb180b82",
    "published_at": "2026-12-24T21:48:43Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Shapeshifting Design: Forms, Abilities, Identity and Transformation Constraints"
   },
   "shaping-baguettes-and-proofing-them-in-a-linen-couche": {
@@ -256882,12 +257149,15 @@
   },
   "sixty-minutes-escape-rooms-puzzle-labour-location-play-businesses": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/sixty-minutes-escape-rooms-puzzle-labour-location-play-businesses/",
-   "checked_at": "2026-12-29T02:34:18Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Game",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/sixty-minutes-escape-rooms-puzzle-labour-location-play-businesses/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/sixty-minutes-escape-rooms-puzzle-labour-location-play-businesses/"
+   ],
    "fingerprint": "69b7986b2c410de4",
    "published_at": "2026-12-24T21:48:52Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Sixty Minutes to Escape: Escape Rooms, Puzzle Labour and Location-Based Play Businesses"
   },
   "size-changing-traversal-in-sports-simulation-leagues-how-memory-load-limits-strategic-depth": {
@@ -261282,12 +261552,15 @@
   },
   "somali-piracy-maritime-security-history-kingdoms-trade-and-material-culture": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/somali-piracy-maritime-security-history-kingdoms-trade-and-material-culture/",
-   "checked_at": "2026-12-29T02:29:03Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly History",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/somali-piracy-maritime-security-history-kingdoms-trade-and-material-culture/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/somali-piracy-maritime-security-history-kingdoms-trade-and-material-culture/"
+   ],
    "fingerprint": "891001f2e3ce4d4c",
    "published_at": "2026-12-24T22:30:00Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Somali piracy maritime security history: kingdoms trade and material culture"
   },
   "somali-xeer-customary-law-elders-compensation": {
@@ -265984,17 +266257,20 @@
   },
   "standing-waves-optical-fibre-pressure-dependence": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/standing-waves-optical-fibre-pressure-dependence/",
-   "checked_at": "2026-12-29T02:29:03Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Physics",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/standing-waves-optical-fibre-pressure-dependence/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/standing-waves-optical-fibre-pressure-dependence/"
+   ],
    "fingerprint": "d4f5fb15fef4f39d",
    "published_at": "2026-12-25T00:27:00Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Standing waves in optical fibre: pressure dependence"
   },
   "standing-waves-solar-panel-modelling-assumptions": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/standing-waves-solar-panel-modelling-assumptions/",
-   "checked_at": "2026-12-29T02:23:50Z",
+   "checked_at": "2026-12-29T02:41:22Z",
    "discipline": "Dragonfly Physics",
    "errors": [],
    "fingerprint": "fbd67d2ac175afb0",
@@ -270357,12 +270633,15 @@
   },
   "submarine-simulation-design-depth-sonar-oxygen-silent-running": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/submarine-simulation-design-depth-sonar-oxygen-silent-running/",
-   "checked_at": "2026-12-29T02:36:00Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Game",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/submarine-simulation-design-depth-sonar-oxygen-silent-running/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/submarine-simulation-design-depth-sonar-oxygen-silent-running/"
+   ],
    "fingerprint": "0b3e68249a7299d8",
    "published_at": "2026-12-24T21:48:43Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Submarine Simulation Design: Depth, Sonar, Oxygen and Silent Running"
   },
   "submarine-sonar-game-listening-for-wrecks-in-a-dark-trench": {
@@ -279493,12 +279772,15 @@
   },
   "the-payment-processor-veto-adult-indie-games-storefronts": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/the-payment-processor-veto-adult-indie-games-storefronts/",
-   "checked_at": "2026-12-29T02:34:18Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Game",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/the-payment-processor-veto-adult-indie-games-storefronts/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/the-payment-processor-veto-adult-indie-games-storefronts/"
+   ],
    "fingerprint": "98e68879da7a5a28",
    "published_at": "2026-12-24T21:53:41Z",
-   "status": "pass",
+   "status": "fail",
    "title": "The Payment Processor Veto: Adult Indie Games, Storefront Rules and Financial Censorship"
   },
   "the-personal-infinitive-in-para-eu-fazer-and-an-infinitive-that-carries-its-subject": {
@@ -279542,12 +279824,15 @@
   },
   "the-plague-oran-rieux-tarrou-solidarity-camus": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/the-plague-oran-rieux-tarrou-solidarity-camus/",
-   "checked_at": "2026-12-29T02:34:18Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Literature",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/the-plague-oran-rieux-tarrou-solidarity-camus/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/the-plague-oran-rieux-tarrou-solidarity-camus/"
+   ],
    "fingerprint": "b6dc6ba4253b7bed",
    "published_at": "2026-12-24T21:51:00Z",
-   "status": "pass",
+   "status": "fail",
    "title": "The Plague and the Chronicle of Solidarity: Rieux, Tarrou, and Decency in Oran"
   },
   "the-postcode-written-on-an-envelope-and-the-sorting-journey-of-an-ordinary-letter": {
@@ -280414,12 +280699,15 @@
   },
   "thermal-conduction-ocean-wave-buoy-concentration-dependence": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/thermal-conduction-ocean-wave-buoy-concentration-dependence/",
-   "checked_at": "2026-12-29T02:29:03Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Physics",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/thermal-conduction-ocean-wave-buoy-concentration-dependence/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/thermal-conduction-ocean-wave-buoy-concentration-dependence/"
+   ],
    "fingerprint": "e741b759ae659aa2",
    "published_at": "2026-12-25T00:30:40Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Thermal conduction in ocean wave buoy: concentration dependence"
   },
   "thermal-conductivity-anisotropy-in-black-phosphorus-under-uniaxial-strain": {
@@ -280486,17 +280774,20 @@
   },
   "thermal-radiation-conveyor-belt-spatial-heterogeneity": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/thermal-radiation-conveyor-belt-spatial-heterogeneity/",
-   "checked_at": "2026-12-29T02:29:03Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Physics",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/thermal-radiation-conveyor-belt-spatial-heterogeneity/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/thermal-radiation-conveyor-belt-spatial-heterogeneity/"
+   ],
    "fingerprint": "0764f21600470d22",
    "published_at": "2026-12-25T00:39:20Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Thermal radiation in conveyor belt: spatial heterogeneity"
   },
   "thermal-radiation-roller-coaster-temperature-dependence": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/thermal-radiation-roller-coaster-temperature-dependence/",
-   "checked_at": "2026-12-29T02:23:50Z",
+   "checked_at": "2026-12-29T02:41:22Z",
    "discipline": "Dragonfly Physics",
    "errors": [],
    "fingerprint": "51c9e60af1eda7f2",
@@ -293164,12 +293455,15 @@
   },
   "variables-data-types-casting-scope-program-state": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/variables-data-types-casting-scope-program-state/",
-   "checked_at": "2026-12-29T02:34:18Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/variables-data-types-casting-scope-program-state/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/variables-data-types-casting-scope-program-state/"
+   ],
    "fingerprint": "b40c6791380e9726",
    "published_at": "2026-12-24T21:54:27Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Variables, Data Types, Casting, Scope and Program State"
   },
   "variational-autoencoders-balancing-reconstruction-against-a-latent-prior": {
@@ -298953,7 +299247,7 @@
   },
   "wave-interference-optical-fibre-detection-limits": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/wave-interference-optical-fibre-detection-limits/",
-   "checked_at": "2026-12-29T02:23:50Z",
+   "checked_at": "2026-12-29T02:41:22Z",
    "discipline": "Dragonfly Physics",
    "errors": [],
    "fingerprint": "58f6f54a07665085",
@@ -301080,12 +301374,15 @@
   },
   "when-servers-close-end-of-service-farewell-events-player-mourning": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/when-servers-close-end-of-service-farewell-events-player-mourning/",
-   "checked_at": "2026-12-29T02:36:00Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Game",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/when-servers-close-end-of-service-farewell-events-player-mourning/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/when-servers-close-end-of-service-farewell-events-player-mourning/"
+   ],
    "fingerprint": "da9eab3451f1311a",
    "published_at": "2026-12-24T21:48:52Z",
-   "status": "pass",
+   "status": "fail",
    "title": "When Servers Close: End-of-Service Announcements, Farewell Events and Player Mourning in Online Games"
   },
   "when-three-sources-are-really-one-independence-checks-newsroom-allegation": {
@@ -306499,12 +306796,15 @@
   },
   "zoo-management-design-enclosures-breeding-visitor-flow-animal-welfare": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/zoo-management-design-enclosures-breeding-visitor-flow-animal-welfare/",
-   "checked_at": "2026-12-29T02:36:00Z",
+   "checked_at": "2026-12-28T12:00:31Z",
    "discipline": "Dragonfly Game",
-   "errors": [],
+   "errors": [
+    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/zoo-management-design-enclosures-breeding-visitor-flow-animal-welfare/article.json (missing article.json on the discipline page)",
+    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/zoo-management-design-enclosures-breeding-visitor-flow-animal-welfare/"
+   ],
    "fingerprint": "580dd5fb8ab9281b",
    "published_at": "2026-12-24T21:48:43Z",
-   "status": "pass",
+   "status": "fail",
    "title": "Zoo Management Design: Enclosures, Breeding, Visitor Flow and Animal Welfare"
   },
   "zoonotic-spillover-bat-reservoir-interface-risk": {

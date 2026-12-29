@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-28 23:39:10 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-28 23:41:22 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 24911
+- catalogo_total: 24914
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-28 23:39:10 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 21089
+- restantes: 21192
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 21089
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 21192
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS iceland-knitting-circles-lopapeysa-sweaters
-- titulo: Knitting Circles and Lopapeysa Sweaters in Iceland
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/iceland-knitting-circles-lopapeysa-sweaters/
+### PASS game-avatar-economy-extension-programmes-methods-and-evidence-325
+- titulo: Avatar and Economy in Extension Programmes: Methods And Evidence
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/game-avatar-economy-extension-programmes-methods-and-evidence-325/
 - erro: nenhum
 
-### PASS istanbul-hamam-attendants-tellak-bathing-rituals
-- titulo: Hamam Attendants and Bathing Rituals in Istanbul
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/istanbul-hamam-attendants-tellak-bathing-rituals/
+### PASS game-tutorial-economy-independent-study-history-and-development-338
+- titulo: Tutorial and Economy in Independent Study: History And Development
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/game-tutorial-economy-independent-study-history-and-development-338/
 - erro: nenhum
 
-### PASS jakarta-ojek-online-basecamp-driver-shelter
-- titulo: Ojek Online Basecamps and Driver Shelter in Jakarta
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/jakarta-ojek-online-basecamp-driver-shelter/
+### PASS game-challenge-crafting-secondary-schools-theory-and-application-351
+- titulo: Challenge and Crafting in Secondary Schools: Theory And Application
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/game-challenge-crafting-secondary-schools-theory-and-application-351/
 - erro: nenhum
 
-### PASS japan-village-ko-funeral-mutual-aid
-- titulo: Village Ko Associations and Funeral Mutual Aid in Japan
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/japan-village-ko-funeral-mutual-aid/
+### PASS game-simulation-crafting-university-classrooms-challenges-and-responses-364
+- titulo: Simulation and Crafting in University Classrooms: Challenges And Responses
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/game-simulation-crafting-university-classrooms-challenges-and-responses-364/
 - erro: nenhum
 
-### PASS johannesburg-minibus-taxi-rank-marshals-queues
-- titulo: Minibus Taxi Rank Marshals and Queue Order in Johannesburg
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/johannesburg-minibus-taxi-rank-marshals-queues/
+### PASS game-difficulty-combat-adult-education-design-and-evaluation-378
+- titulo: Difficulty and Combat in Adult Education: Design And Evaluation
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/game-difficulty-combat-adult-education-design-and-evaluation-378/
 - erro: nenhum
 
-### PASS karachi-edhi-ambulance-drivers-volunteer-network
-- titulo: Edhi Ambulance Drivers and Volunteer Welfare in Karachi
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/karachi-edhi-ambulance-drivers-volunteer-network/
+### PASS damping-seismometer-ageing-and-degradation
+- titulo: Damping in seismometer: ageing and degradation
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/damping-seismometer-ageing-and-degradation/
 - erro: nenhum
 
-### PASS kibbutz-children-houses-communal-sleeping-israel
-- titulo: Kibbutz Children Houses and Communal Sleeping in Israel
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/kibbutz-children-houses-communal-sleeping-israel/
+### PASS mechanical-resonance-optical-fibre-measurement-uncertainty
+- titulo: Mechanical resonance in optical fibre: measurement uncertainty
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/mechanical-resonance-optical-fibre-measurement-uncertainty/
 - erro: nenhum
 
-### PASS kibera-merry-go-round-savings-groups-nairobi
-- titulo: Merry-Go-Round Savings Groups in Kibera, Nairobi
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/kibera-merry-go-round-savings-groups-nairobi/
+### PASS entropy-change-bicycle-wheel-temporal-variability
+- titulo: Entropy change in bicycle wheel: temporal variability
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/entropy-change-bicycle-wheel-temporal-variability/
 - erro: nenhum
 
-### PASS kingston-sound-system-selectors-dancehall-credibility
-- titulo: Sound System Selectors and Dancehall Credibility in Kingston
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/kingston-sound-system-selectors-dancehall-credibility/
+### PASS carnot-efficiency-electric-motor-modelling-assumptions
+- titulo: Carnot efficiency in electric motor: modelling assumptions
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/carnot-efficiency-electric-motor-modelling-assumptions/
 - erro: nenhum
 
-### PASS kolkata-hand-pulled-rickshaw-wallahs-union
-- titulo: Hand-Pulled Rickshaw Wallahs and Union Politics in Kolkata
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/kolkata-hand-pulled-rickshaw-wallahs-union/
+### PASS buoyancy-nuclear-reactor-core-spatial-heterogeneity
+- titulo: Buoyancy in nuclear reactor core: spatial heterogeneity
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/buoyancy-nuclear-reactor-core-spatial-heterogeneity/
 - erro: nenhum
 
-### PASS korea-gye-rotating-credit-associations-trust
-- titulo: Gye Rotating Credit Associations and Trust in Korea
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/korea-gye-rotating-credit-associations-trust/
+### PASS wave-interference-optical-fibre-detection-limits
+- titulo: Wave interference in optical fibre: detection limits
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/wave-interference-optical-fibre-detection-limits/
 - erro: nenhum
 
-### PASS kuala-lumpur-mamak-stalls-night-sociability
-- titulo: Mamak Stalls and Night Sociability in Kuala Lumpur
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/kuala-lumpur-mamak-stalls-night-sociability/
+### PASS refraction-ship-hull-interference-effects
+- titulo: Refraction in ship hull: interference effects
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/refraction-ship-hull-interference-effects/
 - erro: nenhum
 
-### PASS lagos-danfo-conductors-agbero-park-touts
-- titulo: Danfo Conductors, Agbero and Motor Park Order in Lagos
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/lagos-danfo-conductors-agbero-park-touts/
+### PASS bernoulli-flow-weather-balloon-temporal-variability
+- titulo: Bernoulli flow in weather balloon: temporal variability
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/bernoulli-flow-weather-balloon-temporal-variability/
 - erro: nenhum
 
-### PASS lahore-akhara-wrestlers-pahalwan-diet-discipline
-- titulo: Akhara Wrestlers and Pahalwan Discipline in Lahore
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/lahore-akhara-wrestlers-pahalwan-diet-discipline/
+### PASS photoelectric-effect-battery-charger-energy-cost
+- titulo: Photoelectric effect in battery charger: energy cost
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/photoelectric-effect-battery-charger-energy-cost/
 - erro: nenhum
 
-### PASS lancaster-amish-rumspringa-youth-choices
-- titulo: Amish Rumspringa and Youth Choices in Lancaster County
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/lancaster-amish-rumspringa-youth-choices/
+### PASS mechanical-resonance-heat-engine-modelling-assumptions
+- titulo: Mechanical resonance in heat engine: modelling assumptions
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/mechanical-resonance-heat-engine-modelling-assumptions/
 - erro: nenhum
 
-### PASS las-vegas-casino-dealers-tip-pooling-control
-- titulo: Casino Dealers, Tip Pooling and Emotional Control in Las Vegas
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/las-vegas-casino-dealers-tip-pooling-control/
+### PASS atomic-spectra-telescope-mirror-detection-limits
+- titulo: Atomic spectra in telescope mirror: detection limits
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/atomic-spectra-telescope-mirror-detection-limits/
 - erro: nenhum
 
-### PASS oedipus-rex-oracle-investigation-blindness-sophocles
-- titulo: Oedipus Rex and the Investigation That Convicts the King: Oracle, Evidence, and Blindness in Sophocles
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/oedipus-rex-oracle-investigation-blindness-sophocles/
+### PASS harmonic-oscillation-power-transformer-detection-limits
+- titulo: Harmonic oscillation in power transformer: detection limits
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/harmonic-oscillation-power-transformer-detection-limits/
 - erro: nenhum
 
-### PASS english-whatever-whenever-wherever-free-choice-concession
-- titulo: English Whatever Whenever and Wherever for Free Choice and Concession
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/english-whatever-whenever-wherever-free-choice-concession/
+### PASS blackbody-radiation-telescope-mirror-sensitivity-analysis
+- titulo: Blackbody radiation in telescope mirror: sensitivity analysis
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/blackbody-radiation-telescope-mirror-sensitivity-analysis/
 - erro: nenhum
 
-### PASS altai-mountain-steppe-nomadism
-- titulo: Altai Mountain Steppe and Nomadic Pastoral Geographies
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/altai-mountain-steppe-nomadism/
+### PASS thermal-radiation-roller-coaster-temperature-dependence
+- titulo: Thermal radiation in roller coaster: temperature dependence
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/thermal-radiation-roller-coaster-temperature-dependence/
 - erro: nenhum
 
-### PASS arabian-rub-al-khali-oasis-groundwater
-- titulo: Rub al Khali Oases and Fossil Groundwater Frontiers
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/arabian-rub-al-khali-oasis-groundwater/
+### PASS standing-waves-solar-panel-modelling-assumptions
+- titulo: Standing waves in solar panel: modelling assumptions
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/standing-waves-solar-panel-modelling-assumptions/
 - erro: nenhum
 
-### PASS austral-patagonia-kelp-forest-coast
-- titulo: Austral Patagonian Kelp Forests and a Cold-Water Coast
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/austral-patagonia-kelp-forest-coast/
+### PASS harmonic-oscillation-medical-ultrasound-probe-frequency-response
+- titulo: Harmonic oscillation in medical ultrasound probe: frequency response
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/harmonic-oscillation-medical-ultrasound-probe-frequency-response/
 - erro: nenhum
 
-### PASS azores-caldera-lakes-agriculture
-- titulo: Azores Caldera Lakes, Dairy Farming and Volcanic Water Quality
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/azores-caldera-lakes-agriculture/
+### PASS lens-imaging-telescope-mirror-concentration-dependence
+- titulo: Lens imaging in telescope mirror: concentration dependence
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/lens-imaging-telescope-mirror-concentration-dependence/
 - erro: nenhum
 
-### PASS canadian-shield-peatland-carbon
-- titulo: Canadian Shield Peatlands and Boreal Carbon Geography
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/canadian-shield-peatland-carbon/
+### PASS resistance-heating-solar-panel-detection-limits
+- titulo: Resistance heating in solar panel: detection limits
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/resistance-heating-solar-panel-detection-limits/
 - erro: nenhum
 
-### PASS canary-islands-desalination-tourism-water
-- titulo: Canary Islands Desalination, Tourism and Arid Island Water
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/canary-islands-desalination-tourism-water/
+### PASS elasticity-hydroelectric-dam-calibration-strategy
+- titulo: Elasticity in hydroelectric dam: calibration strategy
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/elasticity-hydroelectric-dam-calibration-strategy/
 - erro: nenhum
 
-### PASS danakil-depression-salt-caravans
-- titulo: Danakil Depression Salt Caravans and Extreme Heat Livelihoods
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/danakil-depression-salt-caravans/
+### PASS entropy-change-led-lamp-concentration-dependence
+- titulo: Entropy change in LED lamp: concentration dependence
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/entropy-change-led-lamp-concentration-dependence/
 - erro: nenhum
