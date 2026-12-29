@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-29 17:14:37 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-29 17:27:57 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 26023
+- catalogo_total: 26054
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-29 17:14:37 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 20464
+- restantes: 20470
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 20464
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 20470
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS stein-wainger-oscillatory-integrals-and-maximal-operators-along-curves
-- titulo: Stein Wainger oscillatory integrals and maximal operators along curves
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/stein-wainger-oscillatory-integrals-and-maximal-operators-along-curves/
-- erro: nenhum
-
-### PASS vervaat-transformation-and-brownian-excursion-decomposition-at-the-minimum
-- titulo: Vervaat transformation and Brownian excursion decomposition at the minimum
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/vervaat-transformation-and-brownian-excursion-decomposition-at-the-minimum/
-- erro: nenhum
-
-### PASS whitham-modulation-theory-and-dispersive-shock-waves-in-integrable-pdes
-- titulo: Whitham modulation theory and dispersive shock waves in integrable PDEs
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/whitham-modulation-theory-and-dispersive-shock-waves-in-integrable-pdes/
-- erro: nenhum
-
-### PASS williams-decomposition-and-bessel-bridges-at-last-exit-times
-- titulo: Williams decomposition and Bessel bridges at last exit times
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/williams-decomposition-and-bessel-bridges-at-last-exit-times/
-- erro: nenhum
-
-### PASS ziegler-inverse-theorem-and-polynomial-nilsequence-correlations
-- titulo: Ziegler inverse theorem and polynomial nilsequence correlations
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/ziegler-inverse-theorem-and-polynomial-nilsequence-correlations/
-- erro: nenhum
-
-### PASS borg-marchenko-uniqueness-theorem-for-sturm-liouville-operators
-- titulo: Borg Marchenko uniqueness theorem for Sturm Liouville operators
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/borg-marchenko-uniqueness-theorem-for-sturm-liouville-operators/
-- erro: nenhum
-
-### PASS gehring-lemma-and-self-improving-reverse-holder-estimates-for-jacobians
-- titulo: Gehring lemma and self improving reverse Holder estimates for Jacobians
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/gehring-lemma-and-self-improving-reverse-holder-estimates-for-jacobians/
-- erro: nenhum
-
-### PASS gelfand-levitan-reconstruction-and-transformation-operators-in-inverse-scattering
-- titulo: Gelfand Levitan reconstruction and transformation operators in inverse scattering
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/gelfand-levitan-reconstruction-and-transformation-operators-in-inverse-scattering/
-- erro: nenhum
-
-### PASS tanaka-formula-and-local-time-of-brownian-motion-at-zero
-- titulo: Tanaka formula and local time of Brownian motion at zero
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/tanaka-formula-and-local-time-of-brownian-motion-at-zero/
-- erro: nenhum
-
-### PASS cameron-martin-formula-and-quasi-invariance-of-gaussian-measures
-- titulo: Cameron Martin formula and quasi invariance of Gaussian measures
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/cameron-martin-formula-and-quasi-invariance-of-gaussian-measures/
-- erro: nenhum
-
-### PASS constantin-lannes-equation-and-wave-breaking-criteria-in-shallow-water-models
-- titulo: Constantin Lannes equation and wave breaking criteria in shallow water models
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/constantin-lannes-equation-and-wave-breaking-criteria-in-shallow-water-models/
-- erro: nenhum
-
-### PASS elekes-sharir-incidence-method-and-distinct-distances-in-the-plane
-- titulo: Elekes Sharir incidence method and distinct distances in the plane
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/elekes-sharir-incidence-method-and-distinct-distances-in-the-plane/
-- erro: nenhum
-
-### PASS ainda-assim-and-the-walker-who-keeps-going-through-the-rain
-- titulo: Ainda assim and the walker who keeps going through the rain
+### PASS de-modo-que-and-the-knot-tied-so-the-boat-stays-put
+- titulo: De modo que and the knot tied so the boat stays put
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/ainda-assim-and-the-walker-who-keeps-going-through-the-rain/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/de-modo-que-and-the-knot-tied-so-the-boat-stays-put/
 - erro: nenhum
 
-### PASS antes-de-tudo-and-the-breath-taken-before-the-hard-news
-- titulo: Antes de tudo and the breath taken before the hard news
+### PASS de-uma-vez-por-todas-and-the-fence-mended-beyond-another-patch
+- titulo: De uma vez por todas and the fence mended beyond another patch
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/antes-de-tudo-and-the-breath-taken-before-the-hard-news/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/de-uma-vez-por-todas-and-the-fence-mended-beyond-another-patch/
 - erro: nenhum
 
-### PASS ao-pe-da-letra-and-the-recipe-read-without-a-single-change
-- titulo: Ao pe da letra and the recipe read without a single change
+### PASS desculpe-and-the-step-back-after-a-bumped-shoulder
+- titulo: Desculpe and the step back after a bumped shoulder
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/ao-pe-da-letra-and-the-recipe-read-without-a-single-change/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/desculpe-and-the-step-back-after-a-bumped-shoulder/
 - erro: nenhum
 
-### PASS bem-feito-and-the-lesson-cheered-after-a-careless-fall
-- titulo: Bem feito and the lesson cheered after a careless fall
+### PASS desde-entao-and-the-chair-kept-empty-beside-the-window
+- titulo: Desde entao and the chair kept empty beside the window
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/bem-feito-and-the-lesson-cheered-after-a-careless-fall/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/desde-entao-and-the-chair-kept-empty-beside-the-window/
 - erro: nenhum
 
-### PASS boca-a-boca-and-the-news-that-travelled-faster-than-the-bus
-- titulo: Boca a boca and the news that travelled faster than the bus
+### PASS e-olhe-la-and-the-ten-coins-counted-with-luck
+- titulo: E olhe la and the ten coins counted with luck
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/boca-a-boca-and-the-news-that-travelled-faster-than-the-bus/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/e-olhe-la-and-the-ten-coins-counted-with-luck/
 - erro: nenhum
 
-### PASS cara-a-cara-and-the-talk-held-without-a-screen-between-chairs
-- titulo: Cara a cara and the talk held without a screen between chairs
+### PASS em-breve-and-the-letter-expected-before-the-month-turns
+- titulo: Em breve and the letter expected before the month turns
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/cara-a-cara-and-the-talk-held-without-a-screen-between-chairs/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/em-breve-and-the-letter-expected-before-the-month-turns/
 - erro: nenhum
 
-### PASS cedo-ou-tarde-and-the-seed-that-answers-after-the-dry-season
-- titulo: Cedo ou tarde and the seed that answers after the dry season
+### PASS em-compensacao-and-the-lighter-load-carried-on-the-return-road
+- titulo: Em compensacao and the lighter load carried on the return road
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/cedo-ou-tarde-and-the-seed-that-answers-after-the-dry-season/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/em-compensacao-and-the-lighter-load-carried-on-the-return-road/
 - erro: nenhum
 
-### PASS chega-de-and-the-hand-raised-to-end-the-noise
-- titulo: Chega de and the hand raised to end the noise
+### PASS em-primeiro-lugar-and-the-name-called-at-the-head-of-the-queue
+- titulo: Em primeiro lugar and the name called at the head of the queue
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/chega-de-and-the-hand-raised-to-end-the-noise/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/em-primeiro-lugar-and-the-name-called-at-the-head-of-the-queue/
 - erro: nenhum
 
-### PASS daqui-a-pouco-and-the-soup-promised-while-the-table-is-set
-- titulo: Daqui a pouco and the soup promised while the table is set
+### PASS em-seguida-and-the-next-step-taken-once-the-gate-closes
+- titulo: Em seguida and the next step taken once the gate closes
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/daqui-a-pouco-and-the-soup-promised-while-the-table-is-set/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/em-seguida-and-the-next-step-taken-once-the-gate-closes/
 - erro: nenhum
 
-### PASS dar-atencao-and-the-ear-lent-to-a-quiet-student
-- titulo: Dar atencao and the ear lent to a quiet student
+### PASS estar-disposto-a-and-the-hand-raised-before-the-task-is-named
+- titulo: Estar disposto a and the hand raised before the task is named
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/dar-atencao-and-the-ear-lent-to-a-quiet-student/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/estar-disposto-a-and-the-hand-raised-before-the-task-is-named/
 - erro: nenhum
 
-### PASS dar-errado-and-the-cake-that-sank-in-the-middle
-- titulo: Dar errado and the cake that sank in the middle
+### PASS falar-serio-and-the-joke-set-aside-when-money-is-counted
+- titulo: Falar serio and the joke set aside when money is counted
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/dar-errado-and-the-cake-that-sank-in-the-middle/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/falar-serio-and-the-joke-set-aside-when-money-is-counted/
 - erro: nenhum
 
-### PASS dar-trabalho-and-the-old-gate-that-needs-two-hands
-- titulo: Dar trabalho and the old gate that needs two hands
+### PASS fazer-as-pazes-and-the-handshake-after-the-garden-quarrel
+- titulo: Fazer as pazes and the handshake after the garden quarrel
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/dar-trabalho-and-the-old-gate-that-needs-two-hands/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/fazer-as-pazes-and-the-handshake-after-the-garden-quarrel/
 - erro: nenhum
 
-### PASS dar-uma-mao-and-the-ladder-held-while-a-neighbour-climbs
-- titulo: Dar uma mao and the ladder held while a neighbour climbs
+### PASS fazer-compras-and-the-basket-carried-through-the-morning-market
+- titulo: Fazer compras and the basket carried through the morning market
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/dar-uma-mao-and-the-ladder-held-while-a-neighbour-climbs/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/fazer-compras-and-the-basket-carried-through-the-morning-market/
+- erro: nenhum
+
+### PASS fazer-de-conta-and-the-cardboard-boat-sailing-the-hallway
+- titulo: Fazer de conta and the cardboard boat sailing the hallway
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/fazer-de-conta-and-the-cardboard-boat-sailing-the-hallway/
+- erro: nenhum
+
+### PASS fora-isso-and-the-one-cloud-in-an-otherwise-clear-report
+- titulo: Fora isso and the one cloud in an otherwise clear report
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/fora-isso-and-the-one-cloud-in-an-otherwise-clear-report/
+- erro: nenhum
+
+### PASS ir-embora-and-the-coat-taken-from-the-hook-at-midnight
+- titulo: Ir embora and the coat taken from the hook at midnight
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/ir-embora-and-the-coat-taken-from-the-hook-at-midnight/
+- erro: nenhum
+
+### PASS levantar-se-and-the-chairs-pushed-back-at-the-end-of-class
+- titulo: Levantar se and the chairs pushed back at the end of class
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/levantar-se-and-the-chairs-pushed-back-at-the-end-of-class/
+- erro: nenhum
+
+### PASS mao-na-massa-and-the-sleeves-rolled-before-the-dough-rises
+- titulo: Mao na massa and the sleeves rolled before the dough rises
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/mao-na-massa-and-the-sleeves-rolled-before-the-dough-rises/
+- erro: nenhum
+
+### PASS nem-tanto-and-the-praise-trimmed-back-to-a-fair-size
+- titulo: Nem tanto and the praise trimmed back to a fair size
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/nem-tanto-and-the-praise-trimmed-back-to-a-fair-size/
+- erro: nenhum
+
+### PASS ouvir-dizer-and-the-rumour-carried-home-from-the-station
+- titulo: Ouvir dizer and the rumour carried home from the station
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/ouvir-dizer-and-the-rumour-carried-home-from-the-station/
+- erro: nenhum
+
+### PASS pelo-contrario-and-the-window-opened-when-everyone-expected-it-shut
+- titulo: Pelo contrario and the window opened when everyone expected it shut
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/pelo-contrario-and-the-window-opened-when-everyone-expected-it-shut/
+- erro: nenhum
+
+### PASS pensar-em-voz-alta-and-the-sums-murmured-over-the-shopping-list
+- titulo: Pensar em voz alta and the sums murmured over the shopping list
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/pensar-em-voz-alta-and-the-sums-murmured-over-the-shopping-list/
+- erro: nenhum
+
+### PASS por-ultimo-and-the-lamp-switched-on-after-the-doors-are-locked
+- titulo: Por ultimo and the lamp switched on after the doors are locked
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/por-ultimo-and-the-lamp-switched-on-after-the-doors-are-locked/
+- erro: nenhum
+
+### PASS por-via-das-duvidas-and-the-umbrella-carried-under-a-clear-sky
+- titulo: Por via das duvidas and the umbrella carried under a clear sky
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/por-via-das-duvidas-and-the-umbrella-carried-under-a-clear-sky/
+- erro: nenhum
+
+### PASS puxa-vida-and-the-whistle-let-out-at-the-steep-hill
+- titulo: Puxa vida and the whistle let out at the steep hill
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/puxa-vida-and-the-whistle-let-out-at-the-steep-hill/
 - erro: nenhum
