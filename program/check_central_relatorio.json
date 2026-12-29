@@ -1,23 +1,23 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-29 10:50:15 -03",
+  "gerado_em": "2026-12-29 11:08:38 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
-    "lote_conferido": 25,
-    "catalogo_total": 25661,
+    "lote_conferido": 7,
+    "catalogo_total": 25683,
     "recent": 25,
-    "slugs": "",
+    "slugs": "ambient-npc-barks-reactive-dialogue-open-world-games,battle-royale-shrinking-zone-rotation-loot-games,farming-simulation-seasons-crop-rotation-economy-games,match-three-cascades-board-readability-puzzle-games,tower-defense-wave-pacing-path-placement-games,turn-based-tactics-action-points-overwatch-games,weapon-recoil-spread-gun-feel-shooter-games",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
   },
   "saida_resumo": {
-    "conferidas": 25,
-    "passaram": 18,
-    "falharam": 7,
-    "restantes": 20477
+    "conferidas": 7,
+    "passaram": 3,
+    "falharam": 4,
+    "restantes": 0
   },
   "prova": {
-    "resultado": "RESULT: 18/25 passed, 7 failed, remaining needing check: 20477",
+    "resultado": "RESULT: 3/7 passed, 4 failed, remaining needing check: 0",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -61,34 +61,30 @@
       "title": "Farming Simulation Seasons and Crop Rotation: Planning Horizons, Weather Risk and Gentle Economies",
       "discipline": "Dragonfly Game",
       "url": "https://andradepsa.github.io/dragonfly-game/articles/farming-simulation-seasons-crop-rotation-economy-games/",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
         "pagina": "PASS",
-        "json": "FAIL",
+        "json": "PASS",
         "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "JSON duplicated tables captions: ['Six further facets of seasons and crop rotation in farming simulation games with']"
-      ]
+      "erros": []
     },
     {
       "slug": "match-three-cascades-board-readability-puzzle-games",
       "title": "Match-Three Cascades and Board Readability: Luck, Planning and Satisfying Chain Reactions",
       "discipline": "Dragonfly Game",
       "url": "https://andradepsa.github.io/dragonfly-game/articles/match-three-cascades-board-readability-puzzle-games/",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
         "pagina": "PASS",
-        "json": "FAIL",
+        "json": "PASS",
         "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "JSON duplicated tables captions: ['Six further facets of cascades and board readability in match-three puzzle games']"
-      ]
+      "erros": []
     },
     {
       "slug": "tower-defense-wave-pacing-path-placement-games",
@@ -129,278 +125,6 @@
       "title": "Weapon Recoil, Spread and Gun Feel: Feedback, Mastery and Fairness in Shooter Games",
       "discipline": "Dragonfly Game",
       "url": "https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/",
-      "status": "FAIL",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "FAIL",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": [
-        "JSON duplicated tables captions: ['Six further facets of recoil, spread and gun feel in shooter games with examples']"
-      ]
-    },
-    {
-      "slug": "infrared-spectral-blanketing-by-heavy-r-process-ejecta",
-      "title": "Infrared spectral blanketing by heavy r process ejecta",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/infrared-spectral-blanketing-by-heavy-r-process-ejecta/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "interstellar-dust-extinction-curve-toward-hot-subdwarf-stars",
-      "title": "Interstellar dust extinction curve toward hot subdwarf stars",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/interstellar-dust-extinction-curve-toward-hot-subdwarf-stars/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "ion-temperature-gradient-turbulence-saturation-in-stellarator-plasmas",
-      "title": "Ion temperature gradient turbulence saturation in stellarator plasmas",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/ion-temperature-gradient-turbulence-saturation-in-stellarator-plasmas/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "laser-induced-breakdown-threshold-in-transparent-dielectric-solids",
-      "title": "Laser induced breakdown threshold in transparent dielectric solids",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/laser-induced-breakdown-threshold-in-transparent-dielectric-solids/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "near-infrared-absorption-band-shape-in-water-vapour-spectroscopy",
-      "title": "Near infrared absorption band shape in water vapour spectroscopy",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/near-infrared-absorption-band-shape-in-water-vapour-spectroscopy/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "nematic-susceptibility-anisotropy-in-barium-iron-arsenide-pnictide-crystals",
-      "title": "Nematic susceptibility anisotropy in barium iron arsenide pnictide crystals",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/nematic-susceptibility-anisotropy-in-barium-iron-arsenide-pnictide-crystals/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "nuclear-spin-coherence-in-silicon-carbide-colour-centres",
-      "title": "Nuclear spin coherence in silicon carbide colour centres",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/nuclear-spin-coherence-in-silicon-carbide-colour-centres/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "photon-bunching-statistics-in-resonant-emission-from-single-trapped-atoms",
-      "title": "Photon bunching statistics in resonant emission from single trapped atoms",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/photon-bunching-statistics-in-resonant-emission-from-single-trapped-atoms/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "photonic-qubit-loss-tolerance-in-measurement-based-computing",
-      "title": "Photonic qubit loss tolerance in measurement based computing",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/photonic-qubit-loss-tolerance-in-measurement-based-computing/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "planetary-nebula-expansion-velocity-in-evolved-low-mass-stars",
-      "title": "Planetary nebula expansion velocity in evolved low mass stars",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/planetary-nebula-expansion-velocity-in-evolved-low-mass-stars/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "primordial-gravitational-wave-curl-pattern-search-in-polarised-sky-maps",
-      "title": "Primordial gravitational wave curl pattern search in polarised sky maps",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/primordial-gravitational-wave-curl-pattern-search-in-polarised-sky-maps/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "proton-decay-lifetime-search-in-water-cherenkov-detectors",
-      "title": "Proton decay lifetime search in water Cherenkov detectors",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/proton-decay-lifetime-search-in-water-cherenkov-detectors/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "quantum-annealing-freeze-out-dynamics-in-transverse-ising-spin-glasses",
-      "title": "Quantum annealing freeze out dynamics in transverse Ising spin glasses",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/quantum-annealing-freeze-out-dynamics-in-transverse-ising-spin-glasses/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "quantum-dot-blinking-intermittency-in-cadmium-selenide-nanocrystals",
-      "title": "Quantum dot blinking intermittency in cadmium selenide nanocrystals",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/quantum-dot-blinking-intermittency-in-cadmium-selenide-nanocrystals/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "quantum-noise-squeezing-spectrum-in-optomechanical-membrane-resonators",
-      "title": "Quantum noise squeezing spectrum in optomechanical membrane resonators",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/quantum-noise-squeezing-spectrum-in-optomechanical-membrane-resonators/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "random-laser-mode-competition-in-disordered-zinc-oxide-powders",
-      "title": "Random laser mode competition in disordered zinc oxide powders",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/random-laser-mode-competition-in-disordered-zinc-oxide-powders/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "solar-prominence-eruption-onset-in-sheared-arcade-magnetic-structures",
-      "title": "Solar prominence eruption onset in sheared arcade magnetic structures",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/solar-prominence-eruption-onset-in-sheared-arcade-magnetic-structures/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "sum-frequency-upconversion-yield-in-gallium-arsenide-metasurfaces",
-      "title": "Sum frequency upconversion yield in gallium arsenide metasurfaces",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/sum-frequency-upconversion-yield-in-gallium-arsenide-metasurfaces/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

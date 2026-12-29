@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 25661,
+  "catalog_total": 25683,
   "checked_total": 24472,
-  "failed": 19283,
-  "passed": 5189,
-  "remaining_never_checked": 1189,
-  "updated_at": "2026-12-29T13:50:15Z"
+  "failed": 19280,
+  "passed": 5192,
+  "remaining_never_checked": 1211,
+  "updated_at": "2026-12-29T14:08:38Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -13626,7 +13626,7 @@
   },
   "ambient-npc-barks-reactive-dialogue-open-world-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/ambient-npc-barks-reactive-dialogue-open-world-games/",
-   "checked_at": "2026-12-29T13:50:15Z",
+   "checked_at": "2026-12-29T14:08:38Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of ambient NPC barks and reactive dialogue with examples, ris']"
@@ -31413,7 +31413,7 @@
   },
   "battle-royale-shrinking-zone-rotation-loot-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/battle-royale-shrinking-zone-rotation-loot-games/",
-   "checked_at": "2026-12-29T13:50:15Z",
+   "checked_at": "2026-12-29T14:08:38Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of shrinking zones and rotation in battle royale games with e']"
@@ -110673,14 +110673,12 @@
   },
   "farming-simulation-seasons-crop-rotation-economy-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/farming-simulation-seasons-crop-rotation-economy-games/",
-   "checked_at": "2026-12-29T13:50:15Z",
+   "checked_at": "2026-12-29T14:08:38Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "JSON duplicated tables captions: ['Six further facets of seasons and crop rotation in farming simulation games with']"
-   ],
+   "errors": [],
    "fingerprint": "084504bd4120129a",
    "published_at": "2026-12-24T21:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Farming Simulation Seasons and Crop Rotation: Planning Horizons, Weather Risk and Gentle Economies"
   },
   "farming-simulation-seasons-crops-soil-community-design": {
@@ -174253,14 +174251,12 @@
   },
   "match-three-cascades-board-readability-puzzle-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/match-three-cascades-board-readability-puzzle-games/",
-   "checked_at": "2026-12-29T13:50:15Z",
+   "checked_at": "2026-12-29T14:08:38Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "JSON duplicated tables captions: ['Six further facets of cascades and board readability in match-three puzzle games']"
-   ],
+   "errors": [],
    "fingerprint": "d21e3b1bc8a851ad",
    "published_at": "2026-12-24T21:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Match-Three Cascades and Board Readability: Luck, Planning and Satisfying Chain Reactions"
   },
   "matches-flaring-as-red-phosphorus-strikes-the-rough-box-side": {
@@ -280583,7 +280579,7 @@
   },
   "tower-defense-wave-pacing-path-placement-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/tower-defense-wave-pacing-path-placement-games/",
-   "checked_at": "2026-12-29T13:50:15Z",
+   "checked_at": "2026-12-29T14:08:38Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of tower defense wave pacing and path placement with examples']"
@@ -284621,7 +284617,7 @@
   },
   "turn-based-tactics-action-points-overwatch-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/turn-based-tactics-action-points-overwatch-games/",
-   "checked_at": "2026-12-29T13:50:15Z",
+   "checked_at": "2026-12-29T14:08:38Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of action points and overwatch in turn-based tactics with exa']"
@@ -295302,14 +295298,12 @@
   },
   "weapon-recoil-spread-gun-feel-shooter-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/",
-   "checked_at": "2026-12-29T13:50:15Z",
+   "checked_at": "2026-12-29T14:08:38Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "JSON duplicated tables captions: ['Six further facets of recoil, spread and gun feel in shooter games with examples']"
-   ],
+   "errors": [],
    "fingerprint": "4999eed672a7a2a8",
    "published_at": "2026-12-24T21:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Weapon Recoil, Spread and Gun Feel: Feedback, Mastery and Fairness in Shooter Games"
   },
   "weapon-wheel-radial-menu-selection-time-accessibility-design": {
