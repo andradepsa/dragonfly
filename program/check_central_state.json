@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 24767,
+  "catalog_total": 24808,
   "checked_total": 24472,
-  "failed": 20863,
-  "passed": 3609,
-  "remaining_never_checked": 295,
-  "updated_at": "2026-12-29T01:47:49Z"
+  "failed": 20838,
+  "passed": 3634,
+  "remaining_never_checked": 336,
+  "updated_at": "2026-12-29T01:57:32Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -36712,28 +36712,22 @@
   },
   "biology-adaptation-zoology-youth-programmes-concepts-and-misconceptions-14": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/biology-adaptation-zoology-youth-programmes-concepts-and-misconceptions-14/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:57:32Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/biology-adaptation-zoology-youth-programmes-concepts-and-misconceptions-14/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/biology-adaptation-zoology-youth-programmes-concepts-and-misconceptions-14/"
-   ],
+   "errors": [],
    "fingerprint": "bce7e9a4d7eb5cf1",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Adaptation and Zoology in Youth Programmes: Concepts And Misconceptions"
   },
   "biology-anatomy-zoology-museums-assessment-and-feedback-26": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/biology-anatomy-zoology-museums-assessment-and-feedback-26/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:57:32Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/biology-anatomy-zoology-museums-assessment-and-feedback-26/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/biology-anatomy-zoology-museums-assessment-and-feedback-26/"
-   ],
+   "errors": [],
    "fingerprint": "a478a1b333054dbd",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Anatomy and Zoology in Museums: Assessment And Feedback"
   },
   "biology-bacteria-immunology-urban-neighbourhoods-motivation-and-engagement-52": {
@@ -36803,15 +36797,12 @@
   },
   "biology-cells-zoology-community-workshops-evidence-and-practice-0": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/biology-cells-zoology-community-workshops-evidence-and-practice-0/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:57:32Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/biology-cells-zoology-community-workshops-evidence-and-practice-0/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/biology-cells-zoology-community-workshops-evidence-and-practice-0/"
-   ],
+   "errors": [],
    "fingerprint": "2fff2c8fa7a7f95d",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cells and Zoology in Community Workshops: Evidence And Practice"
   },
   "biology-dna-reproduction-project-weeks-challenges-and-responses-105": {
@@ -36855,15 +36846,12 @@
   },
   "biology-heredity-immunology-rural-communities-equity-and-access-39": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/biology-heredity-immunology-rural-communities-equity-and-access-39/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:57:32Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/biology-heredity-immunology-rural-communities-equity-and-access-39/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/biology-heredity-immunology-rural-communities-equity-and-access-39/"
-   ],
+   "errors": [],
    "fingerprint": "cab8b9f3b7471d79",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Heredity and Immunology in Rural Communities: Equity And Access"
   },
   "biology-heredity-neuroscience-evening-classes-methods-and-evidence-67": {
@@ -126997,80 +126985,62 @@
   },
   "geography-agriculture-landscape-vocational-training-theory-and-application-91": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/geography-agriculture-landscape-vocational-training-theory-and-application-91/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:57:32Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/geography-agriculture-landscape-vocational-training-theory-and-application-91/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/geography-agriculture-landscape-vocational-training-theory-and-application-91/"
-   ],
+   "errors": [],
    "fingerprint": "a67dc1029020488c",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Agriculture and Landscape in Vocational Training: Theory And Application"
   },
   "geography-agriculture-migration-university-classrooms-evidence-and-practice-4": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/geography-agriculture-migration-university-classrooms-evidence-and-practice-4/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:57:32Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/geography-agriculture-migration-university-classrooms-evidence-and-practice-4/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/geography-agriculture-migration-university-classrooms-evidence-and-practice-4/"
-   ],
+   "errors": [],
    "fingerprint": "ba4318db1c97353c",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Agriculture and Migration in University Classrooms: Evidence And Practice"
   },
   "geography-biomes-borders-open-courses-motivation-and-engagement-53": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/geography-biomes-borders-open-courses-motivation-and-engagement-53/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:57:32Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/geography-biomes-borders-open-courses-motivation-and-engagement-53/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/geography-biomes-borders-open-courses-motivation-and-engagement-53/"
-   ],
+   "errors": [],
    "fingerprint": "f046d6015d0aa635",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Biomes and Borders in Open Courses: Motivation And Engagement"
   },
   "geography-borders-territory-study-groups-methods-and-evidence-66": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/geography-borders-territory-study-groups-methods-and-evidence-66/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:57:32Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/geography-borders-territory-study-groups-methods-and-evidence-66/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/geography-borders-territory-study-groups-methods-and-evidence-66/"
-   ],
+   "errors": [],
    "fingerprint": "34e557fc97c8b24d",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Borders and Territory in Study Groups: Methods And Evidence"
   },
   "geography-coastlines-landscape-online-courses-challenges-and-responses-107": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/geography-coastlines-landscape-online-courses-challenges-and-responses-107/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:57:32Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/geography-coastlines-landscape-online-courses-challenges-and-responses-107/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/geography-coastlines-landscape-online-courses-challenges-and-responses-107/"
-   ],
+   "errors": [],
    "fingerprint": "e8c586ee0c4ebf85",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Coastlines and Landscape in Online Courses: Challenges And Responses"
   },
   "geography-coastlines-territory-adult-education-history-and-development-78": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/geography-coastlines-territory-adult-education-history-and-development-78/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:57:32Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/geography-coastlines-territory-adult-education-history-and-development-78/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/geography-coastlines-territory-adult-education-history-and-development-78/"
-   ],
+   "errors": [],
    "fingerprint": "077c350c8a2a5ea2",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Coastlines and Territory in Adult Education: History And Development"
   },
   "geography-coursework-independent-investigation-supervision": {
@@ -127088,28 +127058,22 @@
   },
   "geography-energy-migration-museums-assessment-and-feedback-26": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/geography-energy-migration-museums-assessment-and-feedback-26/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:57:32Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/geography-energy-migration-museums-assessment-and-feedback-26/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/geography-energy-migration-museums-assessment-and-feedback-26/"
-   ],
+   "errors": [],
    "fingerprint": "c9f59a26816e3291",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Energy and Migration in Museums: Assessment And Feedback"
   },
   "geography-landscape-borders-rural-communities-equity-and-access-39": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/geography-landscape-borders-rural-communities-equity-and-access-39/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:57:32Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/geography-landscape-borders-rural-communities-equity-and-access-39/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/geography-landscape-borders-rural-communities-equity-and-access-39/"
-   ],
+   "errors": [],
    "fingerprint": "fd4323880747a911",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Landscape and Borders in Rural Communities: Equity And Access"
   },
   "geography-map-games-and-place-knowledge-capitals-rivers-and-border-puzzles": {
@@ -127140,15 +127104,12 @@
   },
   "geography-population-migration-youth-programmes-concepts-and-misconceptions-14": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/geography-population-migration-youth-programmes-concepts-and-misconceptions-14/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:57:32Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/geography-population-migration-youth-programmes-concepts-and-misconceptions-14/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/geography-population-migration-youth-programmes-concepts-and-misconceptions-14/"
-   ],
+   "errors": [],
    "fingerprint": "9905b1c0babcbd54",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Population and Migration in Youth Programmes: Concepts And Misconceptions"
   },
   "geography-teacher-subject-knowledge-cpd": {
@@ -211730,28 +211691,22 @@
   },
   "physics-buoyancy-quantum-open-courses-data-and-interpretation-143": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/physics-buoyancy-quantum-open-courses-data-and-interpretation-143/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:57:32Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/physics-buoyancy-quantum-open-courses-data-and-interpretation-143/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/physics-buoyancy-quantum-open-courses-data-and-interpretation-143/"
-   ],
+   "errors": [],
    "fingerprint": "398c503c8401dc24",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Buoyancy and Quantum in Open Courses: Data And Interpretation"
   },
   "physics-circuits-quantum-public-lectures-language-and-representation-132": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/physics-circuits-quantum-public-lectures-language-and-representation-132/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:57:32Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/physics-circuits-quantum-public-lectures-language-and-representation-132/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/physics-circuits-quantum-public-lectures-language-and-representation-132/"
-   ],
+   "errors": [],
    "fingerprint": "6ba7365ba88ab6cd",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Circuits and Quantum in Public Lectures: Language And Representation"
   },
   "physics-circuits-thermodynamics-rural-communities-equity-and-access-39": {
@@ -211776,28 +211731,22 @@
   },
   "physics-conduction-mechanics-university-classrooms-ethics-and-responsibility-184": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/physics-conduction-mechanics-university-classrooms-ethics-and-responsibility-184/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:57:32Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/physics-conduction-mechanics-university-classrooms-ethics-and-responsibility-184/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/physics-conduction-mechanics-university-classrooms-ethics-and-responsibility-184/"
-   ],
+   "errors": [],
    "fingerprint": "9c88b02894564808",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Conduction and Mechanics in University Classrooms: Ethics And Responsibility"
   },
   "physics-convection-oscillation-evening-classes-future-directions-247": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/physics-convection-oscillation-evening-classes-future-directions-247/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:57:32Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/physics-convection-oscillation-evening-classes-future-directions-247/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/physics-convection-oscillation-evening-classes-future-directions-247/"
-   ],
+   "errors": [],
    "fingerprint": "1d1ee39bc390e8ce",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Convection and Oscillation in Evening Classes: Future Directions"
   },
   "physics-convection-thermodynamics-examination-preparation-theory-and-application-92": {
@@ -211822,15 +211771,12 @@
   },
   "physics-dynamics-mechanics-study-groups-collaboration-and-dialogue-156": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/physics-dynamics-mechanics-study-groups-collaboration-and-dialogue-156/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:57:32Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/physics-dynamics-mechanics-study-groups-collaboration-and-dialogue-156/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/physics-dynamics-mechanics-study-groups-collaboration-and-dialogue-156/"
-   ],
+   "errors": [],
    "fingerprint": "eaa24fda28e8e594",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Dynamics and Mechanics in Study Groups: Collaboration And Dialogue"
   },
   "physics-dynamics-thermodynamics-distance-learning-motivation-and-engagement-63": {
@@ -211901,67 +211847,52 @@
   },
   "physics-kinematics-resonance-independent-study-future-directions-248": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/physics-kinematics-resonance-independent-study-future-directions-248/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:57:32Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/physics-kinematics-resonance-independent-study-future-directions-248/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/physics-kinematics-resonance-independent-study-future-directions-248/"
-   ],
+   "errors": [],
    "fingerprint": "53042ec0a28c2152",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Kinematics and Resonance in Independent Study: Future Directions"
   },
   "physics-measurement-relativity-family-learning-design-and-evaluation-117": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/physics-measurement-relativity-family-learning-design-and-evaluation-117/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:57:32Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/physics-measurement-relativity-family-learning-design-and-evaluation-117/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/physics-measurement-relativity-family-learning-design-and-evaluation-117/"
-   ],
+   "errors": [],
    "fingerprint": "eb7c7f48ff007e8a",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Measurement and Relativity in Family Learning: Design And Evaluation"
   },
   "physics-optics-oscillation-public-lectures-observation-and-reflection-222": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/physics-optics-oscillation-public-lectures-observation-and-reflection-222/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:57:32Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/physics-optics-oscillation-public-lectures-observation-and-reflection-222/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/physics-optics-oscillation-public-lectures-observation-and-reflection-222/"
-   ],
+   "errors": [],
    "fingerprint": "7ba1ca2167bf02e6",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Optics and Oscillation in Public Lectures: Observation And Reflection"
   },
   "physics-oscillation-mechanics-tutoring-programmes-creativity-and-problem-solving-169": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/physics-oscillation-mechanics-tutoring-programmes-creativity-and-problem-solving-169/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:57:32Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/physics-oscillation-mechanics-tutoring-programmes-creativity-and-problem-solving-169/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/physics-oscillation-mechanics-tutoring-programmes-creativity-and-problem-solving-169/"
-   ],
+   "errors": [],
    "fingerprint": "656ad336f464bf1e",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Oscillation and Mechanics in Tutoring Programmes: Creativity And Problem Solving"
   },
   "physics-pressure-oscillation-maker-spaces-comparison-and-synthesis-234": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/physics-pressure-oscillation-maker-spaces-comparison-and-synthesis-234/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:57:32Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/physics-pressure-oscillation-maker-spaces-comparison-and-synthesis-234/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/physics-pressure-oscillation-maker-spaces-comparison-and-synthesis-234/"
-   ],
+   "errors": [],
    "fingerprint": "60524be76c72c65a",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Pressure and Oscillation in Maker Spaces: Comparison And Synthesis"
   },
   "physics-puzzle-bridge-load-failure-preview-design": {
@@ -211986,28 +211917,22 @@
   },
   "physics-relativity-gravitation-blended-courses-technology-and-mediation-196": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/physics-relativity-gravitation-blended-courses-technology-and-mediation-196/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:57:32Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/physics-relativity-gravitation-blended-courses-technology-and-mediation-196/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/physics-relativity-gravitation-blended-courses-technology-and-mediation-196/"
-   ],
+   "errors": [],
    "fingerprint": "bb62ffb99478add0",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Relativity and Gravitation in Blended Courses: Technology And Mediation"
   },
   "physics-vectors-gravitation-science-fairs-curriculum-and-progression-208": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/physics-vectors-gravitation-science-fairs-curriculum-and-progression-208/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:57:32Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/physics-vectors-gravitation-science-fairs-curriculum-and-progression-208/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/physics-vectors-gravitation-science-fairs-curriculum-and-progression-208/"
-   ],
+   "errors": [],
    "fingerprint": "a638939297a69f75",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Vectors and Gravitation in Science Fairs: Curriculum And Progression"
   },
   "physikalisch-technische-reichsanstalt-standards-berlin-1887-1914": {
