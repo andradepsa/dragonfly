@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 24750,
+  "catalog_total": 24753,
   "checked_total": 24472,
-  "failed": 20938,
-  "passed": 3534,
-  "remaining_never_checked": 278,
-  "updated_at": "2026-12-29T01:27:02Z"
+  "failed": 20913,
+  "passed": 3559,
+  "remaining_never_checked": 281,
+  "updated_at": "2026-12-29T01:33:34Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -6916,15 +6916,12 @@
   },
   "adaptive-music-layered-stems-game-state-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/adaptive-music-layered-stems-game-state-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:33:34Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/adaptive-music-layered-stems-game-state-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/adaptive-music-layered-stems-game-state-design/"
-   ],
+   "errors": [],
    "fingerprint": "61b60968842ebb21",
    "published_at": "2026-12-25T07:26:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Music That Listens: Adaptive Music, Layered Stems and Game-State Scoring"
   },
   "adaptive-optics-correction-residual-in-ground-telescopes-under-jet-stream-turbulence-layers": {
@@ -41867,15 +41864,12 @@
   },
   "boss-rush-modes-resource-carryover-mastery-accessibility": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/boss-rush-modes-resource-carryover-mastery-accessibility/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:33:34Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/boss-rush-modes-resource-carryover-mastery-accessibility/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/boss-rush-modes-resource-carryover-mastery-accessibility/"
-   ],
+   "errors": [],
    "fingerprint": "df9429e8168cd49d",
    "published_at": "2026-12-25T05:55:28Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Boss rush modes: resource carryover, mastery loops, and accessible endurance"
   },
   "bossa-nova-apartment-records-rio-youth-culture-1958-1964": {
@@ -74975,15 +74969,12 @@
   },
   "control-remapping-rebinding-accessibility-input-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/control-remapping-rebinding-accessibility-input-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:33:34Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/control-remapping-rebinding-accessibility-input-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/control-remapping-rebinding-accessibility-input-design/"
-   ],
+   "errors": [],
    "fingerprint": "e3ed2723721e71ae",
    "published_at": "2026-12-25T07:04:32Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Moving the Verbs: Control Remapping, Rebinding, and Accessible Input Design in Video Games"
   },
   "control-rod-neutron-absorption-chain": {
@@ -75454,15 +75445,12 @@
   },
   "cooking-systems-food-buffs-recipes-ingredient-economies-stacking": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/cooking-systems-food-buffs-recipes-ingredient-economies-stacking/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:33:34Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/cooking-systems-food-buffs-recipes-ingredient-economies-stacking/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/cooking-systems-food-buffs-recipes-ingredient-economies-stacking/"
-   ],
+   "errors": [],
    "fingerprint": "99360d6953b4f39c",
    "published_at": "2026-12-25T05:54:33Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The price of lunch: cooking systems, food buffs, ingredient economies, and the stacking rules that decide whether preparation is a choice"
   },
   "cooking-video-comment-english-watch-taste-thank-rewrite": {
@@ -78550,15 +78538,12 @@
   },
   "cover-systems-sticky-cover-flanking-destructible-cover-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/cover-systems-sticky-cover-flanking-destructible-cover-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:33:34Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/cover-systems-sticky-cover-flanking-destructible-cover-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/cover-systems-sticky-cover-flanking-destructible-cover-design/"
-   ],
+   "errors": [],
    "fingerprint": "a812aff97cf6d1b0",
    "published_at": "2026-12-25T06:22:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sticky Cover, Blind Fire and Flanking: Designing Readable Cover Systems in Third-Person Shooters"
   },
   "coverage-guided-fuzzing-afl-design-tradeoffs-decision-criteria": {
@@ -101650,15 +101635,12 @@
   },
   "emote-wheels-nonverbal-communication-multiplayer-expression-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/emote-wheels-nonverbal-communication-multiplayer-expression-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:33:34Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/emote-wheels-nonverbal-communication-multiplayer-expression-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/emote-wheels-nonverbal-communication-multiplayer-expression-design/"
-   ],
+   "errors": [],
    "fingerprint": "7f4e461cefe654df",
    "published_at": "2026-12-25T06:24:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Emote Wheels and Nonverbal Communication in Multiplayer Games: Expression, Coordination, Toxicity, and Access"
   },
   "emotion-recognition-schools-workplaces-ban": {
@@ -116645,15 +116627,12 @@
   },
   "fishing-minigames-timing-tension-rarity-collection-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/fishing-minigames-timing-tension-rarity-collection-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:33:34Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/fishing-minigames-timing-tension-rarity-collection-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/fishing-minigames-timing-tension-rarity-collection-design/"
-   ],
+   "errors": [],
    "fingerprint": "3aacaa315bac0b9f",
    "published_at": "2026-12-25T06:21:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Timing, Tension, and the Rare Catch: Fishing Minigames Between Relaxation and Grind"
   },
   "fishing-net-mesh-diamonds-hanging-ratio-floats-sinkers-selectivity": {
@@ -129257,15 +129236,12 @@
   },
   "gliding-paraglider-traversal-altitude-wind-landing-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/gliding-paraglider-traversal-altitude-wind-landing-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:33:34Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/gliding-paraglider-traversal-altitude-wind-landing-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/gliding-paraglider-traversal-altitude-wind-landing-design/"
-   ],
+   "errors": [],
    "fingerprint": "adb8f953773e1030",
    "published_at": "2026-12-25T07:03:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Altitude as Currency: Gliding, Paraglider Traversal, Wind and Landing in Open-World Game Design"
   },
   "global-cities-sassen-command-functions": {
@@ -135575,15 +135551,12 @@
   },
   "gyro-aiming-motion-controls-shooter-accessibility-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/gyro-aiming-motion-controls-shooter-accessibility-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:33:34Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/gyro-aiming-motion-controls-shooter-accessibility-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/gyro-aiming-motion-controls-shooter-accessibility-design/"
-   ],
+   "errors": [],
    "fingerprint": "804e4af77ae18547",
    "published_at": "2026-12-25T07:26:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Tilting to Aim: Gyro Aiming, Motion Controls and Shooter Accessibility"
   },
   "gyroscope-precession-navigation-instruments": {
@@ -152520,15 +152493,12 @@
   },
   "inventory-grid-management-tetris-spatial-packing-decisions": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/inventory-grid-management-tetris-spatial-packing-decisions/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:33:34Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/inventory-grid-management-tetris-spatial-packing-decisions/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/inventory-grid-management-tetris-spatial-packing-decisions/"
-   ],
+   "errors": [],
    "fingerprint": "08b36a34e6f8a027",
    "published_at": "2026-12-25T05:53:06Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The backpack is a board: inventory grid management, item shapes, and the price of sorting friction"
   },
   "inventory-sorting-auto-stack-accidental-deletion-design": {
@@ -158562,15 +158532,12 @@
   },
   "killcam-replay-systems-death-review-learning-fairness-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/killcam-replay-systems-death-review-learning-fairness-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:33:34Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/killcam-replay-systems-death-review-learning-fairness-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/killcam-replay-systems-death-review-learning-fairness-design/"
-   ],
+   "errors": [],
    "fingerprint": "22cd4fe3f7d1adc0",
    "published_at": "2026-12-25T07:01:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Watching the Death Again: Killcams, Replays, Learning, and Fairness in Competitive Games"
   },
   "kiln-pyrometer-sighting-and-emissivity-error-on-glazed-ware": {
@@ -169417,15 +169384,12 @@
   },
   "lockpicking-minigames-sweet-spot-tension-feedback-skill": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/lockpicking-minigames-sweet-spot-tension-feedback-skill/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:33:34Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/lockpicking-minigames-sweet-spot-tension-feedback-skill/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/lockpicking-minigames-sweet-spot-tension-feedback-skill/"
-   ],
+   "errors": [],
    "fingerprint": "7639dd5a06afa8bd",
    "published_at": "2026-12-25T05:46:48Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Feeling for the sweet spot: lockpicking minigames, tension feedback, and whose skill is being tested"
   },
   "locksmith-cuts-spare-key-worn-brass-original": {
@@ -177216,15 +177180,12 @@
   },
   "mathematics-area-statistics-rural-communities-equity-and-access-39": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/mathematics-area-statistics-rural-communities-equity-and-access-39/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:33:34Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/mathematics-area-statistics-rural-communities-equity-and-access-39/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/mathematics-area-statistics-rural-communities-equity-and-access-39/"
-   ],
+   "errors": [],
    "fingerprint": "94c9afc8fa02b09a",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Area and Statistics in Rural Communities: Equity And Access"
   },
   "mathematics-circles-logarithms-study-groups-methods-and-evidence-66": {
@@ -177255,28 +177216,22 @@
   },
   "mathematics-fractions-statistics-community-workshops-evidence-and-practice-0": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/mathematics-fractions-statistics-community-workshops-evidence-and-practice-0/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:33:34Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/mathematics-fractions-statistics-community-workshops-evidence-and-practice-0/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/mathematics-fractions-statistics-community-workshops-evidence-and-practice-0/"
-   ],
+   "errors": [],
    "fingerprint": "2c852e2094033ed3",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Fractions and Statistics in Community Workshops: Evidence And Practice"
   },
   "mathematics-graphs-statistics-public-libraries-concepts-and-misconceptions-13": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/mathematics-graphs-statistics-public-libraries-concepts-and-misconceptions-13/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:33:34Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/mathematics-graphs-statistics-public-libraries-concepts-and-misconceptions-13/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/mathematics-graphs-statistics-public-libraries-concepts-and-misconceptions-13/"
-   ],
+   "errors": [],
    "fingerprint": "7bb50483a5658f1e",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Graphs and Statistics in Public Libraries: Concepts And Misconceptions"
   },
   "mathematics-matrices-logarithms-urban-neighbourhoods-motivation-and-engagement-52": {
@@ -177307,15 +177262,12 @@
   },
   "mathematics-polygons-statistics-museums-assessment-and-feedback-26": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/mathematics-polygons-statistics-museums-assessment-and-feedback-26/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:33:34Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/mathematics-polygons-statistics-museums-assessment-and-feedback-26/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/mathematics-polygons-statistics-museums-assessment-and-feedback-26/"
-   ],
+   "errors": [],
    "fingerprint": "0af57bb3f4a1c7fe",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Polygons and Statistics in Museums: Assessment And Feedback"
   },
   "maths-word-problem-english-language-demands": {
@@ -181329,15 +181281,12 @@
   },
   "metroidvania-ability-gating-backtracking-map-knowledge-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/metroidvania-ability-gating-backtracking-map-knowledge-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:33:34Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/metroidvania-ability-gating-backtracking-map-knowledge-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/metroidvania-ability-gating-backtracking-map-knowledge-design/"
-   ],
+   "errors": [],
    "fingerprint": "94fa6804f0c8afbc",
    "published_at": "2026-12-25T07:22:12Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Locked Doors as Promises: Ability Gating, Backtracking and Map Knowledge in Metroidvanias"
   },
   "metronome-pendulums-synchronising-on-a-board-resting-on-drink-cans": {
@@ -208548,15 +208497,12 @@
   },
   "permadeath-legacy-run-length-accessibility-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/permadeath-legacy-run-length-accessibility-game-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:33:34Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/permadeath-legacy-run-length-accessibility-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/permadeath-legacy-run-length-accessibility-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "a215408b1980b618",
    "published_at": "2026-12-25T07:09:28Z",
-   "status": "fail",
+   "status": "pass",
    "title": "What Death Deletes: Permadeath, Legacy, Run Length and Accessibility in Game Design"
   },
   "permadeath-roguelike-loss-learning-retry": {
@@ -227946,15 +227892,12 @@
   },
   "ragdoll-physics-death-animation-comedy-readability-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/ragdoll-physics-death-animation-comedy-readability-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:33:34Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/ragdoll-physics-death-animation-comedy-readability-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/ragdoll-physics-death-animation-comedy-readability-design/"
-   ],
+   "errors": [],
    "fingerprint": "36b281ea30415026",
    "published_at": "2026-12-25T07:26:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bodies That Bounce: Ragdoll Physics, Death Animation, Comedy and Readability"
   },
   "ragusa-quarantine-maritime-statutes-adriatic-1377-1450": {
@@ -239330,15 +239273,12 @@
   },
   "rollback-netcode-fighting-games-prediction-resimulation-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/rollback-netcode-fighting-games-prediction-resimulation-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:33:34Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/rollback-netcode-fighting-games-prediction-resimulation-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/rollback-netcode-fighting-games-prediction-resimulation-design/"
-   ],
+   "errors": [],
    "fingerprint": "3cab0f948d51d8f0",
    "published_at": "2026-12-25T07:26:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Rewinding the Fight: Rollback Netcode, Prediction and Resimulation in Fighting Games"
   },
   "roller-coaster-first-drop-gaining-speed-physics-review": {
@@ -257931,15 +257871,12 @@
   },
   "skill-trees-build-identity-respec-choice-paralysis-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/skill-trees-build-identity-respec-choice-paralysis-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:33:34Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/skill-trees-build-identity-respec-choice-paralysis-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/skill-trees-build-identity-respec-choice-paralysis-design/"
-   ],
+   "errors": [],
    "fingerprint": "617b8e7bbf15f7e7",
    "published_at": "2026-12-25T07:22:12Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Portraits in Points: Skill Trees, Build Identity, Respec and Choice Paralysis"
   },
   "skimming-chilled-stock-and-lifting-the-solid-fat-cap": {
@@ -264081,15 +264018,12 @@
   },
   "spectator-camera-design-legibility-fairness-delay-accessibility": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/spectator-camera-design-legibility-fairness-delay-accessibility/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:33:34Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/spectator-camera-design-legibility-fairness-delay-accessibility/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/spectator-camera-design-legibility-fairness-delay-accessibility/"
-   ],
+   "errors": [],
    "fingerprint": "837532f408f48f7f",
    "published_at": "2026-12-25T07:04:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Watching Without Leaking: Spectator Camera Design, Legibility, Fairness, Delay and Access"
   },
   "spectral-clustering-and-normalised-cuts-in-community-detection": {
@@ -286628,15 +286562,12 @@
   },
   "transmogrification-wardrobe-systems-stats-silhouette-identity": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/transmogrification-wardrobe-systems-stats-silhouette-identity/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:33:34Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/transmogrification-wardrobe-systems-stats-silhouette-identity/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/transmogrification-wardrobe-systems-stats-silhouette-identity/"
-   ],
+   "errors": [],
    "fingerprint": "c107d6a450418357",
    "published_at": "2026-12-25T05:53:31Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Wearing the wrong armour on purpose: transmogrification, wardrobe systems, and the split between stats and silhouette"
   },
   "transmon-qubit-anharmonicity-and-charge-noise-sensitivity-near-degeneracy": {
@@ -298479,15 +298410,12 @@
   },
   "wall-jump-movement-mastery-vertical-level-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/wall-jump-movement-mastery-vertical-level-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:33:34Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/wall-jump-movement-mastery-vertical-level-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/wall-jump-movement-mastery-vertical-level-design/"
-   ],
+   "errors": [],
    "fingerprint": "507e2b026371f8ce",
    "published_at": "2026-12-25T07:23:58Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Kicking Off the Wall: Wall Jump, Movement Mastery and Vertical Level Design"
   },
   "wall-jump-stamina-budget-platformer-design": {
@@ -300406,15 +300334,12 @@
   },
   "weather-systems-dynamic-atmosphere-gameplay-readability-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/weather-systems-dynamic-atmosphere-gameplay-readability-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:33:34Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/weather-systems-dynamic-atmosphere-gameplay-readability-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/weather-systems-dynamic-atmosphere-gameplay-readability-design/"
-   ],
+   "errors": [],
    "fingerprint": "30c3e92ca1f3a45a",
    "published_at": "2026-12-25T07:23:40Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Rain That Teaches: Weather Systems, Dynamic Atmosphere, Gameplay and Readability in Game Design"
   },
   "weaver-ants-stitching-leaves-with-silk-from-held-larvae": {
