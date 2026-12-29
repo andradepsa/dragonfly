@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-28 22:40:13 -03",
+  "gerado_em": "2026-12-28 22:47:49 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 24764,
+    "catalogo_total": 24767,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,304 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 21192
+    "restantes": 21170
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 21192",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 21170",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "mathematics-matrices-logarithms-urban-neighbourhoods-motivation-and-engagement-52",
-      "title": "Matrices and Logarithms in Urban Neighbourhoods: Motivation And Engagement",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/mathematics-matrices-logarithms-urban-neighbourhoods-motivation-and-engagement-52/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "mathematics-circles-logarithms-study-groups-methods-and-evidence-66",
-      "title": "Circles and Logarithms in Study Groups: Methods And Evidence",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/mathematics-circles-logarithms-study-groups-methods-and-evidence-66/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "mathematics-exponents-logarithms-adult-education-history-and-development-78",
-      "title": "Exponents and Logarithms in Adult Education: History And Development",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/mathematics-exponents-logarithms-adult-education-history-and-development-78/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "mathematics-matrices-trigonometry-distance-learning-theory-and-application-93",
-      "title": "Matrices and Trigonometry in Distance Learning: Theory And Application",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/mathematics-matrices-trigonometry-distance-learning-theory-and-application-93/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "mathematics-angles-trigonometry-project-weeks-challenges-and-responses-105",
-      "title": "Angles and Trigonometry in Project Weeks: Challenges And Responses",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/mathematics-angles-trigonometry-project-weeks-challenges-and-responses-105/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "portuguese-pragmatics-narrative-examination-preparation-evidence-and-practice-2",
-      "title": "Pragmatics and Narrative in Examination Preparation: Evidence And Practice",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/portuguese-pragmatics-narrative-examination-preparation-evidence-and-practice-2/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "portuguese-orthography-narrative-public-libraries-concepts-and-misconceptions-13",
-      "title": "Orthography and Narrative in Public Libraries: Concepts And Misconceptions",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/portuguese-orthography-narrative-public-libraries-concepts-and-misconceptions-13/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "portuguese-agreement-narrative-vocational-training-assessment-and-feedback-31",
-      "title": "Agreement and Narrative in Vocational Training: Assessment And Feedback",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/portuguese-agreement-narrative-vocational-training-assessment-and-feedback-31/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "portuguese-discourse-argumentation-workplace-training-equity-and-access-40",
-      "title": "Discourse and Argumentation in Workplace Training: Equity And Access",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/portuguese-discourse-argumentation-workplace-training-equity-and-access-40/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "portuguese-irony-argumentation-family-learning-motivation-and-engagement-57",
-      "title": "Irony and Argumentation in Family Learning: Motivation And Engagement",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/portuguese-irony-argumentation-family-learning-motivation-and-engagement-57/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "portuguese-accentuation-argumentation-rural-communities-methods-and-evidence-69",
-      "title": "Accentuation and Argumentation in Rural Communities: Methods And Evidence",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/portuguese-accentuation-argumentation-rural-communities-methods-and-evidence-69/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "portuguese-argumentation-cohesion-adult-education-history-and-development-78",
-      "title": "Argumentation and Cohesion in Adult Education: History And Development",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/portuguese-argumentation-cohesion-adult-education-history-and-development-78/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "portuguese-anaphora-cohesion-study-groups-theory-and-application-96",
-      "title": "Anaphora and Cohesion in Study Groups: Theory And Application",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/portuguese-anaphora-cohesion-study-groups-theory-and-application-96/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "portuguese-accentuation-cohesion-youth-programmes-challenges-and-responses-104",
-      "title": "Accentuation and Cohesion in Youth Programmes: Challenges And Responses",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/portuguese-accentuation-cohesion-youth-programmes-challenges-and-responses-104/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "portuguese-orthography-coherence-science-fairs-design-and-evaluation-118",
-      "title": "Orthography and Coherence in Science Fairs: Design And Evaluation",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/portuguese-orthography-coherence-science-fairs-design-and-evaluation-118/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "portuguese-anaphora-coherence-reading-circles-language-and-representation-131",
-      "title": "Anaphora and Coherence in Reading Circles: Language And Representation",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/portuguese-anaphora-coherence-reading-circles-language-and-representation-131/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "portuguese-phonology-register-open-courses-data-and-interpretation-143",
-      "title": "Phonology and Register in Open Courses: Data And Interpretation",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/portuguese-phonology-register-open-courses-data-and-interpretation-143/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "portuguese-writing-register-evening-classes-collaboration-and-dialogue-157",
-      "title": "Writing and Register in Evening Classes: Collaboration And Dialogue",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/portuguese-writing-register-evening-classes-collaboration-and-dialogue-157/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "portuguese-tense-register-tutoring-programmes-creativity-and-problem-solving-169",
-      "title": "Tense and Register in Tutoring Programmes: Creativity And Problem Solving",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/portuguese-tense-register-tutoring-programmes-creativity-and-problem-solving-169/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "chemistry-bases-bonding-vocational-training-evidence-and-practice-1",
-      "title": "Bases and Bonding in Vocational Training: Evidence And Practice",
+      "slug": "chemistry-chromatography-stoichiometry-adult-education-history-and-development-78",
+      "title": "Chromatography and Stoichiometry in Adult Education: History And Development",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-bases-bonding-vocational-training-evidence-and-practice-1/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-chromatography-stoichiometry-adult-education-history-and-development-78/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "chemistry-catalysis-bonding-youth-programmes-concepts-and-misconceptions-14",
-      "title": "Catalysis and Bonding in Youth Programmes: Concepts And Misconceptions",
+      "slug": "chemistry-entropy-stoichiometry-examination-preparation-theory-and-application-92",
+      "title": "Entropy and Stoichiometry in Examination Preparation: Theory And Application",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-catalysis-bonding-youth-programmes-concepts-and-misconceptions-14/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-entropy-stoichiometry-examination-preparation-theory-and-application-92/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,10 +53,10 @@
       "erros": []
     },
     {
-      "slug": "chemistry-enthalpy-bonding-peer-mentoring-assessment-and-feedback-29",
-      "title": "Enthalpy and Bonding in Peer Mentoring: Assessment And Feedback",
+      "slug": "chemistry-catalysis-solutions-online-courses-challenges-and-responses-107",
+      "title": "Catalysis and Solutions in Online Courses: Challenges And Responses",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-enthalpy-bonding-peer-mentoring-assessment-and-feedback-29/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-catalysis-solutions-online-courses-challenges-and-responses-107/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +68,10 @@
       "erros": []
     },
     {
-      "slug": "chemistry-orbitals-stoichiometry-rural-communities-equity-and-access-39",
-      "title": "Orbitals and Stoichiometry in Rural Communities: Equity And Access",
+      "slug": "chemistry-forces-solutions-science-fairs-design-and-evaluation-118",
+      "title": "Forces and Solutions in Science Fairs: Design And Evaluation",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-orbitals-stoichiometry-rural-communities-equity-and-access-39/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-forces-solutions-science-fairs-design-and-evaluation-118/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +83,10 @@
       "erros": []
     },
     {
-      "slug": "chemistry-geometry-orbitals-maker-spaces-motivation-and-engagement-54",
-      "title": "Geometry and Orbitals in Maker Spaces: Motivation And Engagement",
+      "slug": "chemistry-bonding-titration-reading-circles-language-and-representation-131",
+      "title": "Bonding and Titration in Reading Circles: Language And Representation",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-geometry-orbitals-maker-spaces-motivation-and-engagement-54/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-bonding-titration-reading-circles-language-and-representation-131/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +98,295 @@
       "erros": []
     },
     {
-      "slug": "chemistry-equilibrium-stoichiometry-study-groups-methods-and-evidence-66",
-      "title": "Equilibrium and Stoichiometry in Study Groups: Methods And Evidence",
+      "slug": "chemistry-periodicity-titration-open-courses-data-and-interpretation-143",
+      "title": "Periodicity and Titration in Open Courses: Data And Interpretation",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-equilibrium-stoichiometry-study-groups-methods-and-evidence-66/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-periodicity-titration-open-courses-data-and-interpretation-143/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "chemistry-kinetics-electrochemistry-workplace-training-collaboration-and-dialogue-160",
+      "title": "Kinetics and Electrochemistry in Workplace Training: Collaboration And Dialogue",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-kinetics-electrochemistry-workplace-training-collaboration-and-dialogue-160/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "chemistry-chromatography-electrochemistry-secondary-schools-creativity-and-problem-solving-171",
+      "title": "Chromatography and Electrochemistry in Secondary Schools: Creativity And Problem Solving",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-chromatography-electrochemistry-secondary-schools-creativity-and-problem-solving-171/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "chemistry-gases-electrochemistry-distance-learning-ethics-and-responsibility-183",
+      "title": "Gases and Electrochemistry in Distance Learning: Ethics And Responsibility",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-gases-electrochemistry-distance-learning-ethics-and-responsibility-183/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "chemistry-solutions-polymers-blended-courses-technology-and-mediation-196",
+      "title": "Solutions and Polymers in Blended Courses: Technology And Mediation",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-solutions-polymers-blended-courses-technology-and-mediation-196/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "chemistry-molecular-polymers-science-fairs-curriculum-and-progression-208",
+      "title": "Molecular and Polymers in Science Fairs: Curriculum And Progression",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-molecular-polymers-science-fairs-curriculum-and-progression-208/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "chemistry-equilibrium-catalysis-reading-circles-observation-and-reflection-221",
+      "title": "Equilibrium and Catalysis in Reading Circles: Observation And Reflection",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-equilibrium-catalysis-reading-circles-observation-and-reflection-221/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "chemistry-atomic-catalysis-family-learning-comparison-and-synthesis-237",
+      "title": "Atomic and Catalysis in Family Learning: Comparison And Synthesis",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-atomic-catalysis-family-learning-comparison-and-synthesis-237/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "chemistry-acids-spectroscopy-independent-study-future-directions-248",
+      "title": "Acids and Spectroscopy in Independent Study: Future Directions",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-acids-spectroscopy-independent-study-future-directions-248/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "chemistry-entropy-catalysis-evening-classes-future-directions-247",
+      "title": "Entropy and Catalysis in Evening Classes: Future Directions",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-entropy-catalysis-evening-classes-future-directions-247/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "chemistry-electrochemistry-geometry-science-fairs-future-directions-508",
+      "title": "Electrochemistry and Geometry in Science Fairs: Future Directions",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-electrochemistry-geometry-science-fairs-future-directions-508/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "physics-dynamics-magnetism-vocational-training-evidence-and-practice-1",
+      "title": "Dynamics and Magnetism in Vocational Training: Evidence And Practice",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/physics-dynamics-magnetism-vocational-training-evidence-and-practice-1/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "physics-gravitation-magnetism-public-libraries-concepts-and-misconceptions-13",
+      "title": "Gravitation and Magnetism in Public Libraries: Concepts And Misconceptions",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/physics-gravitation-magnetism-public-libraries-concepts-and-misconceptions-13/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "physics-conduction-magnetism-peer-mentoring-assessment-and-feedback-29",
+      "title": "Conduction and Magnetism in Peer Mentoring: Assessment And Feedback",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/physics-conduction-magnetism-peer-mentoring-assessment-and-feedback-29/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "physics-circuits-thermodynamics-rural-communities-equity-and-access-39",
+      "title": "Circuits and Thermodynamics in Rural Communities: Equity And Access",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/physics-circuits-thermodynamics-rural-communities-equity-and-access-39/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "physics-dynamics-thermodynamics-distance-learning-motivation-and-engagement-63",
+      "title": "Dynamics and Thermodynamics in Distance Learning: Motivation And Engagement",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/physics-dynamics-thermodynamics-distance-learning-motivation-and-engagement-63/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "physics-electricity-thermodynamics-independent-study-methods-and-evidence-68",
+      "title": "Electricity and Thermodynamics in Independent Study: Methods And Evidence",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/physics-electricity-thermodynamics-independent-study-methods-and-evidence-68/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "physics-fluids-thermodynamics-summer-schools-history-and-development-80",
+      "title": "Fluids and Thermodynamics in Summer Schools: History And Development",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/physics-fluids-thermodynamics-summer-schools-history-and-development-80/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "physics-convection-thermodynamics-examination-preparation-theory-and-application-92",
+      "title": "Convection and Thermodynamics in Examination Preparation: Theory And Application",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/physics-convection-thermodynamics-examination-preparation-theory-and-application-92/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "physics-quantum-relativity-youth-programmes-challenges-and-responses-104",
+      "title": "Quantum and Relativity in Youth Programmes: Challenges And Responses",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/physics-quantum-relativity-youth-programmes-challenges-and-responses-104/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

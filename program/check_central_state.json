@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 24764,
+  "catalog_total": 24767,
   "checked_total": 24472,
-  "failed": 20888,
-  "passed": 3584,
-  "remaining_never_checked": 292,
-  "updated_at": "2026-12-29T01:40:13Z"
+  "failed": 20863,
+  "passed": 3609,
+  "remaining_never_checked": 295,
+  "updated_at": "2026-12-29T01:47:49Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -59077,28 +59077,22 @@
   },
   "chemistry-acids-spectroscopy-independent-study-future-directions-248": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-acids-spectroscopy-independent-study-future-directions-248/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:47:49Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-acids-spectroscopy-independent-study-future-directions-248/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-acids-spectroscopy-independent-study-future-directions-248/"
-   ],
+   "errors": [],
    "fingerprint": "dd1de0880ecff107",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Acids and Spectroscopy in Independent Study: Future Directions"
   },
   "chemistry-atomic-catalysis-family-learning-comparison-and-synthesis-237": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-atomic-catalysis-family-learning-comparison-and-synthesis-237/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:47:49Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-atomic-catalysis-family-learning-comparison-and-synthesis-237/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-atomic-catalysis-family-learning-comparison-and-synthesis-237/"
-   ],
+   "errors": [],
    "fingerprint": "576eecd411032c41",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Atomic and Catalysis in Family Learning: Comparison And Synthesis"
   },
   "chemistry-bases-bonding-vocational-training-evidence-and-practice-1": {
@@ -59113,15 +59107,12 @@
   },
   "chemistry-bonding-titration-reading-circles-language-and-representation-131": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-bonding-titration-reading-circles-language-and-representation-131/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:47:49Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-bonding-titration-reading-circles-language-and-representation-131/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-bonding-titration-reading-circles-language-and-representation-131/"
-   ],
+   "errors": [],
    "fingerprint": "9286ad9bf15dbef7",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bonding and Titration in Reading Circles: Language And Representation"
   },
   "chemistry-card-games-and-element-properties-groups-periods-and-reaction-sets": {
@@ -59149,54 +59140,42 @@
   },
   "chemistry-catalysis-solutions-online-courses-challenges-and-responses-107": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-catalysis-solutions-online-courses-challenges-and-responses-107/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:47:49Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-catalysis-solutions-online-courses-challenges-and-responses-107/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-catalysis-solutions-online-courses-challenges-and-responses-107/"
-   ],
+   "errors": [],
    "fingerprint": "cd3c7ffea9c56314",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Catalysis and Solutions in Online Courses: Challenges And Responses"
   },
   "chemistry-chromatography-electrochemistry-secondary-schools-creativity-and-problem-solving-171": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-chromatography-electrochemistry-secondary-schools-creativity-and-problem-solving-171/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:47:49Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-chromatography-electrochemistry-secondary-schools-creativity-and-problem-solving-171/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-chromatography-electrochemistry-secondary-schools-creativity-and-problem-solving-171/"
-   ],
+   "errors": [],
    "fingerprint": "b2319fc18f5f93b2",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Chromatography and Electrochemistry in Secondary Schools: Creativity And Problem Solving"
   },
   "chemistry-chromatography-stoichiometry-adult-education-history-and-development-78": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-chromatography-stoichiometry-adult-education-history-and-development-78/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:47:49Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-chromatography-stoichiometry-adult-education-history-and-development-78/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-chromatography-stoichiometry-adult-education-history-and-development-78/"
-   ],
+   "errors": [],
    "fingerprint": "0f65d907f3df7ff2",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Chromatography and Stoichiometry in Adult Education: History And Development"
   },
   "chemistry-electrochemistry-geometry-science-fairs-future-directions-508": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-electrochemistry-geometry-science-fairs-future-directions-508/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:47:49Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-electrochemistry-geometry-science-fairs-future-directions-508/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-electrochemistry-geometry-science-fairs-future-directions-508/"
-   ],
+   "errors": [],
    "fingerprint": "d46e9335dd24cf3c",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Electrochemistry and Geometry in Science Fairs: Future Directions"
   },
   "chemistry-enthalpy-bonding-peer-mentoring-assessment-and-feedback-29": {
@@ -59211,41 +59190,32 @@
   },
   "chemistry-entropy-catalysis-evening-classes-future-directions-247": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-entropy-catalysis-evening-classes-future-directions-247/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:47:49Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-entropy-catalysis-evening-classes-future-directions-247/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-entropy-catalysis-evening-classes-future-directions-247/"
-   ],
+   "errors": [],
    "fingerprint": "82c728116fbcaf16",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Entropy and Catalysis in Evening Classes: Future Directions"
   },
   "chemistry-entropy-stoichiometry-examination-preparation-theory-and-application-92": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-entropy-stoichiometry-examination-preparation-theory-and-application-92/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:47:49Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-entropy-stoichiometry-examination-preparation-theory-and-application-92/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-entropy-stoichiometry-examination-preparation-theory-and-application-92/"
-   ],
+   "errors": [],
    "fingerprint": "ba8e422f22bf65da",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Entropy and Stoichiometry in Examination Preparation: Theory And Application"
   },
   "chemistry-equilibrium-catalysis-reading-circles-observation-and-reflection-221": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-equilibrium-catalysis-reading-circles-observation-and-reflection-221/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:47:49Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-equilibrium-catalysis-reading-circles-observation-and-reflection-221/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-equilibrium-catalysis-reading-circles-observation-and-reflection-221/"
-   ],
+   "errors": [],
    "fingerprint": "e7d12b5c464293cc",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Equilibrium and Catalysis in Reading Circles: Observation And Reflection"
   },
   "chemistry-equilibrium-stoichiometry-study-groups-methods-and-evidence-66": {
@@ -59260,28 +59230,22 @@
   },
   "chemistry-forces-solutions-science-fairs-design-and-evaluation-118": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-forces-solutions-science-fairs-design-and-evaluation-118/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:47:49Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-forces-solutions-science-fairs-design-and-evaluation-118/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-forces-solutions-science-fairs-design-and-evaluation-118/"
-   ],
+   "errors": [],
    "fingerprint": "ea9f2b094b4f6002",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Forces and Solutions in Science Fairs: Design And Evaluation"
   },
   "chemistry-gases-electrochemistry-distance-learning-ethics-and-responsibility-183": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-gases-electrochemistry-distance-learning-ethics-and-responsibility-183/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:47:49Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-gases-electrochemistry-distance-learning-ethics-and-responsibility-183/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-gases-electrochemistry-distance-learning-ethics-and-responsibility-183/"
-   ],
+   "errors": [],
    "fingerprint": "39b5eff7bdc3dbb0",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Gases and Electrochemistry in Distance Learning: Ethics And Responsibility"
   },
   "chemistry-geometry-orbitals-maker-spaces-motivation-and-engagement-54": {
@@ -59296,28 +59260,22 @@
   },
   "chemistry-kinetics-electrochemistry-workplace-training-collaboration-and-dialogue-160": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-kinetics-electrochemistry-workplace-training-collaboration-and-dialogue-160/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:47:49Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-kinetics-electrochemistry-workplace-training-collaboration-and-dialogue-160/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-kinetics-electrochemistry-workplace-training-collaboration-and-dialogue-160/"
-   ],
+   "errors": [],
    "fingerprint": "154267a7a6dd5dd7",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Kinetics and Electrochemistry in Workplace Training: Collaboration And Dialogue"
   },
   "chemistry-molecular-polymers-science-fairs-curriculum-and-progression-208": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-molecular-polymers-science-fairs-curriculum-and-progression-208/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:47:49Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-molecular-polymers-science-fairs-curriculum-and-progression-208/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-molecular-polymers-science-fairs-curriculum-and-progression-208/"
-   ],
+   "errors": [],
    "fingerprint": "6355377c74158e53",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Molecular and Polymers in Science Fairs: Curriculum And Progression"
   },
   "chemistry-orbitals-stoichiometry-rural-communities-equity-and-access-39": {
@@ -59332,28 +59290,22 @@
   },
   "chemistry-periodicity-titration-open-courses-data-and-interpretation-143": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-periodicity-titration-open-courses-data-and-interpretation-143/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:47:49Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-periodicity-titration-open-courses-data-and-interpretation-143/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-periodicity-titration-open-courses-data-and-interpretation-143/"
-   ],
+   "errors": [],
    "fingerprint": "ab0e4344c6b54a07",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Periodicity and Titration in Open Courses: Data And Interpretation"
   },
   "chemistry-solutions-polymers-blended-courses-technology-and-mediation-196": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-solutions-polymers-blended-courses-technology-and-mediation-196/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:47:49Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-solutions-polymers-blended-courses-technology-and-mediation-196/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/chemistry-solutions-polymers-blended-courses-technology-and-mediation-196/"
-   ],
+   "errors": [],
    "fingerprint": "ac2e0b28fc021718",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Solutions and Polymers in Blended Courses: Technology And Mediation"
   },
   "chemometrics-pca-spectral-data": {
@@ -211804,28 +211756,22 @@
   },
   "physics-circuits-thermodynamics-rural-communities-equity-and-access-39": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/physics-circuits-thermodynamics-rural-communities-equity-and-access-39/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:47:49Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/physics-circuits-thermodynamics-rural-communities-equity-and-access-39/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/physics-circuits-thermodynamics-rural-communities-equity-and-access-39/"
-   ],
+   "errors": [],
    "fingerprint": "157c9df499cd5d3d",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Circuits and Thermodynamics in Rural Communities: Equity And Access"
   },
   "physics-conduction-magnetism-peer-mentoring-assessment-and-feedback-29": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/physics-conduction-magnetism-peer-mentoring-assessment-and-feedback-29/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:47:49Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/physics-conduction-magnetism-peer-mentoring-assessment-and-feedback-29/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/physics-conduction-magnetism-peer-mentoring-assessment-and-feedback-29/"
-   ],
+   "errors": [],
    "fingerprint": "eff37704933e4315",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Conduction and Magnetism in Peer Mentoring: Assessment And Feedback"
   },
   "physics-conduction-mechanics-university-classrooms-ethics-and-responsibility-184": {
@@ -211856,28 +211802,22 @@
   },
   "physics-convection-thermodynamics-examination-preparation-theory-and-application-92": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/physics-convection-thermodynamics-examination-preparation-theory-and-application-92/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:47:49Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/physics-convection-thermodynamics-examination-preparation-theory-and-application-92/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/physics-convection-thermodynamics-examination-preparation-theory-and-application-92/"
-   ],
+   "errors": [],
    "fingerprint": "05a7e4686e7d9b32",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Convection and Thermodynamics in Examination Preparation: Theory And Application"
   },
   "physics-dynamics-magnetism-vocational-training-evidence-and-practice-1": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/physics-dynamics-magnetism-vocational-training-evidence-and-practice-1/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:47:49Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/physics-dynamics-magnetism-vocational-training-evidence-and-practice-1/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/physics-dynamics-magnetism-vocational-training-evidence-and-practice-1/"
-   ],
+   "errors": [],
    "fingerprint": "8845b6d0209d8c15",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Dynamics and Magnetism in Vocational Training: Evidence And Practice"
   },
   "physics-dynamics-mechanics-study-groups-collaboration-and-dialogue-156": {
@@ -211895,28 +211835,22 @@
   },
   "physics-dynamics-thermodynamics-distance-learning-motivation-and-engagement-63": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/physics-dynamics-thermodynamics-distance-learning-motivation-and-engagement-63/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:47:49Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/physics-dynamics-thermodynamics-distance-learning-motivation-and-engagement-63/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/physics-dynamics-thermodynamics-distance-learning-motivation-and-engagement-63/"
-   ],
+   "errors": [],
    "fingerprint": "834f13a347bb27af",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Dynamics and Thermodynamics in Distance Learning: Motivation And Engagement"
   },
   "physics-electricity-thermodynamics-independent-study-methods-and-evidence-68": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/physics-electricity-thermodynamics-independent-study-methods-and-evidence-68/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:47:49Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/physics-electricity-thermodynamics-independent-study-methods-and-evidence-68/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/physics-electricity-thermodynamics-independent-study-methods-and-evidence-68/"
-   ],
+   "errors": [],
    "fingerprint": "9bb9cb5cc7b593cd",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Electricity and Thermodynamics in Independent Study: Methods And Evidence"
   },
   "physics-engines-emergent-comedy-chaos": {
@@ -211934,28 +211868,22 @@
   },
   "physics-fluids-thermodynamics-summer-schools-history-and-development-80": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/physics-fluids-thermodynamics-summer-schools-history-and-development-80/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:47:49Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/physics-fluids-thermodynamics-summer-schools-history-and-development-80/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/physics-fluids-thermodynamics-summer-schools-history-and-development-80/"
-   ],
+   "errors": [],
    "fingerprint": "07fed9e6931eb6ad",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Fluids and Thermodynamics in Summer Schools: History And Development"
   },
   "physics-gravitation-magnetism-public-libraries-concepts-and-misconceptions-13": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/physics-gravitation-magnetism-public-libraries-concepts-and-misconceptions-13/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:47:49Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/physics-gravitation-magnetism-public-libraries-concepts-and-misconceptions-13/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/physics-gravitation-magnetism-public-libraries-concepts-and-misconceptions-13/"
-   ],
+   "errors": [],
    "fingerprint": "8dcfed100af797e3",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Gravitation and Magnetism in Public Libraries: Concepts And Misconceptions"
   },
   "physics-informed-neural-networks-equations": {
@@ -212048,15 +211976,12 @@
   },
   "physics-quantum-relativity-youth-programmes-challenges-and-responses-104": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/physics-quantum-relativity-youth-programmes-challenges-and-responses-104/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:47:49Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/physics-quantum-relativity-youth-programmes-challenges-and-responses-104/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/physics-quantum-relativity-youth-programmes-challenges-and-responses-104/"
-   ],
+   "errors": [],
    "fingerprint": "54cfe1ac937a7f25",
    "published_at": "2026-12-25T03:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Quantum and Relativity in Youth Programmes: Challenges And Responses"
   },
   "physics-relativity-gravitation-blended-courses-technology-and-mediation-196": {
