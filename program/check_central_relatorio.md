@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-29 04:22:28 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-29 04:24:51 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 25461
+- catalogo_total: 25462
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-29 04:22:28 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 18
 - falharam: 7
-- restantes: 20907
+- restantes: 20890
 
 ## Prova
-- resultado: RESULT: 18/25 passed, 7 failed, remaining needing check: 20907
+- resultado: RESULT: 18/25 passed, 7 failed, remaining needing check: 20890
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -64,110 +64,110 @@ Data/hora: 2026-12-29 04:22:28 -03 (America/Sao_Paulo)
 - url: https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/
 - erro: JSON duplicated tables captions: ['Six further facets of recoil, spread and gun feel in shooter games with examples']
 
-### PASS bem-cedo-and-the-baker-lighting-ovens-while-streets-remain-dark
-- titulo: Bem cedo and the baker lighting ovens while streets remain dark
+### PASS sair-bem-and-the-wedding-cake-surviving-a-bumpy-van-ride
+- titulo: Sair bem and the wedding cake surviving a bumpy van ride
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/bem-cedo-and-the-baker-lighting-ovens-while-streets-remain-dark/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/sair-bem-and-the-wedding-cake-surviving-a-bumpy-van-ride/
 - erro: nenhum
 
-### PASS bem-devagar-and-the-elder-descending-wet-steps-holding-a-rail
-- titulo: Bem devagar and the elder descending wet steps holding a rail
+### PASS sem-problema-and-the-clerk-changing-a-ticket-without-a-fee
+- titulo: Sem problema and the clerk changing a ticket without a fee
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/bem-devagar-and-the-elder-descending-wet-steps-holding-a-rail/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/sem-problema-and-the-clerk-changing-a-ticket-without-a-fee/
 - erro: nenhum
 
-### PASS boa-noite-and-the-host-greeting-guests-arriving-for-supper
-- titulo: Boa noite and the host greeting guests arriving for supper
+### PASS sentir-falta-and-the-migrant-hearing-a-hometown-accent-on-a-train
+- titulo: Sentir falta and the migrant hearing a hometown accent on a train
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/boa-noite-and-the-host-greeting-guests-arriving-for-supper/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/sentir-falta-and-the-migrant-hearing-a-hometown-accent-on-a-train/
 - erro: nenhum
 
-### PASS chamar-a-atencao-and-the-red-scarf-brightening-a-grey-platform-crowd
-- titulo: Chamar a atencao and the red scarf brightening a grey platform crowd
+### PASS ter-frio-and-the-swimmer-shivering-on-a-windy-pool-deck
+- titulo: Ter frio and the swimmer shivering on a windy pool deck
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/chamar-a-atencao-and-the-red-scarf-brightening-a-grey-platform-crowd/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/ter-frio-and-the-swimmer-shivering-on-a-windy-pool-deck/
 - erro: nenhum
 
-### PASS chegar-tarde-and-the-guest-slipping-into-a-wedding-during-vows
-- titulo: Chegar tarde and the guest slipping into a wedding during vows
+### PASS ter-pressa-and-the-courier-weaving-through-market-crowds-with-parcels
+- titulo: Ter pressa and the courier weaving through market crowds with parcels
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/chegar-tarde-and-the-guest-slipping-into-a-wedding-during-vows/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/ter-pressa-and-the-courier-weaving-through-market-crowds-with-parcels/
 - erro: nenhum
 
-### PASS com-jeito-and-the-tailor-easing-a-needle-through-thick-cloth
-- titulo: Com jeito and the tailor easing a needle through thick cloth
+### PASS voltar-para-casa-and-the-sailor-seeing-harbour-lights-after-months-away
+- titulo: Voltar para casa and the sailor seeing harbour lights after months away
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/com-jeito-and-the-tailor-easing-a-needle-through-thick-cloth/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/voltar-para-casa-and-the-sailor-seeing-harbour-lights-after-months-away/
 - erro: nenhum
 
-### PASS deixar-para-depois-and-the-homeowner-watching-rain-stain-an-unpainted-wall
-- titulo: Deixar para depois and the homeowner watching rain stain an unpainted wall
+### PASS a-direita-and-the-driver-turning-beside-a-bakery-at-a-junction
+- titulo: A direita and the driver turning beside a bakery at a junction
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/deixar-para-depois-and-the-homeowner-watching-rain-stain-an-unpainted-wall/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/a-direita-and-the-driver-turning-beside-a-bakery-at-a-junction/
 - erro: nenhum
 
-### PASS dia-a-dia-and-the-shopkeeper-opening-shutters-through-changing-seasons
-- titulo: Dia a dia and the shopkeeper opening shutters through changing seasons
+### PASS fora-de-and-the-dog-waiting-beyond-a-school-gate
+- titulo: Fora de and the dog waiting beyond a school gate
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/dia-a-dia-and-the-shopkeeper-opening-shutters-through-changing-seasons/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/fora-de-and-the-dog-waiting-beyond-a-school-gate/
 - erro: nenhum
 
-### PASS em-dobro-and-the-baker-selling-two-loaves-for-a-festival-queue
-- titulo: Em dobro and the baker selling two loaves for a festival queue
+### PASS tudo-bem-and-the-neighbour-answering-a-greeting-over-a-fence
+- titulo: Tudo bem and the neighbour answering a greeting over a fence
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/em-dobro-and-the-baker-selling-two-loaves-for-a-festival-queue/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/tudo-bem-and-the-neighbour-answering-a-greeting-over-a-fence/
 - erro: nenhum
 
-### PASS em-volta-and-the-children-circling-a-storyteller-under-a-tree
-- titulo: Em volta and the children circling a storyteller under a tree
+### PASS ultima-vez-and-the-elder-locking-a-shop-after-forty-years
+- titulo: Ultima vez and the elder locking a shop after forty years
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/em-volta-and-the-children-circling-a-storyteller-under-a-tree/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/ultima-vez-and-the-elder-locking-a-shop-after-forty-years/
 - erro: nenhum
 
-### PASS estar-ocupado-and-the-plumber-answering-calls-from-a-soaked-kitchen
-- titulo: Estar ocupado and the plumber answering calls from a soaked kitchen
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/estar-ocupado-and-the-plumber-answering-calls-from-a-soaked-kitchen/
+### PASS after-she-had-counted-the-till-she-locked-the-shop-in-routines-at-a-corner-grocery
+- titulo: After she had counted the till she locked the shop in routines at a corner grocery
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/after-she-had-counted-the-till-she-locked-the-shop-in-routines-at-a-corner-grocery/
 - erro: nenhum
 
-### PASS fazer-calor-and-the-shoppers-seeking-shade-under-awnings-at-noon
-- titulo: Fazer calor and the shoppers seeking shade under awnings at noon
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/fazer-calor-and-the-shoppers-seeking-shade-under-awnings-at-noon/
+### PASS by-the-time-the-kiln-cools-the-glaze-will-have-settled-in-notes-from-a-pottery-studio
+- titulo: By the time the kiln cools the glaze will have settled in notes from a pottery studio
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/by-the-time-the-kiln-cools-the-glaze-will-have-settled-in-notes-from-a-pottery-studio/
 - erro: nenhum
 
-### PASS fazer-frio-and-the-commuters-buttoning-coats-against-a-dawn-wind
-- titulo: Fazer frio and the commuters buttoning coats against a dawn wind
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/fazer-frio-and-the-commuters-buttoning-coats-against-a-dawn-wind/
+### PASS cannot-lift-the-crate-let-alone-carry-it-in-refusals-at-a-warehouse-dock
+- titulo: Cannot lift the crate let alone carry it in refusals at a warehouse dock
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/cannot-lift-the-crate-let-alone-carry-it-in-refusals-at-a-warehouse-dock/
 - erro: nenhum
 
-### PASS ficar-em-pe-and-the-passengers-swaying-in-a-crowded-evening-bus
-- titulo: Ficar em pe and the passengers swaying in a crowded evening bus
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/ficar-em-pe-and-the-passengers-swaying-in-a-crowded-evening-bus/
+### PASS could-you-tell-me-where-the-archive-is-in-requests-at-a-county-library-desk
+- titulo: Could you tell me where the archive is in requests at a county library desk
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/could-you-tell-me-where-the-archive-is-in-requests-at-a-county-library-desk/
 - erro: nenhum
 
-### PASS outro-dia-and-the-neighbour-retelling-a-storm-story-on-a-porch
-- titulo: Outro dia and the neighbour retelling a storm story on a porch
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/outro-dia-and-the-neighbour-retelling-a-storm-story-on-a-porch/
+### PASS he-paused-to-tie-his-bootlace-in-walks-along-a-canal-towpath
+- titulo: He paused to tie his bootlace in walks along a canal towpath
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/he-paused-to-tie-his-bootlace-in-walks-along-a-canal-towpath/
 - erro: nenhum
 
-### PASS passo-a-passo-and-the-dance-teacher-counting-beats-for-beginners
-- titulo: Passo a passo and the dance teacher counting beats for beginners
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/passo-a-passo-and-the-dance-teacher-counting-beats-for-beginners/
+### PASS he-prefers-cycling-to-driving-in-habits-of-a-district-nurse
+- titulo: He prefers cycling to driving in habits of a district nurse
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/he-prefers-cycling-to-driving-in-habits-of-a-district-nurse/
 - erro: nenhum
 
-### PASS pegar-leve-and-the-coach-lowering-drills-after-a-player-limps
-- titulo: Pegar leve and the coach lowering drills after a player limps
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/pegar-leve-and-the-coach-lowering-drills-after-a-player-limps/
+### PASS if-the-hall-were-larger-we-would-invite-the-whole-street-in-plans-for-a-harvest-supper
+- titulo: If the hall were larger we would invite the whole street in plans for a harvest supper
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/if-the-hall-were-larger-we-would-invite-the-whole-street-in-plans-for-a-harvest-supper/
 - erro: nenhum
 
-### PASS perder-a-hora-and-the-clerk-sprinting-toward-a-departing-morning-train
-- titulo: Perder a hora and the clerk sprinting toward a departing morning train
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/perder-a-hora-and-the-clerk-sprinting-toward-a-departing-morning-train/
+### PASS if-the-map-had-been-clearer-we-would-not-have-missed-the-ford-in-recollections-of-a-walking-club
+- titulo: If the map had been clearer we would not have missed the ford in recollections of a walking club
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/if-the-map-had-been-clearer-we-would-not-have-missed-the-ford-in-recollections-of-a-walking-club/
 - erro: nenhum
