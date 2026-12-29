@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 25507,
+  "catalog_total": 25509,
   "checked_total": 24472,
-  "failed": 19625,
-  "passed": 4847,
-  "remaining_never_checked": 1035,
-  "updated_at": "2026-12-29T09:53:57Z"
+  "failed": 19607,
+  "passed": 4865,
+  "remaining_never_checked": 1037,
+  "updated_at": "2026-12-29T09:58:48Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -13659,7 +13659,7 @@
   },
   "ambient-npc-barks-reactive-dialogue-open-world-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/ambient-npc-barks-reactive-dialogue-open-world-games/",
-   "checked_at": "2026-12-29T09:53:57Z",
+   "checked_at": "2026-12-29T09:58:48Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of ambient NPC barks and reactive dialogue with examples, ris']"
@@ -31494,7 +31494,7 @@
   },
   "battle-royale-shrinking-zone-rotation-loot-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/battle-royale-shrinking-zone-rotation-loot-games/",
-   "checked_at": "2026-12-29T09:53:57Z",
+   "checked_at": "2026-12-29T09:58:48Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of shrinking zones and rotation in battle royale games with e']"
@@ -92410,15 +92410,12 @@
   },
   "doormen-hailing-cabs-beneath-a-hotel-canopy-during-sudden-rain": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/doormen-hailing-cabs-beneath-a-hotel-canopy-during-sudden-rain/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:58:48Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/doormen-hailing-cabs-beneath-a-hotel-canopy-during-sudden-rain/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/doormen-hailing-cabs-beneath-a-hotel-canopy-during-sudden-rain/"
-   ],
+   "errors": [],
    "fingerprint": "d9f55d112365b76b",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Doormen hailing cabs beneath a hotel canopy during sudden rain"
   },
   "doorstep-caller-notices-english-cold-calling-identity-refusals": {
@@ -111048,7 +111045,7 @@
   },
   "farming-simulation-seasons-crop-rotation-economy-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/farming-simulation-seasons-crop-rotation-economy-games/",
-   "checked_at": "2026-12-29T09:53:57Z",
+   "checked_at": "2026-12-29T09:58:48Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of seasons and crop rotation in farming simulation games with']"
@@ -111145,15 +111142,12 @@
   },
   "farriers-trimming-hooves-while-carters-hold-restless-horses-at-dawn": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/farriers-trimming-hooves-while-carters-hold-restless-horses-at-dawn/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:58:48Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/farriers-trimming-hooves-while-carters-hold-restless-horses-at-dawn/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/farriers-trimming-hooves-while-carters-hold-restless-horses-at-dawn/"
-   ],
+   "errors": [],
    "fingerprint": "21dde1b148b2c42c",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Farriers trimming hooves while carters hold restless horses at dawn"
   },
   "fashion-clothing-signals-sustainability": {
@@ -127535,15 +127529,12 @@
   },
   "glaziers-replacing-broken-panes-above-a-tenement-stairwell-landing": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/glaziers-replacing-broken-panes-above-a-tenement-stairwell-landing/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:58:48Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/glaziers-replacing-broken-panes-above-a-tenement-stairwell-landing/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/glaziers-replacing-broken-panes-above-a-tenement-stairwell-landing/"
-   ],
+   "errors": [],
    "fingerprint": "9ae46c2ef78a0cdf",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Glaziers replacing broken panes above a tenement stairwell landing"
   },
   "glaziers-vidraceiros-shopfronts-window-glass-brazil-1880-1960": {
@@ -128272,15 +128263,12 @@
   },
   "goatherds-following-bell-sounds-across-terraced-mountain-pasture-in-spring": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/goatherds-following-bell-sounds-across-terraced-mountain-pasture-in-spring/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:58:48Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/goatherds-following-bell-sounds-across-terraced-mountain-pasture-in-spring/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/goatherds-following-bell-sounds-across-terraced-mountain-pasture-in-spring/"
-   ],
+   "errors": [],
    "fingerprint": "4e62809e87a45321",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Goatherds following bell sounds across terraced mountain pasture in spring"
   },
   "goatherds-milking-goats-on-a-terraced-hillside": {
@@ -137736,15 +137724,12 @@
   },
   "hedgers-pleaching-hawthorn-whips-into-a-living-stock-proof-barrier": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/hedgers-pleaching-hawthorn-whips-into-a-living-stock-proof-barrier/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:58:48Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/hedgers-pleaching-hawthorn-whips-into-a-living-stock-proof-barrier/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/hedgers-pleaching-hawthorn-whips-into-a-living-stock-proof-barrier/"
-   ],
+   "errors": [],
    "fingerprint": "32649892040b09c9",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Hedgers pleaching hawthorn whips into a living stock proof barrier"
   },
   "hedging-adverbs-in-weather-forecasts-read-before-a-regatta-on-a-tidal-river": {
@@ -159251,15 +159236,12 @@
   },
   "lamplighters-beginning-dusk-rounds-along-gas-lit-terraces-in-winter": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/lamplighters-beginning-dusk-rounds-along-gas-lit-terraces-in-winter/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:58:48Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/lamplighters-beginning-dusk-rounds-along-gas-lit-terraces-in-winter/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/lamplighters-beginning-dusk-rounds-along-gas-lit-terraces-in-winter/"
-   ],
+   "errors": [],
    "fingerprint": "8b460e7d0eee40c0",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Lamplighters beginning dusk rounds along gas lit terraces in winter"
   },
   "lamplighters-gas-street-lighting-london-night-work-1807-1914": {
@@ -174820,7 +174802,7 @@
   },
   "match-three-cascades-board-readability-puzzle-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/match-three-cascades-board-readability-puzzle-games/",
-   "checked_at": "2026-12-29T09:53:57Z",
+   "checked_at": "2026-12-29T09:58:48Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of cascades and board readability in match-three puzzle games']"
@@ -180339,15 +180321,12 @@
   },
   "milkmen-leaving-bottles-on-doorsteps-before-streets-wake-for-work": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/milkmen-leaving-bottles-on-doorsteps-before-streets-wake-for-work/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:58:48Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/milkmen-leaving-bottles-on-doorsteps-before-streets-wake-for-work/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/milkmen-leaving-bottles-on-doorsteps-before-streets-wake-for-work/"
-   ],
+   "errors": [],
    "fingerprint": "c63ca27252f4399e",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Milkmen leaving bottles on doorsteps before streets wake for work"
   },
   "mill-and-liberty-beside-a-bookseller-shelving-banned-pamphlets": {
@@ -184136,15 +184115,12 @@
   },
   "motor-drivers-waiting-beside-stage-doors-while-actors-take-their-bows": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/motor-drivers-waiting-beside-stage-doors-while-actors-take-their-bows/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:58:48Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/motor-drivers-waiting-beside-stage-doors-while-actors-take-their-bows/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/motor-drivers-waiting-beside-stage-doors-while-actors-take-their-bows/"
-   ],
+   "errors": [],
    "fingerprint": "1ff94aa2c881e17d",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Motor drivers waiting beside stage doors while actors take their bows"
   },
   "motor-fatigue-and-hold-versus-toggle-options-replacing-holds-with-toggles-and-reducing-repet": {
@@ -203874,15 +203850,12 @@
   },
   "pawnbrokers-valuing-wedding-rings-across-a-counter-screened-by-curtains": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/pawnbrokers-valuing-wedding-rings-across-a-counter-screened-by-curtains/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:58:48Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/pawnbrokers-valuing-wedding-rings-across-a-counter-screened-by-curtains/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/pawnbrokers-valuing-wedding-rings-across-a-counter-screened-by-curtains/"
-   ],
+   "errors": [],
    "fingerprint": "f263edbec1f09212",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Pawnbrokers valuing wedding rings across a counter screened by curtains"
   },
   "pawnbrokers-wedding-rings-loans-secured-sentimental-objects": {
@@ -219286,15 +219259,12 @@
   },
   "projectionists-rewinding-burnt-reels-after-the-last-show-empties-stalls": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/projectionists-rewinding-burnt-reels-after-the-last-show-empties-stalls/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:58:48Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/projectionists-rewinding-burnt-reels-after-the-last-show-empties-stalls/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/projectionists-rewinding-burnt-reels-after-the-last-show-empties-stalls/"
-   ],
+   "errors": [],
    "fingerprint": "1a1e5030665f1295",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Projectionists rewinding burnt reels after the last show empties stalls"
   },
   "projective-duality-and-pole-polar-relations-for-conics": {
@@ -223195,15 +223165,12 @@
   },
   "quarrymen-splitting-slate-blocks-beneath-a-dripping-rock-gallery-roof": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/quarrymen-splitting-slate-blocks-beneath-a-dripping-rock-gallery-roof/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:58:48Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/quarrymen-splitting-slate-blocks-beneath-a-dripping-rock-gallery-roof/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/quarrymen-splitting-slate-blocks-beneath-a-dripping-rock-gallery-roof/"
-   ],
+   "errors": [],
    "fingerprint": "2ae4424787028a07",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Quarrymen splitting slate blocks beneath a dripping rock gallery roof"
   },
   "quartz-crystal-oscillator-frequency-stability": {
@@ -239399,15 +239366,12 @@
   },
   "saddlers-stitching-harness-leather-for-brewery-drays-and-farm-carts": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/saddlers-stitching-harness-leather-for-brewery-drays-and-farm-carts/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:58:48Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/saddlers-stitching-harness-leather-for-brewery-drays-and-farm-carts/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/saddlers-stitching-harness-leather-for-brewery-drays-and-farm-carts/"
-   ],
+   "errors": [],
    "fingerprint": "05379756d8805300",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Saddlers stitching harness leather for brewery drays and farm carts"
   },
   "saduria-entomon-baltic-glacial-isopod": {
@@ -245303,15 +245267,12 @@
   },
   "scout-leaders-teaching-knots-under-canvas-while-rain-drums-overhead": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/scout-leaders-teaching-knots-under-canvas-while-rain-drums-overhead/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:58:48Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/scout-leaders-teaching-knots-under-canvas-while-rain-drums-overhead/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/scout-leaders-teaching-knots-under-canvas-while-rain-drums-overhead/"
-   ],
+   "errors": [],
    "fingerprint": "529256548416b362",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Scout leaders teaching knots under canvas while rain drums overhead"
   },
   "scouting-amateur-talent-in-ranked-ladders-solo-queue-prodigies-and-academy-trials": {
@@ -264537,15 +264498,12 @@
   },
   "stepfamilies-negotiating-holiday-rotas-across-two-households-and-three-calendars": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/stepfamilies-negotiating-holiday-rotas-across-two-households-and-three-calendars/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:58:48Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/stepfamilies-negotiating-holiday-rotas-across-two-households-and-three-calendars/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/stepfamilies-negotiating-holiday-rotas-across-two-households-and-three-calendars/"
-   ],
+   "errors": [],
    "fingerprint": "ec804a847f9d7774",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Stepfamilies negotiating holiday rotas across two households and three calendars"
   },
   "stephen-dedalus-priesthood-refusal-and-an-escape-from-ireland-nets": {
@@ -273782,15 +273740,12 @@
   },
   "telephonists-connecting-night-calls-across-a-manual-exchange-switchboard": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/telephonists-connecting-night-calls-across-a-manual-exchange-switchboard/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:58:48Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/telephonists-connecting-night-calls-across-a-manual-exchange-switchboard/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/telephonists-connecting-night-calls-across-a-manual-exchange-switchboard/"
-   ],
+   "errors": [],
    "fingerprint": "c7ecc9f00e84316d",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Telephonists connecting night calls across a manual exchange switchboard"
   },
   "telescope-mirror-diameter-and-the-faint-stars-within-reach": {
@@ -281555,7 +281510,7 @@
   },
   "tower-defense-wave-pacing-path-placement-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/tower-defense-wave-pacing-path-placement-games/",
-   "checked_at": "2026-12-29T09:53:57Z",
+   "checked_at": "2026-12-29T09:58:48Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of tower defense wave pacing and path placement with examples']"
@@ -285328,15 +285283,12 @@
   },
   "tunnellers-timbering-a-heading-driven-under-a-tidal-river-bed": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/tunnellers-timbering-a-heading-driven-under-a-tidal-river-bed/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:58:48Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/tunnellers-timbering-a-heading-driven-under-a-tidal-river-bed/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/tunnellers-timbering-a-heading-driven-under-a-tidal-river-bed/"
-   ],
+   "errors": [],
    "fingerprint": "ea7e31e8bcde1cdb",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Tunnellers timbering a heading driven under a tidal river bed"
   },
   "tunnelling-magnetoresistance-noise-in-magnesium-oxide-magnetic-tunnel-junctions-at-low-bias": {
@@ -285602,7 +285554,7 @@
   },
   "turn-based-tactics-action-points-overwatch-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/turn-based-tactics-action-points-overwatch-games/",
-   "checked_at": "2026-12-29T09:53:57Z",
+   "checked_at": "2026-12-29T09:58:48Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of action points and overwatch in turn-based tactics with exa']"
@@ -286403,15 +286355,12 @@
   },
   "typesetters-composing-metal-type-by-hand-beside-a-stone-imposing-table": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/typesetters-composing-metal-type-by-hand-beside-a-stone-imposing-table/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:58:48Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/typesetters-composing-metal-type-by-hand-beside-a-stone-imposing-table/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/typesetters-composing-metal-type-by-hand-beside-a-stone-imposing-table/"
-   ],
+   "errors": [],
    "fingerprint": "180c8bfddfc83b69",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Typesetters composing metal type by hand beside a stone imposing table"
   },
   "typewriter-ribbon-repair-shop-office-work-history-review": {
@@ -286462,15 +286411,12 @@
   },
   "typists-making-carbon-copies-inside-a-noisy-municipal-typing-pool": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/typists-making-carbon-copies-inside-a-noisy-municipal-typing-pool/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T09:58:48Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/typists-making-carbon-copies-inside-a-noisy-municipal-typing-pool/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/typists-making-carbon-copies-inside-a-noisy-municipal-typing-pool/"
-   ],
+   "errors": [],
    "fingerprint": "33523759a7aa3dfe",
    "published_at": "2026-12-24T11:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Typists making carbon copies inside a noisy municipal typing pool"
   },
   "tyramine-generation-in-aged-cheese-during-prolonged-ripening-at-warm-temperatures": {
@@ -296307,7 +296253,7 @@
   },
   "weapon-recoil-spread-gun-feel-shooter-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/",
-   "checked_at": "2026-12-29T09:53:57Z",
+   "checked_at": "2026-12-29T09:58:48Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of recoil, spread and gun feel in shooter games with examples']"
