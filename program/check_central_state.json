@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 21234,
+  "catalog_total": 24743,
   "checked_total": 24472,
-  "failed": 21063,
-  "passed": 3409,
-  "remaining_never_checked": 0,
-  "updated_at": "2026-12-29T00:52:33Z"
+  "failed": 21038,
+  "passed": 3434,
+  "remaining_never_checked": 271,
+  "updated_at": "2026-12-29T01:05:21Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -24986,15 +24986,12 @@
   },
   "auction-house-undercutting-bots-listing-fee-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/auction-house-undercutting-bots-listing-fee-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:05:21Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/auction-house-undercutting-bots-listing-fee-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/auction-house-undercutting-bots-listing-fee-design/"
-   ],
+   "errors": [],
    "fingerprint": "7950d6cb9e6da757",
    "published_at": "2026-12-25T11:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Auction house undercutting bots and listing fee design: taxing cancel-relist churn with refundable deposits instead of honest listings"
   },
   "auctioneers-selling-farm-implements-to-neighbours-gathered-in-a-muddy-yard": {
@@ -36284,15 +36281,12 @@
   },
   "bind-point-relocation-cooldown-home-location-travel-friction-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/bind-point-relocation-cooldown-home-location-travel-friction-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:05:21Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/bind-point-relocation-cooldown-home-location-travel-friction-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/bind-point-relocation-cooldown-home-location-travel-friction-design/"
-   ],
+   "errors": [],
    "fingerprint": "7e6cf6f25e699217",
    "published_at": "2026-12-25T11:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bind-point relocation cooldowns and home-location choice as travel friction in open-world MMORPGs: tiered commitment, regional residence and assembly costs"
   },
   "binding-a-notebook-with-kettle-stitch-and-linen-thread-signatures": {
@@ -42267,15 +42261,12 @@
   },
   "bounty-board-target-anonymity-revenge-loops-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/bounty-board-target-anonymity-revenge-loops-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:05:21Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/bounty-board-target-anonymity-revenge-loops-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/bounty-board-target-anonymity-revenge-loops-design/"
-   ],
+   "errors": [],
    "fingerprint": "ecac55c533ac006b",
    "published_at": "2026-12-25T11:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bounty board anonymity design: staged identity reveal, revenge loops, cooldowns, reward decay and anti-farming rules"
   },
   "bouquet-card-messages-dictated-at-a-market-stall-and-the-handwriting-of-feelings": {
@@ -57741,15 +57732,12 @@
   },
   "character-transfer-server-queues-guild-migration-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/character-transfer-server-queues-guild-migration-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:05:21Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/character-transfer-server-queues-guild-migration-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/character-transfer-server-queues-guild-migration-design/"
-   ],
+   "errors": [],
    "fingerprint": "17b6620cccdd8cdd",
    "published_at": "2026-12-25T11:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Character transfer queues and guild migration in MMORPGs: capped windows, staggered admission, guild-block reservation and cooldown design"
   },
   "characteristic-functions-determine-distributions-uniquely": {
@@ -75652,15 +75640,12 @@
   },
   "coop-puzzle-hint-systems-spoiler-control-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/coop-puzzle-hint-systems-spoiler-control-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:05:21Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/coop-puzzle-hint-systems-spoiler-control-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/coop-puzzle-hint-systems-spoiler-control-design/"
-   ],
+   "errors": [],
    "fingerprint": "7f676d725d95041b",
    "published_at": "2026-12-25T11:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Co-operative puzzle hint systems and spoiler control: graduated assistance, dual consent and protecting the shared aha moment"
   },
   "cooper-dark-is-rising-will-stanton-signs-midwinter": {
@@ -78978,15 +78963,12 @@
   },
   "crafting-commission-boards-material-escrow-fraud-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/crafting-commission-boards-material-escrow-fraud-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:05:21Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/crafting-commission-boards-material-escrow-fraud-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/crafting-commission-boards-material-escrow-fraud-design/"
-   ],
+   "errors": [],
    "fingerprint": "8a76a90cad6dba7e",
    "published_at": "2026-12-25T11:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Crafting commission boards and material escrow fraud: substitution, abandonment, crafter bonds and reputation design"
   },
   "crafting-orders-commission-market-design": {
@@ -82569,15 +82551,12 @@
   },
   "daily-login-reward-streak-repair-pricing-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/daily-login-reward-streak-repair-pricing-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:05:21Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/daily-login-reward-streak-repair-pricing-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/daily-login-reward-streak-repair-pricing-design/"
-   ],
+   "errors": [],
    "fingerprint": "93c05612858ba092",
    "published_at": "2026-12-25T11:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Daily login streak repair pricing: loss aversion, free repair tokens, fairness and churn after a broken chain"
   },
   "daily-nonogram-streak-archive-catchup-calendar-design": {
@@ -82618,15 +82597,12 @@
   },
   "daily-word-puzzle-streaks-grace-days-loss-aversion": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/daily-word-puzzle-streaks-grace-days-loss-aversion/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:05:21Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/daily-word-puzzle-streaks-grace-days-loss-aversion/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/daily-word-puzzle-streaks-grace-days-loss-aversion/"
-   ],
+   "errors": [],
    "fingerprint": "f58c3d9fb7670cc0",
    "published_at": "2026-12-25T11:55:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Daily word-puzzle streaks, grace days and loss aversion: calendar windows, rolling windows, timezone edges and streak display"
   },
   "daintree-cassowary-forest": {
@@ -95996,15 +95972,12 @@
   },
   "dungeon-keystone-affix-rotation-fairness-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/dungeon-keystone-affix-rotation-fairness-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:05:21Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/dungeon-keystone-affix-rotation-fairness-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/dungeon-keystone-affix-rotation-fairness-design/"
-   ],
+   "errors": [],
    "fingerprint": "d3907048ee0d6dc4",
    "published_at": "2026-12-25T11:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Dungeon keystone affix rotation fairness: difficulty variance, push and dead weeks, class-meta swing and ranking distortion in timed dungeon systems"
   },
   "dungeon-vote-kick-abuse-deserter-penalty-design": {
@@ -116795,15 +116768,12 @@
   },
   "fishing-tournament-leaderboard-tie-breaking-anti-collusion": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/fishing-tournament-leaderboard-tie-breaking-anti-collusion/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:05:21Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/fishing-tournament-leaderboard-tie-breaking-anti-collusion/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/fishing-tournament-leaderboard-tie-breaking-anti-collusion/"
-   ],
+   "errors": [],
    "fingerprint": "77294be40ece0b41",
    "published_at": "2026-12-25T11:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Fishing tournament leaderboard tie-breaking and anti-collusion design: countback, aggregate scores, playoffs and audit sampling"
   },
   "fishmongers-lend-ice-rivals-harbour-cold-room-fails": {
@@ -135104,15 +135074,12 @@
   },
   "guild-alliance-chat-channels-cross-guild-moderation-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/guild-alliance-chat-channels-cross-guild-moderation-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:05:21Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/guild-alliance-chat-channels-cross-guild-moderation-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/guild-alliance-chat-channels-cross-guild-moderation-design/"
-   ],
+   "errors": [],
    "fingerprint": "4f92b2137667fe93",
    "published_at": "2026-12-25T11:41:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Guild alliance chat channels and cross-guild moderation: jurisdiction, federated officers, automated filters, appeals and channel segmentation design"
   },
   "guild-bank-permissions-withdrawal-limits-design": {
@@ -186933,15 +186900,12 @@
   },
   "mount-stable-boarding-fees-offline-care": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/mount-stable-boarding-fees-offline-care/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:05:21Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/mount-stable-boarding-fees-offline-care/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/mount-stable-boarding-fees-offline-care/"
-   ],
+   "errors": [],
    "fingerprint": "6e07091d8c243e64",
    "published_at": "2026-12-25T11:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Mount stable boarding fees and offline care in MMORPGs: debt lockouts, condition decay, tiered care and prepaid passes"
   },
   "mount-systems-speed-flying-collection-design": {
@@ -195742,15 +195706,12 @@
   },
   "npc-companion-romance-approval-meters-consent-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/npc-companion-romance-approval-meters-consent-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:05:21Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/npc-companion-romance-approval-meters-consent-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/npc-companion-romance-approval-meters-consent-design/"
-   ],
+   "errors": [],
    "fingerprint": "6de7db5e8b06a1e4",
    "published_at": "2026-12-25T11:43:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "NPC companion romance approval meters and consent design: affinity, respect, trust, opt-out safety and narrated rejection"
   },
   "npc-daily-schedules-routine-simulation-open-world-design": {
@@ -195781,15 +195742,12 @@
   },
   "npc-vendor-restock-timers-price-memory-mmorpg-towns": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/npc-vendor-restock-timers-price-memory-mmorpg-towns/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:05:21Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/npc-vendor-restock-timers-price-memory-mmorpg-towns/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/npc-vendor-restock-timers-price-memory-mmorpg-towns/"
-   ],
+   "errors": [],
    "fingerprint": "67fd81c8aba3931e",
    "published_at": "2026-12-25T11:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "NPC vendor restock timers and price memory in MMORPG towns: jitter, demand triggers and bounded reference prices"
   },
   "npc1-lysosomal-cholesterol-trafficking-egress": {
@@ -209590,15 +209548,12 @@
   },
   "pet-battle-forfeit-penalties-ladder-integrity-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/pet-battle-forfeit-penalties-ladder-integrity-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:05:21Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/pet-battle-forfeit-penalties-ladder-integrity-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/pet-battle-forfeit-penalties-ladder-integrity-design/"
-   ],
+   "errors": [],
    "fingerprint": "c16b6ad9a0eab096",
    "published_at": "2026-12-25T11:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Forfeit penalties and ladder integrity in collectible pet battle PvP: tanking, win-trading, turn thresholds and cooldown design"
   },
   "pet-battle-team-composition-design": {
@@ -215181,15 +215136,12 @@
   },
   "player-run-tavern-seating-capacity-roleplay-etiquette": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/player-run-tavern-seating-capacity-roleplay-etiquette/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:05:21Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/player-run-tavern-seating-capacity-roleplay-etiquette/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/player-run-tavern-seating-capacity-roleplay-etiquette/"
-   ],
+   "errors": [],
    "fingerprint": "8054d7bc87a10e64",
    "published_at": "2026-12-25T11:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Player-run tavern seating capacity and roleplay etiquette systems in MMORPGs: reservations, host seating, themed tables and priority queues"
   },
   "player-shop-stall-placement-market-square-design": {
@@ -222202,15 +222154,12 @@
   },
   "procedurally-generated-crosswords-grid-fill-clue-calibration": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/procedurally-generated-crosswords-grid-fill-clue-calibration/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:05:21Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/procedurally-generated-crosswords-grid-fill-clue-calibration/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/procedurally-generated-crosswords-grid-fill-clue-calibration/"
-   ],
+   "errors": [],
    "fingerprint": "2455b3c4580800a2",
    "published_at": "2026-12-25T11:55:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Procedurally generated crosswords: grid fill quality, word-list curation, clue difficulty calibration, symmetry, checking and solver feedback loops"
   },
   "process-writing-english-drafting-feedback": {
@@ -239449,28 +239398,22 @@
   },
   "roguelike-meta-progression-currency-sink-inflation-pacing-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/roguelike-meta-progression-currency-sink-inflation-pacing-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:05:21Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/roguelike-meta-progression-currency-sink-inflation-pacing-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/roguelike-meta-progression-currency-sink-inflation-pacing-design/"
-   ],
+   "errors": [],
    "fingerprint": "be25b5ea5630dbee",
    "published_at": "2026-12-25T11:55:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Roguelike meta-progression currency design: sources, sinks, inflation, caps and newcomer catch-up pacing"
   },
   "roguelike-procedural-room-graph-connectivity-reward-spacing-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/roguelike-procedural-room-graph-connectivity-reward-spacing-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:05:21Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/roguelike-procedural-room-graph-connectivity-reward-spacing-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/roguelike-procedural-room-graph-connectivity-reward-spacing-design/"
-   ],
+   "errors": [],
    "fingerprint": "f4419240c3f0c8a0",
    "published_at": "2026-12-25T11:55:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Roguelike procedural room graph design: connectivity, dead ends, reward spacing and route legibility"
   },
   "roguelike-secret-room-placement-wall-tell-discovery-design": {
@@ -249946,15 +249889,12 @@
   },
   "seasonal-event-currency-expiry-rollover-caps-fomo-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/seasonal-event-currency-expiry-rollover-caps-fomo-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:05:21Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/seasonal-event-currency-expiry-rollover-caps-fomo-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/seasonal-event-currency-expiry-rollover-caps-fomo-design/"
-   ],
+   "errors": [],
    "fingerprint": "6adeab4fa52fd961",
    "published_at": "2026-12-25T11:42:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Seasonal event currency expiry, rollover caps and FOMO design: grace periods, depreciated conversion and the cost of deleting earned balances"
   },
   "seasonal-ferry-crews-rent-weekly-rooms-beside-harbour-timetable-office": {
@@ -256137,15 +256077,12 @@
   },
   "sideboard-swap-limits-between-games-match-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/sideboard-swap-limits-between-games-match-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:05:21Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/sideboard-swap-limits-between-games-match-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/sideboard-swap-limits-between-games-match-design/"
-   ],
+   "errors": [],
    "fingerprint": "e617fa83d6d8198c",
    "published_at": "2026-12-25T11:55:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sideboard swap limits between games in digital card game matches: sideboard size, best-of-three adaptation, hate cards and open decklists"
   },
   "sideline-concussion-assessment-english-physiotherapists-removal-decisions": {
@@ -265891,15 +265828,12 @@
   },
   "sports-game-commentary-repetition-context-triggers-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/sports-game-commentary-repetition-context-triggers-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:05:21Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/sports-game-commentary-repetition-context-triggers-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/sports-game-commentary-repetition-context-triggers-design/"
-   ],
+   "errors": [],
    "fingerprint": "0344a9fed07e39ba",
    "published_at": "2026-12-25T11:55:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Commentary repetition in sports video games: line pools, context-aware triggers, dynamic generation, pronunciation and crowd interplay"
   },
   "sports-game-licensing-history-real-teams-players-and-annual-releases": {
@@ -271949,15 +271883,12 @@
   },
   "sudoku-difficulty-grading-solving-techniques-given-clues": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/sudoku-difficulty-grading-solving-techniques-given-clues/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:05:21Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/sudoku-difficulty-grading-solving-techniques-given-clues/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/sudoku-difficulty-grading-solving-techniques-given-clues/"
-   ],
+   "errors": [],
    "fingerprint": "adc0ff5f406242f9",
    "published_at": "2026-12-25T11:55:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sudoku difficulty grading by required solving techniques rather than given-clue count: uniqueness, symmetry and rating calibration"
   },
   "suez-canal-construction-1859-1869-corvee-steam-dredgers-empire": {
@@ -284959,15 +284890,12 @@
   },
   "tool-upgrade-pacing-material-gates-energy-costs-farming-simulation-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/tool-upgrade-pacing-material-gates-energy-costs-farming-simulation-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:05:21Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/tool-upgrade-pacing-material-gates-energy-costs-farming-simulation-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/tool-upgrade-pacing-material-gates-energy-costs-farming-simulation-design/"
-   ],
+   "errors": [],
    "fingerprint": "a54e4f8a9ca08f7c",
    "published_at": "2026-12-25T11:55:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Tool upgrade pacing in farming simulation games: material gates, energy costs, area of effect and payback"
   },
   "tool-use-consistency-immersive-sim-verb-object-rules-design": {
@@ -286071,15 +285999,12 @@
   },
   "traffic-simulation-granularity-city-builder-games-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/traffic-simulation-granularity-city-builder-games-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T01:05:21Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/traffic-simulation-granularity-city-builder-games-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/traffic-simulation-granularity-city-builder-games-design/"
-   ],
+   "errors": [],
    "fingerprint": "c41374be238b2373",
    "published_at": "2026-12-25T11:55:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Traffic simulation granularity in city-builder games: agent-based vehicles, aggregate flow, lane capacity and despawn safeguards"
   },
   "tragic-pleasure-pity-fear-catharsis": {
