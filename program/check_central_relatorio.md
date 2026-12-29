@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-29 03:29:01 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-29 03:34:01 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 25440
+- catalogo_total: 25441
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-29 03:29:01 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 18
 - falharam: 7
-- restantes: 21048
+- restantes: 21031
 
 ## Prova
-- resultado: RESULT: 18/25 passed, 7 failed, remaining needing check: 21048
+- resultado: RESULT: 18/25 passed, 7 failed, remaining needing check: 21031
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -64,110 +64,110 @@ Data/hora: 2026-12-29 03:29:01 -03 (America/Sao_Paulo)
 - url: https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/
 - erro: JSON duplicated tables captions: ['Six further facets of recoil, spread and gun feel in shooter games with examples']
 
-### PASS desert-pupfish-thermal-tolerance-saline-springs-cyprinodon
-- titulo: Desert Pupfish Tolerate Springs Swinging Between Cold Nights and Hot Saline Days
+### PASS nothobranchius-killifish-rapid-ageing-vertebrate-model
+- titulo: Turquoise Killifish Compress Vertebrate Ageing into a Few Months of Life
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/desert-pupfish-thermal-tolerance-saline-springs-cyprinodon/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/nothobranchius-killifish-rapid-ageing-vertebrate-model/
 - erro: nenhum
 
-### PASS tunic-instruction-manual-pages-collecting-fictional-manual-spreads-that-teach-rules-pictoria
-- titulo: Tunic instruction manual pages: Collecting fictional manual spreads that teach rules pictorially
+### PASS the-crew-trick-taking-missions-silent-cooperative-trick-play-with-ordered-task-cards
+- titulo: The Crew trick taking missions: Silent cooperative trick play with ordered task cards
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/tunic-instruction-manual-pages-collecting-fictional-manual-spreads-that-teach-rules-pictoria/
+- url: https://andradepsa.github.io/dragonfly-game/articles/the-crew-trick-taking-missions-silent-cooperative-trick-play-with-ordered-task-cards/
 - erro: nenhum
 
-### PASS venus-flytrap-action-potentials-counting-prey-dionaea
-- titulo: Venus Flytraps Count Trigger Hair Touches with Electrical Action Potentials
+### PASS paramecium-bursaria-chlorella-photosynthetic-endosymbiosis
+- titulo: Chlorella Algae Inside Paramecium Bursaria Trade Photosynthate for Shelter
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/venus-flytrap-action-potentials-counting-prey-dionaea/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/paramecium-bursaria-chlorella-photosynthetic-endosymbiosis/
 - erro: nenhum
 
-### PASS arkham-horror-lcg-chaos-bag-drawing-tokens-that-modify-skill-tests-during-investigations
-- titulo: Arkham Horror LCG chaos bag: Drawing tokens that modify skill tests during investigations
+### PASS cooldown-refund-design-abilities-returning-early-when-conditions-are-met
+- titulo: Cooldown refund design: Abilities returning early when conditions are met
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/arkham-horror-lcg-chaos-bag-drawing-tokens-that-modify-skill-tests-during-investigations/
+- url: https://andradepsa.github.io/dragonfly-game/articles/cooldown-refund-design-abilities-returning-early-when-conditions-are-met/
 - erro: nenhum
 
-### PASS telegraphing-enemy-attacks-windup-animation-audio-cues-fairness
-- titulo: The honest wind-up: how telegraphed attacks turn reaction into reading in action games
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/telegraphing-enemy-attacks-windup-animation-audio-cues-fairness/
-- erro: nenhum
-
-### PASS spirit-island-fear-and-blight-asymmetric-spirits-defending-an-island-from-colonising-invader
-- titulo: Spirit Island fear and blight: Asymmetric spirits defending an island from colonising invaders
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/spirit-island-fear-and-blight-asymmetric-spirits-defending-an-island-from-colonising-invader/
-- erro: nenhum
-
-### PASS vaquita-porpoise-gillnet-mortality-totoaba-fishery
-- titulo: Gillnets Set for Totoaba Drive the Vaquita Porpoise Toward Extinction
+### PASS azolla-anabaena-nitrogen-fixing-fern-rice-paddies
+- titulo: Azolla Ferns Shelter Anabaena Cyanobacteria That Fertilize Rice Paddies
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/vaquita-porpoise-gillnet-mortality-totoaba-fishery/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/azolla-anabaena-nitrogen-fixing-fern-rice-paddies/
 - erro: nenhum
 
-### PASS root-woodland-asymmetry-four-factions-playing-different-games-on-one-shared-map
-- titulo: Root woodland asymmetry: Four factions playing different games on one shared map
+### PASS stamina-as-defensive-currency-blocking-dodging-and-sprinting-drawing-one-shared-pool
+- titulo: Stamina as defensive currency: Blocking, dodging and sprinting drawing one shared pool
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/root-woodland-asymmetry-four-factions-playing-different-games-on-one-shared-map/
+- url: https://andradepsa.github.io/dragonfly-game/articles/stamina-as-defensive-currency-blocking-dodging-and-sprinting-drawing-one-shared-pool/
 - erro: nenhum
 
-### PASS emiliania-coccolithophore-calcite-plates-ocean-carbon
-- titulo: Emiliania Coccolithophores Armour Cells in Calcite Plates That Sink Carbon
+### PASS wollemi-pine-living-fossil-clonal-coppicing-gorges
+- titulo: Clonal Coppicing Preserves Wollemi Pines in a Single Hidden Gorge System
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/emiliania-coccolithophore-calcite-plates-ocean-carbon/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/wollemi-pine-living-fossil-clonal-coppicing-gorges/
 - erro: nenhum
 
-### PASS twilight-imperium-agenda-phase-voting-laws-that-reshape-a-galactic-empire-between-wars
-- titulo: Twilight Imperium agenda phase: Voting laws that reshape a galactic empire between wars
+### PASS mercy-rules-and-surrender-votes-ending-lopsided-matches-early-by-consent-or-threshold
+- titulo: Mercy rules and surrender votes: Ending lopsided matches early by consent or threshold
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/twilight-imperium-agenda-phase-voting-laws-that-reshape-a-galactic-empire-between-wars/
+- url: https://andradepsa.github.io/dragonfly-game/articles/mercy-rules-and-surrender-votes-ending-lopsided-matches-early-by-consent-or-threshold/
 - erro: nenhum
 
-### PASS hummingbird-torpor-nocturnal-energy-savings-trochilidae
-- titulo: Nightly Torpor Lets Hummingbirds Slash Metabolic Costs Between Feeding Days
+### PASS utricularia-bladder-traps-suction-carnivory-aquatic
+- titulo: Suction Bladders of Utricularia Capture Aquatic Prey in Milliseconds
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/hummingbird-torpor-nocturnal-energy-savings-trochilidae/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/utricularia-bladder-traps-suction-carnivory-aquatic/
 - erro: nenhum
 
-### PASS wyrmspan-dragon-sanctuary-building-excavating-caves-and-enticing-dragons-into-a-guild-tablea
-- titulo: Wyrmspan dragon sanctuary building: Excavating caves and enticing dragons into a guild tableau
+### PASS fog-of-war-memory-decay-maps-showing-stale-enemy-positions-after-vision-is-lost
+- titulo: Fog of war memory decay: Maps showing stale enemy positions after vision is lost
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/wyrmspan-dragon-sanctuary-building-excavating-caves-and-enticing-dragons-into-a-guild-tablea/
+- url: https://andradepsa.github.io/dragonfly-game/articles/fog-of-war-memory-decay-maps-showing-stale-enemy-positions-after-vision-is-lost/
 - erro: nenhum
 
-### PASS ark-nova-conservation-projects-supporting-species-cards-and-association-tasks-in-a-zoo-table
-- titulo: Ark Nova conservation projects: Supporting species cards and association tasks in a zoo tableau
+### PASS permadeath-inheritance-systems-heirs-receiving-traits-gear-or-grudges-from-fallen-characters
+- titulo: Permadeath inheritance systems: Heirs receiving traits, gear or grudges from fallen characters
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/ark-nova-conservation-projects-supporting-species-cards-and-association-tasks-in-a-zoo-table/
+- url: https://andradepsa.github.io/dragonfly-game/articles/permadeath-inheritance-systems-heirs-receiving-traits-gear-or-grudges-from-fallen-characters/
 - erro: nenhum
 
-### PASS mudskipper-terrestrial-locomotion-cutaneous-breathing-periophthalmus
-- titulo: Mudskippers Walk, Climb and Breathe Through Skin on Exposed Mudflats
+### PASS charge-shot-risk-windows-holding-fire-to-gain-power-while-movement-slows
+- titulo: Charge shot risk windows: Holding fire to gain power while movement slows
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/charge-shot-risk-windows-holding-fire-to-gain-power-while-movement-slows/
+- erro: nenhum
+
+### PASS sulfolobus-acidic-hot-springs-ether-lipid-membranes
+- titulo: Ether Lipid Membranes Stabilise Sulfolobus in Boiling Acidic Hot Springs
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/mudskipper-terrestrial-locomotion-cutaneous-breathing-periophthalmus/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/sulfolobus-acidic-hot-springs-ether-lipid-membranes/
 - erro: nenhum
 
-### PASS heat-pedal-to-the-metal-drafting-hand-management-of-heat-cards-through-corners-at-speed
-- titulo: Heat pedal to the metal drafting: Hand management of heat cards through corners at speed
+### PASS mulligan-rules-and-opening-hand-repair-redrawing-weak-starting-hands-at-a-cost-in-cards-or-t
+- titulo: Mulligan rules and opening hand repair: Redrawing weak starting hands at a cost in cards or tempo
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/heat-pedal-to-the-metal-drafting-hand-management-of-heat-cards-through-corners-at-speed/
+- url: https://andradepsa.github.io/dragonfly-game/articles/mulligan-rules-and-opening-hand-repair-redrawing-weak-starting-hands-at-a-cost-in-cards-or-t/
 - erro: nenhum
 
-### PASS coelacanth-lobe-finned-fish-deepwater-survival-latimeria
-- titulo: Latimeria Coelacanths Reveal Lobe Finned Anatomy Once Known Only from Fossils
+### PASS thiomargarita-giant-bacterium-nitrate-vacuole-storage
+- titulo: Giant Thiomargarita Cells Store Nitrate in Vacuoles to Oxidise Sulphide
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/coelacanth-lobe-finned-fish-deepwater-survival-latimeria/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/thiomargarita-giant-bacterium-nitrate-vacuole-storage/
 - erro: nenhum
 
-### PASS dune-imperium-deck-and-worker-placement-agent-placement-gated-by-card-icons-on-a-desert-plan
-- titulo: Dune Imperium deck and worker placement: Agent placement gated by card icons on a desert planet
+### PASS action-queue-prediction-showing-turn-order-so-players-plan-around-enemy-moves
+- titulo: Action queue prediction: Showing turn order so players plan around enemy moves
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/dune-imperium-deck-and-worker-placement-agent-placement-gated-by-card-icons-on-a-desert-plan/
+- url: https://andradepsa.github.io/dragonfly-game/articles/action-queue-prediction-showing-turn-order-so-players-plan-around-enemy-moves/
 - erro: nenhum
 
-### PASS cascadia-habitat-corridors-drafting-tiles-and-wildlife-tokens-into-connected-ecosystems
-- titulo: Cascadia habitat corridors: Drafting tiles and wildlife tokens into connected ecosystems
+### PASS prochlorococcus-oceanic-photosynthesis-genome-streamlining
+- titulo: Streamlined Genomes Let Prochlorococcus Dominate Sunlit Oligotrophic Oceans
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/prochlorococcus-oceanic-photosynthesis-genome-streamlining/
+- erro: nenhum
+
+### PASS procedural-quest-grammar-combining-verbs-targets-and-locations-into-generated-missions
+- titulo: Procedural quest grammar: Combining verbs, targets and locations into generated missions
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/cascadia-habitat-corridors-drafting-tiles-and-wildlife-tokens-into-connected-ecosystems/
+- url: https://andradepsa.github.io/dragonfly-game/articles/procedural-quest-grammar-combining-verbs-targets-and-locations-into-generated-missions/
 - erro: nenhum

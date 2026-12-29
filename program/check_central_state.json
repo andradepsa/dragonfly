@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 25440,
+  "catalog_total": 25441,
   "checked_total": 24472,
-  "failed": 20075,
-  "passed": 4397,
-  "remaining_never_checked": 968,
-  "updated_at": "2026-12-29T06:29:01Z"
+  "failed": 20057,
+  "passed": 4415,
+  "remaining_never_checked": 969,
+  "updated_at": "2026-12-29T06:34:01Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -6401,15 +6401,12 @@
   },
   "action-queue-prediction-showing-turn-order-so-players-plan-around-enemy-moves": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/action-queue-prediction-showing-turn-order-so-players-plan-around-enemy-moves/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T06:34:01Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/action-queue-prediction-showing-turn-order-so-players-plan-around-enemy-moves/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/action-queue-prediction-showing-turn-order-so-players-plan-around-enemy-moves/"
-   ],
+   "errors": [],
    "fingerprint": "9466a80ca5a55c83",
    "published_at": "2026-12-24T19:38:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Action queue prediction: Showing turn order so players plan around enemy moves"
   },
   "action-research-language-department": {
@@ -13701,7 +13698,7 @@
   },
   "ambient-npc-barks-reactive-dialogue-open-world-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/ambient-npc-barks-reactive-dialogue-open-world-games/",
-   "checked_at": "2026-12-29T06:29:01Z",
+   "checked_at": "2026-12-29T06:34:01Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of ambient NPC barks and reactive dialogue with examples, ris']"
@@ -26885,15 +26882,12 @@
   },
   "azolla-anabaena-nitrogen-fixing-fern-rice-paddies": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/azolla-anabaena-nitrogen-fixing-fern-rice-paddies/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T06:34:01Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/azolla-anabaena-nitrogen-fixing-fern-rice-paddies/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/azolla-anabaena-nitrogen-fixing-fern-rice-paddies/"
-   ],
+   "errors": [],
    "fingerprint": "c8b4844eb1e516eb",
    "published_at": "2026-12-24T19:44:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Azolla Ferns Shelter Anabaena Cyanobacteria That Fertilize Rice Paddies"
   },
   "azolla-ferns-host-nitrogen-fixing-cyanobacteria-inside-floating-leaf-cavities": {
@@ -31614,7 +31608,7 @@
   },
   "battle-royale-shrinking-zone-rotation-loot-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/battle-royale-shrinking-zone-rotation-loot-games/",
-   "checked_at": "2026-12-29T06:29:01Z",
+   "checked_at": "2026-12-29T06:34:01Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of shrinking zones and rotation in battle royale games with e']"
@@ -57428,15 +57422,12 @@
   },
   "charge-shot-risk-windows-holding-fire-to-gain-power-while-movement-slows": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/charge-shot-risk-windows-holding-fire-to-gain-power-while-movement-slows/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T06:34:01Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/charge-shot-risk-windows-holding-fire-to-gain-power-while-movement-slows/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/charge-shot-risk-windows-holding-fire-to-gain-power-while-movement-slows/"
-   ],
+   "errors": [],
    "fingerprint": "f100c4f43f224192",
    "published_at": "2026-12-24T19:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Charge shot risk windows: Holding fire to gain power while movement slows"
   },
   "charge-stripe-correlation-length-in-neodymium-doped-lanthanum-strontium-copper-oxide": {
@@ -74875,15 +74866,12 @@
   },
   "cooldown-refund-design-abilities-returning-early-when-conditions-are-met": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/cooldown-refund-design-abilities-returning-early-when-conditions-are-met/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T06:34:01Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/cooldown-refund-design-abilities-returning-early-when-conditions-are-met/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/cooldown-refund-design-abilities-returning-early-when-conditions-are-met/"
-   ],
+   "errors": [],
    "fingerprint": "aaec2378bf787529",
    "published_at": "2026-12-24T19:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cooldown refund design: Abilities returning early when conditions are met"
   },
   "cooldown-timers-ability-rhythm-combat": {
@@ -111471,7 +111459,7 @@
   },
   "farming-simulation-seasons-crop-rotation-economy-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/farming-simulation-seasons-crop-rotation-economy-games/",
-   "checked_at": "2026-12-29T06:29:01Z",
+   "checked_at": "2026-12-29T06:34:01Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of seasons and crop rotation in farming simulation games with']"
@@ -117370,15 +117358,12 @@
   },
   "fog-of-war-memory-decay-maps-showing-stale-enemy-positions-after-vision-is-lost": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/fog-of-war-memory-decay-maps-showing-stale-enemy-positions-after-vision-is-lost/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T06:34:01Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/fog-of-war-memory-decay-maps-showing-stale-enemy-positions-after-vision-is-lost/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/fog-of-war-memory-decay-maps-showing-stale-enemy-positions-after-vision-is-lost/"
-   ],
+   "errors": [],
    "fingerprint": "fce0ea267ef09b1d",
    "published_at": "2026-12-24T19:42:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Fog of war memory decay: Maps showing stale enemy positions after vision is lost"
   },
   "fog-of-war-vision-control-information-design": {
@@ -175558,7 +175543,7 @@
   },
   "match-three-cascades-board-readability-puzzle-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/match-three-cascades-board-readability-puzzle-games/",
-   "checked_at": "2026-12-29T06:29:01Z",
+   "checked_at": "2026-12-29T06:34:01Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of cascades and board readability in match-three puzzle games']"
@@ -178662,15 +178647,12 @@
   },
   "mercy-rules-and-surrender-votes-ending-lopsided-matches-early-by-consent-or-threshold": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/mercy-rules-and-surrender-votes-ending-lopsided-matches-early-by-consent-or-threshold/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T06:34:01Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/mercy-rules-and-surrender-votes-ending-lopsided-matches-early-by-consent-or-threshold/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/mercy-rules-and-surrender-votes-ending-lopsided-matches-early-by-consent-or-threshold/"
-   ],
+   "errors": [],
    "fingerprint": "30bc54375acbc371",
    "published_at": "2026-12-24T19:43:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Mercy rules and surrender votes: Ending lopsided matches early by consent or threshold"
   },
   "mereology-organ-transplant-parts-wholes": {
@@ -185993,15 +185975,12 @@
   },
   "mulligan-rules-and-opening-hand-repair-redrawing-weak-starting-hands-at-a-cost-in-cards-or-t": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/mulligan-rules-and-opening-hand-repair-redrawing-weak-starting-hands-at-a-cost-in-cards-or-t/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T06:34:01Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/mulligan-rules-and-opening-hand-repair-redrawing-weak-starting-hands-at-a-cost-in-cards-or-t/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/mulligan-rules-and-opening-hand-repair-redrawing-weak-starting-hands-at-a-cost-in-cards-or-t/"
-   ],
+   "errors": [],
    "fingerprint": "b9cb0c197bf2d250",
    "published_at": "2026-12-24T19:39:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Mulligan rules and opening hand repair: Redrawing weak starting hands at a cost in cards or tempo"
   },
   "multi-use-cards-opportunity-cost-hand-management-board-game-design": {
@@ -193680,15 +193659,12 @@
   },
   "nothobranchius-killifish-rapid-ageing-vertebrate-model": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/nothobranchius-killifish-rapid-ageing-vertebrate-model/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T06:34:01Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/nothobranchius-killifish-rapid-ageing-vertebrate-model/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/nothobranchius-killifish-rapid-ageing-vertebrate-model/"
-   ],
+   "errors": [],
    "fingerprint": "52455e9c94404124",
    "published_at": "2026-12-24T19:46:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Turquoise Killifish Compress Vertebrate Ageing into a Few Months of Life"
   },
   "noticing-hypothesis-schmidt-sla-english": {
@@ -202577,15 +202553,12 @@
   },
   "paramecium-bursaria-chlorella-photosynthetic-endosymbiosis": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/paramecium-bursaria-chlorella-photosynthetic-endosymbiosis/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T06:34:01Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/paramecium-bursaria-chlorella-photosynthetic-endosymbiosis/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/paramecium-bursaria-chlorella-photosynthetic-endosymbiosis/"
-   ],
+   "errors": [],
    "fingerprint": "6f1f40c00bc1a298",
    "published_at": "2026-12-24T19:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Chlorella Algae Inside Paramecium Bursaria Trade Photosynthate for Shelter"
   },
   "paramecium-trichocyst-discharge-repelling-attacking-predators-nearby": {
@@ -206752,15 +206725,12 @@
   },
   "permadeath-inheritance-systems-heirs-receiving-traits-gear-or-grudges-from-fallen-characters": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/permadeath-inheritance-systems-heirs-receiving-traits-gear-or-grudges-from-fallen-characters/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T06:34:01Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/permadeath-inheritance-systems-heirs-receiving-traits-gear-or-grudges-from-fallen-characters/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/permadeath-inheritance-systems-heirs-receiving-traits-gear-or-grudges-from-fallen-characters/"
-   ],
+   "errors": [],
    "fingerprint": "fa2427909e9076e4",
    "published_at": "2026-12-24T19:41:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Permadeath inheritance systems: Heirs receiving traits, gear or grudges from fallen characters"
   },
   "permadeath-legacy-run-length-accessibility-game-design": {
@@ -219917,15 +219887,12 @@
   },
   "procedural-quest-grammar-combining-verbs-targets-and-locations-into-generated-missions": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/procedural-quest-grammar-combining-verbs-targets-and-locations-into-generated-missions/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T06:34:01Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/procedural-quest-grammar-combining-verbs-targets-and-locations-into-generated-missions/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/procedural-quest-grammar-combining-verbs-targets-and-locations-into-generated-missions/"
-   ],
+   "errors": [],
    "fingerprint": "6f9a1a91789314fe",
    "published_at": "2026-12-24T19:37:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Procedural quest grammar: Combining verbs, targets and locations into generated missions"
   },
   "procedurally-generated-crosswords-grid-fill-clue-calibration": {
@@ -219953,15 +219920,12 @@
   },
   "prochlorococcus-oceanic-photosynthesis-genome-streamlining": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/prochlorococcus-oceanic-photosynthesis-genome-streamlining/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T06:34:01Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/prochlorococcus-oceanic-photosynthesis-genome-streamlining/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/prochlorococcus-oceanic-photosynthesis-genome-streamlining/"
-   ],
+   "errors": [],
    "fingerprint": "234b1cc03e767cc3",
    "published_at": "2026-12-24T19:37:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Streamlined Genomes Let Prochlorococcus Dominate Sunlit Oligotrophic Oceans"
   },
   "prochlorococcus-picoplankton-ocean-photosynthesis": {
@@ -264395,15 +264359,12 @@
   },
   "stamina-as-defensive-currency-blocking-dodging-and-sprinting-drawing-one-shared-pool": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/stamina-as-defensive-currency-blocking-dodging-and-sprinting-drawing-one-shared-pool/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T06:34:01Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/stamina-as-defensive-currency-blocking-dodging-and-sprinting-drawing-one-shared-pool/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/stamina-as-defensive-currency-blocking-dodging-and-sprinting-drawing-one-shared-pool/"
-   ],
+   "errors": [],
    "fingerprint": "a14a45f6bbfb52f9",
    "published_at": "2026-12-24T19:44:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Stamina as defensive currency: Blocking, dodging and sprinting drawing one shared pool"
   },
   "stamina-bars-risk-budgets-action-combat": {
@@ -269761,15 +269722,12 @@
   },
   "sulfolobus-acidic-hot-springs-ether-lipid-membranes": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/sulfolobus-acidic-hot-springs-ether-lipid-membranes/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T06:34:01Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/sulfolobus-acidic-hot-springs-ether-lipid-membranes/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/sulfolobus-acidic-hot-springs-ether-lipid-membranes/"
-   ],
+   "errors": [],
    "fingerprint": "369bbbf6a9d8856c",
    "published_at": "2026-12-24T19:39:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Ether Lipid Membranes Stabilise Sulfolobus in Boiling Acidic Hot Springs"
   },
   "sulphide-solid-electrolyte-moisture-exposure-and-hydrogen-sulphide-release": {
@@ -277207,15 +277165,12 @@
   },
   "the-crew-trick-taking-missions-silent-cooperative-trick-play-with-ordered-task-cards": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/the-crew-trick-taking-missions-silent-cooperative-trick-play-with-ordered-task-cards/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T06:34:01Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/the-crew-trick-taking-missions-silent-cooperative-trick-play-with-ordered-task-cards/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/the-crew-trick-taking-missions-silent-cooperative-trick-play-with-ordered-task-cards/"
-   ],
+   "errors": [],
    "fingerprint": "71c0535a66243817",
    "published_at": "2026-12-24T19:46:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Crew trick taking missions: Silent cooperative trick play with ordered task cards"
   },
   "the-crucible-and-the-naming-of-names-under-pressure-in-salem": {
@@ -279383,15 +279338,12 @@
   },
   "thiomargarita-giant-bacterium-nitrate-vacuole-storage": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/thiomargarita-giant-bacterium-nitrate-vacuole-storage/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T06:34:01Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/thiomargarita-giant-bacterium-nitrate-vacuole-storage/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/thiomargarita-giant-bacterium-nitrate-vacuole-storage/"
-   ],
+   "errors": [],
    "fingerprint": "20c767fd01d3ba7a",
    "published_at": "2026-12-24T19:38:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Giant Thiomargarita Cells Store Nitrate in Vacuoles to Oxidise Sulphide"
   },
   "thiomargarita-giant-sulfur-bacterium-namibian-shelf": {
@@ -282815,7 +282767,7 @@
   },
   "tower-defense-wave-pacing-path-placement-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/tower-defense-wave-pacing-path-placement-games/",
-   "checked_at": "2026-12-29T06:29:01Z",
+   "checked_at": "2026-12-29T06:34:01Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of tower defense wave pacing and path placement with examples']"
@@ -286871,7 +286823,7 @@
   },
   "turn-based-tactics-action-points-overwatch-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/turn-based-tactics-action-points-overwatch-games/",
-   "checked_at": "2026-12-29T06:29:01Z",
+   "checked_at": "2026-12-29T06:34:01Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of action points and overwatch in turn-based tactics with exa']"
@@ -290587,15 +290539,12 @@
   },
   "utricularia-bladder-traps-suction-carnivory-aquatic": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/utricularia-bladder-traps-suction-carnivory-aquatic/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T06:34:01Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/utricularia-bladder-traps-suction-carnivory-aquatic/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/utricularia-bladder-traps-suction-carnivory-aquatic/"
-   ],
+   "errors": [],
    "fingerprint": "a197f71a5a409701",
    "published_at": "2026-12-24T19:42:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Suction Bladders of Utricularia Capture Aquatic Prey in Milliseconds"
   },
   "utricularia-gibba-bladder-traps": {
@@ -297609,7 +297558,7 @@
   },
   "weapon-recoil-spread-gun-feel-shooter-games": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/weapon-recoil-spread-gun-feel-shooter-games/",
-   "checked_at": "2026-12-29T06:29:01Z",
+   "checked_at": "2026-12-29T06:34:01Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "JSON duplicated tables captions: ['Six further facets of recoil, spread and gun feel in shooter games with examples']"
@@ -301620,15 +301569,12 @@
   },
   "wollemi-pine-living-fossil-clonal-coppicing-gorges": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/wollemi-pine-living-fossil-clonal-coppicing-gorges/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-29T06:34:01Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/wollemi-pine-living-fossil-clonal-coppicing-gorges/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/wollemi-pine-living-fossil-clonal-coppicing-gorges/"
-   ],
+   "errors": [],
    "fingerprint": "fcb66aa002b0e9c6",
    "published_at": "2026-12-24T19:43:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Clonal Coppicing Preserves Wollemi Pines in a Single Hidden Gorge System"
   },
   "wollemia-nobilis-wollemi-pine-gorge-refuge-conservation": {

@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-29 03:29:01 -03",
+  "gerado_em": "2026-12-29 03:34:01 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 25440,
+    "catalogo_total": 25441,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 18,
     "falharam": 7,
-    "restantes": 21048
+    "restantes": 21031
   },
   "prova": {
-    "resultado": "RESULT: 18/25 passed, 7 failed, remaining needing check: 21048",
+    "resultado": "RESULT: 18/25 passed, 7 failed, remaining needing check: 21031",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -142,10 +142,10 @@
       ]
     },
     {
-      "slug": "desert-pupfish-thermal-tolerance-saline-springs-cyprinodon",
-      "title": "Desert Pupfish Tolerate Springs Swinging Between Cold Nights and Hot Saline Days",
+      "slug": "nothobranchius-killifish-rapid-ageing-vertebrate-model",
+      "title": "Turquoise Killifish Compress Vertebrate Ageing into a Few Months of Life",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/desert-pupfish-thermal-tolerance-saline-springs-cyprinodon/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/nothobranchius-killifish-rapid-ageing-vertebrate-model/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -157,10 +157,10 @@
       "erros": []
     },
     {
-      "slug": "tunic-instruction-manual-pages-collecting-fictional-manual-spreads-that-teach-rules-pictoria",
-      "title": "Tunic instruction manual pages: Collecting fictional manual spreads that teach rules pictorially",
+      "slug": "the-crew-trick-taking-missions-silent-cooperative-trick-play-with-ordered-task-cards",
+      "title": "The Crew trick taking missions: Silent cooperative trick play with ordered task cards",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/tunic-instruction-manual-pages-collecting-fictional-manual-spreads-that-teach-rules-pictoria/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/the-crew-trick-taking-missions-silent-cooperative-trick-play-with-ordered-task-cards/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -172,10 +172,10 @@
       "erros": []
     },
     {
-      "slug": "venus-flytrap-action-potentials-counting-prey-dionaea",
-      "title": "Venus Flytraps Count Trigger Hair Touches with Electrical Action Potentials",
+      "slug": "paramecium-bursaria-chlorella-photosynthetic-endosymbiosis",
+      "title": "Chlorella Algae Inside Paramecium Bursaria Trade Photosynthate for Shelter",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/venus-flytrap-action-potentials-counting-prey-dionaea/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/paramecium-bursaria-chlorella-photosynthetic-endosymbiosis/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -187,10 +187,10 @@
       "erros": []
     },
     {
-      "slug": "arkham-horror-lcg-chaos-bag-drawing-tokens-that-modify-skill-tests-during-investigations",
-      "title": "Arkham Horror LCG chaos bag: Drawing tokens that modify skill tests during investigations",
+      "slug": "cooldown-refund-design-abilities-returning-early-when-conditions-are-met",
+      "title": "Cooldown refund design: Abilities returning early when conditions are met",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/arkham-horror-lcg-chaos-bag-drawing-tokens-that-modify-skill-tests-during-investigations/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/cooldown-refund-design-abilities-returning-early-when-conditions-are-met/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -202,40 +202,10 @@
       "erros": []
     },
     {
-      "slug": "telegraphing-enemy-attacks-windup-animation-audio-cues-fairness",
-      "title": "The honest wind-up: how telegraphed attacks turn reaction into reading in action games",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/telegraphing-enemy-attacks-windup-animation-audio-cues-fairness/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "spirit-island-fear-and-blight-asymmetric-spirits-defending-an-island-from-colonising-invader",
-      "title": "Spirit Island fear and blight: Asymmetric spirits defending an island from colonising invaders",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/spirit-island-fear-and-blight-asymmetric-spirits-defending-an-island-from-colonising-invader/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "vaquita-porpoise-gillnet-mortality-totoaba-fishery",
-      "title": "Gillnets Set for Totoaba Drive the Vaquita Porpoise Toward Extinction",
+      "slug": "azolla-anabaena-nitrogen-fixing-fern-rice-paddies",
+      "title": "Azolla Ferns Shelter Anabaena Cyanobacteria That Fertilize Rice Paddies",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/vaquita-porpoise-gillnet-mortality-totoaba-fishery/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/azolla-anabaena-nitrogen-fixing-fern-rice-paddies/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -247,10 +217,10 @@
       "erros": []
     },
     {
-      "slug": "root-woodland-asymmetry-four-factions-playing-different-games-on-one-shared-map",
-      "title": "Root woodland asymmetry: Four factions playing different games on one shared map",
+      "slug": "stamina-as-defensive-currency-blocking-dodging-and-sprinting-drawing-one-shared-pool",
+      "title": "Stamina as defensive currency: Blocking, dodging and sprinting drawing one shared pool",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/root-woodland-asymmetry-four-factions-playing-different-games-on-one-shared-map/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/stamina-as-defensive-currency-blocking-dodging-and-sprinting-drawing-one-shared-pool/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -262,10 +232,10 @@
       "erros": []
     },
     {
-      "slug": "emiliania-coccolithophore-calcite-plates-ocean-carbon",
-      "title": "Emiliania Coccolithophores Armour Cells in Calcite Plates That Sink Carbon",
+      "slug": "wollemi-pine-living-fossil-clonal-coppicing-gorges",
+      "title": "Clonal Coppicing Preserves Wollemi Pines in a Single Hidden Gorge System",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/emiliania-coccolithophore-calcite-plates-ocean-carbon/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/wollemi-pine-living-fossil-clonal-coppicing-gorges/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -277,10 +247,10 @@
       "erros": []
     },
     {
-      "slug": "twilight-imperium-agenda-phase-voting-laws-that-reshape-a-galactic-empire-between-wars",
-      "title": "Twilight Imperium agenda phase: Voting laws that reshape a galactic empire between wars",
+      "slug": "mercy-rules-and-surrender-votes-ending-lopsided-matches-early-by-consent-or-threshold",
+      "title": "Mercy rules and surrender votes: Ending lopsided matches early by consent or threshold",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/twilight-imperium-agenda-phase-voting-laws-that-reshape-a-galactic-empire-between-wars/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/mercy-rules-and-surrender-votes-ending-lopsided-matches-early-by-consent-or-threshold/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -292,10 +262,10 @@
       "erros": []
     },
     {
-      "slug": "hummingbird-torpor-nocturnal-energy-savings-trochilidae",
-      "title": "Nightly Torpor Lets Hummingbirds Slash Metabolic Costs Between Feeding Days",
+      "slug": "utricularia-bladder-traps-suction-carnivory-aquatic",
+      "title": "Suction Bladders of Utricularia Capture Aquatic Prey in Milliseconds",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/hummingbird-torpor-nocturnal-energy-savings-trochilidae/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/utricularia-bladder-traps-suction-carnivory-aquatic/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -307,10 +277,10 @@
       "erros": []
     },
     {
-      "slug": "wyrmspan-dragon-sanctuary-building-excavating-caves-and-enticing-dragons-into-a-guild-tablea",
-      "title": "Wyrmspan dragon sanctuary building: Excavating caves and enticing dragons into a guild tableau",
+      "slug": "fog-of-war-memory-decay-maps-showing-stale-enemy-positions-after-vision-is-lost",
+      "title": "Fog of war memory decay: Maps showing stale enemy positions after vision is lost",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/wyrmspan-dragon-sanctuary-building-excavating-caves-and-enticing-dragons-into-a-guild-tablea/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/fog-of-war-memory-decay-maps-showing-stale-enemy-positions-after-vision-is-lost/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -322,10 +292,10 @@
       "erros": []
     },
     {
-      "slug": "ark-nova-conservation-projects-supporting-species-cards-and-association-tasks-in-a-zoo-table",
-      "title": "Ark Nova conservation projects: Supporting species cards and association tasks in a zoo tableau",
+      "slug": "permadeath-inheritance-systems-heirs-receiving-traits-gear-or-grudges-from-fallen-characters",
+      "title": "Permadeath inheritance systems: Heirs receiving traits, gear or grudges from fallen characters",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/ark-nova-conservation-projects-supporting-species-cards-and-association-tasks-in-a-zoo-table/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/permadeath-inheritance-systems-heirs-receiving-traits-gear-or-grudges-from-fallen-characters/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -337,10 +307,25 @@
       "erros": []
     },
     {
-      "slug": "mudskipper-terrestrial-locomotion-cutaneous-breathing-periophthalmus",
-      "title": "Mudskippers Walk, Climb and Breathe Through Skin on Exposed Mudflats",
+      "slug": "charge-shot-risk-windows-holding-fire-to-gain-power-while-movement-slows",
+      "title": "Charge shot risk windows: Holding fire to gain power while movement slows",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/charge-shot-risk-windows-holding-fire-to-gain-power-while-movement-slows/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "sulfolobus-acidic-hot-springs-ether-lipid-membranes",
+      "title": "Ether Lipid Membranes Stabilise Sulfolobus in Boiling Acidic Hot Springs",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/mudskipper-terrestrial-locomotion-cutaneous-breathing-periophthalmus/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/sulfolobus-acidic-hot-springs-ether-lipid-membranes/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -352,10 +337,10 @@
       "erros": []
     },
     {
-      "slug": "heat-pedal-to-the-metal-drafting-hand-management-of-heat-cards-through-corners-at-speed",
-      "title": "Heat pedal to the metal drafting: Hand management of heat cards through corners at speed",
+      "slug": "mulligan-rules-and-opening-hand-repair-redrawing-weak-starting-hands-at-a-cost-in-cards-or-t",
+      "title": "Mulligan rules and opening hand repair: Redrawing weak starting hands at a cost in cards or tempo",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/heat-pedal-to-the-metal-drafting-hand-management-of-heat-cards-through-corners-at-speed/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/mulligan-rules-and-opening-hand-repair-redrawing-weak-starting-hands-at-a-cost-in-cards-or-t/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -367,10 +352,10 @@
       "erros": []
     },
     {
-      "slug": "coelacanth-lobe-finned-fish-deepwater-survival-latimeria",
-      "title": "Latimeria Coelacanths Reveal Lobe Finned Anatomy Once Known Only from Fossils",
+      "slug": "thiomargarita-giant-bacterium-nitrate-vacuole-storage",
+      "title": "Giant Thiomargarita Cells Store Nitrate in Vacuoles to Oxidise Sulphide",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/coelacanth-lobe-finned-fish-deepwater-survival-latimeria/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/thiomargarita-giant-bacterium-nitrate-vacuole-storage/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -382,10 +367,10 @@
       "erros": []
     },
     {
-      "slug": "dune-imperium-deck-and-worker-placement-agent-placement-gated-by-card-icons-on-a-desert-plan",
-      "title": "Dune Imperium deck and worker placement: Agent placement gated by card icons on a desert planet",
+      "slug": "action-queue-prediction-showing-turn-order-so-players-plan-around-enemy-moves",
+      "title": "Action queue prediction: Showing turn order so players plan around enemy moves",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/dune-imperium-deck-and-worker-placement-agent-placement-gated-by-card-icons-on-a-desert-plan/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/action-queue-prediction-showing-turn-order-so-players-plan-around-enemy-moves/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -397,10 +382,25 @@
       "erros": []
     },
     {
-      "slug": "cascadia-habitat-corridors-drafting-tiles-and-wildlife-tokens-into-connected-ecosystems",
-      "title": "Cascadia habitat corridors: Drafting tiles and wildlife tokens into connected ecosystems",
+      "slug": "prochlorococcus-oceanic-photosynthesis-genome-streamlining",
+      "title": "Streamlined Genomes Let Prochlorococcus Dominate Sunlit Oligotrophic Oceans",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/prochlorococcus-oceanic-photosynthesis-genome-streamlining/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "procedural-quest-grammar-combining-verbs-targets-and-locations-into-generated-missions",
+      "title": "Procedural quest grammar: Combining verbs, targets and locations into generated missions",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/cascadia-habitat-corridors-drafting-tiles-and-wildlife-tokens-into-connected-ecosystems/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/procedural-quest-grammar-combining-verbs-targets-and-locations-into-generated-missions/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
