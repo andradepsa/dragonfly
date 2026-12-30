@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 26828,
+  "catalog_total": 26863,
   "checked_total": 24472,
-  "failed": 17526,
-  "passed": 6946,
-  "remaining_never_checked": 2356,
-  "updated_at": "2026-12-30T19:02:42Z"
+  "failed": 17501,
+  "passed": 6971,
+  "remaining_never_checked": 2391,
+  "updated_at": "2026-12-30T19:58:21Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -17706,15 +17706,12 @@
   },
   "anycast-catchment-shifts-for-public-weather-warning-pages-during-storms": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/anycast-catchment-shifts-for-public-weather-warning-pages-during-storms/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T19:58:21Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/anycast-catchment-shifts-for-public-weather-warning-pages-during-storms/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/anycast-catchment-shifts-for-public-weather-warning-pages-during-storms/"
-   ],
+   "errors": [],
    "fingerprint": "a93b0935e8875ea8",
    "published_at": "2026-12-23T18:07:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Anycast catchment shifts for public weather warning pages during storms"
   },
   "anycast-routing-service-discovery-design-tradeoffs-decision-criteria": {
@@ -20342,15 +20339,12 @@
   },
   "archive-deeds-of-gift-english-donor-restrictions-access": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/archive-deeds-of-gift-english-donor-restrictions-access/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T19:58:21Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/archive-deeds-of-gift-english-donor-restrictions-access/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/archive-deeds-of-gift-english-donor-restrictions-access/"
-   ],
+   "errors": [],
    "fingerprint": "ce2f6dff25bb2b42",
    "published_at": "2026-12-23T18:04:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Deeds of Gift and English Donor Restrictions in Archives"
   },
   "archive-fever-derrida-manuscript-marginalia-desire": {
@@ -37080,15 +37074,12 @@
   },
   "blanching-green-beans-before-freezing-them-in-bags": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/blanching-green-beans-before-freezing-them-in-bags/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T19:58:21Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/blanching-green-beans-before-freezing-them-in-bags/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/blanching-green-beans-before-freezing-them-in-bags/"
-   ],
+   "errors": [],
    "fingerprint": "30ff4af1fe817a95",
    "published_at": "2026-12-23T18:07:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Blanching green beans before freezing them in bags"
   },
   "blanching-peas-freezing-enzyme-off-flavors-chemistry-review": {
@@ -37380,15 +37371,12 @@
   },
   "blind-cords-english-child-safety-cleats-rented-homes": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/blind-cords-english-child-safety-cleats-rented-homes/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T19:58:21Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/blind-cords-english-child-safety-cleats-rented-homes/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/blind-cords-english-child-safety-cleats-rented-homes/"
-   ],
+   "errors": [],
    "fingerprint": "9c31d777617336e0",
    "published_at": "2026-12-23T18:00:43Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Blind Cords in English: Child Safety, Cleats and Tensioners in Rented Homes"
   },
   "blind-football-audio-description-portuguese": {
@@ -42855,15 +42843,12 @@
   },
   "brewing-pour-over-coffee-with-a-paper-filter-cone": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/brewing-pour-over-coffee-with-a-paper-filter-cone/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T19:58:21Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/brewing-pour-over-coffee-with-a-paper-filter-cone/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/brewing-pour-over-coffee-with-a-paper-filter-cone/"
-   ],
+   "errors": [],
    "fingerprint": "b9c5fc7b7eb9e165",
    "published_at": "2026-12-23T18:04:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Brewing pour over coffee with a paper filter cone"
   },
   "brewing-temperature-and-tannin-extraction-in-a-pot-of-black-tea": {
@@ -61415,15 +61400,12 @@
   },
   "claisen-rearrangement-of-allyl-phenyl-ether-upon-heating-neat-at-high-temperature": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/claisen-rearrangement-of-allyl-phenyl-ether-upon-heating-neat-at-high-temperature/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T19:58:21Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/claisen-rearrangement-of-allyl-phenyl-ether-upon-heating-neat-at-high-temperature/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/claisen-rearrangement-of-allyl-phenyl-ether-upon-heating-neat-at-high-temperature/"
-   ],
+   "errors": [],
    "fingerprint": "27f5a3b834ed0360",
    "published_at": "2026-12-23T18:07:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Claisen rearrangement of allyl phenyl ether upon heating neat at high temperature"
   },
   "clam-shrimp-conchostracan-temporary-waters": {
@@ -86308,15 +86290,12 @@
   },
   "dial-a-ride-english-booking-pickup-windows-escorts-shopping": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/dial-a-ride-english-booking-pickup-windows-escorts-shopping/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T19:58:21Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/dial-a-ride-english-booking-pickup-windows-escorts-shopping/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/dial-a-ride-english-booking-pickup-windows-escorts-shopping/"
-   ],
+   "errors": [],
    "fingerprint": "f2a0ce852e93dcf3",
    "published_at": "2026-12-23T18:02:07Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Dial-a-Ride in English: Booking, Pickup Windows, Escorts and Shopping Trips"
   },
   "dialect-prestige-standard-language-ideology": {
@@ -87033,15 +87012,12 @@
   },
   "diels-alder-cycloaddition-between-butadiene-and-maleic-anhydride-in-warm-xylene": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/diels-alder-cycloaddition-between-butadiene-and-maleic-anhydride-in-warm-xylene/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T19:58:21Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/diels-alder-cycloaddition-between-butadiene-and-maleic-anhydride-in-warm-xylene/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/diels-alder-cycloaddition-between-butadiene-and-maleic-anhydride-in-warm-xylene/"
-   ],
+   "errors": [],
    "fingerprint": "1e24cf3d63de1052",
    "published_at": "2026-12-23T18:01:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Diels Alder cycloaddition between butadiene and maleic anhydride in warm xylene"
   },
   "diels-alder-cycloaddition-diene-dienophile": {
@@ -90845,15 +90821,12 @@
   },
   "dosette-boxes-english-pharmacy-labels-missed-doses-carers": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/dosette-boxes-english-pharmacy-labels-missed-doses-carers/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T19:58:21Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/dosette-boxes-english-pharmacy-labels-missed-doses-carers/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/dosette-boxes-english-pharmacy-labels-missed-doses-carers/"
-   ],
+   "errors": [],
    "fingerprint": "fafd12e0df74d0cc",
    "published_at": "2026-12-23T18:00:18Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Dosette Boxes in English: Pharmacy Labels, Missed Doses and Carer Handovers"
   },
   "dostoevsky-white-nights-nastenka-dreamer": {
@@ -92471,15 +92444,12 @@
   },
   "drying-herb-bunches-upside-down-in-a-dark-cupboard": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/drying-herb-bunches-upside-down-in-a-dark-cupboard/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T19:58:21Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/drying-herb-bunches-upside-down-in-a-dark-cupboard/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/drying-herb-bunches-upside-down-in-a-dark-cupboard/"
-   ],
+   "errors": [],
    "fingerprint": "843bc495b9c33744",
    "published_at": "2026-12-23T18:03:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Drying herb bunches upside down in a dark cupboard"
   },
   "drying-herbs-in-paper-bags-hung-above-the-kitchen-door": {
@@ -95577,15 +95547,12 @@
   },
   "egg-carton-labels-english-laying-dates-size-grades-cracked-shells": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/egg-carton-labels-english-laying-dates-size-grades-cracked-shells/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T19:58:21Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/egg-carton-labels-english-laying-dates-size-grades-cracked-shells/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/egg-carton-labels-english-laying-dates-size-grades-cracked-shells/"
-   ],
+   "errors": [],
    "fingerprint": "1b76c96c3eb54e22",
    "published_at": "2026-12-23T18:04:33Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Egg Carton Labels in English: Laying Dates, Size Grades and Cracked Shells"
   },
   "egg-donor-compensation-ovarian-risk-disclosure": {
@@ -108847,15 +108814,12 @@
   },
   "farmers-market-allergen-signs-english-nuts-eggs-milk-shared-utensils": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/farmers-market-allergen-signs-english-nuts-eggs-milk-shared-utensils/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T19:58:21Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/farmers-market-allergen-signs-english-nuts-eggs-milk-shared-utensils/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/farmers-market-allergen-signs-english-nuts-eggs-milk-shared-utensils/"
-   ],
+   "errors": [],
    "fingerprint": "df589d4dbd406d7a",
    "published_at": "2026-12-23T18:04:46Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Farmers Market Allergen Signs in English: Nuts, Eggs, Milk and Shared Utensils"
   },
   "farmers-market-egg-dozen-pricing-and-cracked-egg-allowances": {
@@ -117972,15 +117936,12 @@
   },
   "freezer-failure-english-power-cuts-refreezing-food-safety": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/freezer-failure-english-power-cuts-refreezing-food-safety/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T19:58:21Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/freezer-failure-english-power-cuts-refreezing-food-safety/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/freezer-failure-english-power-cuts-refreezing-food-safety/"
-   ],
+   "errors": [],
    "fingerprint": "6e9c759dfd9f8ce8",
    "published_at": "2026-12-23T18:01:05Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Freezer Failure in English: Power Cuts, Refreezing Decisions and Food Safety"
   },
   "freezing-chopped-herbs-in-ice-cube-trays-with-oil": {
@@ -118436,15 +118397,12 @@
   },
   "friedel-crafts-acylation-of-anisole-with-acetyl-chloride-over-aluminium-chloride": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/friedel-crafts-acylation-of-anisole-with-acetyl-chloride-over-aluminium-chloride/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T19:58:21Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/friedel-crafts-acylation-of-anisole-with-acetyl-chloride-over-aluminium-chloride/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/friedel-crafts-acylation-of-anisole-with-acetyl-chloride-over-aluminium-chloride/"
-   ],
+   "errors": [],
    "fingerprint": "f46d018971c86a94",
    "published_at": "2026-12-23T18:03:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Friedel Crafts acylation of anisole with acetyl chloride over aluminium chloride"
   },
   "friedmann-equations-matter-radiation-eras-cosmological-parameters-degeneracies-and-survey-evidence": {
@@ -127209,15 +127167,12 @@
   },
   "grain-elevator-tickets-english-moisture-readings-dockage-lorry-queues": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/grain-elevator-tickets-english-moisture-readings-dockage-lorry-queues/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T19:58:21Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/grain-elevator-tickets-english-moisture-readings-dockage-lorry-queues/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/grain-elevator-tickets-english-moisture-readings-dockage-lorry-queues/"
-   ],
+   "errors": [],
    "fingerprint": "f6e8e70625dc0259",
    "published_at": "2026-12-23T18:04:59Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Grain Elevator Tickets in English: Moisture Readings, Dockage and Lorry Queues"
   },
   "grain-elevators-rail-sidings-and-harvest-queues-in-prairie-towns": {
@@ -139076,15 +139031,12 @@
   },
   "horse-omnibus-drivers-stable-hands-brazilian-capitals-1850-1910": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/horse-omnibus-drivers-stable-hands-brazilian-capitals-1850-1910/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T19:58:21Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/horse-omnibus-drivers-stable-hands-brazilian-capitals-1850-1910/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/horse-omnibus-drivers-stable-hands-brazilian-capitals-1850-1910/"
-   ],
+   "errors": [],
    "fingerprint": "439cfde7bbb71bac",
    "published_at": "2026-12-23T18:08:58Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Horse Omnibus Drivers and Stable Hands in Brazilian Capitals, 1850-1910"
   },
   "horse-show-dressage-tests-and-the-letters-around-an-arena-that-organise-movement": {
@@ -158335,15 +158287,12 @@
   },
   "leader-election-timeouts-for-tide-gauge-gateways-on-intermittent-shore-links": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/leader-election-timeouts-for-tide-gauge-gateways-on-intermittent-shore-links/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T19:58:21Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/leader-election-timeouts-for-tide-gauge-gateways-on-intermittent-shore-links/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/leader-election-timeouts-for-tide-gauge-gateways-on-intermittent-shore-links/"
-   ],
+   "errors": [],
    "fingerprint": "aa89c4371b97f433",
    "published_at": "2026-12-23T18:03:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Leader election timeouts for tide gauge gateways on intermittent shore links"
   },
   "leaderboards-in-classrooms-and-motivation-public-ranking-teams-and-personal-bests": {
@@ -167626,15 +167575,12 @@
   },
   "making-yoghurt-in-a-thermos-flask-overnight": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/making-yoghurt-in-a-thermos-flask-overnight/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T19:58:21Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/making-yoghurt-in-a-thermos-flask-overnight/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/making-yoghurt-in-a-thermos-flask-overnight/"
-   ],
+   "errors": [],
    "fingerprint": "6e238311446eab1c",
    "published_at": "2026-12-23T18:02:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Making yoghurt in a thermos flask overnight"
   },
   "making-yogurt-at-home-with-a-thermometer-and-insulated-jar": {
@@ -231447,15 +231393,12 @@
   },
   "rolling-fresh-pasta-dough-through-a-hand-crank-machine": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/rolling-fresh-pasta-dough-through-a-hand-crank-machine/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T19:58:21Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/rolling-fresh-pasta-dough-through-a-hand-crank-machine/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/rolling-fresh-pasta-dough-through-a-hand-crank-machine/"
-   ],
+   "errors": [],
    "fingerprint": "4ed9843c357c671f",
    "published_at": "2026-12-23T18:05:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Rolling fresh pasta dough through a hand crank machine"
   },
   "rolling-pasta-sheets-by-hand-with-a-long-wooden-pin": {
@@ -243883,15 +243826,12 @@
   },
   "septic-tank-emptying-english-desludging-access-covers-maintenance": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/septic-tank-emptying-english-desludging-access-covers-maintenance/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T19:58:21Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/septic-tank-emptying-english-desludging-access-covers-maintenance/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/septic-tank-emptying-english-desludging-access-covers-maintenance/"
-   ],
+   "errors": [],
    "fingerprint": "9840f319f93af91b",
    "published_at": "2026-12-23T18:02:17Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Septic Tank Emptying in English: Desludging, Access Covers and Maintenance"
   },
   "septin-filament-diffusion-barrier-bud-neck": {
@@ -245620,15 +245560,12 @@
   },
   "shared-stairwell-cleaning-rotas-english-flats-fairness-notices": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/shared-stairwell-cleaning-rotas-english-flats-fairness-notices/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T19:58:21Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/shared-stairwell-cleaning-rotas-english-flats-fairness-notices/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/shared-stairwell-cleaning-rotas-english-flats-fairness-notices/"
-   ],
+   "errors": [],
    "fingerprint": "82c0e42571e5d82b",
    "published_at": "2026-12-23T18:01:32Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Shared Stairwell Cleaning Rotas in English: Flats, Fairness and Neighbour Notices"
   },
   "shared-workspace-desk-demand-peak-weekdays-lockers-and-meeting-room-pressure": {
@@ -264537,15 +264474,12 @@
   },
   "suzuki-coupling-of-arylboronic-acids-with-bromobenzene-over-palladium-acetate-catalyst": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/suzuki-coupling-of-arylboronic-acids-with-bromobenzene-over-palladium-acetate-catalyst/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T19:58:21Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/suzuki-coupling-of-arylboronic-acids-with-bromobenzene-over-palladium-acetate-catalyst/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/suzuki-coupling-of-arylboronic-acids-with-bromobenzene-over-palladium-acetate-catalyst/"
-   ],
+   "errors": [],
    "fingerprint": "414b7cd8370542d5",
    "published_at": "2026-12-23T18:04:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Suzuki coupling of arylboronic acids with bromobenzene over palladium acetate catalyst"
   },
   "suzuki-coupling-protodeboronation-in-arylboronic-acid-aqueous-base-reactions": {
@@ -293271,15 +293205,12 @@
   },
   "williamson-ether-synthesis-from-sodium-phenoxide-and-ethyl-bromide-in-ethanol-solvent": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/williamson-ether-synthesis-from-sodium-phenoxide-and-ethyl-bromide-in-ethanol-solvent/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T19:58:21Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/williamson-ether-synthesis-from-sodium-phenoxide-and-ethyl-bromide-in-ethanol-solvent/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/williamson-ether-synthesis-from-sodium-phenoxide-and-ethyl-bromide-in-ethanol-solvent/"
-   ],
+   "errors": [],
    "fingerprint": "29af8814fa31c26a",
    "published_at": "2026-12-23T18:08:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Williamson ether synthesis from sodium phenoxide and ethyl bromide in ethanol solvent"
   },
   "willingness-to-communicate-english-classrooms-situational-confidence": {
@@ -293905,15 +293836,12 @@
   },
   "wittig-methylenation-of-cyclohexanone-with-methyltriphenylphosphonium-ylide-reagents": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/wittig-methylenation-of-cyclohexanone-with-methyltriphenylphosphonium-ylide-reagents/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T19:58:21Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/wittig-methylenation-of-cyclohexanone-with-methyltriphenylphosphonium-ylide-reagents/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/wittig-methylenation-of-cyclohexanone-with-methyltriphenylphosphonium-ylide-reagents/"
-   ],
+   "errors": [],
    "fingerprint": "64de9cae1022ba66",
    "published_at": "2026-12-23T18:02:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Wittig methylenation of cyclohexanone with methyltriphenylphosphonium ylide reagents"
   },
   "wittig-olefination-ylide-stabilisation-z-e-selectivity-phosphine-oxide-waste-ledger": {
@@ -297267,15 +297195,12 @@
   },
   "zulu-cattle-regiments-and-royal-kraal-grain-pits-at-ulundi": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/zulu-cattle-regiments-and-royal-kraal-grain-pits-at-ulundi/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T19:58:21Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/zulu-cattle-regiments-and-royal-kraal-grain-pits-at-ulundi/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/zulu-cattle-regiments-and-royal-kraal-grain-pits-at-ulundi/"
-   ],
+   "errors": [],
    "fingerprint": "8793eeb7f22f4a75",
    "published_at": "2026-12-23T18:04:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Zulu cattle regiments and royal kraal grain pits at Ulundi"
   },
   "zulu-kingdom-and-shaka-statecraft": {
