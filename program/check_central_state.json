@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 26419,
+  "catalog_total": 26431,
   "checked_total": 24472,
-  "failed": 18276,
-  "passed": 6196,
-  "remaining_never_checked": 1947,
-  "updated_at": "2026-12-30T05:00:31Z"
+  "failed": 18251,
+  "passed": 6221,
+  "remaining_never_checked": 1959,
+  "updated_at": "2026-12-30T05:29:55Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -6767,15 +6767,12 @@
   },
   "adaptive-optics-correction-residual-in-ground-telescopes-under-jet-stream-turbulence-layers": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/adaptive-optics-correction-residual-in-ground-telescopes-under-jet-stream-turbulence-layers/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T05:29:55Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/adaptive-optics-correction-residual-in-ground-telescopes-under-jet-stream-turbulence-layers/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/adaptive-optics-correction-residual-in-ground-telescopes-under-jet-stream-turbulence-layers/"
-   ],
+   "errors": [],
    "fingerprint": "c2b61705ba22ba47",
    "published_at": "2026-12-24T00:27:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Adaptive optics correction residual in ground telescopes under jet stream turbulence layers"
   },
   "adaptive-optics-deformable-mirror-actuator-stroke-and-atmospheric-seeing-correction": {
@@ -22611,15 +22608,12 @@
   },
   "aspergillus-conidiophore-heads-releasing-airborne-spore-chains": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/aspergillus-conidiophore-heads-releasing-airborne-spore-chains/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T05:29:55Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/aspergillus-conidiophore-heads-releasing-airborne-spore-chains/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/aspergillus-conidiophore-heads-releasing-airborne-spore-chains/"
-   ],
+   "errors": [],
    "fingerprint": "43f786dc5b9c6ed7",
    "published_at": "2026-12-24T00:27:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Aspergillus conidiophore heads releasing airborne spore chains"
   },
   "aspergillus-fumigatus-compost-thermophile-spore-allergy": {
@@ -24037,15 +24031,12 @@
   },
   "atom-array-vacancy-repair-yield-in-rubidium-tweezer-traps-with-reservoir-reloading": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/atom-array-vacancy-repair-yield-in-rubidium-tweezer-traps-with-reservoir-reloading/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T05:29:55Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/atom-array-vacancy-repair-yield-in-rubidium-tweezer-traps-with-reservoir-reloading/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/atom-array-vacancy-repair-yield-in-rubidium-tweezer-traps-with-reservoir-reloading/"
-   ],
+   "errors": [],
    "fingerprint": "958e3a037efc6a38",
    "published_at": "2026-12-24T00:19:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Atom array vacancy repair yield in rubidium tweezer traps with reservoir reloading"
   },
   "atom-interferometer-gravity-sensing": {
@@ -39248,15 +39239,12 @@
   },
   "bolas-spider-pheromone-lure-attracting-male-moth-prey": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/bolas-spider-pheromone-lure-attracting-male-moth-prey/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T05:29:55Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/bolas-spider-pheromone-lure-attracting-male-moth-prey/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/bolas-spider-pheromone-lure-attracting-male-moth-prey/"
-   ],
+   "errors": [],
    "fingerprint": "f4d98a3e0cb4421b",
    "published_at": "2026-12-24T00:18:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bolas spider pheromone lure attracting male moth prey"
   },
   "boletim-igreja-avisos-church-bulletin-portuguese": {
@@ -43546,15 +43534,12 @@
   },
   "bristlecone-pine-sectorial-growth-sustaining-ancient-crowns": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/bristlecone-pine-sectorial-growth-sustaining-ancient-crowns/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T05:29:55Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/bristlecone-pine-sectorial-growth-sustaining-ancient-crowns/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/bristlecone-pine-sectorial-growth-sustaining-ancient-crowns/"
-   ],
+   "errors": [],
    "fingerprint": "0c6d15807998d115",
    "published_at": "2026-12-24T00:22:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bristlecone pine sectorial growth sustaining ancient crowns"
   },
   "brit-bennett-vanishing-half-twins": {
@@ -80019,15 +80004,12 @@
   },
   "cycad-coralloid-roots-harbouring-nitrogen-sharing-cyanobacteria": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/cycad-coralloid-roots-harbouring-nitrogen-sharing-cyanobacteria/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T05:29:55Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/cycad-coralloid-roots-harbouring-nitrogen-sharing-cyanobacteria/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/cycad-coralloid-roots-harbouring-nitrogen-sharing-cyanobacteria/"
-   ],
+   "errors": [],
    "fingerprint": "3f3b1aa089d3e4ef",
    "published_at": "2026-12-24T00:24:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cycad coralloid roots harbouring nitrogen sharing cyanobacteria"
   },
   "cycle-hire-docking-stations-rebalancing-vans-and-the-empty-docks-at-rush-hour": {
@@ -87024,15 +87006,12 @@
   },
   "diamond-spin-echo-coherence-in-isotopically-enriched-carbon-hosts-under-dynamical-decoupling": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/diamond-spin-echo-coherence-in-isotopically-enriched-carbon-hosts-under-dynamical-decoupling/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T05:29:55Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/diamond-spin-echo-coherence-in-isotopically-enriched-carbon-hosts-under-dynamical-decoupling/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/diamond-spin-echo-coherence-in-isotopically-enriched-carbon-hosts-under-dynamical-decoupling/"
-   ],
+   "errors": [],
    "fingerprint": "ca2a2e1c7c1087c6",
    "published_at": "2026-12-24T00:14:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Diamond spin echo coherence in isotopically enriched carbon hosts under dynamical decoupling"
   },
   "diamondback-terrapin-brackish-marsh-salt-glands-and-crab-diet": {
@@ -116537,15 +116516,12 @@
   },
   "foraminifera-chambered-tests-housing-algal-symbionts-inside": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/foraminifera-chambered-tests-housing-algal-symbionts-inside/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T05:29:55Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/foraminifera-chambered-tests-housing-algal-symbionts-inside/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/foraminifera-chambered-tests-housing-algal-symbionts-inside/"
-   ],
+   "errors": [],
    "fingerprint": "93c59a2fd9363e69",
    "published_at": "2026-12-24T00:12:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Foraminifera chambered tests housing algal symbionts inside"
   },
   "forbidden-novels-women-reading-moral-panic": {
@@ -127561,15 +127537,12 @@
   },
   "gottesman-kitaev-preskill-state-preparation-success-in-trapped-ion-motional-modes": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/gottesman-kitaev-preskill-state-preparation-success-in-trapped-ion-motional-modes/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T05:29:55Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/gottesman-kitaev-preskill-state-preparation-success-in-trapped-ion-motional-modes/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/gottesman-kitaev-preskill-state-preparation-success-in-trapped-ion-motional-modes/"
-   ],
+   "errors": [],
    "fingerprint": "4a32792baec19f9a",
    "published_at": "2026-12-24T00:12:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Gottesman Kitaev Preskill state preparation success in trapped ion motional modes"
   },
   "gotthard-railway-tunnel-alpine-transit-switzerland-1872-1882": {
@@ -134638,15 +134611,12 @@
   },
   "harvestman-scent-glands-and-leg-loss-under-predator-grasp": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/harvestman-scent-glands-and-leg-loss-under-predator-grasp/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T05:29:55Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/harvestman-scent-glands-and-leg-loss-under-predator-grasp/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/harvestman-scent-glands-and-leg-loss-under-predator-grasp/"
-   ],
+   "errors": [],
    "fingerprint": "b5803c944227ff70",
    "published_at": "2026-12-24T00:19:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Harvestman scent glands and leg loss under predator grasp"
   },
   "hasdai-crescas-light-infinity-determinism": {
@@ -143320,15 +143290,12 @@
   },
   "hyperspectral-imaging-resolution-in-coded-aperture-cameras-with-compressed-sensing-reconstruction": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/hyperspectral-imaging-resolution-in-coded-aperture-cameras-with-compressed-sensing-reconstruction/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T05:29:55Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/hyperspectral-imaging-resolution-in-coded-aperture-cameras-with-compressed-sensing-reconstruction/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/hyperspectral-imaging-resolution-in-coded-aperture-cameras-with-compressed-sensing-reconstruction/"
-   ],
+   "errors": [],
    "fingerprint": "a77c7348752b126c",
    "published_at": "2026-12-24T00:23:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Hyperspectral imaging resolution in coded aperture cameras with compressed sensing reconstruction"
   },
   "hypertension-vascular-remodelling-end-organ-damage": {
@@ -151307,15 +151274,12 @@
   },
   "jewel-wasp-stings-steering-cockroach-hosts-toward-burrows": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/jewel-wasp-stings-steering-cockroach-hosts-toward-burrows/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T05:29:55Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/jewel-wasp-stings-steering-cockroach-hosts-toward-burrows/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/jewel-wasp-stings-steering-cockroach-hosts-toward-burrows/"
-   ],
+   "errors": [],
    "fingerprint": "bdf9fc3fcad8cf7f",
    "published_at": "2026-12-24T00:21:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Jewel wasp stings steering cockroach hosts toward burrows"
   },
   "jia-baoyu-carrying-a-magic-jade-at-birth-in-dream-of-the-red-chamber-by-cao-xueqin": {
@@ -158304,15 +158268,12 @@
   },
   "laser-linewidth-rebroadening-in-external-cavity-diodes-under-acoustic-vibration-isolation": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/laser-linewidth-rebroadening-in-external-cavity-diodes-under-acoustic-vibration-isolation/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T05:29:55Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/laser-linewidth-rebroadening-in-external-cavity-diodes-under-acoustic-vibration-isolation/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/laser-linewidth-rebroadening-in-external-cavity-diodes-under-acoustic-vibration-isolation/"
-   ],
+   "errors": [],
    "fingerprint": "28514ec7702ea970",
    "published_at": "2026-12-24T00:22:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Laser linewidth rebroadening in external cavity diodes under acoustic vibration isolation"
   },
   "laser-maiman-stimulated-emission": {
@@ -194588,15 +194549,12 @@
   },
   "optical-trap-spring-constant-calibration-in-viscoelastic-media-using-power-spectral-analysis": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/optical-trap-spring-constant-calibration-in-viscoelastic-media-using-power-spectral-analysis/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T05:29:55Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/optical-trap-spring-constant-calibration-in-viscoelastic-media-using-power-spectral-analysis/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/optical-trap-spring-constant-calibration-in-viscoelastic-media-using-power-spectral-analysis/"
-   ],
+   "errors": [],
    "fingerprint": "1399e2d48768f2a7",
    "published_at": "2026-12-24T00:24:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Optical trap spring constant calibration in viscoelastic media using power spectral analysis"
   },
   "optical-tweezers-single-molecule-forces": {
@@ -199084,15 +199042,12 @@
   },
   "paramecium-trichocyst-discharge-repelling-attacking-predators-nearby": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/paramecium-trichocyst-discharge-repelling-attacking-predators-nearby/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T05:29:55Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/paramecium-trichocyst-discharge-repelling-attacking-predators-nearby/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/paramecium-trichocyst-discharge-repelling-attacking-predators-nearby/"
-   ],
+   "errors": [],
    "fingerprint": "dab26e6e261af8a8",
    "published_at": "2026-12-24T00:13:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Paramecium trichocyst discharge repelling attacking predators nearby"
   },
   "paramedic-handover-english-ambulance-emergency-department-reports": {
@@ -205924,15 +205879,12 @@
   },
   "photon-blockade-strength-in-coupled-microring-resonators-with-thermo-optic-tuning": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/photon-blockade-strength-in-coupled-microring-resonators-with-thermo-optic-tuning/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T05:29:55Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/photon-blockade-strength-in-coupled-microring-resonators-with-thermo-optic-tuning/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/photon-blockade-strength-in-coupled-microring-resonators-with-thermo-optic-tuning/"
-   ],
+   "errors": [],
    "fingerprint": "f8442a5995f4fffd",
    "published_at": "2026-12-24T00:16:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Photon blockade strength in coupled microring resonators with thermo optic tuning"
   },
   "photon-bunching-statistics-in-resonant-emission-from-single-trapped-atoms": {
@@ -206003,15 +205955,12 @@
   },
   "photonic-lantern-mode-conversion-loss-in-multimode-astronomy-spectrograph-feeds": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/photonic-lantern-mode-conversion-loss-in-multimode-astronomy-spectrograph-feeds/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T05:29:55Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/photonic-lantern-mode-conversion-loss-in-multimode-astronomy-spectrograph-feeds/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/photonic-lantern-mode-conversion-loss-in-multimode-astronomy-spectrograph-feeds/"
-   ],
+   "errors": [],
    "fingerprint": "a88a9f3abf6b0b92",
    "published_at": "2026-12-24T00:26:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Photonic lantern mode conversion loss in multimode astronomy spectrograph feeds"
   },
   "photonic-quantum-computing-sampling": {
@@ -207303,15 +207252,12 @@
   },
   "pilobolus-sporangium-cannon-aiming-toward-brightest-light-gaps": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/pilobolus-sporangium-cannon-aiming-toward-brightest-light-gaps/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T05:29:55Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/pilobolus-sporangium-cannon-aiming-toward-brightest-light-gaps/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/pilobolus-sporangium-cannon-aiming-toward-brightest-light-gaps/"
-   ],
+   "errors": [],
    "fingerprint": "aa2ace6a8b704883",
    "published_at": "2026-12-24T00:26:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Pilobolus sporangium cannon aiming toward brightest light gaps"
   },
   "pilot-and-controller-readback-exchanges-and-the-repair-of-clipped-call-signs": {
@@ -220028,15 +219974,12 @@
   },
   "quantum-sensor-bandwidth-in-nitrogen-vacancy-ensembles-under-dressed-state-control": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/quantum-sensor-bandwidth-in-nitrogen-vacancy-ensembles-under-dressed-state-control/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T05:29:55Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/quantum-sensor-bandwidth-in-nitrogen-vacancy-ensembles-under-dressed-state-control/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/quantum-sensor-bandwidth-in-nitrogen-vacancy-ensembles-under-dressed-state-control/"
-   ],
+   "errors": [],
    "fingerprint": "35232ae30b1b9e15",
    "published_at": "2026-12-24T00:18:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Quantum sensor bandwidth in nitrogen vacancy ensembles under dressed state control"
   },
   "quantum-simulation-molecular-energies": {
@@ -222744,15 +222687,12 @@
   },
   "raman-gain-saturation-in-silicon-waveguides-under-two-photon-absorption-heating": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/raman-gain-saturation-in-silicon-waveguides-under-two-photon-absorption-heating/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T05:29:55Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/raman-gain-saturation-in-silicon-waveguides-under-two-photon-absorption-heating/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/raman-gain-saturation-in-silicon-waveguides-under-two-photon-absorption-heating/"
-   ],
+   "errors": [],
    "fingerprint": "7e344b115bd8d2b5",
    "published_at": "2026-12-24T00:25:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Raman gain saturation in silicon waveguides under two photon absorption heating"
   },
   "raman-gain-thresholds-in-diamond-waveguides-pumped-at-green-wavelengths": {
@@ -241982,15 +241922,12 @@
   },
   "scorpion-pectine-combs-sampling-substrate-chemicals-during-walking": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/scorpion-pectine-combs-sampling-substrate-chemicals-during-walking/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T05:29:55Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/scorpion-pectine-combs-sampling-substrate-chemicals-during-walking/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/scorpion-pectine-combs-sampling-substrate-chemicals-during-walking/"
-   ],
+   "errors": [],
    "fingerprint": "939bbde4f1fae2b3",
    "published_at": "2026-12-24T00:20:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Scorpion pectine combs sampling substrate chemicals during walking"
   },
   "scorpion-pectines-fluorescence-desert-survival": {
@@ -249814,15 +249751,12 @@
   },
   "silicon-spin-qubit-valley-splitting-in-germanium-heterostructure-quantum-wells": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/silicon-spin-qubit-valley-splitting-in-germanium-heterostructure-quantum-wells/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T05:29:55Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/silicon-spin-qubit-valley-splitting-in-germanium-heterostructure-quantum-wells/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/silicon-spin-qubit-valley-splitting-in-germanium-heterostructure-quantum-wells/"
-   ],
+   "errors": [],
    "fingerprint": "268f614bfc5aeebb",
    "published_at": "2026-12-24T00:15:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Silicon spin qubit valley splitting in germanium heterostructure quantum wells"
   },
   "silicon-strip-tracker-radiation-damage-leakage-current-after-neutron-exposure": {
@@ -260986,15 +260920,12 @@
   },
   "stentor-cortical-stripes-regenerating-pattern-after-cell-cutting": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/stentor-cortical-stripes-regenerating-pattern-after-cell-cutting/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T05:29:55Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/stentor-cortical-stripes-regenerating-pattern-after-cell-cutting/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/stentor-cortical-stripes-regenerating-pattern-after-cell-cutting/"
-   ],
+   "errors": [],
    "fingerprint": "dfa53206c4754e0e",
    "published_at": "2026-12-24T00:14:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Stentor cortical stripes regenerating pattern after cell cutting"
   },
   "step-counter-weekly-chart-school-days-weekend-days": {
@@ -290069,15 +290000,12 @@
   },
   "vorticella-stalk-contraction-coiling-within-milliseconds-under-touch": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/vorticella-stalk-contraction-coiling-within-milliseconds-under-touch/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T05:29:55Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/vorticella-stalk-contraction-coiling-within-milliseconds-under-touch/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/vorticella-stalk-contraction-coiling-within-milliseconds-under-touch/"
-   ],
+   "errors": [],
    "fingerprint": "9cdfb7816d4aa545",
    "published_at": "2026-12-24T00:15:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Vorticella stalk contraction coiling within milliseconds under touch"
   },
   "vosper-theorem-and-critical-pairs-in-additive-combinatorics-over-prime-moduli": {
@@ -292819,15 +292747,12 @@
   },
   "webspinner-silk-glands-inside-foreleg-segments-weaving-galleries": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/webspinner-silk-glands-inside-foreleg-segments-weaving-galleries/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T05:29:55Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/webspinner-silk-glands-inside-foreleg-segments-weaving-galleries/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/webspinner-silk-glands-inside-foreleg-segments-weaving-galleries/"
-   ],
+   "errors": [],
    "fingerprint": "1c07f2bf94584d32",
    "published_at": "2026-12-24T00:17:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Webspinner silk glands inside foreleg segments weaving galleries"
   },
   "webster-ashburton-treaty-1842-maine-new-brunswick-boundary": {
