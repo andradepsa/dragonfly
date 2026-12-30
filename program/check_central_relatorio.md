@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-30 04:38:09 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-30 05:08:32 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 26479
+- catalogo_total: 26492
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-30 04:38:09 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 20070
+- restantes: 20058
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 20070
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 20058
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS lecture-note-taking-academic-english-listening-university-readiness
-- titulo: Lecture Note-Taking for Academic English Listening: Selecting, Structuring and Reviewing Key Ideas
+### PASS animated-explainer-videos-english-voiceover-metaphor-systems
+- titulo: Animated Explainer Videos in English: Voiceover, Metaphor and Complex Systems
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/lecture-note-taking-academic-english-listening-university-readiness/
+- url: https://andradepsa.github.io/dragonfly-english/articles/animated-explainer-videos-english-voiceover-metaphor-systems/
 - erro: nenhum
 
-### PASS tiered-tasks-mixed-proficiency-english-classrooms-differentiation
-- titulo: Tiered Tasks for Mixed-Proficiency English Classrooms: Same Goal, Different Routes and Support
+### PASS public-service-announcements-english-road-safety-repetition-persuasion
+- titulo: Public Service Announcements in English: Road Safety, Repetition and Civic Persuasion
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/tiered-tasks-mixed-proficiency-english-classrooms-differentiation/
+- url: https://andradepsa.github.io/dragonfly-english/articles/public-service-announcements-english-road-safety-repetition-persuasion/
 - erro: nenhum
 
-### PASS consciousness-raising-grammar-discovery-english-lessons-noticing
-- titulo: Consciousness-Raising Grammar Discovery in English Lessons: Noticing Patterns Before Rules Are Given
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/consciousness-raising-grammar-discovery-english-lessons-noticing/
+### PASS sudan-trevisan-vadhan-hardness-and-pseudorandom-generators-from-extractors
+- titulo: Sudan Trevisan Vadhan hardness and pseudorandom generators from extractors
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/sudan-trevisan-vadhan-hardness-and-pseudorandom-generators-from-extractors/
 - erro: nenhum
 
-### PASS london-naval-treaty-1930-cruisers-submarines-limits
-- titulo: The London Naval Treaty of 1930: Cruisers, Submarines and the Limits of Arms Control
+### PASS refrigerator-repairmen-geladeiras-cold-chain-brazil-1930-1980
+- titulo: Refrigerator Repairmen and the Cold Chain: Compressors, Kitchens and Food in Brazil, 1930-1980
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/london-naval-treaty-1930-cruisers-submarines-limits/
+- url: https://andradepsa.github.io/dragonfly-history/articles/refrigerator-repairmen-geladeiras-cold-chain-brazil-1930-1980/
 - erro: nenhum
 
-### PASS treaty-of-riga-1921-poland-soviet-border-settlement
-- titulo: The Treaty of Riga of 1921: Poland, Soviet Russia and the Partition of the Borderlands
+### PASS office-messengers-continuos-paper-routes-brazil-1900-1970
+- titulo: Office Messengers and Paper Routes: Errands, Trust and Bureaucracy in Brazil, 1900-1970
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/treaty-of-riga-1921-poland-soviet-border-settlement/
+- url: https://andradepsa.github.io/dragonfly-history/articles/office-messengers-continuos-paper-routes-brazil-1900-1970/
 - erro: nenhum
 
-### PASS balfour-declaration-1917-palestine-wartime-diplomacy
-- titulo: The Balfour Declaration of 1917: Palestine, Wartime Diplomacy and Competing Promises
+### PASS guruswami-sudan-list-decoding-and-multiplicity-codes-over-large-alphabets
+- titulo: Guruswami Sudan list decoding and multiplicity codes over large alphabets
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/guruswami-sudan-list-decoding-and-multiplicity-codes-over-large-alphabets/
+- erro: nenhum
+
+### PASS hearse-drivers-cocheiros-funerals-mourning-brazil-1850-1950
+- titulo: Hearse Drivers and Funeral Processions: Horses, Mourning and Urban Order in Brazil, 1850-1950
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/balfour-declaration-1917-palestine-wartime-diplomacy/
+- url: https://andradepsa.github.io/dragonfly-history/articles/hearse-drivers-cocheiros-funerals-mourning-brazil-1850-1950/
 - erro: nenhum
 
-### PASS entente-cordiale-1904-egypt-morocco-anglo-french
-- titulo: The Entente Cordiale of 1904: Egypt, Morocco and the Remaking of Anglo-French Diplomacy
+### PASS glaziers-vidraceiros-shopfronts-window-glass-brazil-1880-1960
+- titulo: Glaziers and Shopfront Glass: Transparency, Breakage and Street Retail in Brazil, 1880-1960
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/entente-cordiale-1904-egypt-morocco-anglo-french/
+- url: https://andradepsa.github.io/dragonfly-history/articles/glaziers-vidraceiros-shopfronts-window-glass-brazil-1880-1960/
 - erro: nenhum
 
-### PASS jari-project-plantation-pulp-amazon-enclave-brazil-1967-1990
-- titulo: A Plantation State on the Jari: Daniel Ludwig, Pulp, Eucalyptus and Amazonian Enclave Development, 1967-1990
+### PASS dinur-agreement-testing-and-high-rate-locally-testable-codes
+- titulo: Dinur agreement testing and high rate locally testable codes
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/dinur-agreement-testing-and-high-rate-locally-testable-codes/
+- erro: nenhum
+
+### PASS compiler-inlining-heuristics-for-numerical-kernels-in-weather-modelling-codes
+- titulo: Compiler inlining heuristics for numerical kernels in weather modelling codes
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/compiler-inlining-heuristics-for-numerical-kernels-in-weather-modelling-codes/
+- erro: nenhum
+
+### PASS los-angeles-aqueduct-owens-valley-water-1908-1913
+- titulo: Los Angeles Aqueduct: Owens Valley Water, Urban Growth and Rural Loss, 1908-1913
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/jari-project-plantation-pulp-amazon-enclave-brazil-1967-1990/
+- url: https://andradepsa.github.io/dragonfly-history/articles/los-angeles-aqueduct-owens-valley-water-1908-1913/
 - erro: nenhum
 
-### PASS serra-pelada-gold-rush-garimpo-amazon-brazil-1980-1992
-- titulo: A Mountain of Men and Mud: Serra Pelada, Gold Rush Labour and Amazonian Frontier Violence, 1980-1992
+### PASS thames-barrier-london-flood-defence-1974-1982
+- titulo: Thames Barrier: Rising Tides, Steel Gates and Flood Defence for London, 1974-1982
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/serra-pelada-gold-rush-garimpo-amazon-brazil-1980-1992/
+- url: https://andradepsa.github.io/dragonfly-history/articles/thames-barrier-london-flood-defence-1974-1982/
 - erro: nenhum
 
-### PASS fernando-de-noronha-marine-park-tourism-conservation-brazil-1988-2018
-- titulo: An Island Between Protection and Arrival: Fernando de Noronha, Marine Conservation and Tourism in Brazil, 1988-2018
+### PASS delta-works-netherlands-flood-barriers-1953-1997
+- titulo: Delta Works: Storm-Surge Barriers, Estuaries and Dutch Flood Safety, 1953-1997
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/fernando-de-noronha-marine-park-tourism-conservation-brazil-1988-2018/
+- url: https://andradepsa.github.io/dragonfly-history/articles/delta-works-netherlands-flood-barriers-1953-1997/
 - erro: nenhum
 
-### PASS guarani-aquifer-transboundary-groundwater-governance-brazil-2000-2017
-- titulo: Water Beneath Borders: The Guarani Aquifer, Groundwater Science and Transboundary Governance, 2000-2017
+### PASS canadian-pacific-railway-prairie-settlement-1881-1885
+- titulo: Canadian Pacific Railway: Prairie Settlement, Mountain Passes and National Unity, 1881-1885
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/guarani-aquifer-transboundary-groundwater-governance-brazil-2000-2017/
+- url: https://andradepsa.github.io/dragonfly-history/articles/canadian-pacific-railway-prairie-settlement-1881-1885/
 - erro: nenhum
 
-### PASS tijuca-forest-reforestation-rio-de-janeiro-water-brazil-1861-1961
-- titulo: Planting a Forest to Save a City: Tijuca Reforestation, Water Supply and Empire in Rio de Janeiro, 1861-1961
+### PASS kaufman-oppenheim-cosystolic-expansion-and-local-spectral-bounds
+- titulo: Kaufman Oppenheim cosystolic expansion and local spectral bounds
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/kaufman-oppenheim-cosystolic-expansion-and-local-spectral-bounds/
+- erro: nenhum
+
+### PASS trans-siberian-railway-empire-settlement-1891-1916
+- titulo: Trans-Siberian Railway: Empire, Settlers and Frozen Rivers across Russia, 1891-1916
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/tijuca-forest-reforestation-rio-de-janeiro-water-brazil-1861-1961/
+- url: https://andradepsa.github.io/dragonfly-history/articles/trans-siberian-railway-empire-settlement-1891-1916/
 - erro: nenhum
 
-### PASS rio-niteroi-bridge-guanabara-bay-megaproject-brazil-1968-1974
-- titulo: Concrete Across the Bay: The Rio-Niteroi Bridge, Guanabara and Authoritarian Megaproject Politics, 1968-1974
+### PASS baghdad-railway-anatolia-mesopotamia-empire-1903-1940
+- titulo: Baghdad Railway: Anatolian Grain, German Capital and Ottoman Empire, 1903-1940
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/rio-niteroi-bridge-guanabara-bay-megaproject-brazil-1968-1974/
+- url: https://andradepsa.github.io/dragonfly-history/articles/baghdad-railway-anatolia-mesopotamia-empire-1903-1940/
 - erro: nenhum
 
-### PASS chesf-sao-francisco-hydroelectric-electrification-northeast-brazil-1945-1990
-- titulo: Current Against Drought: Chesf, the Sao Francisco River and Electrification of Northeastern Brazil, 1945-1990
+### PASS welland-canal-niagara-shipping-locks-1829-1932
+- titulo: Welland Canal: Niagara Locks, Grain Fleets and Canadian Trade, 1829-1932
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/chesf-sao-francisco-hydroelectric-electrification-northeast-brazil-1945-1990/
+- url: https://andradepsa.github.io/dragonfly-history/articles/welland-canal-niagara-shipping-locks-1829-1932/
 - erro: nenhum
 
-### PASS cubatao-industrial-pollution-serra-do-mar-brazil-1950-1990
-- titulo: The Valley of Death: Cubatao, Industrial Pollution and the Serra do Mar in Brazil, 1950-1990
+### PASS manchester-ship-canal-port-industry-1887-1894
+- titulo: Manchester Ship Canal: Ocean Ships, Cotton Mills and an Inland Port, 1887-1894
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/cubatao-industrial-pollution-serra-do-mar-brazil-1950-1990/
+- url: https://andradepsa.github.io/dragonfly-history/articles/manchester-ship-canal-port-industry-1887-1894/
 - erro: nenhum
 
-### PASS purepecha-tzintzuntzan-copper-lake-patzcuaro
-- titulo: The Purepecha Empire, Tzintzuntzan and Copper Metallurgy at Lake Patzcuaro
+### PASS kiel-canal-germany-baltic-north-sea-1887-1895
+- titulo: Kiel Canal: Warships, Merchantmen and the Baltic Shortcut in Germany, 1887-1895
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/purepecha-tzintzuntzan-copper-lake-patzcuaro/
+- url: https://andradepsa.github.io/dragonfly-history/articles/kiel-canal-germany-baltic-north-sea-1887-1895/
 - erro: nenhum
 
-### PASS hohokam-canals-phoenix-basin-desert-farming
-- titulo: Hohokam Canals and Desert Farming in the Phoenix Basin, 600 to 1450
+### PASS lubotzky-samuels-vishne-complexes-and-high-dimensional-expanders
+- titulo: Lubotzky Samuels Vishne complexes and high dimensional expanders
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/lubotzky-samuels-vishne-complexes-and-high-dimensional-expanders/
+- erro: nenhum
+
+### PASS antt-land-transport-agency-highways-railways-brazil-2001-2015
+- titulo: ANTT Land Transport Agency: Highway Concessions, Railways and Passenger Rights in Brazil, 2001-2015
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/hohokam-canals-phoenix-basin-desert-farming/
+- url: https://andradepsa.github.io/dragonfly-history/articles/antt-land-transport-agency-highways-railways-brazil-2001-2015/
 - erro: nenhum
 
-### PASS olmec-colossal-heads-san-lorenzo-la-venta
-- titulo: Olmec Colossal Heads, San Lorenzo and La Venta in Early Mesoamerica
+### PASS cheque-clearing-house-banco-do-brasil-1921-1970
+- titulo: Cheque Clearing House: Banco do Brasil, Paper Payments and Urban Commerce, 1921-1970
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/olmec-colossal-heads-san-lorenzo-la-venta/
+- url: https://andradepsa.github.io/dragonfly-history/articles/cheque-clearing-house-banco-do-brasil-1921-1970/
 - erro: nenhum
 
-### PASS rapa-nui-moai-ahu-freshwater-polynesian-settlement
-- titulo: Rapa Nui Moai, Ahu Platforms and Freshwater in Polynesian Settlement
+### PASS fgv-economic-research-inflation-indices-brazil-1944-1970
+- titulo: FGV Economic Research: Inflation Indices, National Accounts and Technocracy in Brazil, 1944-1970
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/rapa-nui-moai-ahu-freshwater-polynesian-settlement/
+- url: https://andradepsa.github.io/dragonfly-history/articles/fgv-economic-research-inflation-indices-brazil-1944-1970/
 - erro: nenhum
 
-### PASS lapita-voyagers-pottery-pacific-settlement-1500-bce
-- titulo: Lapita Voyagers and Decorated Pottery in the First Settlement of Remote Oceania
+### PASS brady-plan-debt-restructuring-brazil-1992-1994
+- titulo: Brady Plan Debt Restructuring: Bank Creditors, Collateral Bonds and Brazil, 1992-1994
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/lapita-voyagers-pottery-pacific-settlement-1500-bce/
-- erro: nenhum
-
-### PASS champa-my-son-brick-towers-maritime-kingdom
-- titulo: Champa and My Son: Brick Towers, Shiva Worship and a Maritime Kingdom
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/champa-my-son-brick-towers-maritime-kingdom/
-- erro: nenhum
-
-### PASS khitan-liao-dual-administration-steppe-city-907
-- titulo: The Khitan Liao and Dual Administration between Steppe and City, 907 to 1125
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/khitan-liao-dual-administration-steppe-city-907/
-- erro: nenhum
-
-### PASS nok-terracotta-iron-farming-central-nigeria-500-bce
-- titulo: Nok Terracotta, Iron and Farming in Central Nigeria, about 500 BCE to 200 CE
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/nok-terracotta-iron-farming-central-nigeria-500-bce/
-- erro: nenhum
-
-### PASS vocabulary-size-testing-receptive-productive-gap-english-learners
-- titulo: Vocabulary Size Testing in English: Measuring the Gap Between Receptive Recognition and Productive Use
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/vocabulary-size-testing-receptive-productive-gap-english-learners/
-- erro: nenhum
-
-### PASS barbers-english-consultations-fades-beard-care-appointment-talk
-- titulo: Barbers in English: Consultations, Fades, Beard Care and Appointment Talk
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/barbers-english-consultations-fades-beard-care-appointment-talk/
+- url: https://andradepsa.github.io/dragonfly-history/articles/brady-plan-debt-restructuring-brazil-1992-1994/
 - erro: nenhum

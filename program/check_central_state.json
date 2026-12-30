@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 26479,
+  "catalog_total": 26492,
   "checked_total": 24472,
-  "failed": 18051,
-  "passed": 6421,
-  "remaining_never_checked": 2007,
-  "updated_at": "2026-12-30T07:38:09Z"
+  "failed": 18026,
+  "passed": 6446,
+  "remaining_never_checked": 2020,
+  "updated_at": "2026-12-30T08:08:32Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -16096,15 +16096,12 @@
   },
   "animated-explainer-videos-english-voiceover-metaphor-systems": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/animated-explainer-videos-english-voiceover-metaphor-systems/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T08:08:32Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/animated-explainer-videos-english-voiceover-metaphor-systems/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/animated-explainer-videos-english-voiceover-metaphor-systems/"
-   ],
+   "errors": [],
    "fingerprint": "9a9541291bbe95ce",
    "published_at": "2026-12-23T21:04:42Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Animated Explainer Videos in English: Voiceover, Metaphor and Complex Systems"
   },
   "animation-dubbing-lipsync-plosives-portuguese": {
@@ -17729,15 +17726,12 @@
   },
   "antt-land-transport-agency-highways-railways-brazil-2001-2015": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/antt-land-transport-agency-highways-railways-brazil-2001-2015/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T08:08:32Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/antt-land-transport-agency-highways-railways-brazil-2001-2015/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/antt-land-transport-agency-highways-railways-brazil-2001-2015/"
-   ],
+   "errors": [],
    "fingerprint": "10a7642c1f4f6eb9",
    "published_at": "2026-12-23T20:54:47Z",
-   "status": "fail",
+   "status": "pass",
    "title": "ANTT Land Transport Agency: Highway Concessions, Railways and Passenger Rights in Brazil, 2001-2015"
   },
   "antwerp-diamond-bourse-sorting-trade-1904-1940": {
@@ -27611,15 +27605,12 @@
   },
   "baghdad-railway-anatolia-mesopotamia-empire-1903-1940": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/baghdad-railway-anatolia-mesopotamia-empire-1903-1940/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T08:08:32Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/baghdad-railway-anatolia-mesopotamia-empire-1903-1940/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/baghdad-railway-anatolia-mesopotamia-empire-1903-1940/"
-   ],
+   "errors": [],
    "fingerprint": "8e4f4aa3cabf7af0",
    "published_at": "2026-12-23T20:55:39Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Baghdad Railway: Anatolian Grain, German Capital and Ottoman Empire, 1903-1940"
   },
   "baghdad-stationers-quarter-and-rag-paper-trade-under-the-caliphs": {
@@ -41717,15 +41708,12 @@
   },
   "brady-plan-debt-restructuring-brazil-1992-1994": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/brady-plan-debt-restructuring-brazil-1992-1994/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T08:08:32Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/brady-plan-debt-restructuring-brazil-1992-1994/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/brady-plan-debt-restructuring-brazil-1992-1994/"
-   ],
+   "errors": [],
    "fingerprint": "aeb5097fa87242e7",
    "published_at": "2026-12-23T20:54:17Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Brady Plan Debt Restructuring: Bank Creditors, Collateral Bonds and Brazil, 1992-1994"
   },
   "braga-minhoto-nasal-vowels-pilgrimage-guides": {
@@ -48811,15 +48799,12 @@
   },
   "canadian-pacific-railway-prairie-settlement-1881-1885": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/canadian-pacific-railway-prairie-settlement-1881-1885/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T08:08:32Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/canadian-pacific-railway-prairie-settlement-1881-1885/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/canadian-pacific-railway-prairie-settlement-1881-1885/"
-   ],
+   "errors": [],
    "fingerprint": "4bdb47f0a5dfa653",
    "published_at": "2026-12-23T20:56:01Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Canadian Pacific Railway: Prairie Settlement, Mountain Passes and National Unity, 1881-1885"
   },
   "canadian-prairie-pothole-wetlands-and-duck-nesting-cover": {
@@ -57948,15 +57933,12 @@
   },
   "cheque-clearing-house-banco-do-brasil-1921-1970": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/cheque-clearing-house-banco-do-brasil-1921-1970/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T08:08:32Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/cheque-clearing-house-banco-do-brasil-1921-1970/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/cheque-clearing-house-banco-do-brasil-1921-1970/"
-   ],
+   "errors": [],
    "fingerprint": "3392234718e1ea29",
    "published_at": "2026-12-23T20:54:38Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cheque Clearing House: Banco do Brasil, Paper Payments and Urban Commerce, 1921-1970"
   },
   "cherbury-common-notions-natural-religion": {
@@ -69448,15 +69430,12 @@
   },
   "compiler-inlining-heuristics-for-numerical-kernels-in-weather-modelling-codes": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/compiler-inlining-heuristics-for-numerical-kernels-in-weather-modelling-codes/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T08:08:32Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/compiler-inlining-heuristics-for-numerical-kernels-in-weather-modelling-codes/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/compiler-inlining-heuristics-for-numerical-kernels-in-weather-modelling-codes/"
-   ],
+   "errors": [],
    "fingerprint": "ac790ec9a9cb9977",
    "published_at": "2026-12-23T20:57:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Compiler inlining heuristics for numerical kernels in weather modelling codes"
   },
   "compiler-optimisation-intermediate-representations": {
@@ -84454,15 +84433,12 @@
   },
   "delta-works-netherlands-flood-barriers-1953-1997": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/delta-works-netherlands-flood-barriers-1953-1997/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T08:08:32Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/delta-works-netherlands-flood-barriers-1953-1997/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/delta-works-netherlands-flood-barriers-1953-1997/"
-   ],
+   "errors": [],
    "fingerprint": "13192439073fd53e",
    "published_at": "2026-12-23T20:56:11Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Delta Works: Storm-Surge Barriers, Estuaries and Dutch Flood Safety, 1953-1997"
   },
   "delta-zigzag-varint-frame-of-reference-integer-sequence-encoding-census": {
@@ -88474,15 +88450,12 @@
   },
   "dinur-agreement-testing-and-high-rate-locally-testable-codes": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/dinur-agreement-testing-and-high-rate-locally-testable-codes/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T08:08:32Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/dinur-agreement-testing-and-high-rate-locally-testable-codes/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/dinur-agreement-testing-and-high-rate-locally-testable-codes/"
-   ],
+   "errors": [],
    "fingerprint": "b80d130fc409af73",
    "published_at": "2026-12-23T20:57:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Dinur agreement testing and high rate locally testable codes"
   },
   "diodorus-cronus-master-argument-necessity": {
@@ -111787,15 +111760,12 @@
   },
   "fgv-economic-research-inflation-indices-brazil-1944-1970": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/fgv-economic-research-inflation-indices-brazil-1944-1970/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T08:08:32Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/fgv-economic-research-inflation-indices-brazil-1944-1970/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/fgv-economic-research-inflation-indices-brazil-1944-1970/"
-   ],
+   "errors": [],
    "fingerprint": "eaad6ffd1287adf1",
    "published_at": "2026-12-23T20:54:27Z",
-   "status": "fail",
+   "status": "pass",
    "title": "FGV Economic Research: Inflation Indices, National Accounts and Technocracy in Brazil, 1944-1970"
   },
   "fiado-caderneta-shop-credit": {
@@ -125751,15 +125721,12 @@
   },
   "glaziers-vidraceiros-shopfronts-window-glass-brazil-1880-1960": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/glaziers-vidraceiros-shopfronts-window-glass-brazil-1880-1960/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T08:08:32Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/glaziers-vidraceiros-shopfronts-window-glass-brazil-1880-1960/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/glaziers-vidraceiros-shopfronts-window-glass-brazil-1880-1960/"
-   ],
+   "errors": [],
    "fingerprint": "4f1c0cd1dbb1222d",
    "published_at": "2026-12-23T20:57:01Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Glaziers and Shopfront Glass: Transparency, Breakage and Street Retail in Brazil, 1880-1960"
   },
   "glazing-a-handmade-ceramic-mug-before-kiln-firing": {
@@ -131669,15 +131636,12 @@
   },
   "guruswami-sudan-list-decoding-and-multiplicity-codes-over-large-alphabets": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/guruswami-sudan-list-decoding-and-multiplicity-codes-over-large-alphabets/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T08:08:32Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/guruswami-sudan-list-decoding-and-multiplicity-codes-over-large-alphabets/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/guruswami-sudan-list-decoding-and-multiplicity-codes-over-large-alphabets/"
-   ],
+   "errors": [],
    "fingerprint": "ca7cf2c889094a34",
    "published_at": "2026-12-23T20:58:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Guruswami Sudan list decoding and multiplicity codes over large alphabets"
   },
   "gurwitsch-field-consciousness-thematic-field-margin": {
@@ -135100,15 +135064,12 @@
   },
   "hearse-drivers-cocheiros-funerals-mourning-brazil-1850-1950": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/hearse-drivers-cocheiros-funerals-mourning-brazil-1850-1950/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T08:08:32Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/hearse-drivers-cocheiros-funerals-mourning-brazil-1850-1950/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/hearse-drivers-cocheiros-funerals-mourning-brazil-1850-1950/"
-   ],
+   "errors": [],
    "fingerprint": "1cb0e1f22b710e63",
    "published_at": "2026-12-23T20:57:33Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Hearse Drivers and Funeral Processions: Horses, Mourning and Urban Order in Brazil, 1850-1950"
   },
   "heart-development-valves-conduction-and-circulation": {
@@ -153070,15 +153031,12 @@
   },
   "kaufman-oppenheim-cosystolic-expansion-and-local-spectral-bounds": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/kaufman-oppenheim-cosystolic-expansion-and-local-spectral-bounds/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T08:08:32Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/kaufman-oppenheim-cosystolic-expansion-and-local-spectral-bounds/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/kaufman-oppenheim-cosystolic-expansion-and-local-spectral-bounds/"
-   ],
+   "errors": [],
    "fingerprint": "5d3993894b58c059",
    "published_at": "2026-12-23T20:56:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Kaufman Oppenheim cosystolic expansion and local spectral bounds"
   },
   "kauri-tree-giant-trunks-resin-forests": {
@@ -154109,15 +154067,12 @@
   },
   "kiel-canal-germany-baltic-north-sea-1887-1895": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/kiel-canal-germany-baltic-north-sea-1887-1895/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T08:08:32Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/kiel-canal-germany-baltic-north-sea-1887-1895/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/kiel-canal-germany-baltic-north-sea-1887-1895/"
-   ],
+   "errors": [],
    "fingerprint": "8b67388b27ddfbe9",
    "published_at": "2026-12-23T20:55:09Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Kiel Canal: Warships, Merchantmen and the Baltic Shortcut in Germany, 1887-1895"
   },
   "kierkegaard-and-despair-beside-a-clerk-copying-ledgers-after-hours": {
@@ -165695,15 +165650,12 @@
   },
   "los-angeles-aqueduct-owens-valley-water-1908-1913": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/los-angeles-aqueduct-owens-valley-water-1908-1913/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T08:08:32Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/los-angeles-aqueduct-owens-valley-water-1908-1913/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/los-angeles-aqueduct-owens-valley-water-1908-1913/"
-   ],
+   "errors": [],
    "fingerprint": "3abf5afc3c1c75dc",
    "published_at": "2026-12-23T20:56:33Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Los Angeles Aqueduct: Owens Valley Water, Urban Growth and Rural Loss, 1908-1913"
   },
   "los-llanos-seasonal-savanna-and-capybara-lagoons-near-hato-el-cedral": {
@@ -166272,15 +166224,12 @@
   },
   "lubotzky-samuels-vishne-complexes-and-high-dimensional-expanders": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/lubotzky-samuels-vishne-complexes-and-high-dimensional-expanders/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T08:08:32Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/lubotzky-samuels-vishne-complexes-and-high-dimensional-expanders/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/lubotzky-samuels-vishne-complexes-and-high-dimensional-expanders/"
-   ],
+   "errors": [],
    "fingerprint": "c0fd1d1be42c4dfe",
    "published_at": "2026-12-23T20:55:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Lubotzky Samuels Vishne complexes and high dimensional expanders"
   },
   "lubricating-a-stiff-door-lock-cylinder-with-graphite-powder": {
@@ -169092,15 +169041,12 @@
   },
   "manchester-ship-canal-port-industry-1887-1894": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/manchester-ship-canal-port-industry-1887-1894/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T08:08:32Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/manchester-ship-canal-port-industry-1887-1894/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/manchester-ship-canal-port-industry-1887-1894/"
-   ],
+   "errors": [],
    "fingerprint": "636d0baa36b247ee",
    "published_at": "2026-12-23T20:55:19Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Manchester Ship Canal: Ocean Ships, Cotton Mills and an Inland Port, 1887-1894"
   },
   "manchete-and-the-headline-shouting-from-the-newsstand-at-dawn": {
@@ -191884,15 +191830,12 @@
   },
   "office-messengers-continuos-paper-routes-brazil-1900-1970": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/office-messengers-continuos-paper-routes-brazil-1900-1970/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T08:08:32Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/office-messengers-continuos-paper-routes-brazil-1900-1970/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/office-messengers-continuos-paper-routes-brazil-1900-1970/"
-   ],
+   "errors": [],
    "fingerprint": "c7ba29939c58485e",
    "published_at": "2026-12-23T20:58:07Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Office Messengers and Paper Routes: Errands, Trust and Bureaucracy in Brazil, 1900-1970"
   },
   "office-monitor-arm-reach-and-neck-posture-at-shared-desks": {
@@ -217904,15 +217847,12 @@
   },
   "public-service-announcements-english-road-safety-repetition-persuasion": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/public-service-announcements-english-road-safety-repetition-persuasion/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T08:08:32Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/public-service-announcements-english-road-safety-repetition-persuasion/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/public-service-announcements-english-road-safety-repetition-persuasion/"
-   ],
+   "errors": [],
    "fingerprint": "1467f7de687e17ac",
    "published_at": "2026-12-23T21:04:23Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Public Service Announcements in English: Road Safety, Repetition and Civic Persuasion"
   },
   "public-shame-scenes-and-an-embroidered-letter-in-the-scarlet-letter-by-nathaniel-hawthorne": {
@@ -225413,15 +225353,12 @@
   },
   "refrigerator-repairmen-geladeiras-cold-chain-brazil-1930-1980": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/refrigerator-repairmen-geladeiras-cold-chain-brazil-1930-1980/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T08:08:32Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/refrigerator-repairmen-geladeiras-cold-chain-brazil-1930-1980/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/refrigerator-repairmen-geladeiras-cold-chain-brazil-1930-1980/"
-   ],
+   "errors": [],
    "fingerprint": "e7ba7c7f85c6633e",
    "published_at": "2026-12-23T20:58:25Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Refrigerator Repairmen and the Cold Chain: Compressors, Kitchens and Food in Brazil, 1930-1980"
   },
   "refrigerator-temperature-food-storage-spoilage-review": {
@@ -263902,15 +263839,12 @@
   },
   "sudan-trevisan-vadhan-hardness-and-pseudorandom-generators-from-extractors": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/sudan-trevisan-vadhan-hardness-and-pseudorandom-generators-from-extractors/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T08:08:32Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/sudan-trevisan-vadhan-hardness-and-pseudorandom-generators-from-extractors/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/sudan-trevisan-vadhan-hardness-and-pseudorandom-generators-from-extractors/"
-   ],
+   "errors": [],
    "fingerprint": "742fef58030077e7",
    "published_at": "2026-12-23T20:59:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sudan Trevisan Vadhan hardness and pseudorandom generators from extractors"
   },
   "sudd-papyrus-floodplain-kob-migration": {
@@ -271302,15 +271236,12 @@
   },
   "thames-barrier-london-flood-defence-1974-1982": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/thames-barrier-london-flood-defence-1974-1982/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T08:08:32Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/thames-barrier-london-flood-defence-1974-1982/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/thames-barrier-london-flood-defence-1974-1982/"
-   ],
+   "errors": [],
    "fingerprint": "91018c67e2d94954",
    "published_at": "2026-12-23T20:56:22Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Thames Barrier: Rising Tides, Steel Gates and Flood Defence for London, 1974-1982"
   },
   "thames-mudlarks-foreshore-scrap-heritage-permits-london": {
@@ -278118,15 +278049,12 @@
   },
   "trans-siberian-railway-empire-settlement-1891-1916": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/trans-siberian-railway-empire-settlement-1891-1916/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T08:08:32Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/trans-siberian-railway-empire-settlement-1891-1916/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/trans-siberian-railway-empire-settlement-1891-1916/"
-   ],
+   "errors": [],
    "fingerprint": "dec8517850bda15e",
    "published_at": "2026-12-23T20:55:50Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Trans-Siberian Railway: Empire, Settlers and Frozen Rivers across Russia, 1891-1916"
   },
   "transaction-savepoint-nesting-in-cooperative-accounting-imports-from-spreadsheets": {
@@ -292765,15 +292693,12 @@
   },
   "welland-canal-niagara-shipping-locks-1829-1932": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/welland-canal-niagara-shipping-locks-1829-1932/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T08:08:32Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/welland-canal-niagara-shipping-locks-1829-1932/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/welland-canal-niagara-shipping-locks-1829-1932/"
-   ],
+   "errors": [],
    "fingerprint": "f095a093fc8cd61d",
    "published_at": "2026-12-23T20:55:29Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Welland Canal: Niagara Locks, Grain Fleets and Canadian Trade, 1829-1932"
   },
   "welsh-castle-garrisons-and-longbow-levy-muster-rolls": {
