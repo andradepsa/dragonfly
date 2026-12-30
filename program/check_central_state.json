@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 26342,
+  "catalog_total": 26344,
   "checked_total": 24472,
-  "failed": 18451,
-  "passed": 6021,
-  "remaining_never_checked": 1870,
-  "updated_at": "2026-12-30T02:26:57Z"
+  "failed": 18426,
+  "passed": 6046,
+  "remaining_never_checked": 1872,
+  "updated_at": "2026-12-30T02:42:25Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -4813,15 +4813,12 @@
   },
   "absorption-of-sulfur-dioxide-into-limestone-slurry-in-wet-scrubber-towers": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/absorption-of-sulfur-dioxide-into-limestone-slurry-in-wet-scrubber-towers/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T02:42:25Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/absorption-of-sulfur-dioxide-into-limestone-slurry-in-wet-scrubber-towers/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/absorption-of-sulfur-dioxide-into-limestone-slurry-in-wet-scrubber-towers/"
-   ],
+   "errors": [],
    "fingerprint": "d4073dc69a324a9f",
    "published_at": "2026-12-24T01:50:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Absorption of sulfur dioxide into limestone slurry in wet scrubber towers"
   },
   "abstract-ice-meninice-burrice-brazilian-portuguese": {
@@ -6405,15 +6402,12 @@
   },
   "activated-persulfate-oxidation-of-trichloroethylene-plumes-in-sandy-aquifers": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/activated-persulfate-oxidation-of-trichloroethylene-plumes-in-sandy-aquifers/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T02:42:25Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/activated-persulfate-oxidation-of-trichloroethylene-plumes-in-sandy-aquifers/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/activated-persulfate-oxidation-of-trichloroethylene-plumes-in-sandy-aquifers/"
-   ],
+   "errors": [],
    "fingerprint": "c3fda0126ad64eb7",
    "published_at": "2026-12-24T01:58:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Activated persulfate oxidation of trichloroethylene plumes in sandy aquifers"
   },
   "active-commuting-walking-cycling-cardiometabolic-health-review": {
@@ -6503,15 +6497,12 @@
   },
   "active-learning-query-budgets-for-moth-species-image-labelling": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/active-learning-query-budgets-for-moth-species-image-labelling/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T02:42:25Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/active-learning-query-budgets-for-moth-species-image-labelling/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/active-learning-query-budgets-for-moth-species-image-labelling/"
-   ],
+   "errors": [],
    "fingerprint": "55cbac997e8c5f79",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Active learning query budgets for moth species image labelling"
   },
   "active-learning-triage-for-herbarium-specimen-label-transcription": {
@@ -22373,15 +22364,12 @@
   },
   "askar-mapping-a-childhood-between-somalia-and-ethiopia": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/askar-mapping-a-childhood-between-somalia-and-ethiopia/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T02:42:25Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/askar-mapping-a-childhood-between-somalia-and-ethiopia/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/askar-mapping-a-childhood-between-somalia-and-ethiopia/"
-   ],
+   "errors": [],
    "fingerprint": "e10476dcd0a06693",
    "published_at": "2026-12-24T01:53:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Askar mapping a childhood between Somalia and Ethiopia"
   },
   "asking-a-bus-driver-about-day-passes-and-travel-zones-in-english": {
@@ -48198,15 +48186,12 @@
   },
   "callie-narrating-a-body-that-changes-the-family-story": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/callie-narrating-a-body-that-changes-the-family-story/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T02:42:25Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/callie-narrating-a-body-that-changes-the-family-story/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/callie-narrating-a-body-that-changes-the-family-story/"
-   ],
+   "errors": [],
    "fingerprint": "607444a12f1b2940",
    "published_at": "2026-12-24T01:52:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Callie narrating a body that changes the family story"
   },
   "calligram-shaped-text-apollinaire-visual-poem": {
@@ -51887,15 +51872,12 @@
   },
   "carotenoid-degradation-during-tomato-paste-concentration-under-vacuum-evaporation": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/carotenoid-degradation-during-tomato-paste-concentration-under-vacuum-evaporation/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T02:42:25Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/carotenoid-degradation-during-tomato-paste-concentration-under-vacuum-evaporation/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/carotenoid-degradation-during-tomato-paste-concentration-under-vacuum-evaporation/"
-   ],
+   "errors": [],
    "fingerprint": "3632050a160fe901",
    "published_at": "2026-12-24T01:54:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Carotenoid degradation during tomato paste concentration under vacuum evaporation"
   },
   "carotenoid-losses-during-sun-drying-of-red-pepper-pods": {
@@ -74686,15 +74668,12 @@
   },
   "copy-on-write-snapshot-retention-for-classroom-virtual-machine-pools": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/copy-on-write-snapshot-retention-for-classroom-virtual-machine-pools/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T02:42:25Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/copy-on-write-snapshot-retention-for-classroom-virtual-machine-pools/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/copy-on-write-snapshot-retention-for-classroom-virtual-machine-pools/"
-   ],
+   "errors": [],
    "fingerprint": "ad9d6dec40dc419b",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Copy on write snapshot retention for classroom virtual machine pools"
   },
   "copy-on-write-snapshots-for-herbarium-digitisation-workstations-between-scanning-shifts": {
@@ -74777,15 +74756,12 @@
   },
   "cora-riding-a-literal-railroad-beneath-slaveholding-states": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/cora-riding-a-literal-railroad-beneath-slaveholding-states/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T02:42:25Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/cora-riding-a-literal-railroad-beneath-slaveholding-states/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/cora-riding-a-literal-railroad-beneath-slaveholding-states/"
-   ],
+   "errors": [],
    "fingerprint": "3829d6a8308dc981",
    "published_at": "2026-12-24T01:59:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cora riding a literal railroad beneath slaveholding states"
   },
   "coraa-speech-corpus-portuguese-transcription-normalization": {
@@ -77844,15 +77820,12 @@
   },
   "cribbage-pegging-points-in-play-by-mail-campaigns-when-customisation-expresses-identity-or": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/cribbage-pegging-points-in-play-by-mail-campaigns-when-customisation-expresses-identity-or/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T02:42:25Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/cribbage-pegging-points-in-play-by-mail-campaigns-when-customisation-expresses-identity-or/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/cribbage-pegging-points-in-play-by-mail-campaigns-when-customisation-expresses-identity-or/"
-   ],
+   "errors": [],
    "fingerprint": "9f9e5ccbb4583bb5",
    "published_at": "2026-12-24T02:25:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cribbage pegging points in play by mail campaigns: When customisation expresses identity or optimisation"
   },
   "cricket-stridulation-file-and-scraper-producing-pulsed-calling-song-rhythms": {
@@ -82502,15 +82475,12 @@
   },
   "day-night-cycles-in-battle-royale-arenas-when-randomness-feels-fair-or-frustrating": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/day-night-cycles-in-battle-royale-arenas-when-randomness-feels-fair-or-frustrating/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T02:42:25Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/day-night-cycles-in-battle-royale-arenas-when-randomness-feels-fair-or-frustrating/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/day-night-cycles-in-battle-royale-arenas-when-randomness-feels-fair-or-frustrating/"
-   ],
+   "errors": [],
    "fingerprint": "4776bcb68cc314ef",
    "published_at": "2026-12-24T01:50:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Day night cycles in battle royale arenas: When randomness feels fair or frustrating"
   },
   "day-nurseries-creches-working-mothers-brazil-1920-1980": {
@@ -97919,15 +97889,12 @@
   },
   "elena-and-lila-trading-brilliance-across-a-naples-courtyard": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/elena-and-lila-trading-brilliance-across-a-naples-courtyard/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T02:42:25Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/elena-and-lila-trading-brilliance-across-a-naples-courtyard/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/elena-and-lila-trading-brilliance-across-a-naples-courtyard/"
-   ],
+   "errors": [],
    "fingerprint": "dd0ea1059e547676",
    "published_at": "2026-12-24T01:54:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Elena and Lila trading brilliance across a Naples courtyard"
   },
   "elephant-captivity-zoos-sanctuary-retirement": {
@@ -98027,15 +97994,12 @@
   },
   "elesin-dancing-toward-death-while-a-colonial-ruler-intervenes": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/elesin-dancing-toward-death-while-a-colonial-ruler-intervenes/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T02:42:25Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/elesin-dancing-toward-death-while-a-colonial-ruler-intervenes/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/elesin-dancing-toward-death-while-a-colonial-ruler-intervenes/"
-   ],
+   "errors": [],
    "fingerprint": "e6e5b1da95e5677a",
    "published_at": "2026-12-24T01:55:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Elesin dancing toward death while a colonial ruler intervenes"
   },
   "elesin-delaying-a-ritual-death-amid-market-women-in-a-play-by-wole-soyinka": {
@@ -106402,15 +106366,12 @@
   },
   "evaporative-crystallisation-of-sodium-chloride-from-solar-saltworks-brines": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/evaporative-crystallisation-of-sodium-chloride-from-solar-saltworks-brines/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T02:42:25Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/evaporative-crystallisation-of-sodium-chloride-from-solar-saltworks-brines/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/evaporative-crystallisation-of-sodium-chloride-from-solar-saltworks-brines/"
-   ],
+   "errors": [],
    "fingerprint": "5ef2f37ddc80e001",
    "published_at": "2026-12-24T01:51:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Evaporative crystallisation of sodium chloride from solar saltworks brines"
   },
   "evaristo-cancao-menino-grande-fio-jasmim": {
@@ -134783,15 +134744,12 @@
   },
   "harry-haller-entering-a-magic-theatre-of-many-selves": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/harry-haller-entering-a-magic-theatre-of-many-selves/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T02:42:25Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/harry-haller-entering-a-magic-theatre-of-many-selves/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/harry-haller-entering-a-magic-theatre-of-many-selves/"
-   ],
+   "errors": [],
    "fingerprint": "834dc5df357e928c",
    "published_at": "2026-12-24T01:56:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Harry Haller entering a magic theatre of many selves"
   },
   "harshad-numbers-census-ten-million-runs-gaps-density": {
@@ -152517,15 +152475,12 @@
   },
   "june-kashpaw-walking-into-snow-on-the-way-home": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/june-kashpaw-walking-into-snow-on-the-way-home/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T02:42:25Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/june-kashpaw-walking-into-snow-on-the-way-home/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/june-kashpaw-walking-into-snow-on-the-way-home/"
-   ],
+   "errors": [],
    "fingerprint": "907270c7583db9fe",
    "published_at": "2026-12-24T01:51:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "June Kashpaw walking into snow on the way home"
   },
   "junior-academy-progression-tennis-club-management-game-design": {
@@ -153039,15 +152994,12 @@
   },
   "kalman-gain-scheduling-for-drone-pollination-route-tracking": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/kalman-gain-scheduling-for-drone-pollination-route-tracking/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T02:42:25Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/kalman-gain-scheduling-for-drone-pollination-route-tracking/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/kalman-gain-scheduling-for-drone-pollination-route-tracking/"
-   ],
+   "errors": [],
    "fingerprint": "84077acd289fdba3",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Kalman gain scheduling for drone pollination route tracking"
   },
   "kalman-gain-state-estimation-noisy-position": {
@@ -159698,15 +159650,12 @@
   },
   "lead-dioxide-anode-oxidation-of-phenol-residues-in-industrial-wastewater-cells": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/lead-dioxide-anode-oxidation-of-phenol-residues-in-industrial-wastewater-cells/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T02:42:25Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/lead-dioxide-anode-oxidation-of-phenol-residues-in-industrial-wastewater-cells/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/lead-dioxide-anode-oxidation-of-phenol-residues-in-industrial-wastewater-cells/"
-   ],
+   "errors": [],
    "fingerprint": "24cc94b78af2a75c",
    "published_at": "2026-12-24T01:57:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Lead dioxide anode oxidation of phenol residues in industrial wastewater cells"
   },
   "lead-paint-old-school-wall-peeling-dust-chemistry-review": {
@@ -175990,15 +175939,12 @@
   },
   "merkle-tree-audit-paths-for-land-registry-document-vaults": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/merkle-tree-audit-paths-for-land-registry-document-vaults/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T02:42:25Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/merkle-tree-audit-paths-for-land-registry-document-vaults/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/merkle-tree-audit-paths-for-land-registry-document-vaults/"
-   ],
+   "errors": [],
    "fingerprint": "176c5a746dc8f425",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Merkle tree audit paths for land registry document vaults"
   },
   "merkle-tree-reconciliation-for-seed-vault-accession-inventories-after-harvest-intake": {
@@ -185021,15 +184967,12 @@
   },
   "nakata-talking-to-cats-while-kafka-runs-from-home": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/nakata-talking-to-cats-while-kafka-runs-from-home/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T02:42:25Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/nakata-talking-to-cats-while-kafka-runs-from-home/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/nakata-talking-to-cats-while-kafka-runs-from-home/"
-   ],
+   "errors": [],
    "fingerprint": "20cb862f71a9428b",
    "published_at": "2026-12-24T01:58:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Nakata talking to cats while Kafka runs from home"
   },
   "nakayama-lemma-and-minimal-generator-counts-over-local-rings": {
@@ -189514,15 +189457,12 @@
   },
   "nnu-ego-counting-children-against-hunger-in-colonial-lagos": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/nnu-ego-counting-children-against-hunger-in-colonial-lagos/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T02:42:25Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/nnu-ego-counting-children-against-hunger-in-colonial-lagos/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/nnu-ego-counting-children-against-hunger-in-colonial-lagos/"
-   ],
+   "errors": [],
    "fingerprint": "8d5d019d1d60c7b3",
    "published_at": "2026-12-24T01:50:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Nnu Ego counting children against hunger in colonial Lagos"
   },
   "no-brasil-em-portugal-definite-article-toponyms-contraction-portuguese": {
@@ -211345,15 +211285,12 @@
   },
   "polybutylene-terephthalate-crystallisation-in-injection-moulds-and-dimensional-stability": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/polybutylene-terephthalate-crystallisation-in-injection-moulds-and-dimensional-stability/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T02:42:25Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/polybutylene-terephthalate-crystallisation-in-injection-moulds-and-dimensional-stability/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/polybutylene-terephthalate-crystallisation-in-injection-moulds-and-dimensional-stability/"
-   ],
+   "errors": [],
    "fingerprint": "1fd59fd4c886f63b",
    "published_at": "2026-12-24T01:56:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Polybutylene terephthalate crystallisation in injection moulds and dimensional stability"
   },
   "polycarbonate-synthesis-through-diphenyl-carbonate-exchange-toward-bisphenol-polymer-melt": {
@@ -248621,15 +248558,12 @@
   },
   "shimamura-watching-snow-country-through-a-train-window": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/shimamura-watching-snow-country-through-a-train-window/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T02:42:25Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/shimamura-watching-snow-country-through-a-train-window/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/shimamura-watching-snow-country-through-a-train-window/"
-   ],
+   "errors": [],
    "fingerprint": "5ca3ab4ae8f463e1",
    "published_at": "2026-12-24T01:57:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Shimamura watching snow country through a train window"
   },
   "shinano-headmen-ledgers-and-domain-rice-levies": {
@@ -255684,15 +255618,12 @@
   },
   "solvent-extraction-of-copper-with-hydroxyoxime-reagents-in-mixer-settler-units": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/solvent-extraction-of-copper-with-hydroxyoxime-reagents-in-mixer-settler-units/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T02:42:25Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/solvent-extraction-of-copper-with-hydroxyoxime-reagents-in-mixer-settler-units/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/solvent-extraction-of-copper-with-hydroxyoxime-reagents-in-mixer-settler-units/"
-   ],
+   "errors": [],
    "fingerprint": "d350de87df605e38",
    "published_at": "2026-12-24T01:52:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Solvent extraction of copper with hydroxyoxime reagents in mixer settler units"
   },
   "somali-elephant-shrew-rediscovery-and-sparse-record-surveying": {
@@ -285653,15 +285584,12 @@
   },
   "urea-granulation-in-rotating-drums-with-formaldehyde-based-conditioner-dosing": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/urea-granulation-in-rotating-drums-with-formaldehyde-based-conditioner-dosing/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T02:42:25Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/urea-granulation-in-rotating-drums-with-formaldehyde-based-conditioner-dosing/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/urea-granulation-in-rotating-drums-with-formaldehyde-based-conditioner-dosing/"
-   ],
+   "errors": [],
    "fingerprint": "9304982f74623cd2",
    "published_at": "2026-12-24T01:53:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Urea granulation in rotating drums with formaldehyde based conditioner dosing"
   },
   "urea-plant-carbamate-corrosion-and-zirconium-liner-passivation-control": {
@@ -297352,15 +297280,12 @@
   },
   "worker-placement-with-blocking-in-correspondence-chess-leagues-when-information-asymmetry-fuels": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/worker-placement-with-blocking-in-correspondence-chess-leagues-when-information-asymmetry-fuels/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T02:42:25Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/worker-placement-with-blocking-in-correspondence-chess-leagues-when-information-asymmetry-fuels/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/worker-placement-with-blocking-in-correspondence-chess-leagues-when-information-asymmetry-fuels/"
-   ],
+   "errors": [],
    "fingerprint": "8fe13f804f712e71",
    "published_at": "2026-12-24T02:13:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Worker placement with blocking in correspondence chess leagues: When information asymmetry fuels bluffing"
   },
   "worker-safety-throughput-ergonomics-recycling-plant-management-game-design": {

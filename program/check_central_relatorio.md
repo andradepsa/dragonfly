@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-29 23:26:57 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-29 23:42:25 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 26342
+- catalogo_total: 26344
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-29 23:26:57 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 20333
+- restantes: 20310
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 20333
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 20310
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS lacp-hash-polarisation-in-campus-aggregation-links-during-enrolment-week
-- titulo: LACP hash polarisation in campus aggregation links during enrolment week
+### PASS merkle-tree-audit-paths-for-land-registry-document-vaults
+- titulo: Merkle tree audit paths for land registry document vaults
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/lacp-hash-polarisation-in-campus-aggregation-links-during-enrolment-week/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/merkle-tree-audit-paths-for-land-registry-document-vaults/
 - erro: nenhum
 
-### PASS lamport-timestamp-tie-breaking-in-chess-tournament-pairing-software
-- titulo: Lamport timestamp tie breaking in chess tournament pairing software
+### PASS active-learning-query-budgets-for-moth-species-image-labelling
+- titulo: Active learning query budgets for moth species image labelling
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/lamport-timestamp-tie-breaking-in-chess-tournament-pairing-software/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/active-learning-query-budgets-for-moth-species-image-labelling/
 - erro: nenhum
 
-### PASS linear-time-pattern-scanning-across-manuscript-marginalia-corpora
-- titulo: Linear time pattern scanning across manuscript marginalia corpora
+### PASS copy-on-write-snapshot-retention-for-classroom-virtual-machine-pools
+- titulo: Copy on write snapshot retention for classroom virtual machine pools
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/linear-time-pattern-scanning-across-manuscript-marginalia-corpora/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/copy-on-write-snapshot-retention-for-classroom-virtual-machine-pools/
 - erro: nenhum
 
-### PASS lsm-compaction-debt-alarms-in-air-quality-sensor-historians
-- titulo: LSM compaction debt alarms in air quality sensor historians
+### PASS kalman-gain-scheduling-for-drone-pollination-route-tracking
+- titulo: Kalman gain scheduling for drone pollination route tracking
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/lsm-compaction-debt-alarms-in-air-quality-sensor-historians/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/kalman-gain-scheduling-for-drone-pollination-route-tracking/
 - erro: nenhum
 
-### PASS materialised-view-refresh-windows-for-school-transport-route-dashboards
-- titulo: Materialised view refresh windows for school transport route dashboards
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/materialised-view-refresh-windows-for-school-transport-route-dashboards/
+### PASS cribbage-pegging-points-in-play-by-mail-campaigns-when-customisation-expresses-identity-or
+- titulo: Cribbage pegging points in play by mail campaigns: When customisation expresses identity or optimisation
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/cribbage-pegging-points-in-play-by-mail-campaigns-when-customisation-expresses-identity-or/
 - erro: nenhum
 
-### PASS minimum-cut-partitioning-for-electricity-feeder-islanding-studies
-- titulo: Minimum cut partitioning for electricity feeder islanding studies
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/minimum-cut-partitioning-for-electricity-feeder-islanding-studies/
+### PASS worker-placement-with-blocking-in-correspondence-chess-leagues-when-information-asymmetry-fuels
+- titulo: Worker placement with blocking in correspondence chess leagues: When information asymmetry fuels bluffing
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/worker-placement-with-blocking-in-correspondence-chess-leagues-when-information-asymmetry-fuels/
 - erro: nenhum
 
-### PASS mpls-label-stack-depth-in-regional-rail-signalling-networks
-- titulo: MPLS label stack depth in regional rail signalling networks
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/mpls-label-stack-depth-in-regional-rail-signalling-networks/
+### PASS cora-riding-a-literal-railroad-beneath-slaveholding-states
+- titulo: Cora riding a literal railroad beneath slaveholding states
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/cora-riding-a-literal-railroad-beneath-slaveholding-states/
 - erro: nenhum
 
-### PASS nat-rebinding-timers-for-home-energy-gateways-behind-carrier-translation
-- titulo: NAT rebinding timers for home energy gateways behind carrier translation
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/nat-rebinding-timers-for-home-energy-gateways-behind-carrier-translation/
+### PASS activated-persulfate-oxidation-of-trichloroethylene-plumes-in-sandy-aquifers
+- titulo: Activated persulfate oxidation of trichloroethylene plumes in sandy aquifers
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/activated-persulfate-oxidation-of-trichloroethylene-plumes-in-sandy-aquifers/
 - erro: nenhum
 
-### PASS outbox-relay-polling-intervals-for-municipal-permit-payment-systems
-- titulo: Outbox relay polling intervals for municipal permit payment systems
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/outbox-relay-polling-intervals-for-municipal-permit-payment-systems/
+### PASS nakata-talking-to-cats-while-kafka-runs-from-home
+- titulo: Nakata talking to cats while Kafka runs from home
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/nakata-talking-to-cats-while-kafka-runs-from-home/
 - erro: nenhum
 
-### PASS page-replacement-working-set-sampling-in-digital-signage-players
-- titulo: Page replacement working set sampling in digital signage players
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/page-replacement-working-set-sampling-in-digital-signage-players/
+### PASS lead-dioxide-anode-oxidation-of-phenol-residues-in-industrial-wastewater-cells
+- titulo: Lead dioxide anode oxidation of phenol residues in industrial wastewater cells
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/lead-dioxide-anode-oxidation-of-phenol-residues-in-industrial-wastewater-cells/
 - erro: nenhum
 
-### PASS privacy-budget-accounting-for-cycling-count-releases-by-city-districts
-- titulo: Privacy budget accounting for cycling count releases by city districts
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/privacy-budget-accounting-for-cycling-count-releases-by-city-districts/
+### PASS shimamura-watching-snow-country-through-a-train-window
+- titulo: Shimamura watching snow country through a train window
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/shimamura-watching-snow-country-through-a-train-window/
 - erro: nenhum
 
-### PASS quantisation-aware-training-for-orchard-pest-detection-on-edge-cameras
-- titulo: Quantisation aware training for orchard pest detection on edge cameras
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/quantisation-aware-training-for-orchard-pest-detection-on-edge-cameras/
+### PASS polybutylene-terephthalate-crystallisation-in-injection-moulds-and-dimensional-stability
+- titulo: Polybutylene terephthalate crystallisation in injection moulds and dimensional stability
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/polybutylene-terephthalate-crystallisation-in-injection-moulds-and-dimensional-stability/
 - erro: nenhum
 
-### PASS raft-snapshot-compaction-in-veterinary-practice-record-clusters
-- titulo: Raft snapshot compaction in veterinary practice record clusters
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/raft-snapshot-compaction-in-veterinary-practice-record-clusters/
+### PASS harry-haller-entering-a-magic-theatre-of-many-selves
+- titulo: Harry Haller entering a magic theatre of many selves
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/harry-haller-entering-a-magic-theatre-of-many-selves/
 - erro: nenhum
 
-### PASS reservoir-sampling-quotas-for-citizen-science-bird-observation-streams
-- titulo: Reservoir sampling quotas for citizen science bird observation streams
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/reservoir-sampling-quotas-for-citizen-science-bird-observation-streams/
+### PASS elesin-dancing-toward-death-while-a-colonial-ruler-intervenes
+- titulo: Elesin dancing toward death while a colonial ruler intervenes
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/elesin-dancing-toward-death-while-a-colonial-ruler-intervenes/
 - erro: nenhum
 
-### PASS segment-tree-lazy-propagation-in-irrigation-canal-gate-control
-- titulo: Segment tree lazy propagation in irrigation canal gate control
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/segment-tree-lazy-propagation-in-irrigation-canal-gate-control/
+### PASS carotenoid-degradation-during-tomato-paste-concentration-under-vacuum-evaporation
+- titulo: Carotenoid degradation during tomato paste concentration under vacuum evaporation
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/carotenoid-degradation-during-tomato-paste-concentration-under-vacuum-evaporation/
 - erro: nenhum
 
-### PASS spanning-tree-root-guard-placement-in-hospital-ward-access-switches
-- titulo: Spanning tree root guard placement in hospital ward access switches
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/spanning-tree-root-guard-placement-in-hospital-ward-access-switches/
+### PASS elena-and-lila-trading-brilliance-across-a-naples-courtyard
+- titulo: Elena and Lila trading brilliance across a Naples courtyard
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/elena-and-lila-trading-brilliance-across-a-naples-courtyard/
 - erro: nenhum
 
-### PASS state-machine-phrase-matching-over-community-interview-transcripts
-- titulo: State machine phrase matching over community interview transcripts
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/state-machine-phrase-matching-over-community-interview-transcripts/
+### PASS urea-granulation-in-rotating-drums-with-formaldehyde-based-conditioner-dosing
+- titulo: Urea granulation in rotating drums with formaldehyde based conditioner dosing
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/urea-granulation-in-rotating-drums-with-formaldehyde-based-conditioner-dosing/
 - erro: nenhum
 
-### PASS tail-drop-thresholds-for-warehouse-voice-picking-headsets
-- titulo: Tail drop thresholds for warehouse voice picking headsets
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/tail-drop-thresholds-for-warehouse-voice-picking-headsets/
+### PASS askar-mapping-a-childhood-between-somalia-and-ethiopia
+- titulo: Askar mapping a childhood between Somalia and Ethiopia
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/askar-mapping-a-childhood-between-somalia-and-ethiopia/
 - erro: nenhum
 
-### PASS topological-sort-cycle-reports-for-university-module-prerequisite-planners
-- titulo: Topological sort cycle reports for university module prerequisite planners
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/topological-sort-cycle-reports-for-university-module-prerequisite-planners/
+### PASS solvent-extraction-of-copper-with-hydroxyoxime-reagents-in-mixer-settler-units
+- titulo: Solvent extraction of copper with hydroxyoxime reagents in mixer settler units
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/solvent-extraction-of-copper-with-hydroxyoxime-reagents-in-mixer-settler-units/
 - erro: nenhum
 
-### PASS transparency-log-gossip-among-regional-university-mail-gateways
-- titulo: Transparency log gossip among regional university mail gateways
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/transparency-log-gossip-among-regional-university-mail-gateways/
+### PASS callie-narrating-a-body-that-changes-the-family-story
+- titulo: Callie narrating a body that changes the family story
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/callie-narrating-a-body-that-changes-the-family-story/
 - erro: nenhum
 
-### PASS webauthn-attestation-checks-for-notary-document-signing-kiosks
-- titulo: WebAuthn attestation checks for notary document signing kiosks
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/webauthn-attestation-checks-for-notary-document-signing-kiosks/
+### PASS evaporative-crystallisation-of-sodium-chloride-from-solar-saltworks-brines
+- titulo: Evaporative crystallisation of sodium chloride from solar saltworks brines
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/evaporative-crystallisation-of-sodium-chloride-from-solar-saltworks-brines/
 - erro: nenhum
 
-### PASS learned-index-error-bounds-for-cadastral-parcel-coordinate-lookup
-- titulo: Learned index error bounds for cadastral parcel coordinate lookup
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/learned-index-error-bounds-for-cadastral-parcel-coordinate-lookup/
+### PASS june-kashpaw-walking-into-snow-on-the-way-home
+- titulo: June Kashpaw walking into snow on the way home
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/june-kashpaw-walking-into-snow-on-the-way-home/
 - erro: nenhum
 
-### PASS saga-compensation-ordering-in-interlibrary-loan-brokerage-platforms
-- titulo: Saga compensation ordering in interlibrary loan brokerage platforms
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/saga-compensation-ordering-in-interlibrary-loan-brokerage-platforms/
+### PASS absorption-of-sulfur-dioxide-into-limestone-slurry-in-wet-scrubber-towers
+- titulo: Absorption of sulfur dioxide into limestone slurry in wet scrubber towers
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/absorption-of-sulfur-dioxide-into-limestone-slurry-in-wet-scrubber-towers/
 - erro: nenhum
 
-### PASS federated-averaging-rounds-for-hearing-aid-personalisation-models
-- titulo: Federated averaging rounds for hearing aid personalisation models
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/federated-averaging-rounds-for-hearing-aid-personalisation-models/
+### PASS nnu-ego-counting-children-against-hunger-in-colonial-lagos
+- titulo: Nnu Ego counting children against hunger in colonial Lagos
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/nnu-ego-counting-children-against-hunger-in-colonial-lagos/
 - erro: nenhum
 
-### PASS interval-tree-stabbing-queries-for-theatre-rehearsal-room-scheduling
-- titulo: Interval tree stabbing queries for theatre rehearsal room scheduling
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/interval-tree-stabbing-queries-for-theatre-rehearsal-room-scheduling/
+### PASS day-night-cycles-in-battle-royale-arenas-when-randomness-feels-fair-or-frustrating
+- titulo: Day night cycles in battle royale arenas: When randomness feels fair or frustrating
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/day-night-cycles-in-battle-royale-arenas-when-randomness-feels-fair-or-frustrating/
 - erro: nenhum
