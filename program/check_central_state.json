@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 26602,
+  "catalog_total": 26606,
   "checked_total": 24472,
-  "failed": 17801,
-  "passed": 6671,
-  "remaining_never_checked": 2130,
-  "updated_at": "2026-12-30T12:34:47Z"
+  "failed": 17776,
+  "passed": 6696,
+  "remaining_never_checked": 2134,
+  "updated_at": "2026-12-30T12:47:48Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -9688,15 +9688,12 @@
   },
   "air-quality-technicians-english-monitor-calibration-exceedance-alerts-siting": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/air-quality-technicians-english-monitor-calibration-exceedance-alerts-siting/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T12:47:48Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/air-quality-technicians-english-monitor-calibration-exceedance-alerts-siting/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/air-quality-technicians-english-monitor-calibration-exceedance-alerts-siting/"
-   ],
+   "errors": [],
    "fingerprint": "1630cf4b37ac4402",
    "published_at": "2026-12-23T19:30:14Z",
-   "status": "fail",
+   "status": "pass",
    "title": "English for Air-Quality Technicians: Monitor Calibration, Exceedance Alerts and Site Access"
   },
   "air-traffic-control-sequencing-radio-workload-flight-simulation-design": {
@@ -23778,15 +23775,12 @@
   },
   "atlantic-submarine-telegraph-cable-valentia-newfoundland-1857-1866": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/atlantic-submarine-telegraph-cable-valentia-newfoundland-1857-1866/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T12:47:48Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/atlantic-submarine-telegraph-cable-valentia-newfoundland-1857-1866/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/atlantic-submarine-telegraph-cable-valentia-newfoundland-1857-1866/"
-   ],
+   "errors": [],
    "fingerprint": "dfda4c46e5b469ac",
    "published_at": "2026-12-23T19:23:41Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Atlantic Submarine Telegraph Cable from Valentia to Newfoundland, 1857-1866"
   },
   "atlantic-telegraph-repair-ships-and-grappling-for-broken-cables": {
@@ -33948,15 +33942,12 @@
   },
   "bessemer-converter-steel-production-sheffield-railways-1856-1880": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/bessemer-converter-steel-production-sheffield-railways-1856-1880/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T12:47:48Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/bessemer-converter-steel-production-sheffield-railways-1856-1880/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/bessemer-converter-steel-production-sheffield-railways-1856-1880/"
-   ],
+   "errors": [],
    "fingerprint": "23beee96d594b892",
    "published_at": "2026-12-23T19:23:58Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bessemer Converter, Cheap Steel and the Remaking of Railways and Industry, 1856-1880"
   },
   "best-of-formats-and-variance-control-best-of-one-upsets-against-best-of-five-depth": {
@@ -34180,15 +34171,12 @@
   },
   "bhopal-gas-disaster-methyl-isocyanate-union-carbide-1984-2023": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/bhopal-gas-disaster-methyl-isocyanate-union-carbide-1984-2023/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T12:47:48Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/bhopal-gas-disaster-methyl-isocyanate-union-carbide-1984-2023/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/bhopal-gas-disaster-methyl-isocyanate-union-carbide-1984-2023/"
-   ],
+   "errors": [],
    "fingerprint": "97926038717ce71e",
    "published_at": "2026-12-23T19:23:29Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bhopal Gas Disaster, Methyl Isocyanate and Union Carbide Accountability, 1984-2023"
   },
   "biafran-war-and-humanitarian-crisis": {
@@ -42326,15 +42314,12 @@
   },
   "brazil-mexico-1970-televised-football-dictatorship-national-joy": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/brazil-mexico-1970-televised-football-dictatorship-national-joy/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T12:47:48Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/brazil-mexico-1970-televised-football-dictatorship-national-joy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/brazil-mexico-1970-televised-football-dictatorship-national-joy/"
-   ],
+   "errors": [],
    "fingerprint": "9e7cfbf55addda04",
    "published_at": "2026-12-23T19:21:55Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Brazil at Mexico 1970: Televised Football, Dictatorship and National Joy"
   },
   "brazil-nut-effect-large-grains-rise-shaken-granular-segregation-convection-percolation": {
@@ -64684,15 +64669,12 @@
   },
   "cochlear-implant-melbourne-graeme-clark-hearing-1978-2000": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/cochlear-implant-melbourne-graeme-clark-hearing-1978-2000/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T12:47:48Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/cochlear-implant-melbourne-graeme-clark-hearing-1978-2000/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/cochlear-implant-melbourne-graeme-clark-hearing-1978-2000/"
-   ],
+   "errors": [],
    "fingerprint": "6fda51ccb8f55b15",
    "published_at": "2026-12-23T19:23:18Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cochlear Implant in Melbourne, Graeme Clark and the Restoration of Hearing, 1978-2000"
   },
   "cochlear-implant-vowel-perception-portuguese": {
@@ -98249,15 +98231,12 @@
   },
   "embedding-drift-alarms-for-product-search-in-a-cooperative-grocery-catalogue": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/embedding-drift-alarms-for-product-search-in-a-cooperative-grocery-catalogue/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T12:47:48Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/embedding-drift-alarms-for-product-search-in-a-cooperative-grocery-catalogue/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/embedding-drift-alarms-for-product-search-in-a-cooperative-grocery-catalogue/"
-   ],
+   "errors": [],
    "fingerprint": "544c160e784eebe7",
    "published_at": "2026-12-23T19:26:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Embedding drift alarms for product search in a cooperative grocery catalogue"
   },
   "embolada-and-verses-sung-faster-than-the-tongue-allows": {
@@ -116355,15 +116334,12 @@
   },
   "foresters-english-thinning-plans-pest-outbreaks-fire-breaks": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/foresters-english-thinning-plans-pest-outbreaks-fire-breaks/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T12:47:48Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/foresters-english-thinning-plans-pest-outbreaks-fire-breaks/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/foresters-english-thinning-plans-pest-outbreaks-fire-breaks/"
-   ],
+   "errors": [],
    "fingerprint": "e350dc40b353d397",
    "published_at": "2026-12-23T19:29:46Z",
-   "status": "fail",
+   "status": "pass",
    "title": "English for Foresters: Thinning Plans, Pest Outbreaks and Fire-Break Maintenance"
   },
   "forests-carbon-ecosystems-deforestation": {
@@ -125220,15 +125196,12 @@
   },
   "glaciologists-english-crevasse-safety-mass-balance-meltwater-briefings": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/glaciologists-english-crevasse-safety-mass-balance-meltwater-briefings/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T12:47:48Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/glaciologists-english-crevasse-safety-mass-balance-meltwater-briefings/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/glaciologists-english-crevasse-safety-mass-balance-meltwater-briefings/"
-   ],
+   "errors": [],
    "fingerprint": "cc6ec059dcd890fa",
    "published_at": "2026-12-23T19:29:24Z",
-   "status": "fail",
+   "status": "pass",
    "title": "English for Glaciologists: Crevasse Safety, Mass-Balance Stakes and Meltwater Briefings"
   },
   "gladiator-barracks-and-arena-drains-at-the-pompeii-amphitheatre": {
@@ -150877,15 +150850,12 @@
   },
   "join-ordering-heuristics-for-genealogy-record-linkage-across-parish-registers": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/join-ordering-heuristics-for-genealogy-record-linkage-across-parish-registers/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T12:47:48Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/join-ordering-heuristics-for-genealogy-record-linkage-across-parish-registers/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/join-ordering-heuristics-for-genealogy-record-linkage-across-parish-registers/"
-   ],
+   "errors": [],
    "fingerprint": "973d4c7b9515e3f0",
    "published_at": "2026-12-23T19:27:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Join ordering heuristics for genealogy record linkage across parish registers"
   },
   "joining-a-boycott-that-costs-your-own-small-shop": {
@@ -158751,15 +158721,12 @@
   },
   "leaded-petrol-clair-patterson-lead-contamination-1953-2021": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/leaded-petrol-clair-patterson-lead-contamination-1953-2021/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T12:47:48Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/leaded-petrol-clair-patterson-lead-contamination-1953-2021/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/leaded-petrol-clair-patterson-lead-contamination-1953-2021/"
-   ],
+   "errors": [],
    "fingerprint": "0fe34642bf93fd8a",
    "published_at": "2026-12-23T19:22:42Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Leaded Petrol, Clair Patterson and the Fight against Lead Contamination, 1953-2021"
   },
   "leader-election-timeouts-for-tide-gauge-gateways-on-intermittent-shore-links": {
@@ -167240,15 +167207,12 @@
   },
   "magnetic-resonance-imaging-lauterbur-mansfield-hospitals-1973-2003": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/magnetic-resonance-imaging-lauterbur-mansfield-hospitals-1973-2003/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T12:47:48Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/magnetic-resonance-imaging-lauterbur-mansfield-hospitals-1973-2003/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/magnetic-resonance-imaging-lauterbur-mansfield-hospitals-1973-2003/"
-   ],
+   "errors": [],
    "fingerprint": "fc0af25b385bfb44",
    "published_at": "2026-12-23T19:23:05Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Magnetic Resonance Imaging, Lauterbur and Mansfield, and the Remaking of Hospital Diagnosis, 1973-2003"
   },
   "magnetic-reversals-ocean-floor-stripes": {
@@ -170292,15 +170256,12 @@
   },
   "marine-biologists-english-intertidal-surveys-strandings-plankton-tows": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/marine-biologists-english-intertidal-surveys-strandings-plankton-tows/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T12:47:48Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/marine-biologists-english-intertidal-surveys-strandings-plankton-tows/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/marine-biologists-english-intertidal-surveys-strandings-plankton-tows/"
-   ],
+   "errors": [],
    "fingerprint": "66fc78850330133a",
    "published_at": "2026-12-23T19:30:05Z",
-   "status": "fail",
+   "status": "pass",
    "title": "English for Marine Biologists: Intertidal Surveys, Strandings and Plankton Tow Records"
   },
   "marine-chytrid-fungi-diatom-parasites": {
@@ -174167,15 +174128,12 @@
   },
   "mendel-pea-experiments-heredity-brno-genetics-1856-1900": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/mendel-pea-experiments-heredity-brno-genetics-1856-1900/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T12:47:48Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/mendel-pea-experiments-heredity-brno-genetics-1856-1900/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/mendel-pea-experiments-heredity-brno-genetics-1856-1900/"
-   ],
+   "errors": [],
    "fingerprint": "2379298087a8b16f",
    "published_at": "2026-12-23T19:22:07Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Mendel Pea Experiments and the Delayed Birth of Genetics in Brno, 1856-1900"
   },
   "mendeleev-periodic-table-predictions": {
@@ -188922,15 +188880,12 @@
   },
   "noroeste-railway-bauru-corumba-frontier-brazil-1905-1955": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/noroeste-railway-bauru-corumba-frontier-brazil-1905-1955/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T12:47:48Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/noroeste-railway-bauru-corumba-frontier-brazil-1905-1955/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/noroeste-railway-bauru-corumba-frontier-brazil-1905-1955/"
-   ],
+   "errors": [],
    "fingerprint": "8ca3ce154c6d2891",
    "published_at": "2026-12-23T19:24:23Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Noroeste Railway from Bauru to Corumba: Frontier Integration and Cattle Frontiers, 1905-1955"
   },
   "norovirus-outbreak-notices-english-care-homes-hand-hygiene-visiting": {
@@ -220575,15 +220530,12 @@
   },
   "radiocarbon-dating-willard-libby-archaeology-chronology-1949-2020": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/radiocarbon-dating-willard-libby-archaeology-chronology-1949-2020/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T12:47:48Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/radiocarbon-dating-willard-libby-archaeology-chronology-1949-2020/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/radiocarbon-dating-willard-libby-archaeology-chronology-1949-2020/"
-   ],
+   "errors": [],
    "fingerprint": "5d7225b88fc1a5fa",
    "published_at": "2026-12-23T19:22:54Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Radiocarbon Dating, Willard Libby and the Remaking of Archaeological Chronology, 1949-2020"
   },
   "radiographers-english-positioning-instructions-breath-holds-safety": {
@@ -236889,15 +236841,12 @@
   },
   "sandbox-escape-auditing-for-browser-extensions-used-in-school-examinations": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/sandbox-escape-auditing-for-browser-extensions-used-in-school-examinations/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T12:47:48Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/sandbox-escape-auditing-for-browser-extensions-used-in-school-examinations/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/sandbox-escape-auditing-for-browser-extensions-used-in-school-examinations/"
-   ],
+   "errors": [],
    "fingerprint": "160be88ac672612d",
    "published_at": "2026-12-23T19:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sandbox escape auditing for browser extensions used in school examinations"
   },
   "sandbox-escape-through-overly-broad-system-call-filters": {
@@ -243544,15 +243493,12 @@
   },
   "seismologists-english-earthquake-bulletins-magnitude-uncertainty-aftershock-advice": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/seismologists-english-earthquake-bulletins-magnitude-uncertainty-aftershock-advice/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T12:47:48Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/seismologists-english-earthquake-bulletins-magnitude-uncertainty-aftershock-advice/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/seismologists-english-earthquake-bulletins-magnitude-uncertainty-aftershock-advice/"
-   ],
+   "errors": [],
    "fingerprint": "723d805179aa7ec2",
    "published_at": "2026-12-23T19:29:36Z",
-   "status": "fail",
+   "status": "pass",
    "title": "English for Seismologists: Earthquake Bulletins, Magnitude Uncertainty and Aftershock Advice"
   },
   "seismometer-pendulum-earthquake-recording": {
@@ -253148,15 +253094,12 @@
   },
   "soil-scientists-english-pit-descriptions-texture-contamination-sampling": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/soil-scientists-english-pit-descriptions-texture-contamination-sampling/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T12:47:48Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/soil-scientists-english-pit-descriptions-texture-contamination-sampling/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/soil-scientists-english-pit-descriptions-texture-contamination-sampling/"
-   ],
+   "errors": [],
    "fingerprint": "6031e4093104a6c8",
    "published_at": "2026-12-23T19:29:56Z",
-   "status": "fail",
+   "status": "pass",
    "title": "English for Soil Scientists: Pit Descriptions, Texture by Feel and Contamination Sampling"
   },
   "sokoban-crate-pushing-deadlock-undo-design": {
@@ -254411,15 +254354,12 @@
   },
   "sorocabana-railway-coffee-cotton-interior-brazil-1907-1971": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/sorocabana-railway-coffee-cotton-interior-brazil-1907-1971/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T12:47:48Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/sorocabana-railway-coffee-cotton-interior-brazil-1907-1971/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/sorocabana-railway-coffee-cotton-interior-brazil-1907-1971/"
-   ],
+   "errors": [],
    "fingerprint": "ed078dc0fbae1f45",
    "published_at": "2026-12-23T19:24:40Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Sorocabana Railway, Coffee and Cotton: Regional Transport in the Brazilian Interior, 1907-1971"
   },
   "sort-of-and-kind-of-while-students-hedge-answers-in-a-science-seminar": {
@@ -277993,15 +277933,12 @@
   },
   "transparency-log-monitoring-for-council-service-domains-after-registrar-changes": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/transparency-log-monitoring-for-council-service-domains-after-registrar-changes/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T12:47:48Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/transparency-log-monitoring-for-council-service-domains-after-registrar-changes/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/transparency-log-monitoring-for-council-service-domains-after-registrar-changes/"
-   ],
+   "errors": [],
    "fingerprint": "64b4487bcf8b3a2d",
    "published_at": "2026-12-23T19:23:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Transparency log monitoring for council service domains after registrar changes"
   },
   "transparent-huge-pages-causing-latency-spikes-in-a-database-node": {
@@ -280000,15 +279937,12 @@
   },
   "tucurui-dam-tocantins-aluminium-amazon-brazil-1974-1984": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/tucurui-dam-tocantins-aluminium-amazon-brazil-1974-1984/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T12:47:48Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/tucurui-dam-tocantins-aluminium-amazon-brazil-1974-1984/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/tucurui-dam-tocantins-aluminium-amazon-brazil-1974-1984/"
-   ],
+   "errors": [],
    "fingerprint": "ee0235608568e1ae",
    "published_at": "2026-12-23T19:25:15Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Tucurui Dam on the Tocantins River: Aluminium, Displacement and Amazonian Power, 1974-1984"
   },
   "tudo-bem-and-the-neighbour-answering-a-greeting-over-a-fence": {
@@ -285150,15 +285084,12 @@
   },
   "varig-airline-national-carrier-aviation-brazil-1927-1990": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/varig-airline-national-carrier-aviation-brazil-1927-1990/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T12:47:48Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/varig-airline-national-carrier-aviation-brazil-1927-1990/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/varig-airline-national-carrier-aviation-brazil-1927-1990/"
-   ],
+   "errors": [],
    "fingerprint": "af293f5a798bda0f",
    "published_at": "2026-12-23T19:25:33Z",
-   "status": "fail",
+   "status": "pass",
    "title": "VARIG and the Making of a National Carrier: Commercial Aviation in Brazil, 1927-1990"
   },
   "varroa-mite-threshold-treatment-timing-colony-health-game-design": {
@@ -288849,15 +288780,12 @@
   },
   "voyager-spacecraft-grand-tour-outer-planets-1977-1989": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/voyager-spacecraft-grand-tour-outer-planets-1977-1989/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T12:47:48Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/voyager-spacecraft-grand-tour-outer-planets-1977-1989/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/voyager-spacecraft-grand-tour-outer-planets-1977-1989/"
-   ],
+   "errors": [],
    "fingerprint": "9c0dcfb489661e34",
    "published_at": "2026-12-23T19:22:18Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Voyager Spacecraft and the Grand Tour of the Outer Planets, 1977-1989"
   },
   "voynich-manuscript-unread-codex-provenance-cipher-hoax-evidence": {
@@ -291184,15 +291112,12 @@
   },
   "weather-observers-english-synoptic-logs-cloud-codes-instrument-faults": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/weather-observers-english-synoptic-logs-cloud-codes-instrument-faults/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T12:47:48Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/weather-observers-english-synoptic-logs-cloud-codes-instrument-faults/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/weather-observers-english-synoptic-logs-cloud-codes-instrument-faults/"
-   ],
+   "errors": [],
    "fingerprint": "69fbe1e0be5a9ea4",
    "published_at": "2026-12-23T19:29:04Z",
-   "status": "fail",
+   "status": "pass",
    "title": "English for Weather Observers: Synoptic Logs, Cloud Codes and Instrument Fault Reports"
   },
   "weather-observers-reading-manual-gauges-at-dawn-for-a-century-of-records": {
