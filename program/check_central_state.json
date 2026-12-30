@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 26543,
+  "catalog_total": 26547,
   "checked_total": 24472,
-  "failed": 17901,
-  "passed": 6571,
-  "remaining_never_checked": 2071,
-  "updated_at": "2026-12-30T10:01:10Z"
+  "failed": 17876,
+  "passed": 6596,
+  "remaining_never_checked": 2075,
+  "updated_at": "2026-12-30T10:19:49Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -16489,15 +16489,12 @@
   },
   "anomaly-detection-thresholds-for-water-pump-vibration-monitored-by-volunteers": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/anomaly-detection-thresholds-for-water-pump-vibration-monitored-by-volunteers/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T10:19:49Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/anomaly-detection-thresholds-for-water-pump-vibration-monitored-by-volunteers/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/anomaly-detection-thresholds-for-water-pump-vibration-monitored-by-volunteers/"
-   ],
+   "errors": [],
    "fingerprint": "7042bf9135c080d4",
    "published_at": "2026-12-23T20:01:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Anomaly detection thresholds for water pump vibration monitored by volunteers"
   },
   "anonymous-donor-name-on-hospital-wing-vanity-gratitude": {
@@ -24668,15 +24665,12 @@
   },
   "audit-trail-hash-chaining-for-laboratory-sample-custody-records": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/audit-trail-hash-chaining-for-laboratory-sample-custody-records/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T10:19:49Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/audit-trail-hash-chaining-for-laboratory-sample-custody-records/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/audit-trail-hash-chaining-for-laboratory-sample-custody-records/"
-   ],
+   "errors": [],
    "fingerprint": "9128615670232708",
    "published_at": "2026-12-23T19:58:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Audit trail hash chaining for laboratory sample custody records"
   },
   "auditing-drainage-grates-after-rain-in-citizen-science-street-surveys": {
@@ -27131,15 +27125,12 @@
   },
   "backup-restoration-testers-english-recovery-objectives-isolated-restores": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/backup-restoration-testers-english-recovery-objectives-isolated-restores/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T10:19:49Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/backup-restoration-testers-english-recovery-objectives-isolated-restores/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/backup-restoration-testers-english-recovery-objectives-isolated-restores/"
-   ],
+   "errors": [],
    "fingerprint": "6f21f3894e65945a",
    "published_at": "2026-12-23T20:05:33Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Backup Restoration Testers in English: Recovery Objectives, Isolated Restores and Failure Logs"
   },
   "backup-runbook-restauracao-portuguese": {
@@ -34115,15 +34106,12 @@
   },
   "beurling-generalized-primes-and-chebyshev-bounds-under-sparse-counting": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/beurling-generalized-primes-and-chebyshev-bounds-under-sparse-counting/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T10:19:49Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/beurling-generalized-primes-and-chebyshev-bounds-under-sparse-counting/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/beurling-generalized-primes-and-chebyshev-bounds-under-sparse-counting/"
-   ],
+   "errors": [],
    "fingerprint": "54db68dab3cc7101",
    "published_at": "2026-12-23T20:01:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Beurling generalized primes and Chebyshev bounds under sparse counting"
   },
   "beverage-sponsored-music-festival-installment-tickets-hear-brand-borrow-belong": {
@@ -37579,15 +37567,12 @@
   },
   "blizzard-travel-advisories-english-whiteout-visibility-stranded-motorists": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/blizzard-travel-advisories-english-whiteout-visibility-stranded-motorists/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T10:19:49Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/blizzard-travel-advisories-english-whiteout-visibility-stranded-motorists/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/blizzard-travel-advisories-english-whiteout-visibility-stranded-motorists/"
-   ],
+   "errors": [],
    "fingerprint": "ed04d1d8ee5e31b0",
    "published_at": "2026-12-23T20:05:51Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Blizzard Travel Advisories in English: Whiteout Visibility, Road Bans and Stranded Motorists"
   },
   "bloch-kato-exponential-maps-and-tamagawa-number-conjectures": {
@@ -45010,15 +44995,12 @@
   },
   "burgess-character-sums-and-subconvexity-bounds-for-l-values": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/burgess-character-sums-and-subconvexity-bounds-for-l-values/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T10:19:49Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/burgess-character-sums-and-subconvexity-bounds-for-l-values/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/burgess-character-sums-and-subconvexity-bounds-for-l-values/"
-   ],
+   "errors": [],
    "fingerprint": "a4385f92591088cc",
    "published_at": "2026-12-23T20:06:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Burgess character sums and subconvexity bounds for L values"
   },
   "burgess-clockwork-orange-alex-nadsat-ludovico": {
@@ -75791,15 +75773,12 @@
   },
   "council-of-europe-1949-strasbourg-human-rights-democracy": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/council-of-europe-1949-strasbourg-human-rights-democracy/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T10:19:49Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/council-of-europe-1949-strasbourg-human-rights-democracy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/council-of-europe-1949-strasbourg-human-rights-democracy/"
-   ],
+   "errors": [],
    "fingerprint": "9f3b37a606e9c0db",
    "published_at": "2026-12-23T20:01:31Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Council of Europe in 1949 and Democratic Security after War"
   },
   "council-rock-and-wolf-pack-law-in-the-jungle-book-by-rudyard-kipling": {
@@ -89790,15 +89769,12 @@
   },
   "dns-administrators-english-record-changes-propagation-rollback": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/dns-administrators-english-record-changes-propagation-rollback/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T10:19:49Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/dns-administrators-english-record-changes-propagation-rollback/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/dns-administrators-english-record-changes-propagation-rollback/"
-   ],
+   "errors": [],
    "fingerprint": "f713d35b1ca0b679",
    "published_at": "2026-12-23T20:04:29Z",
-   "status": "fail",
+   "status": "pass",
    "title": "DNS Administrators in English: Record Changes, Propagation Warnings and Rollback Plans"
   },
   "dns-cache-poisoning-defences-for-a-community-centre-network": {
@@ -93121,15 +93097,12 @@
   },
   "dumbarton-oaks-1944-security-council-veto-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/dumbarton-oaks-1944-security-council-veto-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T10:19:49Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/dumbarton-oaks-1944-security-council-veto-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/dumbarton-oaks-1944-security-council-veto-design/"
-   ],
+   "errors": [],
    "fingerprint": "75c983fde3b9790f",
    "published_at": "2026-12-23T20:00:25Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Dumbarton Oaks in 1944 and the Great-Power Design of the United Nations"
   },
   "dumbo-octopus-ear-fins-abyssal-seafloor": {
@@ -97999,15 +97972,12 @@
   },
   "elysee-treaty-1963-franco-german-reconciliation-consultation": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/elysee-treaty-1963-franco-german-reconciliation-consultation/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T10:19:49Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/elysee-treaty-1963-franco-german-reconciliation-consultation/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/elysee-treaty-1963-franco-german-reconciliation-consultation/"
-   ],
+   "errors": [],
    "fingerprint": "d4acf7a6c39ea613",
    "published_at": "2026-12-23T20:00:55Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Elysee Treaty of 1963 and Franco-German Reconciliation in Europe"
   },
   "elysia-chlorotica-kleptoplasty-stolen-chloroplasts": {
@@ -98276,15 +98246,12 @@
   },
   "email-authentication-engineers-english-spf-dkim-dmarc-alignment": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/email-authentication-engineers-english-spf-dkim-dmarc-alignment/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T10:19:49Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/email-authentication-engineers-english-spf-dkim-dmarc-alignment/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/email-authentication-engineers-english-spf-dkim-dmarc-alignment/"
-   ],
+   "errors": [],
    "fingerprint": "15190eee810fe0ca",
    "published_at": "2026-12-23T20:04:46Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Email Authentication Engineers in English: SPF, DKIM and DMARC Alignment Reports"
   },
   "email-etiquette-professional-english": {
@@ -134391,15 +134358,12 @@
   },
   "hatmakers-chapeleiros-felt-straw-hats-brazil-1850-1960": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/hatmakers-chapeleiros-felt-straw-hats-brazil-1850-1960/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T10:19:49Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/hatmakers-chapeleiros-felt-straw-hats-brazil-1850-1960/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/hatmakers-chapeleiros-felt-straw-hats-brazil-1850-1960/"
-   ],
+   "errors": [],
    "fingerprint": "c53a9bec85fec81b",
    "published_at": "2026-12-23T19:58:43Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Felt, Straw and Sunday Best: Hatmakers, Chapeleiros and Hats in Brazil, 1850-1960"
   },
   "haul-out-yard-travel-lift-scheduling-winter-storage-marina-management-game-design": {
@@ -134814,15 +134778,12 @@
   },
   "heap-dump-redaction-before-sharing-crash-reports-from-banking-apps": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/heap-dump-redaction-before-sharing-crash-reports-from-banking-apps/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T10:19:49Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/heap-dump-redaction-before-sharing-crash-reports-from-banking-apps/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/heap-dump-redaction-before-sharing-crash-reports-from-banking-apps/"
-   ],
+   "errors": [],
    "fingerprint": "9d48e5af80462f73",
    "published_at": "2026-12-23T20:04:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Heap dump redaction before sharing crash reports from banking apps"
   },
   "heap-sorites-vague-objects-boundaries": {
@@ -153583,15 +153544,12 @@
   },
   "key-ceremony-officers-english-hsm-activation-quorum-witness-logs": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/key-ceremony-officers-english-hsm-activation-quorum-witness-logs/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T10:19:49Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/key-ceremony-officers-english-hsm-activation-quorum-witness-logs/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/key-ceremony-officers-english-hsm-activation-quorum-witness-logs/"
-   ],
+   "errors": [],
    "fingerprint": "bdd01ae89d3b0b22",
    "published_at": "2026-12-23T20:05:15Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Key Ceremony Officers in English: HSM Activation, Quorum Rules and Witness Logs"
   },
   "key-cutter-tags-and-the-labels-that-keep-duplicate-keys-apart": {
@@ -157060,15 +157018,12 @@
   },
   "landslide-warning-notices-english-slope-movement-evacuation-roads": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/landslide-warning-notices-english-slope-movement-evacuation-roads/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T10:19:49Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/landslide-warning-notices-english-slope-movement-evacuation-roads/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/landslide-warning-notices-english-slope-movement-evacuation-roads/"
-   ],
+   "errors": [],
    "fingerprint": "88a6bb3eddc0e6da",
    "published_at": "2026-12-23T20:05:42Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Landslide Warning Notices in English: Slope Movement, Evacuation Routes and Road Closures"
   },
   "landsteiner-blood-groups-transfusion-safety-1900-1914": {
@@ -157600,15 +157555,12 @@
   },
   "large-sieve-bounds-and-spacing-estimates-for-farey-sequences": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/large-sieve-bounds-and-spacing-estimates-for-farey-sequences/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T10:19:49Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/large-sieve-bounds-and-spacing-estimates-for-farey-sequences/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/large-sieve-bounds-and-spacing-estimates-for-farey-sequences/"
-   ],
+   "errors": [],
    "fingerprint": "4a5b4efcb7bae674",
    "published_at": "2026-12-23T20:05:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Large sieve bounds and spacing estimates for Farey sequences"
   },
   "larock-indole-synthesis-ortho-iodoaniline-alkyne-palladium-annulation": {
@@ -175144,15 +175096,12 @@
   },
   "mertens-theorems-and-logarithmic-averages-over-prime-powers": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/mertens-theorems-and-logarithmic-averages-over-prime-powers/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T10:19:49Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/mertens-theorems-and-logarithmic-averages-over-prime-powers/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/mertens-theorems-and-logarithmic-averages-over-prime-powers/"
-   ],
+   "errors": [],
    "fingerprint": "a93c73e4627905cb",
    "published_at": "2026-12-23T20:02:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Mertens theorems and logarithmic averages over prime powers"
   },
   "mertk-efferocytosis-macrophage-apoptotic-clearance-inflammation-resolution": {
@@ -177400,15 +177349,12 @@
   },
   "millers-moleiros-flour-mills-brazilian-towns-1800-1960": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/millers-moleiros-flour-mills-brazilian-towns-1800-1960/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T10:19:49Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/millers-moleiros-flour-mills-brazilian-towns-1800-1960/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/millers-moleiros-flour-mills-brazilian-towns-1800-1960/"
-   ],
+   "errors": [],
    "fingerprint": "a6956f65c23ac512",
    "published_at": "2026-12-23T19:57:36Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Grain, Water and Millstones: Millers, Moleiros and Flour Mills in Brazilian Towns, 1800-1960"
   },
   "millikan-oil-drop-charge-steps-and-droplet-evaporation-during-long-runs": {
@@ -202843,15 +202789,12 @@
   },
   "perron-inversion-and-zero-density-bounds-for-dirichlet-l-series": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/perron-inversion-and-zero-density-bounds-for-dirichlet-l-series/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T10:19:49Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/perron-inversion-and-zero-density-bounds-for-dirichlet-l-series/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/perron-inversion-and-zero-density-bounds-for-dirichlet-l-series/"
-   ],
+   "errors": [],
    "fingerprint": "b77abe24891936ee",
    "published_at": "2026-12-23T20:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Perron inversion and zero density bounds for Dirichlet L series"
   },
   "persepolis-bread-swans-a-veil-and-revolution-in-panels": {
@@ -215111,15 +215054,12 @@
   },
   "privileged-access-reviewers-english-standing-rights-attestation": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/privileged-access-reviewers-english-standing-rights-attestation/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T10:19:49Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/privileged-access-reviewers-english-standing-rights-attestation/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/privileged-access-reviewers-english-standing-rights-attestation/"
-   ],
+   "errors": [],
    "fingerprint": "4f37eb259f5f0d1d",
    "published_at": "2026-12-23T20:04:56Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Privileged Access Reviewers in English: Standing Rights, Just-in-Time Grants and Attestation"
   },
   "prize-pool-distribution-and-sustainability-winner-heavy-payouts-against-league-salaries": {
@@ -233025,15 +232965,12 @@
   },
   "ropemakers-cordoeiros-fibres-cordage-brazil-1800-1960": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/ropemakers-cordoeiros-fibres-cordage-brazil-1800-1960/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T10:19:49Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/ropemakers-cordoeiros-fibres-cordage-brazil-1800-1960/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/ropemakers-cordoeiros-fibres-cordage-brazil-1800-1960/"
-   ],
+   "errors": [],
    "fingerprint": "709cf9b0ad28f5c8",
    "published_at": "2026-12-23T19:57:09Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Twisting Fibre into Strength: Ropemakers, Cordoeiros and Cordage in Brazil, 1800-1960"
   },
   "ropewalk-lay-length-twist-angle-fibre-take-up-strength-game-design": {
@@ -253256,15 +253193,12 @@
   },
   "software-supply-chain-auditors-english-sbom-provenance-dependency-risk": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/software-supply-chain-auditors-english-sbom-provenance-dependency-risk/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T10:19:49Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/software-supply-chain-auditors-english-sbom-provenance-dependency-risk/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/software-supply-chain-auditors-english-sbom-provenance-dependency-risk/"
-   ],
+   "errors": [],
    "fingerprint": "7be7100cc65cb896",
    "published_at": "2026-12-23T20:05:05Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Software Supply Chain Auditors in English: SBOM Inventories, Provenance Checks and Dependency Risk"
   },
   "software-update-notifications-english-restart-deadlines-patches": {
@@ -273761,15 +273695,12 @@
   },
   "threat-intelligence-analysts-english-indicator-confidence-warning-briefs": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/threat-intelligence-analysts-english-indicator-confidence-warning-briefs/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T10:19:49Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/threat-intelligence-analysts-english-indicator-confidence-warning-briefs/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/threat-intelligence-analysts-english-indicator-confidence-warning-briefs/"
-   ],
+   "errors": [],
    "fingerprint": "f60e07b87862f5e5",
    "published_at": "2026-12-23T20:05:24Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Threat Intelligence Analysts in English: Indicator Confidence, Source Grading and Warning Briefs"
   },
   "threat-table-taunt-swap-tank-design": {
@@ -285556,15 +285487,12 @@
   },
   "vaughan-identity-and-type-i-sums-in-prime-number-estimates": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/vaughan-identity-and-type-i-sums-in-prime-number-estimates/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T10:19:49Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/vaughan-identity-and-type-i-sums-in-prime-number-estimates/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/vaughan-identity-and-type-i-sums-in-prime-number-estimates/"
-   ],
+   "errors": [],
    "fingerprint": "895fced276960c53",
    "published_at": "2026-12-23T20:03:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Vaughan identity and Type I sums in prime number estimates"
   },
   "vault-end-world-svalbard-global-seed-vault-2008-2020": {
@@ -297820,15 +297748,12 @@
   },
   "zero-repulsion-and-the-deuring-heilbronn-phenomenon-near-exceptional-zeros": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/zero-repulsion-and-the-deuring-heilbronn-phenomenon-near-exceptional-zeros/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T10:19:49Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/zero-repulsion-and-the-deuring-heilbronn-phenomenon-near-exceptional-zeros/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/zero-repulsion-and-the-deuring-heilbronn-phenomenon-near-exceptional-zeros/"
-   ],
+   "errors": [],
    "fingerprint": "f08077aef71671a2",
    "published_at": "2026-12-23T20:04:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Zero repulsion and the Deuring Heilbronn phenomenon near exceptional zeros"
   },
   "zero-shot-retrieval-of-oral-history-clips-by-spoken-place-names-in-dialect": {

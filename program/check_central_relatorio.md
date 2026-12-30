@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-30 07:01:10 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-30 07:19:49 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 26543
+- catalogo_total: 26547
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-30 07:01:10 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 19984
+- restantes: 19963
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 19984
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 19963
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS stevedores-estivadores-docks-cargo-gangs-brazil-1880-1960
-- titulo: Stevedores and Dock Gangs: Cargo, Unions and Port Cities in Brazil, 1880-1960
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/stevedores-estivadores-docks-cargo-gangs-brazil-1880-1960/
-- erro: nenhum
-
-### PASS canoe-builders-carpenters-river-transport-brazil-1800-1970
-- titulo: Canoe Builders and River Carpenters: Dugouts, Planks and Transport in Brazil, 1800-1970
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/canoe-builders-carpenters-river-transport-brazil-1800-1970/
-- erro: nenhum
-
-### PASS piano-tuners-afinadores-salons-conservatories-brazil-1850-1960
-- titulo: Piano Tuners and Salons: Tuning Forks, Conservatories and Domestic Music in Brazil, 1850-1960
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/piano-tuners-afinadores-salons-conservatories-brazil-1850-1960/
-- erro: nenhum
-
-### PASS embroiderers-bordadeiras-needlework-trousseaus-brazil-1850-1960
-- titulo: Embroiderers and Needlework: Trousseaus, Convents and Piece Rates in Brazil, 1850-1960
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/embroiderers-bordadeiras-needlework-trousseaus-brazil-1850-1960/
-- erro: nenhum
-
-### PASS mapping-class-group-actions-and-curve-complex-hyperbolicity
-- titulo: Mapping class group actions and curve complex hyperbolicity
+### PASS burgess-character-sums-and-subconvexity-bounds-for-l-values
+- titulo: Burgess character sums and subconvexity bounds for L values
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/mapping-class-group-actions-and-curve-complex-hyperbolicity/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/burgess-character-sums-and-subconvexity-bounds-for-l-values/
 - erro: nenhum
 
-### PASS memory-mapped-journal-replay-for-bakery-till-systems-after-power-cuts
-- titulo: Memory mapped journal replay for bakery till systems after power cuts
+### PASS blizzard-travel-advisories-english-whiteout-visibility-stranded-motorists
+- titulo: Blizzard Travel Advisories in English: Whiteout Visibility, Road Bans and Stranded Motorists
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/blizzard-travel-advisories-english-whiteout-visibility-stranded-motorists/
+- erro: nenhum
+
+### PASS landslide-warning-notices-english-slope-movement-evacuation-roads
+- titulo: Landslide Warning Notices in English: Slope Movement, Evacuation Routes and Road Closures
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/landslide-warning-notices-english-slope-movement-evacuation-roads/
+- erro: nenhum
+
+### PASS backup-restoration-testers-english-recovery-objectives-isolated-restores
+- titulo: Backup Restoration Testers in English: Recovery Objectives, Isolated Restores and Failure Logs
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/backup-restoration-testers-english-recovery-objectives-isolated-restores/
+- erro: nenhum
+
+### PASS threat-intelligence-analysts-english-indicator-confidence-warning-briefs
+- titulo: Threat Intelligence Analysts in English: Indicator Confidence, Source Grading and Warning Briefs
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/threat-intelligence-analysts-english-indicator-confidence-warning-briefs/
+- erro: nenhum
+
+### PASS key-ceremony-officers-english-hsm-activation-quorum-witness-logs
+- titulo: Key Ceremony Officers in English: HSM Activation, Quorum Rules and Witness Logs
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/key-ceremony-officers-english-hsm-activation-quorum-witness-logs/
+- erro: nenhum
+
+### PASS software-supply-chain-auditors-english-sbom-provenance-dependency-risk
+- titulo: Software Supply Chain Auditors in English: SBOM Inventories, Provenance Checks and Dependency Risk
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/software-supply-chain-auditors-english-sbom-provenance-dependency-risk/
+- erro: nenhum
+
+### PASS large-sieve-bounds-and-spacing-estimates-for-farey-sequences
+- titulo: Large sieve bounds and spacing estimates for Farey sequences
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/large-sieve-bounds-and-spacing-estimates-for-farey-sequences/
+- erro: nenhum
+
+### PASS privileged-access-reviewers-english-standing-rights-attestation
+- titulo: Privileged Access Reviewers in English: Standing Rights, Just-in-Time Grants and Attestation
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/privileged-access-reviewers-english-standing-rights-attestation/
+- erro: nenhum
+
+### PASS email-authentication-engineers-english-spf-dkim-dmarc-alignment
+- titulo: Email Authentication Engineers in English: SPF, DKIM and DMARC Alignment Reports
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/email-authentication-engineers-english-spf-dkim-dmarc-alignment/
+- erro: nenhum
+
+### PASS dns-administrators-english-record-changes-propagation-rollback
+- titulo: DNS Administrators in English: Record Changes, Propagation Warnings and Rollback Plans
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/dns-administrators-english-record-changes-propagation-rollback/
+- erro: nenhum
+
+### PASS zero-repulsion-and-the-deuring-heilbronn-phenomenon-near-exceptional-zeros
+- titulo: Zero repulsion and the Deuring Heilbronn phenomenon near exceptional zeros
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/zero-repulsion-and-the-deuring-heilbronn-phenomenon-near-exceptional-zeros/
+- erro: nenhum
+
+### PASS heap-dump-redaction-before-sharing-crash-reports-from-banking-apps
+- titulo: Heap dump redaction before sharing crash reports from banking apps
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/memory-mapped-journal-replay-for-bakery-till-systems-after-power-cuts/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/heap-dump-redaction-before-sharing-crash-reports-from-banking-apps/
 - erro: nenhum
 
-### PASS efta-stockholm-convention-1960-free-trade-seven
-- titulo: EFTA and the Stockholm Convention of 1960 in a Divided Europe
+### PASS vaughan-identity-and-type-i-sums-in-prime-number-estimates
+- titulo: Vaughan identity and Type I sums in prime number estimates
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/vaughan-identity-and-type-i-sums-in-prime-number-estimates/
+- erro: nenhum
+
+### PASS mertens-theorems-and-logarithmic-averages-over-prime-powers
+- titulo: Mertens theorems and logarithmic averages over prime powers
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/mertens-theorems-and-logarithmic-averages-over-prime-powers/
+- erro: nenhum
+
+### PASS council-of-europe-1949-strasbourg-human-rights-democracy
+- titulo: The Council of Europe in 1949 and Democratic Security after War
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/efta-stockholm-convention-1960-free-trade-seven/
+- url: https://andradepsa.github.io/dragonfly-history/articles/council-of-europe-1949-strasbourg-human-rights-democracy/
 - erro: nenhum
 
-### PASS teichmuller-geodesics-and-weil-petersson-curvature-bounds
-- titulo: Teichmuller geodesics and Weil Petersson curvature bounds
+### PASS beurling-generalized-primes-and-chebyshev-bounds-under-sparse-counting
+- titulo: Beurling generalized primes and Chebyshev bounds under sparse counting
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/teichmuller-geodesics-and-weil-petersson-curvature-bounds/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/beurling-generalized-primes-and-chebyshev-bounds-under-sparse-counting/
 - erro: nenhum
 
-### PASS mostow-rigidity-and-volume-bounds-for-hyperbolic-three-manifolds
-- titulo: Mostow rigidity and volume bounds for hyperbolic three manifolds
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/mostow-rigidity-and-volume-bounds-for-hyperbolic-three-manifolds/
-- erro: nenhum
-
-### PASS thurston-geometrization-and-dehn-surgery-on-knot-complements
-- titulo: Thurston geometrization and Dehn surgery on knot complements
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/thurston-geometrization-and-dehn-surgery-on-knot-complements/
-- erro: nenhum
-
-### PASS cannon-conjecture-and-sphere-packings-in-hyperbolic-group-boundaries
-- titulo: Cannon conjecture and sphere packings in hyperbolic group boundaries
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/cannon-conjecture-and-sphere-packings-in-hyperbolic-group-boundaries/
-- erro: nenhum
-
-### PASS dijkstra-heap-variants-for-wheelchair-route-planning-across-hilly-towns
-- titulo: Dijkstra heap variants for wheelchair route planning across hilly towns
+### PASS anomaly-detection-thresholds-for-water-pump-vibration-monitored-by-volunteers
+- titulo: Anomaly detection thresholds for water pump vibration monitored by volunteers
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/dijkstra-heap-variants-for-wheelchair-route-planning-across-hilly-towns/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/anomaly-detection-thresholds-for-water-pump-vibration-monitored-by-volunteers/
 - erro: nenhum
 
-### PASS gromov-hyperbolic-groups-and-boundary-homeomorphisms-under-quasi-isometry
-- titulo: Gromov hyperbolic groups and boundary homeomorphisms under quasi isometry
+### PASS elysee-treaty-1963-franco-german-reconciliation-consultation
+- titulo: The Elysee Treaty of 1963 and Franco-German Reconciliation in Europe
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/elysee-treaty-1963-franco-german-reconciliation-consultation/
+- erro: nenhum
+
+### PASS dumbarton-oaks-1944-security-council-veto-design
+- titulo: Dumbarton Oaks in 1944 and the Great-Power Design of the United Nations
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/dumbarton-oaks-1944-security-council-veto-design/
+- erro: nenhum
+
+### PASS perron-inversion-and-zero-density-bounds-for-dirichlet-l-series
+- titulo: Perron inversion and zero density bounds for Dirichlet L series
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/gromov-hyperbolic-groups-and-boundary-homeomorphisms-under-quasi-isometry/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/perron-inversion-and-zero-density-bounds-for-dirichlet-l-series/
 - erro: nenhum
 
-### PASS margulis-superrigidity-and-arithmeticity-of-higher-rank-lattices
-- titulo: Margulis superrigidity and arithmeticity of higher rank lattices
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/margulis-superrigidity-and-arithmeticity-of-higher-rank-lattices/
+### PASS hatmakers-chapeleiros-felt-straw-hats-brazil-1850-1960
+- titulo: Felt, Straw and Sunday Best: Hatmakers, Chapeleiros and Hats in Brazil, 1850-1960
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/hatmakers-chapeleiros-felt-straw-hats-brazil-1850-1960/
 - erro: nenhum
 
-### PASS analytical-chemists-english-method-validation-detection-limits
-- titulo: English for Analytical Chemists: Method Validation, Detection Limits and Laboratory Reports
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/analytical-chemists-english-method-validation-detection-limits/
-- erro: nenhum
-
-### PASS lindenstrauss-entropy-and-measure-rigidity-under-diagonal-actions
-- titulo: Lindenstrauss entropy and measure rigidity under diagonal actions
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/lindenstrauss-entropy-and-measure-rigidity-under-diagonal-actions/
-- erro: nenhum
-
-### PASS data-augmentation-limits-for-rare-bat-echolocation-recognition-in-cave-entrance-surveys
-- titulo: Data augmentation limits for rare bat echolocation recognition in cave entrance surveys
+### PASS audit-trail-hash-chaining-for-laboratory-sample-custody-records
+- titulo: Audit trail hash chaining for laboratory sample custody records
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/data-augmentation-limits-for-rare-bat-echolocation-recognition-in-cave-entrance-surveys/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/audit-trail-hash-chaining-for-laboratory-sample-custody-records/
 - erro: nenhum
 
-### PASS shark-sighting-beach-notices-english-closures-patrol-drones-reopening
-- titulo: Shark Sighting Beach Notices in English: Closures, Patrol Drones and Reopening Criteria
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/shark-sighting-beach-notices-english-closures-patrol-drones-reopening/
+### PASS millers-moleiros-flour-mills-brazilian-towns-1800-1960
+- titulo: Grain, Water and Millstones: Millers, Moleiros and Flour Mills in Brazilian Towns, 1800-1960
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/millers-moleiros-flour-mills-brazilian-towns-1800-1960/
 - erro: nenhum
 
-### PASS equidistribution-of-horocycle-arcs-and-ratner-measure-rigidity
-- titulo: Equidistribution of horocycle arcs and Ratner measure rigidity
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/equidistribution-of-horocycle-arcs-and-ratner-measure-rigidity/
-- erro: nenhum
-
-### PASS measles-exposure-letters-english-schools-immunity-records-exclusion-periods
-- titulo: Measles Exposure Letters in English: School Notifications, Immunity Records and Exclusion Periods
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/measles-exposure-letters-english-schools-immunity-records-exclusion-periods/
-- erro: nenhum
-
-### PASS legionella-water-system-notices-english-cooling-towers-flushing-regimes
-- titulo: Legionella Water System Notices in English: Cooling Towers, Flushing Regimes and Tenant Alerts
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/legionella-water-system-notices-english-cooling-towers-flushing-regimes/
-- erro: nenhum
-
-### PASS dust-storm-driving-warnings-english-visibility-pull-over-lights
-- titulo: Dust Storm Driving Warnings in English: Visibility Collapse, Pull-Over Rules and Lights-Off Advice
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/dust-storm-driving-warnings-english-visibility-pull-over-lights/
-- erro: nenhum
-
-### PASS hurricane-evacuation-orders-english-storm-surge-zones-reentry-permits
-- titulo: Hurricane Evacuation Orders in English: Storm-Surge Zones, Contraflow and Reentry Permits
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/hurricane-evacuation-orders-english-storm-surge-zones-reentry-permits/
-- erro: nenhum
-
-### PASS tornado-shelter-instructions-english-interior-rooms-warning-sirens
-- titulo: Tornado Shelter Instructions in English: Interior Rooms, Sirens and Mobile-Home Evacuation
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/tornado-shelter-instructions-english-interior-rooms-warning-sirens/
-- erro: nenhum
-
-### PASS hailstorm-alerts-english-crop-damage-vehicle-shelter-roof-inspection
-- titulo: Hailstorm Alerts in English: Crop Damage, Vehicle Shelter and Roof Inspection Advice
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/hailstorm-alerts-english-crop-damage-vehicle-shelter-roof-inspection/
+### PASS ropemakers-cordoeiros-fibres-cordage-brazil-1800-1960
+- titulo: Twisting Fibre into Strength: Ropemakers, Cordoeiros and Cordage in Brazil, 1800-1960
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/ropemakers-cordoeiros-fibres-cordage-brazil-1800-1960/
 - erro: nenhum
