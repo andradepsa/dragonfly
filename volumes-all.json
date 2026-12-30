@@ -1,0 +1,615 @@
+{
+  "limit_bytes": 1000000000,
+  "rule": "Toda pasta/projeto: >=95% prepara proxima -2,-3...; >=1GB vira active; antiga continua chamada, nada apaga. Central+14 delegado volume_flip.py, resolvedor sync-data, demais volume_flip_all.py.",
+  "projects": {
+    "Dragonfly central": [
+      {
+        "active": "dragonfly-2",
+        "next": "dragonfly-3",
+        "volumes": [
+          "dragonfly-2",
+          "dragonfly-3",
+          "dragonfly-4"
+        ],
+        "delegado": "volume_flip.py/volumes.json"
+      }
+    ],
+    "Dragonfly disciplinas": [
+      {
+        "active": "dragonfly-mathematics",
+        "next": "dragonfly-mathematics-2",
+        "volumes": [
+          "dragonfly-mathematics",
+          "dragonfly-mathematics-2",
+          "dragonfly-mathematics-3"
+        ],
+        "delegado": "volume_flip.py/volumes.json"
+      },
+      {
+        "active": "dragonfly-portuguese",
+        "next": "dragonfly-portuguese-2",
+        "volumes": [
+          "dragonfly-portuguese",
+          "dragonfly-portuguese-2",
+          "dragonfly-portuguese-3"
+        ],
+        "delegado": "volume_flip.py/volumes.json"
+      },
+      {
+        "active": "dragonfly-english",
+        "next": "dragonfly-english-2",
+        "volumes": [
+          "dragonfly-english",
+          "dragonfly-english-2",
+          "dragonfly-english-3"
+        ],
+        "delegado": "volume_flip.py/volumes.json"
+      },
+      {
+        "active": "dragonfly-chemistry",
+        "next": "dragonfly-chemistry-2",
+        "volumes": [
+          "dragonfly-chemistry",
+          "dragonfly-chemistry-2",
+          "dragonfly-chemistry-3"
+        ],
+        "delegado": "volume_flip.py/volumes.json"
+      },
+      {
+        "active": "dragonfly-physics",
+        "next": "dragonfly-physics-2",
+        "volumes": [
+          "dragonfly-physics",
+          "dragonfly-physics-2",
+          "dragonfly-physics-3"
+        ],
+        "delegado": "volume_flip.py/volumes.json"
+      },
+      {
+        "active": "dragonfly-history",
+        "next": "dragonfly-history-2",
+        "volumes": [
+          "dragonfly-history",
+          "dragonfly-history-2",
+          "dragonfly-history-3"
+        ],
+        "delegado": "volume_flip.py/volumes.json"
+      },
+      {
+        "active": "dragonfly-geography",
+        "next": "dragonfly-geography-2",
+        "volumes": [
+          "dragonfly-geography",
+          "dragonfly-geography-2",
+          "dragonfly-geography-3"
+        ],
+        "delegado": "volume_flip.py/volumes.json"
+      },
+      {
+        "active": "dragonfly-biology",
+        "next": "dragonfly-biology-2",
+        "volumes": [
+          "dragonfly-biology",
+          "dragonfly-biology-2",
+          "dragonfly-biology-3"
+        ],
+        "delegado": "volume_flip.py/volumes.json"
+      },
+      {
+        "active": "dragonfly-philosophy",
+        "next": "dragonfly-philosophy-2",
+        "volumes": [
+          "dragonfly-philosophy",
+          "dragonfly-philosophy-2",
+          "dragonfly-philosophy-3"
+        ],
+        "delegado": "volume_flip.py/volumes.json"
+      },
+      {
+        "active": "dragonfly-sociology",
+        "next": "dragonfly-sociology-2",
+        "volumes": [
+          "dragonfly-sociology",
+          "dragonfly-sociology-2",
+          "dragonfly-sociology-3"
+        ],
+        "delegado": "volume_flip.py/volumes.json"
+      },
+      {
+        "active": "dragonfly-literature",
+        "next": "dragonfly-literature-2",
+        "volumes": [
+          "dragonfly-literature",
+          "dragonfly-literature-2",
+          "dragonfly-literature-3"
+        ],
+        "delegado": "volume_flip.py/volumes.json"
+      },
+      {
+        "active": "dragonfly-general-knowledge",
+        "next": "dragonfly-general-knowledge-2",
+        "volumes": [
+          "dragonfly-general-knowledge",
+          "dragonfly-general-knowledge-2",
+          "dragonfly-general-knowledge-3"
+        ],
+        "delegado": "volume_flip.py/volumes.json"
+      },
+      {
+        "active": "dragonfly-computer-science",
+        "next": "dragonfly-computer-science-2",
+        "volumes": [
+          "dragonfly-computer-science",
+          "dragonfly-computer-science-2",
+          "dragonfly-computer-science-3"
+        ],
+        "delegado": "volume_flip.py/volumes.json"
+      },
+      {
+        "active": "dragonfly-game",
+        "next": "dragonfly-game-2",
+        "volumes": [
+          "dragonfly-game",
+          "dragonfly-game-2",
+          "dragonfly-game-3"
+        ],
+        "delegado": "volume_flip.py/volumes.json"
+      }
+    ],
+    "Resolvedor dgfly": [
+      {
+        "active": "dragonfly-resolver",
+        "next": "dragonfly-resolver-2",
+        "volumes": [
+          "dragonfly-resolver"
+        ],
+        "delegado": "sync-data proprio"
+      },
+      {
+        "active": "dgfly-consulta-01",
+        "next": "dgfly-consulta-2",
+        "volumes": [
+          "dgfly-consulta-01"
+        ]
+      },
+      {
+        "active": "dgfly-consulta-02",
+        "next": "dgfly-consulta-3",
+        "volumes": [
+          "dgfly-consulta-02"
+        ]
+      },
+      {
+        "active": "dgfly-consulta-03",
+        "next": "dgfly-consulta-4",
+        "volumes": [
+          "dgfly-consulta-03"
+        ]
+      },
+      {
+        "active": "dgfly-consulta-04",
+        "next": "dgfly-consulta-5",
+        "volumes": [
+          "dgfly-consulta-04"
+        ]
+      },
+      {
+        "active": "dgfly-consulta-05",
+        "next": "dgfly-consulta-6",
+        "volumes": [
+          "dgfly-consulta-05"
+        ]
+      },
+      {
+        "active": "dgfly-consulta-06",
+        "next": "dgfly-consulta-7",
+        "volumes": [
+          "dgfly-consulta-06"
+        ]
+      },
+      {
+        "active": "dgfly-consulta-07",
+        "next": "dgfly-consulta-8",
+        "volumes": [
+          "dgfly-consulta-07"
+        ]
+      },
+      {
+        "active": "dgfly-consulta-08",
+        "next": "dgfly-consulta-9",
+        "volumes": [
+          "dgfly-consulta-08",
+          "dgfly-consulta-10"
+        ]
+      },
+      {
+        "active": "dgfly-consulta-09",
+        "next": "dgfly-consulta-10",
+        "volumes": [
+          "dgfly-consulta-09",
+          "dgfly-consulta-10"
+        ]
+      },
+      {
+        "active": "dgfly-consulta-10",
+        "next": "dgfly-consulta-11",
+        "volumes": [
+          "dgfly-consulta-10"
+        ]
+      }
+    ],
+    "Matematico 10 / site": [
+      {
+        "active": "MATEMATICO10",
+        "next": "MATEMATICO10-2",
+        "volumes": [
+          "MATEMATICO10"
+        ]
+      },
+      {
+        "active": "PROJETOS-MATEMATICO10",
+        "next": "PROJETOS-MATEMATICO10-2",
+        "volumes": [
+          "PROJETOS-MATEMATICO10"
+        ]
+      },
+      {
+        "active": "fly",
+        "next": "fly-2",
+        "volumes": [
+          "fly"
+        ]
+      },
+      {
+        "active": "d-fly",
+        "next": "d-fly-2",
+        "volumes": [
+          "d-fly"
+        ]
+      },
+      {
+        "active": "chat",
+        "next": "chat-2",
+        "volumes": [
+          "chat"
+        ]
+      },
+      {
+        "active": "filas-papers-questoes",
+        "next": "filas-papers-questoes-2",
+        "volumes": [
+          "filas-papers-questoes"
+        ]
+      },
+      {
+        "active": "verificador-de-pagina",
+        "next": "verificador-de-pagina-2",
+        "volumes": [
+          "verificador-de-pagina"
+        ]
+      },
+      {
+        "active": "SENAC",
+        "next": "SENAC-2",
+        "volumes": [
+          "SENAC"
+        ]
+      },
+      {
+        "active": "w3id.org",
+        "next": "w3id.org-2",
+        "volumes": [
+          "w3id.org"
+        ]
+      }
+    ],
+    "Backup identificadores": [
+      {
+        "active": "dragonfly-identifiers-backup",
+        "next": "dragonfly-identifiers-backup-2",
+        "volumes": [
+          "dragonfly-identifiers-backup"
+        ]
+      }
+    ],
+    "Reservas e testes": [
+      {
+        "active": "dragonfly",
+        "next": "dragonfly-2",
+        "volumes": [
+          "dragonfly",
+          "dragonfly-2",
+          "dragonfly-3"
+        ]
+      },
+      {
+        "active": "dragonfly-3",
+        "next": "dragonfly-4",
+        "volumes": [
+          "dragonfly-3",
+          "dragonfly-4"
+        ]
+      },
+      {
+        "active": "dragonfly-4",
+        "next": "dragonfly-5",
+        "volumes": [
+          "dragonfly-4"
+        ]
+      },
+      {
+        "active": "dragonfly-biology-2",
+        "next": "dragonfly-biology-3",
+        "volumes": [
+          "dragonfly-biology-2",
+          "dragonfly-biology-3"
+        ]
+      },
+      {
+        "active": "dragonfly-biology-3",
+        "next": "dragonfly-biology-4",
+        "volumes": [
+          "dragonfly-biology-3"
+        ]
+      },
+      {
+        "active": "dragonfly-chemistry-2",
+        "next": "dragonfly-chemistry-3",
+        "volumes": [
+          "dragonfly-chemistry-2",
+          "dragonfly-chemistry-3"
+        ]
+      },
+      {
+        "active": "dragonfly-chemistry-3",
+        "next": "dragonfly-chemistry-4",
+        "volumes": [
+          "dragonfly-chemistry-3"
+        ]
+      },
+      {
+        "active": "dragonfly-computer-science-2",
+        "next": "dragonfly-computer-science-3",
+        "volumes": [
+          "dragonfly-computer-science-2",
+          "dragonfly-computer-science-3"
+        ]
+      },
+      {
+        "active": "dragonfly-computer-science-3",
+        "next": "dragonfly-computer-science-4",
+        "volumes": [
+          "dragonfly-computer-science-3"
+        ]
+      },
+      {
+        "active": "dragonfly-english-2",
+        "next": "dragonfly-english-3",
+        "volumes": [
+          "dragonfly-english-2",
+          "dragonfly-english-3"
+        ]
+      },
+      {
+        "active": "dragonfly-english-3",
+        "next": "dragonfly-english-4",
+        "volumes": [
+          "dragonfly-english-3"
+        ]
+      },
+      {
+        "active": "dragonfly-game-2",
+        "next": "dragonfly-game-3",
+        "volumes": [
+          "dragonfly-game-2",
+          "dragonfly-game-3"
+        ]
+      },
+      {
+        "active": "dragonfly-game-3",
+        "next": "dragonfly-game-4",
+        "volumes": [
+          "dragonfly-game-3"
+        ]
+      },
+      {
+        "active": "dragonfly-general-knowledge-2",
+        "next": "dragonfly-general-knowledge-3",
+        "volumes": [
+          "dragonfly-general-knowledge-2",
+          "dragonfly-general-knowledge-3"
+        ]
+      },
+      {
+        "active": "dragonfly-general-knowledge-3",
+        "next": "dragonfly-general-knowledge-4",
+        "volumes": [
+          "dragonfly-general-knowledge-3"
+        ]
+      },
+      {
+        "active": "dragonfly-geography-2",
+        "next": "dragonfly-geography-3",
+        "volumes": [
+          "dragonfly-geography-2",
+          "dragonfly-geography-3"
+        ]
+      },
+      {
+        "active": "dragonfly-geography-3",
+        "next": "dragonfly-geography-4",
+        "volumes": [
+          "dragonfly-geography-3"
+        ]
+      },
+      {
+        "active": "dragonfly-geography25",
+        "next": "dragonfly-geography25-2",
+        "volumes": [
+          "dragonfly-geography25"
+        ]
+      },
+      {
+        "active": "dragonfly-history-2",
+        "next": "dragonfly-history-3",
+        "volumes": [
+          "dragonfly-history-2",
+          "dragonfly-history-3"
+        ]
+      },
+      {
+        "active": "dragonfly-history-3",
+        "next": "dragonfly-history-4",
+        "volumes": [
+          "dragonfly-history-3"
+        ]
+      },
+      {
+        "active": "dragonfly-history25",
+        "next": "dragonfly-history25-2",
+        "volumes": [
+          "dragonfly-history25"
+        ]
+      },
+      {
+        "active": "dragonfly-literature-2",
+        "next": "dragonfly-literature-3",
+        "volumes": [
+          "dragonfly-literature-2",
+          "dragonfly-literature-3"
+        ]
+      },
+      {
+        "active": "dragonfly-literature-3",
+        "next": "dragonfly-literature-4",
+        "volumes": [
+          "dragonfly-literature-3"
+        ]
+      },
+      {
+        "active": "dragonfly-mathematics-2",
+        "next": "dragonfly-mathematics-3",
+        "volumes": [
+          "dragonfly-mathematics-2",
+          "dragonfly-mathematics-3"
+        ]
+      },
+      {
+        "active": "dragonfly-mathematics-3",
+        "next": "dragonfly-mathematics-4",
+        "volumes": [
+          "dragonfly-mathematics-3"
+        ]
+      },
+      {
+        "active": "dragonfly-philosophy-2",
+        "next": "dragonfly-philosophy-3",
+        "volumes": [
+          "dragonfly-philosophy-2",
+          "dragonfly-philosophy-3"
+        ]
+      },
+      {
+        "active": "dragonfly-philosophy-3",
+        "next": "dragonfly-philosophy-4",
+        "volumes": [
+          "dragonfly-philosophy-3"
+        ]
+      },
+      {
+        "active": "dragonfly-physics-2",
+        "next": "dragonfly-physics-3",
+        "volumes": [
+          "dragonfly-physics-2",
+          "dragonfly-physics-3"
+        ]
+      },
+      {
+        "active": "dragonfly-physics-3",
+        "next": "dragonfly-physics-4",
+        "volumes": [
+          "dragonfly-physics-3"
+        ]
+      },
+      {
+        "active": "dragonfly-portuguese-2",
+        "next": "dragonfly-portuguese-3",
+        "volumes": [
+          "dragonfly-portuguese-2",
+          "dragonfly-portuguese-3"
+        ]
+      },
+      {
+        "active": "dragonfly-portuguese-3",
+        "next": "dragonfly-portuguese-4",
+        "volumes": [
+          "dragonfly-portuguese-3"
+        ]
+      },
+      {
+        "active": "dragonfly-resolver-data-0002",
+        "next": "dragonfly-resolver-data-0002-2",
+        "volumes": [
+          "dragonfly-resolver-data-0002"
+        ]
+      },
+      {
+        "active": "dragonfly-resolver-data-test-0002",
+        "next": "dragonfly-resolver-data-test-0002-2",
+        "volumes": [
+          "dragonfly-resolver-data-test-0002"
+        ]
+      },
+      {
+        "active": "dragonfly-resolver-data-test-0003",
+        "next": "dragonfly-resolver-data-test-0003-2",
+        "volumes": [
+          "dragonfly-resolver-data-test-0003"
+        ]
+      },
+      {
+        "active": "dragonfly-resolver-data-test-0004",
+        "next": "dragonfly-resolver-data-test-0004-2",
+        "volumes": [
+          "dragonfly-resolver-data-test-0004"
+        ]
+      },
+      {
+        "active": "dragonfly-resolver-data-test-0005",
+        "next": "dragonfly-resolver-data-test-0005-2",
+        "volumes": [
+          "dragonfly-resolver-data-test-0005"
+        ]
+      },
+      {
+        "active": "dragonfly-resolver-data-test-0006",
+        "next": "dragonfly-resolver-data-test-0006-2",
+        "volumes": [
+          "dragonfly-resolver-data-test-0006"
+        ]
+      },
+      {
+        "active": "dragonfly-resolver-data-test-0007",
+        "next": "dragonfly-resolver-data-test-0007-2",
+        "volumes": [
+          "dragonfly-resolver-data-test-0007"
+        ]
+      },
+      {
+        "active": "dragonfly-sociology-2",
+        "next": "dragonfly-sociology-3",
+        "volumes": [
+          "dragonfly-sociology-2",
+          "dragonfly-sociology-3"
+        ]
+      },
+      {
+        "active": "dragonfly-sociology-3",
+        "next": "dragonfly-sociology-4",
+        "volumes": [
+          "dragonfly-sociology-3"
+        ]
+      }
+    ]
+  }
+}
