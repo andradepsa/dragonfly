@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 26565,
+  "catalog_total": 26602,
   "checked_total": 24472,
-  "failed": 17826,
-  "passed": 6646,
-  "remaining_never_checked": 2093,
-  "updated_at": "2026-12-30T11:27:55Z"
+  "failed": 17801,
+  "passed": 6671,
+  "remaining_never_checked": 2130,
+  "updated_at": "2026-12-30T12:34:47Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -32713,15 +32713,12 @@
   },
   "belgica-antarctic-expedition-wintering-science-1897-1899": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/belgica-antarctic-expedition-wintering-science-1897-1899/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T12:34:47Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/belgica-antarctic-expedition-wintering-science-1897-1899/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/belgica-antarctic-expedition-wintering-science-1897-1899/"
-   ],
+   "errors": [],
    "fingerprint": "2ffc7885daddc81d",
    "published_at": "2026-12-23T19:35:02Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Belgica Expedition and Antarctic Wintering: Science in the First Polar Night, 1897-1899"
   },
   "belgica-antarctica-cryoprotective-dehydration-freezing-aquaporin-diapause": {
@@ -47713,15 +47710,12 @@
   },
   "calibration-of-risk-scores-for-loan-advice-given-to-microenterprises": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/calibration-of-risk-scores-for-loan-advice-given-to-microenterprises/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T12:34:47Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/calibration-of-risk-scores-for-loan-advice-given-to-microenterprises/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/calibration-of-risk-scores-for-loan-advice-given-to-microenterprises/"
-   ],
+   "errors": [],
    "fingerprint": "6ad0c98a556bcb35",
    "published_at": "2026-12-23T19:33:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Calibration of risk scores for loan advice given to microenterprises"
   },
   "calibration-overconfidence-forecasting": {
@@ -49148,15 +49142,12 @@
   },
   "candiota-coal-thermoelectric-power-rio-grande-do-sul-1950-1990": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/candiota-coal-thermoelectric-power-rio-grande-do-sul-1950-1990/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T12:34:47Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/candiota-coal-thermoelectric-power-rio-grande-do-sul-1950-1990/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/candiota-coal-thermoelectric-power-rio-grande-do-sul-1950-1990/"
-   ],
+   "errors": [],
    "fingerprint": "65efb4843b64d368",
    "published_at": "2026-12-23T19:34:40Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Candiota Coal and Thermoelectric Power: Mining, Electricity and Pollution in Rio Grande do Sul, 1950-1990"
   },
   "candle-burn-rate-and-the-hours-left-in-a-tall-church-candle": {
@@ -86395,15 +86386,12 @@
   },
   "diabetes-remission-english-low-calorie-programmes-weight-loss": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/diabetes-remission-english-low-calorie-programmes-weight-loss/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T12:34:47Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/diabetes-remission-english-low-calorie-programmes-weight-loss/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/diabetes-remission-english-low-calorie-programmes-weight-loss/"
-   ],
+   "errors": [],
    "fingerprint": "9bc094d9365cd463",
    "published_at": "2026-12-23T19:31:11Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Diabetes Remission in English: Low-Calorie Programmes and Sustained Weight Loss"
   },
   "diabolo-axle-spin-decay-and-string-climb-control-in-juggling": {
@@ -91263,15 +91251,12 @@
   },
   "double-marking-english-adjudication-marker-disagreement": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/double-marking-english-adjudication-marker-disagreement/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T12:34:47Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/double-marking-english-adjudication-marker-disagreement/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/double-marking-english-adjudication-marker-disagreement/"
-   ],
+   "errors": [],
    "fingerprint": "b9f1cca3865d35bd",
    "published_at": "2026-12-23T19:33:01Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Double Marking in English: Adjudication When Markers Disagree"
   },
   "double-modals-in-oral-histories-recorded-in-a-former-mining-valley": {
@@ -93603,15 +93588,12 @@
   },
   "dutra-highway-rio-industrial-capital-trucking-brazil-1946-1967": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/dutra-highway-rio-industrial-capital-trucking-brazil-1946-1967/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T12:34:47Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/dutra-highway-rio-industrial-capital-trucking-brazil-1946-1967/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/dutra-highway-rio-industrial-capital-trucking-brazil-1946-1967/"
-   ],
+   "errors": [],
    "fingerprint": "50bcd7bc8ac2ec5d",
    "published_at": "2026-12-23T19:34:09Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Dutra Highway and the Trucking Corridor: Road Transport between Rio and the Industrial Capital, 1946-1967"
   },
   "dvir-polynomial-method-and-kakeya-sets-over-prime-moduli": {
@@ -117595,15 +117577,12 @@
   },
   "fracture-liaison-english-bone-health-dxa-falls-clinics": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/fracture-liaison-english-bone-health-dxa-falls-clinics/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T12:34:47Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/fracture-liaison-english-bone-health-dxa-falls-clinics/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/fracture-liaison-english-bone-health-dxa-falls-clinics/"
-   ],
+   "errors": [],
    "fingerprint": "ca8ce0feeedaeffe",
    "published_at": "2026-12-23T19:31:39Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Fracture Liaison Services in English: Bone Health, DXA Scans and Falls Clinics"
   },
   "fracture-mechanics-griffith-cracks": {
@@ -117644,15 +117623,12 @@
   },
   "fram-drift-nansen-arctic-oceanography-1893-1896": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/fram-drift-nansen-arctic-oceanography-1893-1896/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T12:34:47Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/fram-drift-nansen-arctic-oceanography-1893-1896/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/fram-drift-nansen-arctic-oceanography-1893-1896/"
-   ],
+   "errors": [],
    "fingerprint": "3c6787ccd8f8ba5a",
    "published_at": "2026-12-23T19:34:52Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Fram Drift and Arctic Oceanography: Nansen, Sea Ice and Polar Science, 1893-1896"
   },
   "frame-data-transparency-training-mode-advantage-display-design": {
@@ -121866,15 +121842,12 @@
   },
   "gasbol-pipeline-bolivia-brazil-natural-gas-1993-2000": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/gasbol-pipeline-bolivia-brazil-natural-gas-1993-2000/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T12:34:47Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/gasbol-pipeline-bolivia-brazil-natural-gas-1993-2000/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/gasbol-pipeline-bolivia-brazil-natural-gas-1993-2000/"
-   ],
+   "errors": [],
    "fingerprint": "6b2aba0ab72ee9d4",
    "published_at": "2026-12-23T19:34:19Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The GASBOL Pipeline from Bolivia to Brazil: Natural Gas, Integration and Energy Dependence, 1993-2000"
   },
   "gaslighting-epistemic-self-trust-testimony-power-philosophy": {
@@ -127286,15 +127259,12 @@
   },
   "grade-boundary-awarding-english-exam-boards-standards-evidence": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/grade-boundary-awarding-english-exam-boards-standards-evidence/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T12:34:47Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/grade-boundary-awarding-english-exam-boards-standards-evidence/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/grade-boundary-awarding-english-exam-boards-standards-evidence/"
-   ],
+   "errors": [],
    "fingerprint": "3d56872f552e7579",
    "published_at": "2026-12-23T19:32:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Grade Boundary Awarding in English: Exam Boards, Standards and Statistical Evidence"
   },
   "grade-conditional-pass-fail-boundary-review": {
@@ -129160,15 +129130,12 @@
   },
   "great-trigonometrical-survey-india-arc-1802-1871": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/great-trigonometrical-survey-india-arc-1802-1871/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T12:34:47Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/great-trigonometrical-survey-india-arc-1802-1871/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/great-trigonometrical-survey-india-arc-1802-1871/"
-   ],
+   "errors": [],
    "fingerprint": "9be16d68905a7ce9",
    "published_at": "2026-12-23T19:35:51Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Great Trigonometrical Survey of India: Measuring an Arc of Empire, 1802-1871"
   },
   "great-western-brazil-railway-pernambuco-sugar-1881-1930": {
@@ -136130,15 +136097,12 @@
   },
   "hepatitis-c-prisons-english-testing-treatment-elimination": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/hepatitis-c-prisons-english-testing-treatment-elimination/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T12:34:47Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/hepatitis-c-prisons-english-testing-treatment-elimination/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/hepatitis-c-prisons-english-testing-treatment-elimination/"
-   ],
+   "errors": [],
    "fingerprint": "f8608e41840ad16b",
    "published_at": "2026-12-23T19:31:30Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Hepatitis C in Prisons in English: Testing, Treatment and Micro-Elimination"
   },
   "hepatocyte-zonation-divides-labour-across-the-liver-lobule": {
@@ -137893,15 +137857,12 @@
   },
   "hiv-prep-clinics-english-prevention-adherence-testing": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/hiv-prep-clinics-english-prevention-adherence-testing/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T12:34:47Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/hiv-prep-clinics-english-prevention-adherence-testing/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/hiv-prep-clinics-english-prevention-adherence-testing/"
-   ],
+   "errors": [],
    "fingerprint": "e9f55b17479a63c1",
    "published_at": "2026-12-23T19:31:21Z",
-   "status": "fail",
+   "status": "pass",
    "title": "HIV PrEP Clinics in English: Prevention, Adherence and Regular Testing"
   },
   "hive-entrance-bee-counts-sampling-times-forager-traffic-estimate": {
@@ -149735,15 +149696,12 @@
   },
   "item-banking-english-calibration-exposure-test-assembly": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/item-banking-english-calibration-exposure-test-assembly/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T12:34:47Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/item-banking-english-calibration-exposure-test-assembly/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/item-banking-english-calibration-exposure-test-assembly/"
-   ],
+   "errors": [],
    "fingerprint": "cda8574b708a7465",
    "published_at": "2026-12-23T19:33:11Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Item Banking in English: Calibration, Exposure Control and Test Assembly"
   },
   "item-box-placement-track-flow-kart-racing-design": {
@@ -164856,15 +164814,12 @@
   },
   "long-covid-rehabilitation-english-pacing-breathlessness-fatigue-clinics": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/long-covid-rehabilitation-english-pacing-breathlessness-fatigue-clinics/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T12:34:47Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/long-covid-rehabilitation-english-pacing-breathlessness-fatigue-clinics/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/long-covid-rehabilitation-english-pacing-breathlessness-fatigue-clinics/"
-   ],
+   "errors": [],
    "fingerprint": "337d84adc40b605e",
    "published_at": "2026-12-23T19:30:51Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Long Covid Rehabilitation in English: Pacing, Breathlessness and Fatigue Clinics"
   },
   "long-exposure-car-speed": {
@@ -184609,15 +184564,12 @@
   },
   "national-physical-laboratory-teddington-standards-1900-1939": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/national-physical-laboratory-teddington-standards-1900-1939/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T12:34:47Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/national-physical-laboratory-teddington-standards-1900-1939/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/national-physical-laboratory-teddington-standards-1900-1939/"
-   ],
+   "errors": [],
    "fingerprint": "bc545b94ec295541",
    "published_at": "2026-12-23T19:36:14Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The National Physical Laboratory at Teddington: Standards, Testing and British Science, 1900-1939"
   },
   "national-polio-vaccination-days-ze-gotinha-campaign-1980-1994": {
@@ -194574,15 +194526,12 @@
   },
   "ordnance-survey-principal-triangulation-britain-1791-1853": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/ordnance-survey-principal-triangulation-britain-1791-1853/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T12:34:47Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/ordnance-survey-principal-triangulation-britain-1791-1853/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/ordnance-survey-principal-triangulation-britain-1791-1853/"
-   ],
+   "errors": [],
    "fingerprint": "126f47c0ee45958c",
    "published_at": "2026-12-23T19:35:39Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Ordnance Survey and the Principal Triangulation: Mapping Britain by Triangles, 1791-1853"
   },
   "oregon-treaty-1846-forty-ninth-parallel-pacific-northwest": {
@@ -195203,15 +195152,12 @@
   },
   "osce-stations-english-standardised-patients-clinical-skills": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/osce-stations-english-standardised-patients-clinical-skills/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T12:34:47Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/osce-stations-english-standardised-patients-clinical-skills/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/osce-stations-english-standardised-patients-clinical-skills/"
-   ],
+   "errors": [],
    "fingerprint": "1a8a8964cf606075",
    "published_at": "2026-12-23T19:32:10Z",
-   "status": "fail",
+   "status": "pass",
    "title": "OSCE Stations in English: Standardised Patients and Clinical Skills Assessment"
   },
   "oscillators-from-harmonic-motion-to-nonlinear-and-quantum-dynamics": {
@@ -197458,15 +197404,12 @@
   },
   "panair-do-brasil-airmail-amazon-shutdown-1929-1965": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/panair-do-brasil-airmail-amazon-shutdown-1929-1965/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T12:34:47Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/panair-do-brasil-airmail-amazon-shutdown-1929-1965/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/panair-do-brasil-airmail-amazon-shutdown-1929-1965/"
-   ],
+   "errors": [],
    "fingerprint": "c4386645f867e1cc",
    "published_at": "2026-12-23T19:33:59Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Panair do Brasil, Airmail and Amazon Routes: The Rise and Shutdown of an Airline, 1929-1965"
   },
   "panama-canal-and-united-states-empire": {
@@ -205697,15 +205640,12 @@
   },
   "physikalisch-technische-reichsanstalt-standards-berlin-1887-1914": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/physikalisch-technische-reichsanstalt-standards-berlin-1887-1914/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T12:34:47Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/physikalisch-technische-reichsanstalt-standards-berlin-1887-1914/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/physikalisch-technische-reichsanstalt-standards-berlin-1887-1914/"
-   ],
+   "errors": [],
    "fingerprint": "fc65012c3a8fc365",
    "published_at": "2026-12-23T19:36:02Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Physikalisch-Technische Reichsanstalt: Precision Standards and German Industry, 1887-1914"
   },
   "physiotherapists-exercise-adherence-moral-judgements-lazy-bodies": {
@@ -249847,15 +249787,12 @@
   },
   "situational-judgement-tests-english-professional-dilemmas-ranking": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/situational-judgement-tests-english-professional-dilemmas-ranking/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T12:34:47Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/situational-judgement-tests-english-professional-dilemmas-ranking/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/situational-judgement-tests-english-professional-dilemmas-ranking/"
-   ],
+   "errors": [],
    "fingerprint": "dbe58283bfbbb810",
    "published_at": "2026-12-23T19:32:51Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Situational Judgement Tests in English: Professional Dilemmas and Ranking Responses"
   },
   "six-characters-demand-form-rehearsal-pirandello-author-refusal": {
@@ -251391,15 +251328,12 @@
   },
   "smithsonian-institution-collections-knowledge-1846-1910": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/smithsonian-institution-collections-knowledge-1846-1910/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T12:34:47Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/smithsonian-institution-collections-knowledge-1846-1910/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/smithsonian-institution-collections-knowledge-1846-1910/"
-   ],
+   "errors": [],
    "fingerprint": "910fa1517b07c606",
    "published_at": "2026-12-23T19:35:13Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Smithsonian Institution and the Making of American Knowledge: Collections, Research and Nation, 1846-1910"
   },
   "smoke-alarm-optical-chamber-dust-false-alarms-and-placement-on-ceilings": {
@@ -277513,15 +277447,12 @@
   },
   "transaction-savepoint-nesting-in-cooperative-accounting-imports-from-spreadsheets": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/transaction-savepoint-nesting-in-cooperative-accounting-imports-from-spreadsheets/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T12:34:47Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/transaction-savepoint-nesting-in-cooperative-accounting-imports-from-spreadsheets/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/transaction-savepoint-nesting-in-cooperative-accounting-imports-from-spreadsheets/"
-   ],
+   "errors": [],
    "fingerprint": "cfda4da09a86aeb3",
    "published_at": "2026-12-23T19:34:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Transaction savepoint nesting in cooperative accounting imports from spreadsheets"
   },
   "transactional-outbox-relaying-order-events-without-dual-write-failures": {
@@ -279984,15 +279915,12 @@
   },
   "tubarao-port-vitoria-iron-ore-export-corridor-1966-1990": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/tubarao-port-vitoria-iron-ore-export-corridor-1966-1990/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T12:34:47Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/tubarao-port-vitoria-iron-ore-export-corridor-1966-1990/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/tubarao-port-vitoria-iron-ore-export-corridor-1966-1990/"
-   ],
+   "errors": [],
    "fingerprint": "6a98b429494bcd8c",
    "published_at": "2026-12-23T19:34:29Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Tubarao Port at Vitoria: Iron Ore, Pellet Plants and the Export Corridor, 1966-1990"
   },
   "tubastraea-sun-coral-invasive-reefs-shipwrecks": {
@@ -292793,15 +292721,12 @@
   },
   "wheelchair-seating-english-assessment-posture-pressure-care": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/wheelchair-seating-english-assessment-posture-pressure-care/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T12:34:47Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/wheelchair-seating-english-assessment-posture-pressure-care/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/wheelchair-seating-english-assessment-posture-pressure-care/"
-   ],
+   "errors": [],
    "fingerprint": "1a79563f1fa99c33",
    "published_at": "2026-12-23T19:31:49Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Wheelchair Seating in English: Assessment, Posture and Pressure Care"
   },
   "wheelchair-turning-circle-compact-bathroom-layout": {
