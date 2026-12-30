@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 26694,
+  "catalog_total": 26701,
   "checked_total": 24472,
-  "failed": 17701,
-  "passed": 6771,
-  "remaining_never_checked": 2222,
-  "updated_at": "2026-12-30T15:25:47Z"
+  "failed": 17676,
+  "passed": 6796,
+  "remaining_never_checked": 2229,
+  "updated_at": "2026-12-30T15:44:37Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -5098,15 +5098,12 @@
   },
   "acai-climbers-peconha-floodplain-para-amapa-1900-2005": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/acai-climbers-peconha-floodplain-para-amapa-1900-2005/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T15:44:37Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/acai-climbers-peconha-floodplain-para-amapa-1900-2005/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/acai-climbers-peconha-floodplain-para-amapa-1900-2005/"
-   ],
+   "errors": [],
    "fingerprint": "ead8d28735059810",
    "published_at": "2026-12-23T18:45:52Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Climbing for Acai: Peconha Harvesters, Floodplain Palms and River Markets in Para and Amapa, 1900-2005"
   },
   "acaraje-sellers-tabuleiros-salvador-street-food-heritage-1880-2005": {
@@ -12771,15 +12768,12 @@
   },
   "aluminium-anodising-pore-growth-in-sulfuric-acid-baths-under-controlled-voltage-ramps": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/aluminium-anodising-pore-growth-in-sulfuric-acid-baths-under-controlled-voltage-ramps/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T15:44:37Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/aluminium-anodising-pore-growth-in-sulfuric-acid-baths-under-controlled-voltage-ramps/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/aluminium-anodising-pore-growth-in-sulfuric-acid-baths-under-controlled-voltage-ramps/"
-   ],
+   "errors": [],
    "fingerprint": "79b4d873ecd55563",
    "published_at": "2026-12-23T18:48:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Aluminium anodising pore growth in sulfuric acid baths under controlled voltage ramps"
   },
   "aluminium-anodising-sulphuric-acid-pore-sealing-by-hydration-reactions": {
@@ -30034,15 +30028,12 @@
   },
   "baru-nut-collectors-cerrado-goias-commons-1950-2010": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/baru-nut-collectors-cerrado-goias-commons-1950-2010/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T15:44:37Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/baru-nut-collectors-cerrado-goias-commons-1950-2010/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/baru-nut-collectors-cerrado-goias-commons-1950-2010/"
-   ],
+   "errors": [],
    "fingerprint": "5878ff307d6de3b0",
    "published_at": "2026-12-23T18:46:30Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Baru Nuts and Cerrado Commons: Collectors, Cattle Pastures and New Markets in Goias, 1950-2010"
   },
   "baruch-plan-1946-international-control-atomic-energy-veto": {
@@ -32840,15 +32831,12 @@
   },
   "bell-laboratories-silicon-solar-cell-photovoltaic-power-1954-2024": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/bell-laboratories-silicon-solar-cell-photovoltaic-power-1954-2024/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T15:44:37Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/bell-laboratories-silicon-solar-cell-photovoltaic-power-1954-2024/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/bell-laboratories-silicon-solar-cell-photovoltaic-power-1954-2024/"
-   ],
+   "errors": [],
    "fingerprint": "dbb1ccb67cbd22a4",
    "published_at": "2026-12-23T18:45:28Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bell Laboratories Silicon Solar Cell and the Rise of Photovoltaic Power, 1954-2024"
   },
   "bell-laboratories-transistor-1947-1956-solid-state-industry": {
@@ -50443,15 +50431,12 @@
   },
   "carbon-black-reinforcement-mechanisms-inside-styrene-butadiene-rubber-tyre-compounds": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/carbon-black-reinforcement-mechanisms-inside-styrene-butadiene-rubber-tyre-compounds/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T15:44:37Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/carbon-black-reinforcement-mechanisms-inside-styrene-butadiene-rubber-tyre-compounds/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/carbon-black-reinforcement-mechanisms-inside-styrene-butadiene-rubber-tyre-compounds/"
-   ],
+   "errors": [],
    "fingerprint": "03e4fe0778ca9c87",
    "published_at": "2026-12-23T18:50:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Carbon black reinforcement mechanisms inside styrene butadiene rubber tyre compounds"
   },
   "carbon-capture-amine-scrubbing-solvents": {
@@ -51275,15 +51260,12 @@
   },
   "carnauba-wax-workers-piaui-palm-groves-1900-1970": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/carnauba-wax-workers-piaui-palm-groves-1900-1970/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T15:44:37Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/carnauba-wax-workers-piaui-palm-groves-1900-1970/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/carnauba-wax-workers-piaui-palm-groves-1900-1970/"
-   ],
+   "errors": [],
    "fingerprint": "c10d6079258d9b95",
    "published_at": "2026-12-23T18:46:04Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Powder from the Palm: Carnauba Wax Workers and Seasonal Labour in Piaui, 1900-1970"
   },
   "carneades-probable-impressions-action": {
@@ -52283,15 +52265,12 @@
   },
   "cashew-nut-processing-women-ceara-factories-1950-2000": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/cashew-nut-processing-women-ceara-factories-1950-2000/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T15:44:37Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/cashew-nut-processing-women-ceara-factories-1950-2000/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/cashew-nut-processing-women-ceara-factories-1950-2000/"
-   ],
+   "errors": [],
    "fingerprint": "4ca86626400ac6d3",
    "published_at": "2026-12-23T18:46:17Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Shelling Cashews by Hand: Women Workers, Caustic Oil and Factory Discipline in Ceara, 1950-2000"
   },
   "cashew-pickers-sort-fallen-fruit-under-trees-while-buyers-weigh-nuts-in-tin-measures": {
@@ -54826,15 +54805,12 @@
   },
   "ceramic-glaze-melting-behaviour-of-feldspar-quartz-kaolin-mixtures-during-kiln-heating": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/ceramic-glaze-melting-behaviour-of-feldspar-quartz-kaolin-mixtures-during-kiln-heating/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T15:44:37Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/ceramic-glaze-melting-behaviour-of-feldspar-quartz-kaolin-mixtures-during-kiln-heating/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/ceramic-glaze-melting-behaviour-of-feldspar-quartz-kaolin-mixtures-during-kiln-heating/"
-   ],
+   "errors": [],
    "fingerprint": "b25f966f1cde8489",
    "published_at": "2026-12-23T18:46:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Ceramic glaze melting behaviour of feldspar quartz kaolin mixtures during kiln heating"
   },
   "ceramic-membrane-oily-water-separation-flux-resistance-rejection-area-ledger": {
@@ -58905,15 +58881,12 @@
   },
   "chinampa-raised-fields-lake-xochimilco-1300-1500": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/chinampa-raised-fields-lake-xochimilco-1300-1500/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T15:44:37Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/chinampa-raised-fields-lake-xochimilco-1300-1500/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/chinampa-raised-fields-lake-xochimilco-1300-1500/"
-   ],
+   "errors": [],
    "fingerprint": "6ffdd49fccb0ae7c",
    "published_at": "2026-12-23T18:48:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Chinampa Raised Fields and Urban Food Supply at Lake Xochimilco, 1300-1500"
   },
   "chinese-alligator-bank-burrows-mound-nests-and-yangtze-marsh-survival": {
@@ -60942,15 +60915,12 @@
   },
   "cistercian-granges-watermills-northern-england-1130-1400": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/cistercian-granges-watermills-northern-england-1130-1400/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T15:44:37Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/cistercian-granges-watermills-northern-england-1130-1400/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/cistercian-granges-watermills-northern-england-1130-1400/"
-   ],
+   "errors": [],
    "fingerprint": "19cf74e6e836cf7b",
    "published_at": "2026-12-23T18:48:24Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cistercian Granges and Watermills in Northern England, 1130-1400"
   },
   "cistern-keepers-ration-rooftop-rainwater-through-a-long-dry-season-game": {
@@ -83348,15 +83318,12 @@
   },
   "deferred-replica-delivery-queues-for-clinic-appointment-records-during-link-outages": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/deferred-replica-delivery-queues-for-clinic-appointment-records-during-link-outages/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T15:44:37Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/deferred-replica-delivery-queues-for-clinic-appointment-records-during-link-outages/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/deferred-replica-delivery-queues-for-clinic-appointment-records-during-link-outages/"
-   ],
+   "errors": [],
    "fingerprint": "50b205ff7756a7f8",
    "published_at": "2026-12-23T18:52:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Deferred replica delivery queues for clinic appointment records during link outages"
   },
   "defining-chair-design-contest-concepts": {
@@ -107408,15 +107375,12 @@
   },
   "fabriano-paper-mills-watermarks-italy-1276-1450": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/fabriano-paper-mills-watermarks-italy-1276-1450/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T15:44:37Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/fabriano-paper-mills-watermarks-italy-1276-1450/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/fabriano-paper-mills-watermarks-italy-1276-1450/"
-   ],
+   "errors": [],
    "fingerprint": "69385172f0fdecf9",
    "published_at": "2026-12-23T18:48:41Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Fabriano Paper Mills, Watermarks and the Italian Book Trade, 1276-1450"
   },
   "fabric-heating-under-lamp-colour-absorptance-physics-review": {
@@ -121478,15 +121442,12 @@
   },
   "garimpeiros-alluvial-gold-goias-rivers-1960-1995": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/garimpeiros-alluvial-gold-goias-rivers-1960-1995/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T15:44:37Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/garimpeiros-alluvial-gold-goias-rivers-1960-1995/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/garimpeiros-alluvial-gold-goias-rivers-1960-1995/"
-   ],
+   "errors": [],
    "fingerprint": "38207047ceb225ba",
    "published_at": "2026-12-23T18:46:42Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Pans, Dredges and River Gold: Garimpeiros in Goias between Rush and Regulation, 1960-1995"
   },
   "garlic-allicin-formation-when-crushed-tissues-mix-enzymes": {
@@ -125335,15 +125296,12 @@
   },
   "glazing-a-handmade-ceramic-mug-before-kiln-firing": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/glazing-a-handmade-ceramic-mug-before-kiln-firing/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T15:44:37Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/glazing-a-handmade-ceramic-mug-before-kiln-firing/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/glazing-a-handmade-ceramic-mug-before-kiln-firing/"
-   ],
+   "errors": [],
    "fingerprint": "4c2650c1a4a19663",
    "published_at": "2026-12-23T18:50:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Glazing a handmade ceramic mug before kiln firing"
   },
   "glazing-a-sash-window-pane-with-linseed-putty-and-glazing-points": {
@@ -127542,15 +127500,12 @@
   },
   "grand-canal-grain-transport-china-605-1279": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/grand-canal-grain-transport-china-605-1279/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T15:44:37Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/grand-canal-grain-transport-china-605-1279/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/grand-canal-grain-transport-china-605-1279/"
-   ],
+   "errors": [],
    "fingerprint": "70d096fe7c301a71",
    "published_at": "2026-12-23T18:49:06Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Grand Canal Grain Transport and Imperial Supply in China, 605-1279"
   },
   "grand-staircase-slot-canyons-and-slickrock-domes-near-escalante": {
@@ -135126,15 +135081,12 @@
   },
   "hedeby-birka-emporia-baltic-trade-800-1050": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/hedeby-birka-emporia-baltic-trade-800-1050/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T15:44:37Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/hedeby-birka-emporia-baltic-trade-800-1050/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/hedeby-birka-emporia-baltic-trade-800-1050/"
-   ],
+   "errors": [],
    "fingerprint": "ae8c4b32723790b7",
    "published_at": "2026-12-23T18:49:24Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Hedeby and Birka as Baltic Emporia: Craft, Coinage and Exchange, 800-1050"
   },
   "hedge-fund-analysts-bonus-season-masculine-competition-numbers": {
@@ -154542,15 +154494,12 @@
   },
   "knitting-a-scarf-in-garter-stitch-with-chunky-wool": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/knitting-a-scarf-in-garter-stitch-with-chunky-wool/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T15:44:37Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/knitting-a-scarf-in-garter-stitch-with-chunky-wool/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/knitting-a-scarf-in-garter-stitch-with-chunky-wool/"
-   ],
+   "errors": [],
    "fingerprint": "425bd0bb388f874d",
    "published_at": "2026-12-23T18:46:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Knitting a scarf in garter stitch with chunky wool"
   },
   "knitting-gauge-swatches-sweater-size-calculations": {
@@ -169853,15 +169802,12 @@
   },
   "marbling-paper-sheets-on-a-tray-of-thickened-water": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/marbling-paper-sheets-on-a-tray-of-thickened-water/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T15:44:37Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/marbling-paper-sheets-on-a-tray-of-thickened-water/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/marbling-paper-sheets-on-a-tray-of-thickened-water/"
-   ],
+   "errors": [],
    "fingerprint": "90ccb4d0f56a6e4d",
    "published_at": "2026-12-23T18:49:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Marbling paper sheets on a tray of thickened water"
   },
   "marcel-mystery-availability-and-the-broken-world": {
@@ -206274,15 +206220,12 @@
   },
   "pinhao-araucaria-collectors-southern-forests-1900-1980": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/pinhao-araucaria-collectors-southern-forests-1900-1980/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T15:44:37Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/pinhao-araucaria-collectors-southern-forests-1900-1980/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/pinhao-araucaria-collectors-southern-forests-1900-1980/"
-   ],
+   "errors": [],
    "fingerprint": "57183b7198eb2a7f",
    "published_at": "2026-12-23T18:46:54Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Winter Pinhao Harvests: Araucaria Collectors, Forest Foods and Town Markets in the South, 1900-1980"
   },
   "pinhole-camera-hole-diameter-sharpness-and-exposure-on-photographic-paper": {
@@ -220061,15 +220004,12 @@
   },
   "rachel-carson-silent-spring-pesticide-regulation-1962-1972": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/rachel-carson-silent-spring-pesticide-regulation-1962-1972/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T15:44:37Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/rachel-carson-silent-spring-pesticide-regulation-1962-1972/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/rachel-carson-silent-spring-pesticide-regulation-1962-1972/"
-   ],
+   "errors": [],
    "fingerprint": "cb79d9f6338fa914",
    "published_at": "2026-12-23T18:45:05Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Rachel Carson, Silent Spring and Pesticide Regulation in the United States, 1962-1972"
   },
   "racialized-organizations-hiring-promotion": {
@@ -246511,15 +246451,12 @@
   },
   "sheep-shearers-esquiladores-rio-grande-sul-border-1900-1970": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/sheep-shearers-esquiladores-rio-grande-sul-border-1900-1970/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T15:44:37Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/sheep-shearers-esquiladores-rio-grande-sul-border-1900-1970/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/sheep-shearers-esquiladores-rio-grande-sul-border-1900-1970/"
-   ],
+   "errors": [],
    "fingerprint": "799bf71af066af62",
    "published_at": "2026-12-23T18:47:24Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Shearing Gangs on the Border: Esquiladores, Wool Clips and Estancia Seasons in Rio Grande do Sul, 1900-1970"
   },
   "sheep-shearing-gangs-and-the-wool-clip-that-paid-village-debts": {
@@ -251816,15 +251753,12 @@
   },
   "soap-micelle-formation-and-critical-micelle-concentration-in-hard-water-solutions": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/soap-micelle-formation-and-critical-micelle-concentration-in-hard-water-solutions/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T15:44:37Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/soap-micelle-formation-and-critical-micelle-concentration-in-hard-water-solutions/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/soap-micelle-formation-and-critical-micelle-concentration-in-hard-water-solutions/"
-   ],
+   "errors": [],
    "fingerprint": "15400da5c88f2dc9",
    "published_at": "2026-12-23T18:51:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Soap micelle formation and critical micelle concentration in hard water solutions"
   },
   "soap-micelles-grease-removal-washing-water-chemistry-review": {
@@ -259170,15 +259104,12 @@
   },
   "steel-rust-formation-under-chloride-laden-marine-atmospheres-and-protective-patina-growth": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/steel-rust-formation-under-chloride-laden-marine-atmospheres-and-protective-patina-growth/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T15:44:37Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/steel-rust-formation-under-chloride-laden-marine-atmospheres-and-protective-patina-growth/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/steel-rust-formation-under-chloride-laden-marine-atmospheres-and-protective-patina-growth/"
-   ],
+   "errors": [],
    "fingerprint": "3ea9f9a645bccce0",
    "published_at": "2026-12-23T18:47:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Steel rust formation under chloride laden marine atmospheres and protective patina growth"
   },
   "steel-slag-carbonation-curing-blocks-and-vanadium-leaching-risk": {
@@ -291359,15 +291290,12 @@
   },
   "weeding-a-gravel-path-by-hand-after-rain": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/weeding-a-gravel-path-by-hand-after-rain/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T15:44:37Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/weeding-a-gravel-path-by-hand-after-rain/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/weeding-a-gravel-path-by-hand-after-rain/"
-   ],
+   "errors": [],
    "fingerprint": "1335b23bb4401985",
    "published_at": "2026-12-23T18:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Weeding a gravel path by hand after rain"
   },
   "weedy-seadragon-kelp-mimicry-male-brood-patches-and-temperate-reef-drift": {
@@ -293679,15 +293607,12 @@
   },
   "willem-kolff-artificial-kidney-dialysis-netherlands-1943-1960": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/willem-kolff-artificial-kidney-dialysis-netherlands-1943-1960/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T15:44:37Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/willem-kolff-artificial-kidney-dialysis-netherlands-1943-1960/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/willem-kolff-artificial-kidney-dialysis-netherlands-1943-1960/"
-   ],
+   "errors": [],
    "fingerprint": "9badea57b97c5126",
    "published_at": "2026-12-23T18:45:16Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Willem Kolff, the Artificial Kidney and the Making of Dialysis in the Netherlands, 1943-1960"
   },
   "willful-hermeneutical-ignorance": {

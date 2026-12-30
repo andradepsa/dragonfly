@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-30 12:25:47 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-30 12:44:37 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 26694
+- catalogo_total: 26701
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-30 12:25:47 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 19935
+- restantes: 19917
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 19935
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 19917
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS keeping-a-morning-journal-before-checking-any-messages
-- titulo: Keeping a morning journal before checking any messages
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/keeping-a-morning-journal-before-checking-any-messages/
-- erro: nenhum
-
-### PASS clock-skew-bounds-for-distributed-auction-closing-across-regional-servers
-- titulo: Clock skew bounds for distributed auction closing across regional servers
+### PASS deferred-replica-delivery-queues-for-clinic-appointment-records-during-link-outages
+- titulo: Deferred replica delivery queues for clinic appointment records during link outages
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/clock-skew-bounds-for-distributed-auction-closing-across-regional-servers/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/deferred-replica-delivery-queues-for-clinic-appointment-records-during-link-outages/
 - erro: nenhum
 
-### PASS ile-ife-glass-beads-workshops-west-africa-1000-1400
-- titulo: Ile-Ife Glass Bead Workshops and West African Exchange, 1000-1400
+### PASS soap-micelle-formation-and-critical-micelle-concentration-in-hard-water-solutions
+- titulo: Soap micelle formation and critical micelle concentration in hard water solutions
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/soap-micelle-formation-and-critical-micelle-concentration-in-hard-water-solutions/
+- erro: nenhum
+
+### PASS carbon-black-reinforcement-mechanisms-inside-styrene-butadiene-rubber-tyre-compounds
+- titulo: Carbon black reinforcement mechanisms inside styrene butadiene rubber tyre compounds
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/carbon-black-reinforcement-mechanisms-inside-styrene-butadiene-rubber-tyre-compounds/
+- erro: nenhum
+
+### PASS glazing-a-handmade-ceramic-mug-before-kiln-firing
+- titulo: Glazing a handmade ceramic mug before kiln firing
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/glazing-a-handmade-ceramic-mug-before-kiln-firing/
+- erro: nenhum
+
+### PASS hedeby-birka-emporia-baltic-trade-800-1050
+- titulo: Hedeby and Birka as Baltic Emporia: Craft, Coinage and Exchange, 800-1050
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/ile-ife-glass-beads-workshops-west-africa-1000-1400/
+- url: https://andradepsa.github.io/dragonfly-history/articles/hedeby-birka-emporia-baltic-trade-800-1050/
 - erro: nenhum
 
-### PASS english-cardiac-physiologists-ecg-recording-monitoring-exercise-testing
-- titulo: English for Cardiac Physiologists: ECG Recording, Monitoring and Exercise Testing
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/english-cardiac-physiologists-ecg-recording-monitoring-exercise-testing/
-- erro: nenhum
-
-### PASS casein-precipitation-at-isoelectric-point-during-yoghurt-acid-gel-formation-stages
-- titulo: Casein precipitation at isoelectric point during yoghurt acid gel formation stages
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/casein-precipitation-at-isoelectric-point-during-yoghurt-acid-gel-formation-stages/
-- erro: nenhum
-
-### PASS exercising-at-home-with-looped-resistance-bands
-- titulo: Exercising at home with looped resistance bands
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/exercising-at-home-with-looped-resistance-bands/
-- erro: nenhum
-
-### PASS english-respiratory-physiologists-spirometry-coaching-lung-function-reports
-- titulo: English for Respiratory Physiologists: Spirometry Coaching and Lung Function Reports
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/english-respiratory-physiologists-spirometry-coaching-lung-function-reports/
-- erro: nenhum
-
-### PASS english-audiologists-hearing-tests-hearing-aids-tinnitus-counselling
-- titulo: English for Audiologists: Hearing Tests, Hearing Aids and Tinnitus Counselling
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/english-audiologists-hearing-tests-hearing-aids-tinnitus-counselling/
-- erro: nenhum
-
-### PASS english-prosthetists-orthotists-fitting-alignment-mobility-training
-- titulo: English for Prosthetists and Orthotists: Fitting, Alignment and Mobility Training
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/english-prosthetists-orthotists-fitting-alignment-mobility-training/
-- erro: nenhum
-
-### PASS english-occupational-therapists-home-visits-daily-activities-equipment
-- titulo: English for Occupational Therapists: Home Visits, Daily Activities and Equipment
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/english-occupational-therapists-home-visits-daily-activities-equipment/
-- erro: nenhum
-
-### PASS english-speech-language-therapists-swallowing-voice-communication-goals
-- titulo: English for Speech-Language Therapists: Swallowing, Voice and Communication Goals
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/english-speech-language-therapists-swallowing-voice-communication-goals/
-- erro: nenhum
-
-### PASS english-orthoptists-eye-movement-testing-vision-screening-referral
-- titulo: English for Orthoptists: Eye Movement Testing, Vision Screening and Referral
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/english-orthoptists-eye-movement-testing-vision-screening-referral/
-- erro: nenhum
-
-### PASS chlorophyll-magnesium-loss-during-blanching-converting-green-pigments-toward-pheophytin-tones
-- titulo: Chlorophyll magnesium loss during blanching converting green pigments toward pheophytin tones
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/chlorophyll-magnesium-loss-during-blanching-converting-green-pigments-toward-pheophytin-tones/
-- erro: nenhum
-
-### PASS trimming-rabbit-nails-with-small-animal-clippers
-- titulo: Trimming rabbit nails with small animal clippers
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/trimming-rabbit-nails-with-small-animal-clippers/
-- erro: nenhum
-
-### PASS english-podiatrists-foot-assessment-ulcer-prevention-advice
-- titulo: English for Podiatrists: Foot Assessment, Ulcer Prevention and Patient Advice
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/english-podiatrists-foot-assessment-ulcer-prevention-advice/
-- erro: nenhum
-
-### PASS cider-makers-english-orchard-blends-fermentation-tannin-balance
-- titulo: Small-batch cider makers and English for orchard blends, fermentation and tannin balance
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/cider-makers-english-orchard-blends-fermentation-tannin-balance/
-- erro: nenhum
-
-### PASS penicillin-beta-lactam-ring-opening-under-alkaline-hydrolysis-and-enzyme-attack
-- titulo: Penicillin beta lactam ring opening under alkaline hydrolysis and enzyme attack
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/penicillin-beta-lactam-ring-opening-under-alkaline-hydrolysis-and-enzyme-attack/
-- erro: nenhum
-
-### PASS brushing-a-dog-teeth-with-a-finger-brush-weekly
-- titulo: Brushing a dog teeth with a finger brush weekly
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/brushing-a-dog-teeth-with-a-finger-brush-weekly/
-- erro: nenhum
-
-### PASS channel-width-selection-for-warehouse-scanners-among-metal-shelving
-- titulo: Channel width selection for warehouse scanners among metal shelving
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/channel-width-selection-for-warehouse-scanners-among-metal-shelving/
-- erro: nenhum
-
-### PASS aspirin-hydrolysis-rates-in-aqueous-media-with-controlled-acidity-across-storage-temperature-ranges
-- titulo: Aspirin hydrolysis rates in aqueous media with controlled acidity across storage temperature ranges
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/aspirin-hydrolysis-rates-in-aqueous-media-with-controlled-acidity-across-storage-temperature-ranges/
-- erro: nenhum
-
-### PASS training-a-puppy-to-recall-to-a-whistle-in-the-park
-- titulo: Training a puppy to recall to a whistle in the park
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/training-a-puppy-to-recall-to-a-whistle-in-the-park/
-- erro: nenhum
-
-### PASS anthocyanin-colour-changes-across-acidity-levels-in-red-cabbage-indicator-extracts
-- titulo: Anthocyanin colour changes across acidity levels in red cabbage indicator extracts
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/anthocyanin-colour-changes-across-acidity-levels-in-red-cabbage-indicator-extracts/
-- erro: nenhum
-
-### PASS caramelisation-of-sucrose-syrups-and-hydroxymethylfurfural-generation-during-candy-manufacture
-- titulo: Caramelisation of sucrose syrups and hydroxymethylfurfural generation during candy manufacture
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/caramelisation-of-sucrose-syrups-and-hydroxymethylfurfural-generation-during-candy-manufacture/
-- erro: nenhum
-
-### PASS portuguese-factory-warehouses-and-pepper-contracts-at-cochin
-- titulo: Portuguese factory warehouses and pepper contracts at Cochin
+### PASS grand-canal-grain-transport-china-605-1279
+- titulo: Grand Canal Grain Transport and Imperial Supply in China, 605-1279
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/portuguese-factory-warehouses-and-pepper-contracts-at-cochin/
+- url: https://andradepsa.github.io/dragonfly-history/articles/grand-canal-grain-transport-china-605-1279/
 - erro: nenhum
 
-### PASS keeping-a-household-budget-ledger-in-a-ruled-notebook
-- titulo: Keeping a household budget ledger in a ruled notebook
+### PASS marbling-paper-sheets-on-a-tray-of-thickened-water
+- titulo: Marbling paper sheets on a tray of thickened water
 - disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/keeping-a-household-budget-ledger-in-a-ruled-notebook/
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/marbling-paper-sheets-on-a-tray-of-thickened-water/
+- erro: nenhum
+
+### PASS fabriano-paper-mills-watermarks-italy-1276-1450
+- titulo: Fabriano Paper Mills, Watermarks and the Italian Book Trade, 1276-1450
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/fabriano-paper-mills-watermarks-italy-1276-1450/
+- erro: nenhum
+
+### PASS cistercian-granges-watermills-northern-england-1130-1400
+- titulo: Cistercian Granges and Watermills in Northern England, 1130-1400
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/cistercian-granges-watermills-northern-england-1130-1400/
+- erro: nenhum
+
+### PASS aluminium-anodising-pore-growth-in-sulfuric-acid-baths-under-controlled-voltage-ramps
+- titulo: Aluminium anodising pore growth in sulfuric acid baths under controlled voltage ramps
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/aluminium-anodising-pore-growth-in-sulfuric-acid-baths-under-controlled-voltage-ramps/
+- erro: nenhum
+
+### PASS chinampa-raised-fields-lake-xochimilco-1300-1500
+- titulo: Chinampa Raised Fields and Urban Food Supply at Lake Xochimilco, 1300-1500
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/chinampa-raised-fields-lake-xochimilco-1300-1500/
+- erro: nenhum
+
+### PASS sheep-shearers-esquiladores-rio-grande-sul-border-1900-1970
+- titulo: Shearing Gangs on the Border: Esquiladores, Wool Clips and Estancia Seasons in Rio Grande do Sul, 1900-1970
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/sheep-shearers-esquiladores-rio-grande-sul-border-1900-1970/
+- erro: nenhum
+
+### PASS steel-rust-formation-under-chloride-laden-marine-atmospheres-and-protective-patina-growth
+- titulo: Steel rust formation under chloride laden marine atmospheres and protective patina growth
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/steel-rust-formation-under-chloride-laden-marine-atmospheres-and-protective-patina-growth/
+- erro: nenhum
+
+### PASS pinhao-araucaria-collectors-southern-forests-1900-1980
+- titulo: Winter Pinhao Harvests: Araucaria Collectors, Forest Foods and Town Markets in the South, 1900-1980
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/pinhao-araucaria-collectors-southern-forests-1900-1980/
+- erro: nenhum
+
+### PASS garimpeiros-alluvial-gold-goias-rivers-1960-1995
+- titulo: Pans, Dredges and River Gold: Garimpeiros in Goias between Rush and Regulation, 1960-1995
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/garimpeiros-alluvial-gold-goias-rivers-1960-1995/
+- erro: nenhum
+
+### PASS baru-nut-collectors-cerrado-goias-commons-1950-2010
+- titulo: Baru Nuts and Cerrado Commons: Collectors, Cattle Pastures and New Markets in Goias, 1950-2010
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/baru-nut-collectors-cerrado-goias-commons-1950-2010/
+- erro: nenhum
+
+### PASS cashew-nut-processing-women-ceara-factories-1950-2000
+- titulo: Shelling Cashews by Hand: Women Workers, Caustic Oil and Factory Discipline in Ceara, 1950-2000
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/cashew-nut-processing-women-ceara-factories-1950-2000/
+- erro: nenhum
+
+### PASS carnauba-wax-workers-piaui-palm-groves-1900-1970
+- titulo: Powder from the Palm: Carnauba Wax Workers and Seasonal Labour in Piaui, 1900-1970
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/carnauba-wax-workers-piaui-palm-groves-1900-1970/
+- erro: nenhum
+
+### PASS ceramic-glaze-melting-behaviour-of-feldspar-quartz-kaolin-mixtures-during-kiln-heating
+- titulo: Ceramic glaze melting behaviour of feldspar quartz kaolin mixtures during kiln heating
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/ceramic-glaze-melting-behaviour-of-feldspar-quartz-kaolin-mixtures-during-kiln-heating/
+- erro: nenhum
+
+### PASS knitting-a-scarf-in-garter-stitch-with-chunky-wool
+- titulo: Knitting a scarf in garter stitch with chunky wool
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/knitting-a-scarf-in-garter-stitch-with-chunky-wool/
+- erro: nenhum
+
+### PASS acai-climbers-peconha-floodplain-para-amapa-1900-2005
+- titulo: Climbing for Acai: Peconha Harvesters, Floodplain Palms and River Markets in Para and Amapa, 1900-2005
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/acai-climbers-peconha-floodplain-para-amapa-1900-2005/
+- erro: nenhum
+
+### PASS bell-laboratories-silicon-solar-cell-photovoltaic-power-1954-2024
+- titulo: Bell Laboratories Silicon Solar Cell and the Rise of Photovoltaic Power, 1954-2024
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/bell-laboratories-silicon-solar-cell-photovoltaic-power-1954-2024/
+- erro: nenhum
+
+### PASS willem-kolff-artificial-kidney-dialysis-netherlands-1943-1960
+- titulo: Willem Kolff, the Artificial Kidney and the Making of Dialysis in the Netherlands, 1943-1960
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/willem-kolff-artificial-kidney-dialysis-netherlands-1943-1960/
+- erro: nenhum
+
+### PASS rachel-carson-silent-spring-pesticide-regulation-1962-1972
+- titulo: Rachel Carson, Silent Spring and Pesticide Regulation in the United States, 1962-1972
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/rachel-carson-silent-spring-pesticide-regulation-1962-1972/
+- erro: nenhum
+
+### PASS weeding-a-gravel-path-by-hand-after-rain
+- titulo: Weeding a gravel path by hand after rain
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/weeding-a-gravel-path-by-hand-after-rain/
 - erro: nenhum
