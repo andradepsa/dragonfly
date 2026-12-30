@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-29 20:39:13 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-29 21:02:28 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 26251
+- catalogo_total: 26276
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -22,152 +22,152 @@ Data/hora: 2026-12-29 20:39:13 -03 (America/Sao_Paulo)
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS plasmodium-merozoite-invasion-motors-entering-red-blood-cells
-- titulo: Plasmodium merozoite invasion motors entering red blood cells
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/plasmodium-merozoite-invasion-motors-entering-red-blood-cells/
-- erro: nenhum
-
-### PASS salp-chain-jet-propulsion-and-rapid-open-ocean-blooms
-- titulo: Salp chain jet propulsion and rapid open ocean blooms
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/salp-chain-jet-propulsion-and-rapid-open-ocean-blooms/
-- erro: nenhum
-
-### PASS sandbox-tree-explosive-capsules-scattering-seeds-at-speed
-- titulo: Sandbox tree explosive capsules scattering seeds at speed
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/sandbox-tree-explosive-capsules-scattering-seeds-at-speed/
-- erro: nenhum
-
-### PASS spittlebug-foam-nests-shielding-soft-nymph-bodies
-- titulo: Spittlebug foam nests shielding soft nymph bodies
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/spittlebug-foam-nests-shielding-soft-nymph-bodies/
-- erro: nenhum
-
-### PASS squirting-cucumber-ballistic-seed-ejection-under-pressure
-- titulo: Squirting cucumber ballistic seed ejection under pressure
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/squirting-cucumber-ballistic-seed-ejection-under-pressure/
-- erro: nenhum
-
-### PASS toucan-beak-blood-vessels-dumping-heat-on-demand
-- titulo: Toucan beak blood vessels dumping heat on demand
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/toucan-beak-blood-vessels-dumping-heat-on-demand/
-- erro: nenhum
-
-### PASS wombat-intestinal-elasticity-shaping-cubical-droppings-for-marking
-- titulo: Wombat intestinal elasticity shaping cubical droppings for marking
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/wombat-intestinal-elasticity-shaping-cubical-droppings-for-marking/
-- erro: nenhum
-
-### PASS bamboo-mast-seeding-synchrony-and-parent-stand-death
-- titulo: Bamboo mast seeding synchrony and parent stand death
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/bamboo-mast-seeding-synchrony-and-parent-stand-death/
-- erro: nenhum
-
-### PASS coelacanth-lobed-limb-movements-in-deep-reef-caves
-- titulo: Coelacanth lobed limb movements in deep reef caves
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/coelacanth-lobed-limb-movements-in-deep-reef-caves/
-- erro: nenhum
-
-### PASS portia-jumping-spider-detour-routes-toward-web-prey
-- titulo: Portia jumping spider detour routes toward web prey
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/portia-jumping-spider-detour-routes-toward-web-prey/
-- erro: nenhum
-
-### PASS riftia-tube-worm-trophosome-symbionts-replacing-a-gut
-- titulo: Riftia tube worm trophosome symbionts replacing a gut
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/riftia-tube-worm-trophosome-symbionts-replacing-a-gut/
-- erro: nenhum
-
-### PASS carrion-beetle-parental-care-burying-small-vertebrate-carcasses
-- titulo: Carrion beetle parental care burying small vertebrate carcasses
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/carrion-beetle-parental-care-burying-small-vertebrate-carcasses/
-- erro: nenhum
-
-### PASS christmas-island-red-crab-migration-spawning-at-shorelines
-- titulo: Christmas Island red crab migration spawning at shorelines
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/christmas-island-red-crab-migration-spawning-at-shorelines/
-- erro: nenhum
-
-### PASS ghost-orchid-root-photosynthesis-without-true-leaves-present
-- titulo: Ghost orchid root photosynthesis without true leaves present
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/ghost-orchid-root-photosynthesis-without-true-leaves-present/
-- erro: nenhum
-
-### PASS sea-spider-gut-extensions-reaching-into-walking-legs
-- titulo: Sea spider gut extensions reaching into walking legs
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/sea-spider-gut-extensions-reaching-into-walking-legs/
-- erro: nenhum
-
-### PASS augustine-on-memory-inside-a-granary-where-sacks-are-counted-by-touch
-- titulo: Augustine on memory inside a granary where sacks are counted by touch
+### PASS honneth-and-recognition-beside-a-hospital-orderly-thanked-by-name-on-a-ward-round
+- titulo: Honneth and recognition beside a hospital orderly thanked by name on a ward round
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/augustine-on-memory-inside-a-granary-where-sacks-are-counted-by-touch/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/honneth-and-recognition-beside-a-hospital-orderly-thanked-by-name-on-a-ward-round/
 - erro: nenhum
 
-### PASS averroes-on-reason-beside-translators-arguing-over-one-arabic-verb
-- titulo: Averroes on reason beside translators arguing over one Arabic verb
+### PASS irigaray-on-sexual-otherness-beside-dancers-rehearsing-a-duet-without-a-leader
+- titulo: Irigaray on sexual otherness beside dancers rehearsing a duet without a leader
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/averroes-on-reason-beside-translators-arguing-over-one-arabic-verb/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/irigaray-on-sexual-otherness-beside-dancers-rehearsing-a-duet-without-a-leader/
 - erro: nenhum
 
-### PASS bentham-weighs-pleasure-beside-a-hospital-steward-apportioning-broth
-- titulo: Bentham weighs pleasure beside a hospital steward apportioning broth
+### PASS laozi-and-wu-wei-beside-a-woodcarver-letting-grain-guide-the-chisel
+- titulo: Laozi and wu wei beside a woodcarver letting grain guide the chisel
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/bentham-weighs-pleasure-beside-a-hospital-steward-apportioning-broth/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/laozi-and-wu-wei-beside-a-woodcarver-letting-grain-guide-the-chisel/
 - erro: nenhum
 
-### PASS buber-meets-the-other-beside-a-shepherd-calling-ewes-by-name-across-a-valley
-- titulo: Buber meets the other beside a shepherd calling ewes by name across a valley
+### PASS leibniz-and-monads-beside-a-jeweller-sorting-pearls-by-lustre-and-weight
+- titulo: Leibniz and monads beside a jeweller sorting pearls by lustre and weight
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/buber-meets-the-other-beside-a-shepherd-calling-ewes-by-name-across-a-valley/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/leibniz-and-monads-beside-a-jeweller-sorting-pearls-by-lustre-and-weight/
 - erro: nenhum
 
-### PASS carnap-and-syntax-beside-a-typesetter-sorting-sorts-into-a-wooden-case
-- titulo: Carnap and syntax beside a typesetter sorting sorts into a wooden case
+### PASS mahavira-and-non-violence-beside-a-jain-monk-sweeping-the-path-ahead
+- titulo: Mahavira and non violence beside a Jain monk sweeping the path ahead
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/carnap-and-syntax-beside-a-typesetter-sorting-sorts-into-a-wooden-case/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/mahavira-and-non-violence-beside-a-jain-monk-sweeping-the-path-ahead/
 - erro: nenhum
 
-### PASS cicero-on-duty-beside-a-harbour-clerk-sealing-grain-tallies
-- titulo: Cicero on duty beside a harbour clerk sealing grain tallies
+### PASS mencius-and-sprouts-beside-a-gardener-coaxing-beans-through-cold-soil
+- titulo: Mencius and sprouts beside a gardener coaxing beans through cold soil
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/cicero-on-duty-beside-a-harbour-clerk-sealing-grain-tallies/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/mencius-and-sprouts-beside-a-gardener-coaxing-beans-through-cold-soil/
 - erro: nenhum
 
-### PASS davidson-and-charity-beside-a-harbour-interpreter-rendering-orders-from-a-visiting-captain
-- titulo: Davidson and charity beside a harbour interpreter rendering orders from a visiting captain
+### PASS montesquieu-and-separation-beside-a-mayor-sharing-keys-with-two-councillors
+- titulo: Montesquieu and separation beside a mayor sharing keys with two councillors
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/davidson-and-charity-beside-a-harbour-interpreter-rendering-orders-from-a-visiting-captain/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/montesquieu-and-separation-beside-a-mayor-sharing-keys-with-two-councillors/
 - erro: nenhum
 
-### PASS democritus-and-atoms-beside-a-miller-sifting-barley-meal
-- titulo: Democritus and atoms beside a miller sifting barley meal
+### PASS mozi-and-universal-love-beside-a-granary-keeper-rationing-millet-in-drought
+- titulo: Mozi and universal love beside a granary keeper rationing millet in drought
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/democritus-and-atoms-beside-a-miller-sifting-barley-meal/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/mozi-and-universal-love-beside-a-granary-keeper-rationing-millet-in-drought/
 - erro: nenhum
 
-### PASS dummett-and-truth-beside-a-cricket-umpire-judging-an-appeal-at-dusk
-- titulo: Dummett and truth beside a cricket umpire judging an appeal at dusk
+### PASS searle-and-speech-acts-beside-a-registrar-marrying-a-couple-at-noon
+- titulo: Searle and speech acts beside a registrar marrying a couple at noon
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/dummett-and-truth-beside-a-cricket-umpire-judging-an-appeal-at-dusk/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/searle-and-speech-acts-beside-a-registrar-marrying-a-couple-at-noon/
 - erro: nenhum
 
-### PASS hacking-and-human-kinds-beside-a-school-nurse-sorting-health-cards-by-category
-- titulo: Hacking and human kinds beside a school nurse sorting health cards by category
+### PASS shankara-and-non-duality-beside-a-weaver-watching-warp-become-cloth
+- titulo: Shankara and non duality beside a weaver watching warp become cloth
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/hacking-and-human-kinds-beside-a-school-nurse-sorting-health-cards-by-category/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/shankara-and-non-duality-beside-a-weaver-watching-warp-become-cloth/
+- erro: nenhum
+
+### PASS stengers-and-cosmopolitics-beside-marsh-wardens-debating-reed-cutting-dates
+- titulo: Stengers and cosmopolitics beside marsh wardens debating reed cutting dates
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/stengers-and-cosmopolitics-beside-marsh-wardens-debating-reed-cutting-dates/
+- erro: nenhum
+
+### PASS tocqueville-and-associations-beside-a-rowing-club-electing-a-treasurer-after-regatta-day
+- titulo: Tocqueville and associations beside a rowing club electing a treasurer after regatta day
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/tocqueville-and-associations-beside-a-rowing-club-electing-a-treasurer-after-regatta-day/
+- erro: nenhum
+
+### PASS voltaire-and-tolerance-beside-a-printer-hiding-pamphlets-under-loose-boards-in-a-cellar
+- titulo: Voltaire and tolerance beside a printer hiding pamphlets under loose boards in a cellar
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/voltaire-and-tolerance-beside-a-printer-hiding-pamphlets-under-loose-boards-in-a-cellar/
+- erro: nenhum
+
+### PASS whitehead-and-process-beside-a-river-engineer-watching-eddies-around-bridge-piers
+- titulo: Whitehead and process beside a river engineer watching eddies around bridge piers
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/whitehead-and-process-beside-a-river-engineer-watching-eddies-around-bridge-piers/
+- erro: nenhum
+
+### PASS xunzi-and-ritual-beside-a-tea-master-teaching-pupils-to-bow
+- titulo: Xunzi and ritual beside a tea master teaching pupils to bow
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/xunzi-and-ritual-beside-a-tea-master-teaching-pupils-to-bow/
+- erro: nenhum
+
+### PASS kristeva-and-abjection-beside-nurses-emptying-bedpans-on-a-night-ward
+- titulo: Kristeva and abjection beside nurses emptying bedpans on a night ward
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/kristeva-and-abjection-beside-nurses-emptying-bedpans-on-a-night-ward/
+- erro: nenhum
+
+### PASS pythagoras-hears-number-in-a-lyre-maker-tuning-gut-strings
+- titulo: Pythagoras hears number in a lyre maker tuning gut strings
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/pythagoras-hears-number-in-a-lyre-maker-tuning-gut-strings/
+- erro: nenhum
+
+### PASS socrates-tests-a-barber-on-courage-beside-honed-razors-at-dawn
+- titulo: Socrates tests a barber on courage beside honed razors at dawn
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/socrates-tests-a-barber-on-courage-beside-honed-razors-at-dawn/
+- erro: nenhum
+
+### PASS appiah-and-cosmopolitanism-beside-a-harbour-cafe-owner-seating-strangers-at-one-long-table
+- titulo: Appiah and cosmopolitanism beside a harbour cafe owner seating strangers at one long table
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/appiah-and-cosmopolitanism-beside-a-harbour-cafe-owner-seating-strangers-at-one-long-table/
+- erro: nenhum
+
+### PASS barad-and-intra-action-beside-a-laboratory-technician-calibrating-a-balance
+- titulo: Barad and intra action beside a laboratory technician calibrating a balance
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/barad-and-intra-action-beside-a-laboratory-technician-calibrating-a-balance/
+- erro: nenhum
+
+### PASS archivists-boxing-parish-registers-in-a-county-record-repository
+- titulo: Archivists boxing parish registers in a county record repository
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/archivists-boxing-parish-registers-in-a-county-record-repository/
+- erro: nenhum
+
+### PASS baristas-steaming-milk-during-a-morning-rush-at-a-station-kiosk
+- titulo: Baristas steaming milk during a morning rush at a station kiosk
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/baristas-steaming-milk-during-a-morning-rush-at-a-station-kiosk/
+- erro: nenhum
+
+### PASS cheesemakers-turning-wheels-in-a-cool-maturing-cave
+- titulo: Cheesemakers turning wheels in a cool maturing cave
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/cheesemakers-turning-wheels-in-a-cool-maturing-cave/
+- erro: nenhum
+
+### PASS childminders-settling-toddlers-for-naps-in-a-front-room
+- titulo: Childminders settling toddlers for naps in a front room
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/childminders-settling-toddlers-for-naps-in-a-front-room/
+- erro: nenhum
+
+### PASS coastguards-watching-radar-screens-through-a-stormy-night
+- titulo: Coastguards watching radar screens through a stormy night
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/coastguards-watching-radar-screens-through-a-stormy-night/
 - erro: nenhum
