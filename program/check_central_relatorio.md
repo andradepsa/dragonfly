@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-30 04:21:00 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-30 04:38:09 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 26471
+- catalogo_total: 26479
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-30 04:21:00 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 20087
+- restantes: 20070
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 20087
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 20070
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS warm-hub-welcome-notices-english-free-heat-food-dignity-without-stigma
-- titulo: Warm Hub Welcome Notices in English: Free Heat, Food and Dignity Without Stigma
+### PASS lecture-note-taking-academic-english-listening-university-readiness
+- titulo: Lecture Note-Taking for Academic English Listening: Selecting, Structuring and Reviewing Key Ideas
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/warm-hub-welcome-notices-english-free-heat-food-dignity-without-stigma/
+- url: https://andradepsa.github.io/dragonfly-english/articles/lecture-note-taking-academic-english-listening-university-readiness/
 - erro: nenhum
 
-### PASS community-land-trust-share-offers-english-local-investment-risk-democratic-control
-- titulo: Community Land Trust Share Offers in English: Local Investment, Risk and Democratic Control
+### PASS tiered-tasks-mixed-proficiency-english-classrooms-differentiation
+- titulo: Tiered Tasks for Mixed-Proficiency English Classrooms: Same Goal, Different Routes and Support
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/community-land-trust-share-offers-english-local-investment-risk-democratic-control/
+- url: https://andradepsa.github.io/dragonfly-english/articles/tiered-tasks-mixed-proficiency-english-classrooms-differentiation/
 - erro: nenhum
 
-### PASS town-twinning-host-family-briefings-english-hospitality-language-safeguarding
-- titulo: Town Twinning Host Family Briefings in English: Hospitality, Language and Safeguarding
+### PASS consciousness-raising-grammar-discovery-english-lessons-noticing
+- titulo: Consciousness-Raising Grammar Discovery in English Lessons: Noticing Patterns Before Rules Are Given
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/town-twinning-host-family-briefings-english-hospitality-language-safeguarding/
+- url: https://andradepsa.github.io/dragonfly-english/articles/consciousness-raising-grammar-discovery-english-lessons-noticing/
 - erro: nenhum
 
-### PASS street-party-road-closure-applications-english-resident-consent-barriers-access
-- titulo: Street Party Road Closure Applications in English: Resident Consent, Barriers and Access
+### PASS london-naval-treaty-1930-cruisers-submarines-limits
+- titulo: The London Naval Treaty of 1930: Cruisers, Submarines and the Limits of Arms Control
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/london-naval-treaty-1930-cruisers-submarines-limits/
+- erro: nenhum
+
+### PASS treaty-of-riga-1921-poland-soviet-border-settlement
+- titulo: The Treaty of Riga of 1921: Poland, Soviet Russia and the Partition of the Borderlands
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/treaty-of-riga-1921-poland-soviet-border-settlement/
+- erro: nenhum
+
+### PASS balfour-declaration-1917-palestine-wartime-diplomacy
+- titulo: The Balfour Declaration of 1917: Palestine, Wartime Diplomacy and Competing Promises
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/balfour-declaration-1917-palestine-wartime-diplomacy/
+- erro: nenhum
+
+### PASS entente-cordiale-1904-egypt-morocco-anglo-french
+- titulo: The Entente Cordiale of 1904: Egypt, Morocco and the Remaking of Anglo-French Diplomacy
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/entente-cordiale-1904-egypt-morocco-anglo-french/
+- erro: nenhum
+
+### PASS jari-project-plantation-pulp-amazon-enclave-brazil-1967-1990
+- titulo: A Plantation State on the Jari: Daniel Ludwig, Pulp, Eucalyptus and Amazonian Enclave Development, 1967-1990
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/jari-project-plantation-pulp-amazon-enclave-brazil-1967-1990/
+- erro: nenhum
+
+### PASS serra-pelada-gold-rush-garimpo-amazon-brazil-1980-1992
+- titulo: A Mountain of Men and Mud: Serra Pelada, Gold Rush Labour and Amazonian Frontier Violence, 1980-1992
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/serra-pelada-gold-rush-garimpo-amazon-brazil-1980-1992/
+- erro: nenhum
+
+### PASS fernando-de-noronha-marine-park-tourism-conservation-brazil-1988-2018
+- titulo: An Island Between Protection and Arrival: Fernando de Noronha, Marine Conservation and Tourism in Brazil, 1988-2018
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/fernando-de-noronha-marine-park-tourism-conservation-brazil-1988-2018/
+- erro: nenhum
+
+### PASS guarani-aquifer-transboundary-groundwater-governance-brazil-2000-2017
+- titulo: Water Beneath Borders: The Guarani Aquifer, Groundwater Science and Transboundary Governance, 2000-2017
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/guarani-aquifer-transboundary-groundwater-governance-brazil-2000-2017/
+- erro: nenhum
+
+### PASS tijuca-forest-reforestation-rio-de-janeiro-water-brazil-1861-1961
+- titulo: Planting a Forest to Save a City: Tijuca Reforestation, Water Supply and Empire in Rio de Janeiro, 1861-1961
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/tijuca-forest-reforestation-rio-de-janeiro-water-brazil-1861-1961/
+- erro: nenhum
+
+### PASS rio-niteroi-bridge-guanabara-bay-megaproject-brazil-1968-1974
+- titulo: Concrete Across the Bay: The Rio-Niteroi Bridge, Guanabara and Authoritarian Megaproject Politics, 1968-1974
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/rio-niteroi-bridge-guanabara-bay-megaproject-brazil-1968-1974/
+- erro: nenhum
+
+### PASS chesf-sao-francisco-hydroelectric-electrification-northeast-brazil-1945-1990
+- titulo: Current Against Drought: Chesf, the Sao Francisco River and Electrification of Northeastern Brazil, 1945-1990
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/chesf-sao-francisco-hydroelectric-electrification-northeast-brazil-1945-1990/
+- erro: nenhum
+
+### PASS cubatao-industrial-pollution-serra-do-mar-brazil-1950-1990
+- titulo: The Valley of Death: Cubatao, Industrial Pollution and the Serra do Mar in Brazil, 1950-1990
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/cubatao-industrial-pollution-serra-do-mar-brazil-1950-1990/
+- erro: nenhum
+
+### PASS purepecha-tzintzuntzan-copper-lake-patzcuaro
+- titulo: The Purepecha Empire, Tzintzuntzan and Copper Metallurgy at Lake Patzcuaro
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/purepecha-tzintzuntzan-copper-lake-patzcuaro/
+- erro: nenhum
+
+### PASS hohokam-canals-phoenix-basin-desert-farming
+- titulo: Hohokam Canals and Desert Farming in the Phoenix Basin, 600 to 1450
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/hohokam-canals-phoenix-basin-desert-farming/
+- erro: nenhum
+
+### PASS olmec-colossal-heads-san-lorenzo-la-venta
+- titulo: Olmec Colossal Heads, San Lorenzo and La Venta in Early Mesoamerica
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/olmec-colossal-heads-san-lorenzo-la-venta/
+- erro: nenhum
+
+### PASS rapa-nui-moai-ahu-freshwater-polynesian-settlement
+- titulo: Rapa Nui Moai, Ahu Platforms and Freshwater in Polynesian Settlement
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/rapa-nui-moai-ahu-freshwater-polynesian-settlement/
+- erro: nenhum
+
+### PASS lapita-voyagers-pottery-pacific-settlement-1500-bce
+- titulo: Lapita Voyagers and Decorated Pottery in the First Settlement of Remote Oceania
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/lapita-voyagers-pottery-pacific-settlement-1500-bce/
+- erro: nenhum
+
+### PASS champa-my-son-brick-towers-maritime-kingdom
+- titulo: Champa and My Son: Brick Towers, Shiva Worship and a Maritime Kingdom
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/champa-my-son-brick-towers-maritime-kingdom/
+- erro: nenhum
+
+### PASS khitan-liao-dual-administration-steppe-city-907
+- titulo: The Khitan Liao and Dual Administration between Steppe and City, 907 to 1125
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/khitan-liao-dual-administration-steppe-city-907/
+- erro: nenhum
+
+### PASS nok-terracotta-iron-farming-central-nigeria-500-bce
+- titulo: Nok Terracotta, Iron and Farming in Central Nigeria, about 500 BCE to 200 CE
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/nok-terracotta-iron-farming-central-nigeria-500-bce/
+- erro: nenhum
+
+### PASS vocabulary-size-testing-receptive-productive-gap-english-learners
+- titulo: Vocabulary Size Testing in English: Measuring the Gap Between Receptive Recognition and Productive Use
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/street-party-road-closure-applications-english-resident-consent-barriers-access/
+- url: https://andradepsa.github.io/dragonfly-english/articles/vocabulary-size-testing-receptive-productive-gap-english-learners/
 - erro: nenhum
 
-### PASS vault-end-world-svalbard-global-seed-vault-2008-2020
-- titulo: A Vault at the End of the World: The Svalbard Global Seed Vault, 2008-2020
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/vault-end-world-svalbard-global-seed-vault-2008-2020/
-- erro: nenhum
-
-### PASS police-without-borders-interpol-fingerprint-files-1923-1956
-- titulo: Police without Borders: Interpol, Fingerprint Files and International Policing, 1923-1956
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/police-without-borders-interpol-fingerprint-files-1923-1956/
-- erro: nenhum
-
-### PASS better-living-chemistry-nylon-dupont-synthetic-fibre-1935-1945
-- titulo: Better Living through Chemistry: Nylon, DuPont and the Synthetic Fibre Age, 1935-1945
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/better-living-chemistry-nylon-dupont-synthetic-fibre-1935-1945/
-- erro: nenhum
-
-### PASS fossils-sale-lyme-regis-mary-anning-geology-excluded-expertise-1811-1847
-- titulo: Fossils for Sale in Lyme Regis: Mary Anning, Geology and Excluded Expertise, 1811-1847
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/fossils-sale-lyme-regis-mary-anning-geology-excluded-expertise-1811-1847/
-- erro: nenhum
-
-### PASS continent-adrift-wegener-continental-drift-geological-resistance-1912-1930
-- titulo: A Continent Adrift: Wegener, Continental Drift and Geological Resistance, 1912-1930
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/continent-adrift-wegener-continental-drift-geological-resistance-1912-1930/
-- erro: nenhum
-
-### PASS listening-earthquakes-john-milne-seismograph-stations-1880-1914
-- titulo: Listening for Earthquakes: John Milne, Seismograph Stations and International Seismology, 1880-1914
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/listening-earthquakes-john-milne-seismograph-stations-1880-1914/
-- erro: nenhum
-
-### PASS animalcules-delft-leeuwenhoek-single-lens-microscopes-1673-1723
-- titulo: Animalcules in Delft: Leeuwenhoek, Single-Lens Microscopes and a New World, 1673-1723
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/animalcules-delft-leeuwenhoek-single-lens-microscopes-1673-1723/
-- erro: nenhum
-
-### PASS linnaeus-apostles-binomial-names-global-correspondence-1735-1778
-- titulo: Linnaeus and His Apostles: Binomial Names and a Global Correspondence, 1735-1778
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/linnaeus-apostles-binomial-names-global-correspondence-1735-1778/
-- erro: nenhum
-
-### PASS jornal-nacional-tv-globo-nightly-news-brazil-1969-1989
-- titulo: Jornal Nacional and TV Globo: Nightly News, Satellite Integration and Dictatorship in Brazil, 1969-1989
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/jornal-nacional-tv-globo-nightly-news-brazil-1969-1989/
-- erro: nenhum
-
-### PASS oscar-schmidt-basketball-1987-pan-american-gold-brazil
-- titulo: Oscar Schmidt and Brazilian Basketball: The 1987 Pan American Gold and a Scoring Life, 1977-1996
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/oscar-schmidt-basketball-1987-pan-american-gold-brazil/
-- erro: nenhum
-
-### PASS ayrton-senna-formula-one-television-national-hero-brazil-1984-1994
-- titulo: Ayrton Senna and Formula One Television: Speed, Faith and National Heroism in Brazil, 1984-1994
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/ayrton-senna-formula-one-television-national-hero-brazil-1984-1994/
-- erro: nenhum
-
-### PASS masp-museum-lina-bo-bardi-glass-easels-brazil-1947-1968
-- titulo: The MASP Museum and Lina Bo Bardi: Glass Easels, Red Pillars and Public Culture in Brazil, 1947-1968
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/masp-museum-lina-bo-bardi-glass-easels-brazil-1947-1968/
-- erro: nenhum
-
-### PASS manguebeat-recife-chico-science-maracatu-rock-1991-1997
-- titulo: Manguebeat in Recife: Maracatu Drums, Mangrove Ecology and Rock Modernity in Brazil, 1991-1997
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/manguebeat-recife-chico-science-maracatu-rock-1991-1997/
-- erro: nenhum
-
-### PASS carmen-miranda-radio-hollywood-baiana-image-brazil-1930-1955
-- titulo: Carmen Miranda from Radio to Hollywood: The Baiana Image, Samba and Transnational Stardom, 1930-1955
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/carmen-miranda-radio-hollywood-baiana-image-brazil-1930-1955/
-- erro: nenhum
-
-### PASS jornal-do-brasil-graphic-reform-design-rio-1956-1968
-- titulo: The Jornal do Brasil Graphic Reform: Design, Photography and Modern Journalism in Rio, 1956-1968
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/jornal-do-brasil-graphic-reform-design-rio-1956-1968/
-- erro: nenhum
-
-### PASS veja-magazine-editora-abril-censorship-dictatorship-brazil-1968-1992
-- titulo: Veja Magazine and Editora Abril: Weekly News, Censorship and Middle-Class Politics in Brazil, 1968-1992
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/veja-magazine-editora-abril-censorship-dictatorship-brazil-1968-1992/
-- erro: nenhum
-
-### PASS maracana-stadium-1950-world-cup-final-uruguay-brazil-memory
-- titulo: The Maracana Stadium and the 1950 World Cup Final: Concrete, Crowds and National Mourning in Brazil
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/maracana-stadium-1950-world-cup-final-uruguay-brazil-memory/
-- erro: nenhum
-
-### PASS schengen-agreement-1985-border-free-europe-diplomacy
-- titulo: The Schengen Agreement of 1985: Border-Free Europe, Security Fears and Compensating Controls
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/schengen-agreement-1985-border-free-europe-diplomacy/
-- erro: nenhum
-
-### PASS cardiac-perfusionists-english-cardiopulmonary-bypass-alarms-handovers
-- titulo: Cardiac Perfusionists and English at the Pump: Cardiopulmonary Bypass Alarms, Readbacks and Handovers
+### PASS barbers-english-consultations-fades-beard-care-appointment-talk
+- titulo: Barbers in English: Consultations, Fades, Beard Care and Appointment Talk
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/cardiac-perfusionists-english-cardiopulmonary-bypass-alarms-handovers/
-- erro: nenhum
-
-### PASS asmr-whisper-videos-english-triggers-consent-sleep-routines
-- titulo: ASMR Whisper Videos in English: Triggers, Consent Cues and Sleep Routines
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/asmr-whisper-videos-english-triggers-consent-sleep-routines/
-- erro: nenhum
-
-### PASS rater-training-benchmark-performances-english-writing-assessment
-- titulo: Rater Training with Benchmark Performances in English Writing Assessment: Calibration, Drift and Fairness
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/rater-training-benchmark-performances-english-writing-assessment/
+- url: https://andradepsa.github.io/dragonfly-english/articles/barbers-english-consultations-fades-beard-care-appointment-talk/
 - erro: nenhum
