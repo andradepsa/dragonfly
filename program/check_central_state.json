@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 26711,
+  "catalog_total": 26732,
   "checked_total": 24472,
-  "failed": 17651,
-  "passed": 6821,
-  "remaining_never_checked": 2239,
-  "updated_at": "2026-12-30T15:58:12Z"
+  "failed": 17626,
+  "passed": 6846,
+  "remaining_never_checked": 2260,
+  "updated_at": "2026-12-30T16:23:05Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -7235,15 +7235,12 @@
   },
   "adjusting-a-rear-derailleur-with-barrel-adjuster-turns": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/adjusting-a-rear-derailleur-with-barrel-adjuster-turns/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T16:23:05Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/adjusting-a-rear-derailleur-with-barrel-adjuster-turns/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/adjusting-a-rear-derailleur-with-barrel-adjuster-turns/"
-   ],
+   "errors": [],
    "fingerprint": "2a8c9c63db33598e",
    "published_at": "2026-12-23T18:41:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Adjusting a rear derailleur with barrel adjuster turns"
   },
   "administrative-dispatch-despacho-portuguese": {
@@ -28623,15 +28620,12 @@
   },
   "banco-amazonia-rubber-credit-regional-development-1942-1970": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/banco-amazonia-rubber-credit-regional-development-1942-1970/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T16:23:05Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/banco-amazonia-rubber-credit-regional-development-1942-1970/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/banco-amazonia-rubber-credit-regional-development-1942-1970/"
-   ],
+   "errors": [],
    "fingerprint": "34d9fe9ddd8c32bb",
    "published_at": "2026-12-23T18:34:03Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Bank of Amazonia, Rubber Credit and Regional Development, 1942-1970"
   },
   "banco-do-brasil-agricultural-credit-creai-rural-finance-1937-1960": {
@@ -34076,15 +34070,12 @@
   },
   "bgp-route-dampening-tuning-for-small-internet-providers-after-cable-cuts": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/bgp-route-dampening-tuning-for-small-internet-providers-after-cable-cuts/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T16:23:05Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/bgp-route-dampening-tuning-for-small-internet-providers-after-cable-cuts/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/bgp-route-dampening-tuning-for-small-internet-providers-after-cable-cuts/"
-   ],
+   "errors": [],
    "fingerprint": "f33e7de2523ae3a5",
    "published_at": "2026-12-23T18:35:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "BGP route dampening tuning for small internet providers after cable cuts"
   },
   "bgp-route-damping-after-a-submarine-cable-repair-near-a-port-city": {
@@ -42705,15 +42696,12 @@
   },
   "breastfeeding-support-english-latch-pain-milk-supply-midwives": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/breastfeeding-support-english-latch-pain-milk-supply-midwives/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T16:23:05Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/breastfeeding-support-english-latch-pain-milk-supply-midwives/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/breastfeeding-support-english-latch-pain-milk-supply-midwives/"
-   ],
+   "errors": [],
    "fingerprint": "fcdcf30fa2c11c0b",
    "published_at": "2026-12-23T18:39:50Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Breastfeeding Support in English: Latch, Pain, and Milk Supply"
   },
   "breathiness-and-voice-quality-in-meditation-app-narration-recordings": {
@@ -52827,15 +52815,12 @@
   },
   "cataract-surgery-consent-english-lens-choices-recovery-drops": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/cataract-surgery-consent-english-lens-choices-recovery-drops/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T16:23:05Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/cataract-surgery-consent-english-lens-choices-recovery-drops/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/cataract-surgery-consent-english-lens-choices-recovery-drops/"
-   ],
+   "errors": [],
    "fingerprint": "9d69d036139a2d2f",
    "published_at": "2026-12-23T18:40:15Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cataract Surgery Consent in English: Lens Choices and Recovery Drops"
   },
   "catch-22-and-the-rule-that-traps-yossarian-in-a-circle-of-reason": {
@@ -55051,15 +55036,12 @@
   },
   "cervical-screening-invitations-english-hpv-results-colposcopy-choices": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/cervical-screening-invitations-english-hpv-results-colposcopy-choices/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T16:23:05Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/cervical-screening-invitations-english-hpv-results-colposcopy-choices/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/cervical-screening-invitations-english-hpv-results-colposcopy-choices/"
-   ],
+   "errors": [],
    "fingerprint": "df37abf868069b5c",
    "published_at": "2026-12-23T18:39:18Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cervical Screening Invitations in English: HPV Results and Colposcopy Choices"
   },
   "cesaire-tragedy-king-christophe-haiti": {
@@ -71849,15 +71831,12 @@
   },
   "constipation-pharmacy-english-laxatives-fibre-red-flag-symptoms": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/constipation-pharmacy-english-laxatives-fibre-red-flag-symptoms/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T16:23:05Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/constipation-pharmacy-english-laxatives-fibre-red-flag-symptoms/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/constipation-pharmacy-english-laxatives-fibre-red-flag-symptoms/"
-   ],
+   "errors": [],
    "fingerprint": "ba10d09e0370f7ee",
    "published_at": "2026-12-23T18:40:33Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Constipation Advice in Pharmacy English: Laxatives, Fibre, and Red Flags"
   },
   "constituent-assembly-1988-rights": {
@@ -79800,15 +79779,12 @@
   },
   "cyclohexane-oxidation-toward-adipic-acid-intermediates-with-cobalt-acetate-catalysts": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/cyclohexane-oxidation-toward-adipic-acid-intermediates-with-cobalt-acetate-catalysts/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T16:23:05Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/cyclohexane-oxidation-toward-adipic-acid-intermediates-with-cobalt-acetate-catalysts/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/cyclohexane-oxidation-toward-adipic-acid-intermediates-with-cobalt-acetate-catalysts/"
-   ],
+   "errors": [],
    "fingerprint": "4c731847c4b36faf",
    "published_at": "2026-12-23T18:35:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cyclohexane oxidation toward adipic acid intermediates with cobalt acetate catalysts"
   },
   "cyclohexanone-oxime-rearrangement-in-oleum-toward-caprolactam-salt-solution": {
@@ -89250,15 +89226,12 @@
   },
   "dividing-rhubarb-crowns-with-a-sharp-spade-in-autumn": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/dividing-rhubarb-crowns-with-a-sharp-spade-in-autumn/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T16:23:05Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/dividing-rhubarb-crowns-with-a-sharp-spade-in-autumn/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/dividing-rhubarb-crowns-with-a-sharp-spade-in-autumn/"
-   ],
+   "errors": [],
    "fingerprint": "c36fefa1127ca7f6",
    "published_at": "2026-12-23T18:34:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Dividing rhubarb crowns with a sharp spade in autumn"
   },
   "divine-comedy-hollander-notes-terza": {
@@ -104758,15 +104731,12 @@
   },
   "ethylene-oligomerisation-to-linear-alpha-alkenes-with-nickel-homogeneous-catalysts": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/ethylene-oligomerisation-to-linear-alpha-alkenes-with-nickel-homogeneous-catalysts/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T16:23:05Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/ethylene-oligomerisation-to-linear-alpha-alkenes-with-nickel-homogeneous-catalysts/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/ethylene-oligomerisation-to-linear-alpha-alkenes-with-nickel-homogeneous-catalysts/"
-   ],
+   "errors": [],
    "fingerprint": "6c58cd6ee7470fc8",
    "published_at": "2026-12-23T18:37:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Ethylene oligomerisation to linear alpha alkenes with nickel homogeneous catalysts"
   },
   "ethylene-oxide-catalyst-chloride-moderation-and-selectivity-loss": {
@@ -137154,15 +137124,12 @@
   },
   "hip-replacement-rehabilitation-english-crutches-stairs-home-exercises": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/hip-replacement-rehabilitation-english-crutches-stairs-home-exercises/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T16:23:05Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/hip-replacement-rehabilitation-english-crutches-stairs-home-exercises/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/hip-replacement-rehabilitation-english-crutches-stairs-home-exercises/"
-   ],
+   "errors": [],
    "fingerprint": "dea58f86f5a1c071",
    "published_at": "2026-12-23T18:40:43Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Hip Replacement Rehabilitation in English: Crutches, Stairs, and Home Exercises"
   },
   "hippias-polymathy-memory-arts-and-self-sufficiency": {
@@ -146346,15 +146313,12 @@
   },
   "insomnia-clinic-english-sleep-hygiene-cbti-stimulus-control": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/insomnia-clinic-english-sleep-hygiene-cbti-stimulus-control/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T16:23:05Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/insomnia-clinic-english-sleep-hygiene-cbti-stimulus-control/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/insomnia-clinic-english-sleep-hygiene-cbti-stimulus-control/"
-   ],
+   "errors": [],
    "fingerprint": "c1a2dc2edefd865d",
    "published_at": "2026-12-23T18:40:24Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Insomnia Clinic English: Sleep Hygiene, CBT-I, and Stimulus Control"
   },
   "insomnia-night-consciousness-solitude-thought": {
@@ -174070,15 +174034,12 @@
   },
   "menopause-consultations-english-hot-flushes-hormone-therapy-choices": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/menopause-consultations-english-hot-flushes-hormone-therapy-choices/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T16:23:05Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/menopause-consultations-english-hot-flushes-hormone-therapy-choices/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/menopause-consultations-english-hot-flushes-hormone-therapy-choices/"
-   ],
+   "errors": [],
    "fingerprint": "a234c603552be9c2",
    "published_at": "2026-12-23T18:39:36Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Menopause Consultations in English: Hot Flushes and Hormone Therapy Choices"
   },
   "menopause-grandmother-hypothesis-human-longevity": {
@@ -184318,15 +184279,12 @@
   },
   "nationalism-sauna-societies-in-finland-in-therapeutic-settings": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/nationalism-sauna-societies-in-finland-in-therapeutic-settings/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T16:23:05Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/nationalism-sauna-societies-in-finland-in-therapeutic-settings/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/nationalism-sauna-societies-in-finland-in-therapeutic-settings/"
-   ],
+   "errors": [],
    "fingerprint": "69767a6e53068121",
    "published_at": "2026-12-23T18:37:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Nationalism among Sauna Societies in Finland In Therapeutic Settings: Origins, Dynamics and Future Directions"
   },
   "native-american-red-power-movement": {
@@ -190026,15 +189984,12 @@
   },
   "nylon-salt-polymerisation-equilibrium-and-water-removal-during-melt-condensation-stages": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/nylon-salt-polymerisation-equilibrium-and-water-removal-during-melt-condensation-stages/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T16:23:05Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/nylon-salt-polymerisation-equilibrium-and-water-removal-during-melt-condensation-stages/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/nylon-salt-polymerisation-equilibrium-and-water-removal-during-melt-condensation-stages/"
-   ],
+   "errors": [],
    "fingerprint": "dc50f014f3cbabe8",
    "published_at": "2026-12-23T18:41:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Nylon salt polymerisation equilibrium and water removal during melt condensation stages"
   },
   "nyon-conference-1937-mediterranean-patrols-submarine-piracy": {
@@ -191416,15 +191371,12 @@
   },
   "oiling-a-bicycle-chain-after-wiping-grit-from-links": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/oiling-a-bicycle-chain-after-wiping-grit-from-links/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T16:23:05Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/oiling-a-bicycle-chain-after-wiping-grit-from-links/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/oiling-a-bicycle-chain-after-wiping-grit-from-links/"
-   ],
+   "errors": [],
    "fingerprint": "e0bdf8bb52b36fbe",
    "published_at": "2026-12-23T18:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Oiling a bicycle chain after wiping grit from links"
   },
   "oiling-a-stiff-padlock-and-freeing-its-rusted-shackle": {
@@ -200007,15 +199959,12 @@
   },
   "paxos-ballot-contention-in-harbour-crane-scheduling-services-under-churn": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/paxos-ballot-contention-in-harbour-crane-scheduling-services-under-churn/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T16:23:05Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/paxos-ballot-contention-in-harbour-crane-scheduling-services-under-churn/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/paxos-ballot-contention-in-harbour-crane-scheduling-services-under-churn/"
-   ],
+   "errors": [],
    "fingerprint": "5da092a595039905",
    "published_at": "2026-12-23T18:38:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Paxos ballot contention in harbour crane scheduling services under churn"
   },
   "paxos-dueling-proposers-stalling-a-settings-store-during-elections": {
@@ -209654,15 +209603,12 @@
   },
   "polyethylene-branching-control-in-chromium-catalysed-slurry-polymerisation-reactors": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/polyethylene-branching-control-in-chromium-catalysed-slurry-polymerisation-reactors/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T16:23:05Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/polyethylene-branching-control-in-chromium-catalysed-slurry-polymerisation-reactors/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/polyethylene-branching-control-in-chromium-catalysed-slurry-polymerisation-reactors/"
-   ],
+   "errors": [],
    "fingerprint": "e4ad7d6f452c3282",
    "published_at": "2026-12-23T18:38:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Polyethylene branching control in chromium catalysed slurry polymerisation reactors"
   },
   "polyethylene-glycol-preserving-waterlogged-wood-from-a-shipwreck-excavation": {
@@ -209989,15 +209935,12 @@
   },
   "polystyrene-bead-suspension-polymerisation-stabilised-by-polyvinyl-alcohol-protective-colloids": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/polystyrene-bead-suspension-polymerisation-stabilised-by-polyvinyl-alcohol-protective-colloids/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T16:23:05Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/polystyrene-bead-suspension-polymerisation-stabilised-by-polyvinyl-alcohol-protective-colloids/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/polystyrene-bead-suspension-polymerisation-stabilised-by-polyvinyl-alcohol-protective-colloids/"
-   ],
+   "errors": [],
    "fingerprint": "ab0d5a84997aecd2",
    "published_at": "2026-12-23T18:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Polystyrene bead suspension polymerisation stabilised by polyvinyl alcohol protective colloids"
   },
   "polysulphide-shuttling-draining-lithium-sulphur-cells": {
@@ -210995,15 +210938,12 @@
   },
   "portobras-federal-port-administration-brazil-1975-1990": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/portobras-federal-port-administration-brazil-1975-1990/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T16:23:05Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/portobras-federal-port-administration-brazil-1975-1990/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/portobras-federal-port-administration-brazil-1975-1990/"
-   ],
+   "errors": [],
    "fingerprint": "6942aee1097fa456",
    "published_at": "2026-12-23T18:34:20Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Portobras and Federal Port Administration in Brazil, 1975-1990"
   },
   "portolan-charts-mediterranean-rhumb-lines-pilots-1300-1500": {
@@ -215489,15 +215429,12 @@
   },
   "propagating-spider-plant-babies-in-small-pots-of-compost": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/propagating-spider-plant-babies-in-small-pots-of-compost/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T16:23:05Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/propagating-spider-plant-babies-in-small-pots-of-compost/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/propagating-spider-plant-babies-in-small-pots-of-compost/"
-   ],
+   "errors": [],
    "fingerprint": "4381666772dc29de",
    "published_at": "2026-12-23T18:39:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Propagating spider plant babies in small pots of compost"
   },
   "propane-dehydrogenation-equilibrium-conversion-selectivity-recycle-heat-duty-ledger": {
@@ -248419,15 +248356,12 @@
   },
   "silla-bone-rank-registers-and-temple-land-grants-near-gyeongju": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/silla-bone-rank-registers-and-temple-land-grants-near-gyeongju/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T16:23:05Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/silla-bone-rank-registers-and-temple-land-grants-near-gyeongju/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/silla-bone-rank-registers-and-temple-land-grants-near-gyeongju/"
-   ],
+   "errors": [],
    "fingerprint": "75d76dea40b7825a",
    "published_at": "2026-12-23T18:39:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Silla bone rank registers and temple land grants near Gyeongju"
   },
   "silly-putty-bouncing-when-thrown-and-flowing-when-left-alone": {
@@ -251019,15 +250953,12 @@
   },
   "smoking-cessation-pharmacy-english-quit-dates-nicotine-replacement": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/smoking-cessation-pharmacy-english-quit-dates-nicotine-replacement/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T16:23:05Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/smoking-cessation-pharmacy-english-quit-dates-nicotine-replacement/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/smoking-cessation-pharmacy-english-quit-dates-nicotine-replacement/"
-   ],
+   "errors": [],
    "fingerprint": "8d10de0d47487f55",
    "published_at": "2026-12-23T18:39:27Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Smoking Cessation in Pharmacy English: Quit Dates and Nicotine Replacement"
   },
   "smoking-cessation-quit-attempts-relapse-support-review": {
@@ -258095,15 +258026,12 @@
   },
   "staking-runner-beans-up-a-wigwam-of-bamboo-canes": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/staking-runner-beans-up-a-wigwam-of-bamboo-canes/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T16:23:05Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/staking-runner-beans-up-a-wigwam-of-bamboo-canes/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/staking-runner-beans-up-a-wigwam-of-bamboo-canes/"
-   ],
+   "errors": [],
    "fingerprint": "eac6654bcb6d95a6",
    "published_at": "2026-12-23T18:38:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Staking runner beans up a wigwam of bamboo canes"
   },
   "staking-tall-helianthus-stems-against-summer-storms": {
@@ -275219,15 +275147,12 @@
   },
   "toluene-disproportionation-over-zeolite-catalysts-toward-xylene-and-benzene-product-mixtures": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/toluene-disproportionation-over-zeolite-catalysts-toward-xylene-and-benzene-product-mixtures/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T16:23:05Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/toluene-disproportionation-over-zeolite-catalysts-toward-xylene-and-benzene-product-mixtures/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/toluene-disproportionation-over-zeolite-catalysts-toward-xylene-and-benzene-product-mixtures/"
-   ],
+   "errors": [],
    "fingerprint": "62a33307c634a74c",
    "published_at": "2026-12-23T18:36:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Toluene disproportionation over zeolite catalysts toward xylene and benzene product mixtures"
   },
   "tolypocladium-inflatum-cyclosporine-soil-fungus-discovery": {

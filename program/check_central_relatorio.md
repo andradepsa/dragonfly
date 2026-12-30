@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-30 12:58:12 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-30 13:23:05 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 26711
+- catalogo_total: 26732
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-30 12:58:12 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 19902
+- restantes: 19898
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 19902
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 19898
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS causal-broadcast-ordering-for-emergency-radio-message-relays-across-valleys
-- titulo: Causal broadcast ordering for emergency radio message relays across valleys
+### PASS nylon-salt-polymerisation-equilibrium-and-water-removal-during-melt-condensation-stages
+- titulo: Nylon salt polymerisation equilibrium and water removal during melt condensation stages
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/nylon-salt-polymerisation-equilibrium-and-water-removal-during-melt-condensation-stages/
+- erro: nenhum
+
+### PASS adjusting-a-rear-derailleur-with-barrel-adjuster-turns
+- titulo: Adjusting a rear derailleur with barrel adjuster turns
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/adjusting-a-rear-derailleur-with-barrel-adjuster-turns/
+- erro: nenhum
+
+### PASS hip-replacement-rehabilitation-english-crutches-stairs-home-exercises
+- titulo: Hip Replacement Rehabilitation in English: Crutches, Stairs, and Home Exercises
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/hip-replacement-rehabilitation-english-crutches-stairs-home-exercises/
+- erro: nenhum
+
+### PASS constipation-pharmacy-english-laxatives-fibre-red-flag-symptoms
+- titulo: Constipation Advice in Pharmacy English: Laxatives, Fibre, and Red Flags
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/constipation-pharmacy-english-laxatives-fibre-red-flag-symptoms/
+- erro: nenhum
+
+### PASS insomnia-clinic-english-sleep-hygiene-cbti-stimulus-control
+- titulo: Insomnia Clinic English: Sleep Hygiene, CBT-I, and Stimulus Control
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/insomnia-clinic-english-sleep-hygiene-cbti-stimulus-control/
+- erro: nenhum
+
+### PASS cataract-surgery-consent-english-lens-choices-recovery-drops
+- titulo: Cataract Surgery Consent in English: Lens Choices and Recovery Drops
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/cataract-surgery-consent-english-lens-choices-recovery-drops/
+- erro: nenhum
+
+### PASS polystyrene-bead-suspension-polymerisation-stabilised-by-polyvinyl-alcohol-protective-colloids
+- titulo: Polystyrene bead suspension polymerisation stabilised by polyvinyl alcohol protective colloids
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/polystyrene-bead-suspension-polymerisation-stabilised-by-polyvinyl-alcohol-protective-colloids/
+- erro: nenhum
+
+### PASS oiling-a-bicycle-chain-after-wiping-grit-from-links
+- titulo: Oiling a bicycle chain after wiping grit from links
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/oiling-a-bicycle-chain-after-wiping-grit-from-links/
+- erro: nenhum
+
+### PASS breastfeeding-support-english-latch-pain-milk-supply-midwives
+- titulo: Breastfeeding Support in English: Latch, Pain, and Milk Supply
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/breastfeeding-support-english-latch-pain-milk-supply-midwives/
+- erro: nenhum
+
+### PASS menopause-consultations-english-hot-flushes-hormone-therapy-choices
+- titulo: Menopause Consultations in English: Hot Flushes and Hormone Therapy Choices
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/menopause-consultations-english-hot-flushes-hormone-therapy-choices/
+- erro: nenhum
+
+### PASS smoking-cessation-pharmacy-english-quit-dates-nicotine-replacement
+- titulo: Smoking Cessation in Pharmacy English: Quit Dates and Nicotine Replacement
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/smoking-cessation-pharmacy-english-quit-dates-nicotine-replacement/
+- erro: nenhum
+
+### PASS cervical-screening-invitations-english-hpv-results-colposcopy-choices
+- titulo: Cervical Screening Invitations in English: HPV Results and Colposcopy Choices
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/cervical-screening-invitations-english-hpv-results-colposcopy-choices/
+- erro: nenhum
+
+### PASS silla-bone-rank-registers-and-temple-land-grants-near-gyeongju
+- titulo: Silla bone rank registers and temple land grants near Gyeongju
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/silla-bone-rank-registers-and-temple-land-grants-near-gyeongju/
+- erro: nenhum
+
+### PASS propagating-spider-plant-babies-in-small-pots-of-compost
+- titulo: Propagating spider plant babies in small pots of compost
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/propagating-spider-plant-babies-in-small-pots-of-compost/
+- erro: nenhum
+
+### PASS polyethylene-branching-control-in-chromium-catalysed-slurry-polymerisation-reactors
+- titulo: Polyethylene branching control in chromium catalysed slurry polymerisation reactors
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/polyethylene-branching-control-in-chromium-catalysed-slurry-polymerisation-reactors/
+- erro: nenhum
+
+### PASS staking-runner-beans-up-a-wigwam-of-bamboo-canes
+- titulo: Staking runner beans up a wigwam of bamboo canes
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/staking-runner-beans-up-a-wigwam-of-bamboo-canes/
+- erro: nenhum
+
+### PASS paxos-ballot-contention-in-harbour-crane-scheduling-services-under-churn
+- titulo: Paxos ballot contention in harbour crane scheduling services under churn
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/causal-broadcast-ordering-for-emergency-radio-message-relays-across-valleys/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/paxos-ballot-contention-in-harbour-crane-scheduling-services-under-churn/
 - erro: nenhum
 
-### PASS semmelweis-hand-hygiene-vienna-maternity-1847-1861
-- titulo: Semmelweis, Hand Hygiene and Puerperal Fever in Vienna Maternity Wards, 1847-1861
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/semmelweis-hand-hygiene-vienna-maternity-1847-1861/
-- erro: nenhum
-
-### PASS lithium-ion-battery-portable-electronics-electric-vehicles-1980-2019
-- titulo: Lithium-Ion Batteries from Intercalation Chemistry to Portable Electronics and Electric Vehicles, 1980-2019
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/lithium-ion-battery-portable-electronics-electric-vehicles-1980-2019/
-- erro: nenhum
-
-### PASS hms-challenger-expedition-deep-sea-oceanography-1872-1876
-- titulo: HMS Challenger Expedition and the Making of Deep-Sea Oceanography, 1872-1876
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/hms-challenger-expedition-deep-sea-oceanography-1872-1876/
-- erro: nenhum
-
-### PASS in-vitro-fertilisation-louise-brown-oldham-1978-reproductive-medicine
-- titulo: In Vitro Fertilisation and the Birth of Louise Brown in Oldham: Reproductive Medicine after 1978
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/in-vitro-fertilisation-louise-brown-oldham-1978-reproductive-medicine/
-- erro: nenhum
-
-### PASS hydrogel-swelling-behaviour-of-polyacrylamide-networks-across-salt-concentration-gradients
-- titulo: Hydrogel swelling behaviour of polyacrylamide networks across salt concentration gradients
+### PASS ethylene-oligomerisation-to-linear-alpha-alkenes-with-nickel-homogeneous-catalysts
+- titulo: Ethylene oligomerisation to linear alpha alkenes with nickel homogeneous catalysts
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/hydrogel-swelling-behaviour-of-polyacrylamide-networks-across-salt-concentration-gradients/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/ethylene-oligomerisation-to-linear-alpha-alkenes-with-nickel-homogeneous-catalysts/
 - erro: nenhum
 
-### PASS hanging-a-hammock-between-two-sturdy-garden-trees
-- titulo: Hanging a hammock between two sturdy garden trees
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/hanging-a-hammock-between-two-sturdy-garden-trees/
+### PASS nationalism-sauna-societies-in-finland-in-therapeutic-settings
+- titulo: Nationalism among Sauna Societies in Finland In Therapeutic Settings: Origins, Dynamics and Future Directions
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/nationalism-sauna-societies-in-finland-in-therapeutic-settings/
 - erro: nenhum
 
-### PASS oral-rehydration-therapy-cholera-bangladesh-global-child-health-1968-1990
-- titulo: Oral Rehydration Therapy from Cholera Research in Bangladesh to Global Child Health, 1968-1990
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/oral-rehydration-therapy-cholera-bangladesh-global-child-health-1968-1990/
-- erro: nenhum
-
-### PASS keeling-curve-mauna-loa-carbon-dioxide-measurements-1958-2005
-- titulo: The Keeling Curve at Mauna Loa: Carbon Dioxide Measurements and Climate Evidence, 1958-2005
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/keeling-curve-mauna-loa-carbon-dioxide-measurements-1958-2005/
-- erro: nenhum
-
-### PASS addition-cure-silicone-elastomers-crosslinked-by-platinum-catalysed-hydrosilylation-reactions
-- titulo: Addition cure silicone elastomers crosslinked by platinum catalysed hydrosilylation reactions
+### PASS toluene-disproportionation-over-zeolite-catalysts-toward-xylene-and-benzene-product-mixtures
+- titulo: Toluene disproportionation over zeolite catalysts toward xylene and benzene product mixtures
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/addition-cure-silicone-elastomers-crosslinked-by-platinum-catalysed-hydrosilylation-reactions/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/toluene-disproportionation-over-zeolite-catalysts-toward-xylene-and-benzene-product-mixtures/
 - erro: nenhum
 
-### PASS tying-a-bowline-knot-in-a-length-of-climbing-rope
-- titulo: Tying a bowline knot in a length of climbing rope
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/tying-a-bowline-knot-in-a-length-of-climbing-rope/
-- erro: nenhum
-
-### PASS cricket-umpire-english-contested-decision-explanations-captains
-- titulo: Explaining Contested Decisions in English: Cricket Umpire Communication With Captains and Players
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/cricket-umpire-english-contested-decision-explanations-captains/
-- erro: nenhum
-
-### PASS fire-alarm-testing-notices-english-residential-blocks-sounders
-- titulo: English Fire Alarm Testing Notices in Residential Blocks: Times, Sounders and False Alarms
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/fire-alarm-testing-notices-english-residential-blocks-sounders/
-- erro: nenhum
-
-### PASS planned-electricity-outage-notices-english-residents-restoration
-- titulo: Planned Electricity Outage Notices in English: Preparation, Vulnerable Residents and Restoration
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/planned-electricity-outage-notices-english-residents-restoration/
-- erro: nenhum
-
-### PASS parcel-locker-instructions-english-collection-codes-compartments
-- titulo: English Parcel Locker Instructions: Collection Codes, Compartments and Failed Deliveries
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/parcel-locker-instructions-english-collection-codes-compartments/
-- erro: nenhum
-
-### PASS doorstep-caller-notices-english-cold-calling-identity-refusals
-- titulo: English Doorstep Caller Notices: No Cold Calling, Identity Checks and Refusals
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/doorstep-caller-notices-english-cold-calling-identity-refusals/
-- erro: nenhum
-
-### PASS polyester-resin-crosslinking-with-styrene-monomer-and-peroxide-initiator-packages
-- titulo: Polyester resin crosslinking with styrene monomer and peroxide initiator packages
+### PASS cyclohexane-oxidation-toward-adipic-acid-intermediates-with-cobalt-acetate-catalysts
+- titulo: Cyclohexane oxidation toward adipic acid intermediates with cobalt acetate catalysts
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/polyester-resin-crosslinking-with-styrene-monomer-and-peroxide-initiator-packages/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/cyclohexane-oxidation-toward-adipic-acid-intermediates-with-cobalt-acetate-catalysts/
 - erro: nenhum
 
-### PASS reading-a-compass-bearing-from-a-folded-paper-map
-- titulo: Reading a compass bearing from a folded paper map
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/reading-a-compass-bearing-from-a-folded-paper-map/
-- erro: nenhum
-
-### PASS quic-datagram-loss-tolerance-for-live-caption-streams-at-council-meetings
-- titulo: QUIC datagram loss tolerance for live caption streams at council meetings
+### PASS bgp-route-dampening-tuning-for-small-internet-providers-after-cable-cuts
+- titulo: BGP route dampening tuning for small internet providers after cable cuts
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/quic-datagram-loss-tolerance-for-live-caption-streams-at-council-meetings/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/bgp-route-dampening-tuning-for-small-internet-providers-after-cable-cuts/
 - erro: nenhum
 
-### PASS neighbourhood-newsletters-english-notices-events-local-services
-- titulo: Writing English Neighbourhood Newsletters: Notices, Events and Local Services
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/neighbourhood-newsletters-english-notices-events-local-services/
+### PASS portobras-federal-port-administration-brazil-1975-1990
+- titulo: Portobras and Federal Port Administration in Brazil, 1975-1990
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/portobras-federal-port-administration-brazil-1975-1990/
 - erro: nenhum
 
-### PASS abandoned-vehicle-reports-english-condition-removal-notices
-- titulo: Reporting Abandoned Vehicles in English: Condition, Ownership Checks and Removal
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/abandoned-vehicle-reports-english-condition-removal-notices/
+### PASS banco-amazonia-rubber-credit-regional-development-1942-1970
+- titulo: The Bank of Amazonia, Rubber Credit and Regional Development, 1942-1970
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/banco-amazonia-rubber-credit-regional-development-1942-1970/
 - erro: nenhum
 
-### PASS graffiti-removal-requests-english-surfaces-consent-offensive-content
-- titulo: English Graffiti Removal Requests: Surfaces, Offensive Content and Consent
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/graffiti-removal-requests-english-surfaces-consent-offensive-content/
-- erro: nenhum
-
-### PASS street-lighting-fault-reports-english-lamp-numbers-safety
-- titulo: Reporting Street Lighting Faults in English: Locations, Lamp Numbers and Safety
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/street-lighting-fault-reports-english-lamp-numbers-safety/
-- erro: nenhum
-
-### PASS penalty-charge-notices-english-deadlines-discounts-appeals
-- titulo: Reading English Penalty Charge Notices: Deadlines, Discounts and Appeals
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/penalty-charge-notices-english-deadlines-discounts-appeals/
-- erro: nenhum
-
-### PASS municipal-service-counter-tickets-english-queue-calls-documents
-- titulo: English at Municipal Service Counters: Queue Tickets, Calls and Documents
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/municipal-service-counter-tickets-english-queue-calls-documents/
+### PASS dividing-rhubarb-crowns-with-a-sharp-spade-in-autumn
+- titulo: Dividing rhubarb crowns with a sharp spade in autumn
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/dividing-rhubarb-crowns-with-a-sharp-spade-in-autumn/
 - erro: nenhum
