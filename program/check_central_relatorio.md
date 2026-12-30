@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-30 19:42:16 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-30 19:55:33 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 26945
+- catalogo_total: 26949
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-30 19:42:16 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 19786
+- restantes: 19765
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 19786
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 19765
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS yukon-river-breakup-ice-jams-and-floodplain-spruce-stands-near-dawson-city
-- titulo: Yukon river breakup ice jams and floodplain spruce stands near Dawson City
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/yukon-river-breakup-ice-jams-and-floodplain-spruce-stands-near-dawson-city/
-- erro: nenhum
-
-### PASS sisal-rope-makers-twisted-fibre-bahia-brazil-1900-1980
-- titulo: Sisal Rope Makers and Twisted Fibre in Bahia, Brazil, 1900-1980
+### PASS integralist-action-green-shirts-fascism-brazil-1932-1937
+- titulo: Green Shirts and the Sigma: Brazilian Integralist Action and Fascist Mobilisation, 1932-1937
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/sisal-rope-makers-twisted-fibre-bahia-brazil-1900-1980/
+- url: https://andradepsa.github.io/dragonfly-history/articles/integralist-action-green-shirts-fascism-brazil-1932-1937/
 - erro: nenhum
 
-### PASS secondhand-bookshops-sebistas-books-moving-brazil-1900-1980
-- titulo: Secondhand Bookshops and the Sebistas Who Kept Books Moving in Brazil, 1900-1980
+### PASS coronelismo-vote-herding-local-bosses-first-republic-brazil
+- titulo: Coronelismo and Vote Herding: Local Bosses and Oligarchic Rule in First Republic Brazil
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/secondhand-bookshops-sebistas-books-moving-brazil-1900-1980/
+- url: https://andradepsa.github.io/dragonfly-history/articles/coronelismo-vote-herding-local-bosses-first-republic-brazil/
 - erro: nenhum
 
-### PASS firework-makers-june-festival-nights-brazilian-towns-1880-1970
-- titulo: Firework Makers and June Festival Nights in Brazilian Towns, 1880-1970
+### PASS saraiva-law-1881-direct-elections-literacy-exclusion-brazil
+- titulo: The Saraiva Law of 1881: Direct Elections and Literacy Exclusion in Imperial Brazil
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/firework-makers-june-festival-nights-brazilian-towns-1880-1970/
+- url: https://andradepsa.github.io/dragonfly-history/articles/saraiva-law-1881-direct-elections-literacy-exclusion-brazil/
 - erro: nenhum
 
-### PASS repentista-verse-duellists-viola-challenges-northeastern-brazil-1880-1970
-- titulo: Repentista Verse Duellists and Viola Challenges in Northeastern Brazil, 1880-1970
+### PASS srivijaya-maritime-empire-straits-trade-buddhist-ports
+- titulo: Srivijaya: Maritime Empire, Straits Trade and Buddhist Ports
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/repentista-verse-duellists-viola-challenges-northeastern-brazil-1880-1970/
+- url: https://andradepsa.github.io/dragonfly-history/articles/srivijaya-maritime-empire-straits-trade-buddhist-ports/
 - erro: nenhum
 
-### PASS bagan-temples-tanks-donations-dry-zone
-- titulo: Merit in Brick and Water: Bagan Temples, Tanks and Donations in the Dry Zone
+### PASS norman-motte-bailey-castles-england-conquest-1066-1100
+- titulo: Norman Motte-and-Bailey Castles and the Conquest of England, 1066-1100
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/bagan-temples-tanks-donations-dry-zone/
+- url: https://andradepsa.github.io/dragonfly-history/articles/norman-motte-bailey-castles-england-conquest-1066-1100/
 - erro: nenhum
 
-### PASS khazar-atil-volga-trade-steppe-diplomacy
-- titulo: Tolls at the River Mouth: Khazar Atil, Steppe Diplomacy and Volga Trade
+### PASS etruscan-tombs-metal-trade-central-italy-cities
+- titulo: Etruscan Tombs, Metal Trade and the Cities of Central Italy
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/khazar-atil-volga-trade-steppe-diplomacy/
+- url: https://andradepsa.github.io/dragonfly-history/articles/etruscan-tombs-metal-trade-central-italy-cities/
 - erro: nenhum
 
-### PASS christian-makuria-old-dongola-medieval-nile
-- titulo: Between Cataracts and Empires: Christian Makuria, Old Dongola and the Medieval Nile
+### PASS minoan-linear-a-script-palace-administration-crete
+- titulo: Minoan Linear A: An Undeciphered Script and Palace Administration on Crete
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/christian-makuria-old-dongola-medieval-nile/
+- url: https://andradepsa.github.io/dragonfly-history/articles/minoan-linear-a-script-palace-administration-crete/
 - erro: nenhum
 
-### PASS chola-processional-bronzes-temple-festivals-casting
-- titulo: Gods That Travelled: Chola Processional Bronzes, Temple Festivals and Lost-Wax Casting
+### PASS assyrian-royal-annals-deportations-imperial-administration
+- titulo: Assyrian Royal Annals, Deportations and Imperial Administration
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/chola-processional-bronzes-temple-festivals-casting/
+- url: https://andradepsa.github.io/dragonfly-history/articles/assyrian-royal-annals-deportations-imperial-administration/
 - erro: nenhum
 
-### PASS mapungubwe-gold-cattle-indian-ocean-exchange
-- titulo: Gold on the Hill: Mapungubwe, Cattle Wealth and Indian Ocean Exchange
+### PASS carthaginian-trade-colonies-western-mediterranean-ports
+- titulo: Carthaginian Trade Colonies and Ports in the Western Mediterranean
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/mapungubwe-gold-cattle-indian-ocean-exchange/
+- url: https://andradepsa.github.io/dragonfly-history/articles/carthaginian-trade-colonies-western-mediterranean-ports/
 - erro: nenhum
 
-### PASS tiwanaku-raised-fields-lake-titicaca-frost
-- titulo: Warm Water Against Frost: Tiwanaku Raised Fields around Lake Titicaca
+### PASS spartan-agoge-education-helots-militarised-society
+- titulo: The Spartan Agoge: Education, Helots and a Militarised Society
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/tiwanaku-raised-fields-lake-titicaca-frost/
+- url: https://andradepsa.github.io/dragonfly-history/articles/spartan-agoge-education-helots-militarised-society/
 - erro: nenhum
 
-### PASS garamantian-foggara-irrigation-fezzan-sahara
-- titulo: Underground Rivers of the Fezzan: Garamantian Foggara Irrigation and Saharan Statecraft
+### PASS itaipu-dam-brazil-paraguay-energy-diplomacy-1973-1984
+- titulo: The Itaipu Dam: Brazil, Paraguay and Energy Diplomacy, 1973-1984
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/garamantian-foggara-irrigation-fezzan-sahara/
+- url: https://andradepsa.github.io/dragonfly-history/articles/itaipu-dam-brazil-paraguay-energy-diplomacy-1973-1984/
 - erro: nenhum
 
-### PASS nabataean-cisterns-dams-pipelines-petra-water
-- titulo: Stored Rain and Caravan Power: Nabataean Cisterns, Dams and Pipelines at Petra
+### PASS proalcool-ethanol-programme-sugarcane-oil-shock-brazil-1975-1985
+- titulo: Proalcool in Brazil: Sugarcane Ethanol After the Oil Shock, 1975-1985
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/nabataean-cisterns-dams-pipelines-petra-water/
+- url: https://andradepsa.github.io/dragonfly-history/articles/proalcool-ethanol-programme-sugarcane-oil-shock-brazil-1975-1985/
 - erro: nenhum
 
-### PASS radon-testing-english-home-kits-ventilation-action-levels
-- titulo: Radon Testing in English: Home Kits, Ventilation and Action Levels
+### PASS regency-period-brazil-regents-revolts-1831-1840
+- titulo: The Regency Period in Brazil: Regents, Revolts and a Child Emperor, 1831-1840
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/regency-period-brazil-regents-revolts-1831-1840/
+- erro: nenhum
+
+### PASS csn-steel-privatisation-industrial-policy-brazil-1993
+- titulo: Privatising CSN Steel in Brazil: Industrial Policy and Volta Redonda, 1993
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/csn-steel-privatisation-industrial-policy-brazil-1993/
+- erro: nenhum
+
+### PASS marginalia-as-co-authorship-readers-annotations-and-the-second-life
+- titulo: Marginalia as Co-authorship and the Second Life of Printed Poems
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/marginalia-as-co-authorship-readers-annotations-and-the-second-life/
+- erro: nenhum
+
+### PASS deprecation-as-design-how-apis-age-break-and-teach-their-users-to
+- titulo: Deprecation as Design: How APIs Age, Break, and Teach Their Users to Migrate
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/deprecation-as-design-how-apis-age-break-and-teach-their-users-to/
+- erro: nenhum
+
+### PASS the-save-file-as-autobiography-player-traces-memory-cards-and-the
+- titulo: The Save File as Autobiography: Player Traces, Memory Cards, and the Ethics of Reading Play Data
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/the-save-file-as-autobiography-player-traces-memory-cards-and-the/
+- erro: nenhum
+
+### PASS e-scooter-hire-english-riding-zones-helmets-parking-penalties
+- titulo: E-Scooter Hire English: Riding Zones, Helmets and Parking Penalties
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/radon-testing-english-home-kits-ventilation-action-levels/
+- url: https://andradepsa.github.io/dragonfly-english/articles/e-scooter-hire-english-riding-zones-helmets-parking-penalties/
 - erro: nenhum
 
-### PASS lightning-safety-english-outdoor-events-suspension-resumption
-- titulo: Lightning Safety in English: Suspending and Resuming Outdoor Events
+### PASS souvenir-shop-english-fragile-wrapping-tax-free-receipts
+- titulo: Souvenir Shop English: Fragile Wrapping, Gifts and Tax-Free Receipts
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/lightning-safety-english-outdoor-events-suspension-resumption/
+- url: https://andradepsa.github.io/dragonfly-english/articles/souvenir-shop-english-fragile-wrapping-tax-free-receipts/
 - erro: nenhum
 
-### PASS child-benefit-claims-online-english-eligibility-renewals-overpayments
-- titulo: Claiming Child Benefit Online in English: Eligibility, Renewals and Overpayments
+### PASS airport-lounge-english-entry-showers-departure-calls
+- titulo: Airport Lounge English: Entry Rules, Showers and Departure Calls
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/child-benefit-claims-online-english-eligibility-renewals-overpayments/
+- url: https://andradepsa.github.io/dragonfly-english/articles/airport-lounge-english-entry-showers-departure-calls/
 - erro: nenhum
 
-### PASS online-birth-registration-english-certificates-corrections-registrar-appointments
-- titulo: Registering a Birth Online in English: Certificates, Corrections and Registrar Appointments
+### PASS currency-exchange-counter-english-rates-commission-identification
+- titulo: Currency Exchange Counter English: Rates, Commission and Identification Checks
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/online-birth-registration-english-certificates-corrections-registrar-appointments/
+- url: https://andradepsa.github.io/dragonfly-english/articles/currency-exchange-counter-english-rates-commission-identification/
 - erro: nenhum
 
-### PASS caucasus-mud-volcanoes-and-badland-gullies-near-gobustan
-- titulo: Caucasus mud volcanoes and badland gullies near Gobustan
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/caucasus-mud-volcanoes-and-badland-gullies-near-gobustan/
-- erro: nenhum
-
-### PASS budget-variance-explanations-english-forecasts-assumptions-corrective-actions
-- titulo: Budget Variance Explanations in English: Forecasts, Assumptions and Corrective Actions
+### PASS consulate-assistance-english-lost-passport-emergency-document
+- titulo: Consulate Assistance in English: Lost Passports and Emergency Travel Documents
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/budget-variance-explanations-english-forecasts-assumptions-corrective-actions/
+- url: https://andradepsa.github.io/dragonfly-english/articles/consulate-assistance-english-lost-passport-emergency-document/
 - erro: nenhum
 
-### PASS motorway-toll-plaza-english-payment-lanes-receipts
-- titulo: Motorway Toll Plaza English: Payment Lanes, Receipts and Wrong-Lane Help
+### PASS cable-car-gondola-english-wind-closures-summit-queues
+- titulo: Cable Car and Gondola English: Wind Closures, Summit Queues and Last Descents
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/motorway-toll-plaza-english-payment-lanes-receipts/
+- url: https://andradepsa.github.io/dragonfly-english/articles/cable-car-gondola-english-wind-closures-summit-queues/
 - erro: nenhum
 
-### PASS degola-credential-verification-congress-elections-brazil-1894-1930
-- titulo: Degola and Credential Verification: Congress Certifying Elections in Brazil, 1894-1930
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/degola-credential-verification-congress-elections-brazil-1894-1930/
+### PASS conference-panel-chairing-english-introductions-timing-questions
+- titulo: Conference Panel Chairing in English: Introductions, Timing and Audience Questions
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/conference-panel-chairing-english-introductions-timing-questions/
 - erro: nenhum
 
-### PASS amnesty-law-1979-exiles-return-impunity-brazil
-- titulo: The 1979 Amnesty Law in Brazil: Returning Exiles, Political Opening and Impunity
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/amnesty-law-1979-exiles-return-impunity-brazil/
-- erro: nenhum
-
-### PASS cabanagem-revolt-para-amazon-popular-rule-1835-1840
-- titulo: The Cabanagem in Para, 1835-1840: Amazonian Rebellion and the Fragility of Imperial Rule
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/cabanagem-revolt-para-amazon-popular-rule-1835-1840/
-- erro: nenhum
-
-### PASS praieira-revolt-pernambuco-liberals-popular-politics-1848-1850
-- titulo: The Praieira Revolt in Pernambuco, 1848-1850: Liberals, Artisans and Popular Politics
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/praieira-revolt-pernambuco-liberals-popular-politics-1848-1850/
-- erro: nenhum
-
-### PASS torres-strait-seagrass-meadows-and-dugong-grazing-trails-near-thursday-island
-- titulo: Torres Strait seagrass meadows and dugong grazing trails near Thursday Island
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/torres-strait-seagrass-meadows-and-dugong-grazing-trails-near-thursday-island/
+### PASS external-examiner-reports-english-standards-comparability
+- titulo: External Examiner Reports in English: Standards, Comparability and Programme Judgement
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/external-examiner-reports-english-standards-comparability/
 - erro: nenhum
