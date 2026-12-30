@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 26536,
+  "catalog_total": 26538,
   "checked_total": 24472,
-  "failed": 17951,
-  "passed": 6521,
-  "remaining_never_checked": 2064,
-  "updated_at": "2026-12-30T09:35:27Z"
+  "failed": 17926,
+  "passed": 6546,
+  "remaining_never_checked": 2066,
+  "updated_at": "2026-12-30T09:50:16Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -21936,15 +21936,12 @@
   },
   "arxiv-ginsparg-preprint-physics-communication-1991-2010": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/arxiv-ginsparg-preprint-physics-communication-1991-2010/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T09:50:16Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/arxiv-ginsparg-preprint-physics-communication-1991-2010/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/arxiv-ginsparg-preprint-physics-communication-1991-2010/"
-   ],
+   "errors": [],
    "fingerprint": "dceb52fa15b0d2dc",
    "published_at": "2026-12-23T20:19:34Z",
-   "status": "fail",
+   "status": "pass",
    "title": "arXiv and Ginsparg: Preprints and the Transformation of Physics Communication, 1991-2010"
   },
   "arzela-ascoli-compactness-in-spaces-of-continuous-maps": {
@@ -32593,15 +32590,12 @@
   },
   "beilinson-conjectures-and-special-l-values-at-integer-points": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/beilinson-conjectures-and-special-l-values-at-integer-points/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T09:50:16Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/beilinson-conjectures-and-special-l-values-at-integer-points/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/beilinson-conjectures-and-special-l-values-at-integer-points/"
-   ],
+   "errors": [],
    "fingerprint": "0a6cbf47e94272c0",
    "published_at": "2026-12-23T20:24:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Beilinson conjectures and special L values at integer points"
   },
   "beira-mozambique-pitch-cyclone-radio-warnings": {
@@ -33679,15 +33673,12 @@
   },
   "berkeley-cyclotron-lawrence-accelerators-big-science-1929-1945": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/berkeley-cyclotron-lawrence-accelerators-big-science-1929-1945/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T09:50:16Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/berkeley-cyclotron-lawrence-accelerators-big-science-1929-1945/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/berkeley-cyclotron-lawrence-accelerators-big-science-1929-1945/"
-   ],
+   "errors": [],
    "fingerprint": "ce5d0d611ab73ecb",
    "published_at": "2026-12-23T20:17:15Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Berkeley Cyclotron: Lawrence, Accelerators and the Making of Big Science, 1929-1945"
   },
   "berkeley-esse-percipi-common-sense": {
@@ -36363,15 +36354,12 @@
   },
   "birman-exact-sequence-and-point-pushing-maps-on-surfaces": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/birman-exact-sequence-and-point-pushing-maps-on-surfaces/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T09:50:16Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/birman-exact-sequence-and-point-pushing-maps-on-surfaces/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/birman-exact-sequence-and-point-pushing-maps-on-surfaces/"
-   ],
+   "errors": [],
    "fingerprint": "04d3ed1d3ec263bd",
    "published_at": "2026-12-23T20:16:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Birman exact sequence and point pushing maps on surfaces"
   },
   "birth-announcement-genre-welcome-baby-portuguese": {
@@ -37607,15 +37595,12 @@
   },
   "bloch-kato-exponential-maps-and-tamagawa-number-conjectures": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/bloch-kato-exponential-maps-and-tamagawa-number-conjectures/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T09:50:16Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/bloch-kato-exponential-maps-and-tamagawa-number-conjectures/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/bloch-kato-exponential-maps-and-tamagawa-number-conjectures/"
-   ],
+   "errors": [],
    "fingerprint": "3bc0d19b010eca37",
    "published_at": "2026-12-23T20:25:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bloch Kato exponential maps and Tamagawa number conjectures"
   },
   "bloch-oscillations-superlattice-frequency-amplitude-wannier-stark-localization": {
@@ -40408,15 +40393,12 @@
   },
   "borel-regulator-maps-and-k-groups-of-number-rings": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/borel-regulator-maps-and-k-groups-of-number-rings/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T09:50:16Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/borel-regulator-maps-and-k-groups-of-number-rings/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/borel-regulator-maps-and-k-groups-of-number-rings/"
-   ],
+   "errors": [],
    "fingerprint": "01e5c03e16863f5d",
    "published_at": "2026-12-23T20:23:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Borel regulator maps and K groups of number rings"
   },
   "borg-marchenko-uniqueness-theorem-for-sturm-liouville-operators": {
@@ -55513,15 +55495,12 @@
   },
   "chair-caners-empalhadores-rattan-seats-workshops-brazil-1850-1960": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/chair-caners-empalhadores-rattan-seats-workshops-brazil-1850-1960/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T09:50:16Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/chair-caners-empalhadores-rattan-seats-workshops-brazil-1850-1960/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/chair-caners-empalhadores-rattan-seats-workshops-brazil-1850-1960/"
-   ],
+   "errors": [],
    "fingerprint": "cd07e2183250985c",
    "published_at": "2026-12-23T20:16:02Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Chair Caners and Rattan Seats: Repair, Workshops and Domestic Furniture in Brazil, 1850-1960"
   },
   "chair-scrape-preclosing-visit-portuguese": {
@@ -92369,15 +92348,12 @@
   },
   "drosophila-fly-room-morgan-genetics-columbia-1908-1935": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/drosophila-fly-room-morgan-genetics-columbia-1908-1935/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T09:50:16Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/drosophila-fly-room-morgan-genetics-columbia-1908-1935/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/drosophila-fly-room-morgan-genetics-columbia-1908-1935/"
-   ],
+   "errors": [],
    "fingerprint": "c3858e55a51d9604",
    "published_at": "2026-12-23T20:17:03Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Drosophila Fly Room: Morgan, Mutation and Genetics at Columbia, 1908-1935"
   },
   "drosophila-melanogaster-circadian-clock-period-timeless-cryptochrome-coupled-neurons": {
@@ -109417,15 +109393,12 @@
   },
   "farrell-jones-assembly-and-baum-connes-conjecture-computations": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/farrell-jones-assembly-and-baum-connes-conjecture-computations/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T09:50:16Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/farrell-jones-assembly-and-baum-connes-conjecture-computations/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/farrell-jones-assembly-and-baum-connes-conjecture-computations/"
-   ],
+   "errors": [],
    "fingerprint": "f6b1010ad1f1d238",
    "published_at": "2026-12-23T20:21:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Farrell Jones assembly and Baum Connes conjecture computations"
   },
   "farrier-trims-hooves-fitting-shoes-farm-horse": {
@@ -111825,15 +111798,12 @@
   },
   "fibre-optics-kao-glass-transparency-telecommunications-1966-1988": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/fibre-optics-kao-glass-transparency-telecommunications-1966-1988/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T09:50:16Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/fibre-optics-kao-glass-transparency-telecommunications-1966-1988/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/fibre-optics-kao-glass-transparency-telecommunications-1966-1988/"
-   ],
+   "errors": [],
    "fingerprint": "e1e08eb971aacbeb",
    "published_at": "2026-12-23T20:18:13Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Fibre Optics and Kao: Glass Transparency and the Telecommunications Revolution, 1966-1988"
   },
   "fibre-rich-breakfasts-morning-glucose-satiety-review": {
@@ -115444,15 +115414,12 @@
   },
   "fontaine-mazur-geometry-and-p-adic-galois-representations": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/fontaine-mazur-geometry-and-p-adic-galois-representations/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T09:50:16Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/fontaine-mazur-geometry-and-p-adic-galois-representations/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/fontaine-mazur-geometry-and-p-adic-galois-representations/"
-   ],
+   "errors": [],
    "fingerprint": "7d1bc1737c452dcb",
    "published_at": "2026-12-23T20:26:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Fontaine Mazur geometry and p adic Galois representations"
   },
   "food-bank-parcel-labels-and-the-dietary-codes-volunteers-read-at-speed": {
@@ -116981,15 +116948,12 @@
   },
   "fortran-backus-compiler-scientific-computing-1954-1966": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/fortran-backus-compiler-scientific-computing-1954-1966/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T09:50:16Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/fortran-backus-compiler-scientific-computing-1954-1966/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/fortran-backus-compiler-scientific-computing-1954-1966/"
-   ],
+   "errors": [],
    "fingerprint": "a2096d90a68db904",
    "published_at": "2026-12-23T20:19:17Z",
-   "status": "fail",
+   "status": "pass",
    "title": "FORTRAN and Backus: The Compiler and Scientific Computing, 1954-1966"
   },
   "fortune-teller-yellow-mercedes-macabea-ending-review": {
@@ -128365,15 +128329,12 @@
   },
   "graph-colouring-heuristics-for-examination-seating-plans-under-distancing-rules": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/graph-colouring-heuristics-for-examination-seating-plans-under-distancing-rules/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T09:50:16Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/graph-colouring-heuristics-for-examination-seating-plans-under-distancing-rules/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/graph-colouring-heuristics-for-examination-seating-plans-under-distancing-rules/"
-   ],
+   "errors": [],
    "fingerprint": "866a87fc9e7f4dee",
    "published_at": "2026-12-23T20:18:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Graph colouring heuristics for examination seating plans under distancing rules"
   },
   "graph-colouring-register-allocation-for-weather-balloon-payload-firmware-compilers": {
@@ -150984,15 +150945,12 @@
   },
   "jodrell-bank-lovell-radio-astronomy-telescope-1945-1960": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/jodrell-bank-lovell-radio-astronomy-telescope-1945-1960/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T09:50:16Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/jodrell-bank-lovell-radio-astronomy-telescope-1945-1960/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/jodrell-bank-lovell-radio-astronomy-telescope-1945-1960/"
-   ],
+   "errors": [],
    "fingerprint": "4fd60675fe1736bb",
    "published_at": "2026-12-23T20:17:27Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Jodrell Bank and Lovell: Radio Astronomy, Wartime Radar and a Giant Telescope, 1945-1960"
   },
   "joe-kavalier-drawing-an-escapist-who-slips-every-chain": {
@@ -155385,15 +155343,12 @@
   },
   "kontsevich-graph-homology-and-stable-cohomology-of-automorphism-groups": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/kontsevich-graph-homology-and-stable-cohomology-of-automorphism-groups/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T09:50:16Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/kontsevich-graph-homology-and-stable-cohomology-of-automorphism-groups/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/kontsevich-graph-homology-and-stable-cohomology-of-automorphism-groups/"
-   ],
+   "errors": [],
    "fingerprint": "1b06022e0ef151b2",
    "published_at": "2026-12-23T20:18:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Kontsevich graph homology and stable cohomology of automorphism groups"
   },
   "koppen-geiger-climate-classification-five-major-classes-thirty-subclasses-threshold-census": {
@@ -180602,15 +180557,12 @@
   },
   "morita-traces-and-johnson-cokernel-computations-for-torelli-groups": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/morita-traces-and-johnson-cokernel-computations-for-torelli-groups/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T09:50:16Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/morita-traces-and-johnson-cokernel-computations-for-torelli-groups/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/morita-traces-and-johnson-cokernel-computations-for-torelli-groups/"
-   ],
+   "errors": [],
    "fingerprint": "566588871cee7be0",
    "published_at": "2026-12-23T20:17:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Morita traces and Johnson cokernel computations for Torelli groups"
   },
   "morizot-ways-of-being-alive-tracking-and-diplomacy-with-living": {
@@ -189814,15 +189766,12 @@
   },
   "novikov-conjecture-and-higher-signatures-under-homotopy-equivalence": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/novikov-conjecture-and-higher-signatures-under-homotopy-equivalence/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T09:50:16Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/novikov-conjecture-and-higher-signatures-under-homotopy-equivalence/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/novikov-conjecture-and-higher-signatures-under-homotopy-equivalence/"
-   ],
+   "errors": [],
    "fingerprint": "454b3349653b3bf3",
    "published_at": "2026-12-23T20:22:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Novikov conjecture and higher signatures under homotopy equivalence"
   },
   "novikov-criterion-and-uniform-integrability-of-exponential-local-martingales": {
@@ -191182,15 +191131,12 @@
   },
   "ocean-drilling-glomar-challenger-plate-tectonics-1968-1983": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/ocean-drilling-glomar-challenger-plate-tectonics-1968-1983/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T09:50:16Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/ocean-drilling-glomar-challenger-plate-tectonics-1968-1983/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/ocean-drilling-glomar-challenger-plate-tectonics-1968-1983/"
-   ],
+   "errors": [],
    "fingerprint": "b1d8387c072de7d3",
    "published_at": "2026-12-23T20:19:50Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Ocean Drilling and Glomar Challenger: Sediments, Ages and Plate Tectonics, 1968-1983"
   },
   "ocean-heat-uptake-climate-inventory": {
@@ -200819,15 +200765,12 @@
   },
   "pcr-mullis-amplification-molecular-biology-1983-1993": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/pcr-mullis-amplification-molecular-biology-1983-1993/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T09:50:16Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/pcr-mullis-amplification-molecular-biology-1983-1993/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/pcr-mullis-amplification-molecular-biology-1983-1993/"
-   ],
+   "errors": [],
    "fingerprint": "c812109c2541011a",
    "published_at": "2026-12-23T20:20:06Z",
-   "status": "fail",
+   "status": "pass",
    "title": "PCR and Mullis: Amplifying DNA and Remaking Molecular Biology, 1983-1993"
   },
   "pcsk9-ldl-receptor-degradation-cholesterol-clearance": {
@@ -220072,15 +220015,12 @@
   },
   "quillen-plus-construction-and-algebraic-k-theory-of-rings": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/quillen-plus-construction-and-algebraic-k-theory-of-rings/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T09:50:16Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/quillen-plus-construction-and-algebraic-k-theory-of-rings/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/quillen-plus-construction-and-algebraic-k-theory-of-rings/"
-   ],
+   "errors": [],
    "fingerprint": "a5ae9c4f61b64809",
    "published_at": "2026-12-23T20:19:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Quillen plus construction and algebraic K theory of rings"
   },
   "quilombo-elders-recite-boundary-trees-to-surveyors-mapping-the-titled-territory": {
@@ -235531,15 +235471,12 @@
   },
   "sacristans-sacristaes-parish-churches-ritual-labour-brazil-1800-1960": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/sacristans-sacristaes-parish-churches-ritual-labour-brazil-1800-1960/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T09:50:16Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/sacristans-sacristaes-parish-churches-ritual-labour-brazil-1800-1960/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/sacristans-sacristaes-parish-churches-ritual-labour-brazil-1800-1960/"
-   ],
+   "errors": [],
    "fingerprint": "57575b764449c37b",
    "published_at": "2026-12-23T20:16:40Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sacristans and Parish Churches: Ritual Labour, Keys and Devotion in Brazil, 1800-1960"
   },
   "saddlers-harness-makers-horses-roads-brazil-1850-1960": {
@@ -273850,15 +273787,12 @@
   },
   "thread-pool-sizing-for-image-thumbnail-workers-in-a-school-photo-service": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/thread-pool-sizing-for-image-thumbnail-workers-in-a-school-photo-service/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T09:50:16Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/thread-pool-sizing-for-image-thumbnail-workers-in-a-school-photo-service/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/thread-pool-sizing-for-image-thumbnail-workers-in-a-school-photo-service/"
-   ],
+   "errors": [],
    "fingerprint": "baf0fdb663636704",
    "published_at": "2026-12-23T20:22:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Thread pool sizing for image thumbnail workers in a school photo service"
   },
   "threading-a-needle-using-a-wire-needle-threader-tool": {
@@ -274804,15 +274738,12 @@
   },
   "tile-makers-telheiros-clay-roofs-kilns-brazil-1800-1970": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/tile-makers-telheiros-clay-roofs-kilns-brazil-1800-1970/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T09:50:16Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/tile-makers-telheiros-clay-roofs-kilns-brazil-1800-1970/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/tile-makers-telheiros-clay-roofs-kilns-brazil-1800-1970/"
-   ],
+   "errors": [],
    "fingerprint": "658fa04bb17d124c",
    "published_at": "2026-12-23T20:16:13Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Tile Makers and Clay Roofs: Kilns, Moulds and Townscapes in Brazil, 1800-1970"
   },
   "tiling-a-kitchen-splashback-with-spacers-and-powdered-adhesive": {
@@ -289678,15 +289609,12 @@
   },
   "waldhausen-nil-terms-and-assembly-maps-in-controlled-topology": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/waldhausen-nil-terms-and-assembly-maps-in-controlled-topology/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T09:50:16Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/waldhausen-nil-terms-and-assembly-maps-in-controlled-topology/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/waldhausen-nil-terms-and-assembly-maps-in-controlled-topology/"
-   ],
+   "errors": [],
    "fingerprint": "99d9cea4e3a24a0c",
    "published_at": "2026-12-23T20:20:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Waldhausen Nil terms and assembly maps in controlled topology"
   },
   "waldron-judicial-review-rights-disagreement-legislative-authority": {
@@ -296647,15 +296575,12 @@
   },
   "xerography-carlson-haloid-photocopying-office-1938-1960": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/xerography-carlson-haloid-photocopying-office-1938-1960/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T09:50:16Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/xerography-carlson-haloid-photocopying-office-1938-1960/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/xerography-carlson-haloid-photocopying-office-1938-1960/"
-   ],
+   "errors": [],
    "fingerprint": "c6cc0ae19d7dd7b3",
    "published_at": "2026-12-23T20:17:45Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Xerography and the Photocopier: Carlson, Haloid and the Office, 1938-1960"
   },
   "xerophyta-viscosa-seed-programme-leaf-desiccation-raffinose-lea-repair": {
