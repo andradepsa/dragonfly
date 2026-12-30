@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 26902,
+  "catalog_total": 26909,
   "checked_total": 24472,
-  "failed": 17401,
-  "passed": 7071,
-  "remaining_never_checked": 2430,
-  "updated_at": "2026-12-30T21:02:31Z"
+  "failed": 17376,
+  "passed": 7096,
+  "remaining_never_checked": 2437,
+  "updated_at": "2026-12-30T21:30:28Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -23625,15 +23625,12 @@
   },
   "atlantic-charter-1941-allied-war-aims-self-determination": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/atlantic-charter-1941-allied-war-aims-self-determination/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T21:30:28Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/atlantic-charter-1941-allied-war-aims-self-determination/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/atlantic-charter-1941-allied-war-aims-self-determination/"
-   ],
+   "errors": [],
    "fingerprint": "9116735d40e78197",
    "published_at": "2026-12-23T16:22:22Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Atlantic Charter of 1941: Allied War Aims and Self-Determination"
   },
   "atlantic-cod-cold-shelf-fisheries-fecundity-and-stock-collapse": {
@@ -25473,15 +25470,12 @@
   },
   "automotive-assembly-lines-english-torque-traceability-rework-tags": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/automotive-assembly-lines-english-torque-traceability-rework-tags/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T21:30:28Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/automotive-assembly-lines-english-torque-traceability-rework-tags/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/automotive-assembly-lines-english-torque-traceability-rework-tags/"
-   ],
+   "errors": [],
    "fingerprint": "89be8284c38ae182",
    "published_at": "2026-12-23T16:31:01Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Automotive Assembly Lines in English: Torque Traceability and Rework Tags"
   },
   "autonomic-nervous-system-sympathetic-parasympathetic-balance": {
@@ -32391,15 +32385,12 @@
   },
   "befriending-telephone-service-english-lonely-older-callers": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/befriending-telephone-service-english-lonely-older-callers/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T21:30:28Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/befriending-telephone-service-english-lonely-older-callers/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/befriending-telephone-service-english-lonely-older-callers/"
-   ],
+   "errors": [],
    "fingerprint": "38a2a6dac9d35169",
    "published_at": "2026-12-23T16:16:19Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Befriending Telephone Service English: Weekly Calls, Boundaries and Noticing Change"
   },
   "begging-ordinances-poverty-criminalization-speech": {
@@ -33427,15 +33418,12 @@
   },
   "bereavement-support-group-english-listening-ground-rules-silence": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/bereavement-support-group-english-listening-ground-rules-silence/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T21:30:28Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/bereavement-support-group-english-listening-ground-rules-silence/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/bereavement-support-group-english-listening-ground-rules-silence/"
-   ],
+   "errors": [],
    "fingerprint": "5aacc00bd1c92f1e",
    "published_at": "2026-12-23T16:16:02Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bereavement Support Group English: Listening Skills, Ground Rules and Comfortable Silence"
   },
   "bergamota-mexerica-tangerina-citrus": {
@@ -72928,15 +72916,12 @@
   },
   "conversion-office-gold-exchange-brazil-1906-1914-currency-stabilisation": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/conversion-office-gold-exchange-brazil-1906-1914-currency-stabilisation/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T21:30:28Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/conversion-office-gold-exchange-brazil-1906-1914-currency-stabilisation/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/conversion-office-gold-exchange-brazil-1906-1914-currency-stabilisation/"
-   ],
+   "errors": [],
    "fingerprint": "099500b8070650c7",
    "published_at": "2026-12-23T16:20:37Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Conversion Office and Gold Exchange in Brazil, 1906-1914: Currency Stabilisation"
   },
   "conversion-therapy-faith-sexuality-harm": {
@@ -101723,15 +101708,12 @@
   },
   "engraxates-shoeshine-boys-city-streets-brazil-1900-1970": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/engraxates-shoeshine-boys-city-streets-brazil-1900-1970/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T21:30:28Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/engraxates-shoeshine-boys-city-streets-brazil-1900-1970/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/engraxates-shoeshine-boys-city-streets-brazil-1900-1970/"
-   ],
+   "errors": [],
    "fingerprint": "94db1ca60df42166",
    "published_at": "2026-12-23T16:25:37Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Engraxates on City Streets: Shoeshine Boys, Respectability and Street Childhood"
   },
   "enhalus-acoroides-tape-seagrass-mangrove-estuaries-asia": {
@@ -106755,15 +106737,12 @@
   },
   "external-debt-moratorium-brazil-1982-1987-creditor-negotiations": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/external-debt-moratorium-brazil-1982-1987-creditor-negotiations/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T21:30:28Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/external-debt-moratorium-brazil-1982-1987-creditor-negotiations/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/external-debt-moratorium-brazil-1982-1987-creditor-negotiations/"
-   ],
+   "errors": [],
    "fingerprint": "af1bb3cf9de6f07a",
    "published_at": "2026-12-23T16:21:58Z",
-   "status": "fail",
+   "status": "pass",
    "title": "External Debt and Moratorium in Brazil, 1982-1987: Creditor Negotiations"
   },
   "external-examiner-reports-english-standards-comparability": {
@@ -119131,15 +119110,12 @@
   },
   "funding-loan-1898-brazilian-debt-rothschild-austerity-currency": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/funding-loan-1898-brazilian-debt-rothschild-austerity-currency/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T21:30:28Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/funding-loan-1898-brazilian-debt-rothschild-austerity-currency/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/funding-loan-1898-brazilian-debt-rothschild-austerity-currency/"
-   ],
+   "errors": [],
    "fingerprint": "a224413971153ec5",
    "published_at": "2026-12-23T16:20:28Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Funding Loan of 1898: Brazilian Debt, Rothschild Credit and Austerity"
   },
   "funds-of-knowledge-moll-family-stories": {
@@ -121364,15 +121340,12 @@
   },
   "gas-leak-evacuation-english-tenants-meter-isolation-ventilation": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/gas-leak-evacuation-english-tenants-meter-isolation-ventilation/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T21:30:28Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/gas-leak-evacuation-english-tenants-meter-isolation-ventilation/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/gas-leak-evacuation-english-tenants-meter-isolation-ventilation/"
-   ],
+   "errors": [],
    "fingerprint": "98c0bc3b41f0833a",
    "published_at": "2026-12-23T16:16:53Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Gas Leak Evacuation English for Tenants: Meter Isolation, Ventilation and Safe Re-Entry"
   },
   "gas-lighting-rio-de-janeiro-maua-concession-1854-1880": {
@@ -126062,15 +126035,12 @@
   },
   "golden-law-1888-abolition-compensation-landowners-brazil": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/golden-law-1888-abolition-compensation-landowners-brazil/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T21:30:28Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/golden-law-1888-abolition-compensation-landowners-brazil/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/golden-law-1888-abolition-compensation-landowners-brazil/"
-   ],
+   "errors": [],
    "fingerprint": "d9fdf9897c76fc17",
    "published_at": "2026-12-23T16:20:57Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Golden Law of 1888: Abolition Without Compensation and the Fall of the Monarchy"
   },
   "golden-lion-tamarin-family-groups-fragments-reintroduction": {
@@ -126378,15 +126348,12 @@
   },
   "good-friday-agreement-1998-northern-ireland-power-sharing-decommissioning": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/good-friday-agreement-1998-northern-ireland-power-sharing-decommissioning/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T21:30:28Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/good-friday-agreement-1998-northern-ireland-power-sharing-decommissioning/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/good-friday-agreement-1998-northern-ireland-power-sharing-decommissioning/"
-   ],
+   "errors": [],
    "fingerprint": "5c08b589c2c19444",
    "published_at": "2026-12-23T16:24:02Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Good Friday Agreement of 1998: Power-Sharing and Decommissioning in Northern Ireland"
   },
   "google-earth-engine-planetary-computation": {
@@ -146151,15 +146118,12 @@
   },
   "instruction-113-foreign-capital-industrialisation-brazil-1955-1961": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/instruction-113-foreign-capital-industrialisation-brazil-1955-1961/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T21:30:28Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/instruction-113-foreign-capital-industrialisation-brazil-1955-1961/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/instruction-113-foreign-capital-industrialisation-brazil-1955-1961/"
-   ],
+   "errors": [],
    "fingerprint": "57a66ccfdd74fd35",
    "published_at": "2026-12-23T16:21:37Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Instruction 113 and Foreign Capital: Industrialisation in Brazil, 1955-1961"
   },
   "instruction-cache-thrashing-in-a-handheld-game-console-emulator-core": {
@@ -149532,15 +149496,12 @@
   },
   "jangadeiros-raft-fishermen-ceara-coast-brazil-1880-1970": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/jangadeiros-raft-fishermen-ceara-coast-brazil-1880-1970/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T21:30:28Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/jangadeiros-raft-fishermen-ceara-coast-brazil-1880-1970/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/jangadeiros-raft-fishermen-ceara-coast-brazil-1880-1970/"
-   ],
+   "errors": [],
    "fingerprint": "5963394a24d03b23",
    "published_at": "2026-12-23T16:24:20Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Jangadeiros of the Ceara Coast: Raft Fishermen, Sail and Abolition Memory"
   },
   "janie-crawford-beneath-a-blossoming-pear-tree-in-a-novel-by-zora-neale-hurston": {
@@ -157598,15 +157559,12 @@
   },
   "lavadeiras-washerwomen-rivers-urban-brazil-1850-1960": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/lavadeiras-washerwomen-rivers-urban-brazil-1850-1960/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T21:30:28Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/lavadeiras-washerwomen-rivers-urban-brazil-1850-1960/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/lavadeiras-washerwomen-rivers-urban-brazil-1850-1960/"
-   ],
+   "errors": [],
    "fingerprint": "33ad40a9d507be87",
    "published_at": "2026-12-23T16:25:18Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Lavadeiras at Rivers and Fountains: Washerwomen, Linen and Urban Labour"
   },
   "lavei-as-maos-definite-article-body-parts-inalienable-possession-portuguese": {
@@ -170744,15 +170702,12 @@
   },
   "mascates-itinerant-peddlers-interior-brazil-1850-1950": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/mascates-itinerant-peddlers-interior-brazil-1850-1950/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T21:30:28Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/mascates-itinerant-peddlers-interior-brazil-1850-1950/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/mascates-itinerant-peddlers-interior-brazil-1850-1950/"
-   ],
+   "errors": [],
    "fingerprint": "3ddf2510fa08d280",
    "published_at": "2026-12-23T16:24:37Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Mascates on Interior Roads: Itinerant Peddlers, Credit and Household Goods"
   },
   "mascot-eyes-prize-promises-english-cereal-box-child-height": {
@@ -177320,15 +177275,12 @@
   },
   "missing-child-supermarket-english-announcements-search-coordination": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/missing-child-supermarket-english-announcements-search-coordination/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T21:30:28Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/missing-child-supermarket-english-announcements-search-coordination/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/missing-child-supermarket-english-announcements-search-coordination/"
-   ],
+   "errors": [],
    "fingerprint": "4275d3453b535a3d",
    "published_at": "2026-12-23T16:17:11Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Missing Child Supermarket English: Announcements, Search Coordination and Reunion Checks"
   },
   "missing-closing-parenthesis-stopping-school-program-runs": {
@@ -180524,15 +180476,12 @@
   },
   "mountain-rescue-callout-english-casualty-location-grid-references": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/mountain-rescue-callout-english-casualty-location-grid-references/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T21:30:28Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/mountain-rescue-callout-english-casualty-location-grid-references/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/mountain-rescue-callout-english-casualty-location-grid-references/"
-   ],
+   "errors": [],
    "fingerprint": "b9f7b623d262b909",
    "published_at": "2026-12-23T16:16:36Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Mountain Rescue Callout English: Casualty Location, Grid References and Team Briefings"
   },
   "mountain-rescue-callout-logs-and-the-grid-references-repeated-over-radio": {
@@ -187007,15 +186956,12 @@
   },
   "night-shelter-welcome-desk-english-bed-allocation-safeguarding": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/night-shelter-welcome-desk-english-bed-allocation-safeguarding/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T21:30:28Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/night-shelter-welcome-desk-english-bed-allocation-safeguarding/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/night-shelter-welcome-desk-english-bed-allocation-safeguarding/"
-   ],
+   "errors": [],
    "fingerprint": "d377765635dbb475",
    "published_at": "2026-12-23T16:15:43Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Night Shelter Welcome Desk English: Bed Allocation, House Rules and Safeguarding Conversations"
   },
   "night-shift-nurses-hospital-time-sociology-review": {
@@ -194472,15 +194418,12 @@
   },
   "oslo-accords-1993-israeli-palestinian-recognition-interim-self-government": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/oslo-accords-1993-israeli-palestinian-recognition-interim-self-government/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T21:30:28Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/oslo-accords-1993-israeli-palestinian-recognition-interim-self-government/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/oslo-accords-1993-israeli-palestinian-recognition-interim-self-government/"
-   ],
+   "errors": [],
    "fingerprint": "67f88963082cc802",
    "published_at": "2026-12-23T16:23:45Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Oslo Accords of 1993: Mutual Recognition and Interim Self-Government"
   },
   "oslo-fjord-urban-waterfront": {
@@ -198389,15 +198332,12 @@
   },
   "parteiras-rural-midwives-childbirth-brazil-1880-1970": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/parteiras-rural-midwives-childbirth-brazil-1880-1970/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T21:30:28Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/parteiras-rural-midwives-childbirth-brazil-1880-1970/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/parteiras-rural-midwives-childbirth-brazil-1880-1970/"
-   ],
+   "errors": [],
    "fingerprint": "e7f0c859eedc9814",
    "published_at": "2026-12-23T16:25:02Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Parteiras and Rural Childbirth: Midwives, Knowledge and Medical Authority"
   },
   "partial-differential-equations-for-optical-fibre-networks-under-computational-complexity-tradeoffs": {
@@ -233922,15 +233862,12 @@
   },
   "rwanda-unamir-1994-peacekeeping-failure-arusha-accords": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/rwanda-unamir-1994-peacekeeping-failure-arusha-accords/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T21:30:28Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/rwanda-unamir-1994-peacekeeping-failure-arusha-accords/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/rwanda-unamir-1994-peacekeeping-failure-arusha-accords/"
-   ],
+   "errors": [],
    "fingerprint": "cc55bd5bc6842a31",
    "published_at": "2026-12-23T16:22:43Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Rwanda and UNAMIR in 1994: The Arusha Accords and Peacekeeping Failure"
   },
   "rwenzori-afroalpine-bogs-and-stream-flow-above-kasese": {
@@ -285094,15 +285031,12 @@
   },
   "vessel-traffic-service-operators-english-berthing-movements-tidal-windows": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/vessel-traffic-service-operators-english-berthing-movements-tidal-windows/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T21:30:28Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/vessel-traffic-service-operators-english-berthing-movements-tidal-windows/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/vessel-traffic-service-operators-english-berthing-movements-tidal-windows/"
-   ],
+   "errors": [],
    "fingerprint": "143674558ad00a71",
    "published_at": "2026-12-23T16:17:45Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Vessel Traffic Service Operators in English: Berthing Movements and Tidal Windows"
   },
   "vestibular-hair-bundles-bend-to-report-head-rotation-and-linear-acceleration": {
@@ -287051,15 +286985,12 @@
   },
   "volta-redonda-steelworks-csn-state-industry-brazil-1941-1954": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/volta-redonda-steelworks-csn-state-industry-brazil-1941-1954/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T21:30:28Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/volta-redonda-steelworks-csn-state-industry-brazil-1941-1954/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/volta-redonda-steelworks-csn-state-industry-brazil-1941-1954/"
-   ],
+   "errors": [],
    "fingerprint": "030a1b981f318378",
    "published_at": "2026-12-23T16:21:27Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Volta Redonda Steelworks: State Industry and the National Steel Company, 1941-1954"
   },
   "voltage-divider-low-voltage-sensor": {
@@ -288560,15 +288491,12 @@
   },
   "wari-roadside-storehouses-and-maize-beer-feasting-at-pikillacta": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/wari-roadside-storehouses-and-maize-beer-feasting-at-pikillacta/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T21:30:28Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/wari-roadside-storehouses-and-maize-beer-feasting-at-pikillacta/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/wari-roadside-storehouses-and-maize-beer-feasting-at-pikillacta/"
-   ],
+   "errors": [],
    "fingerprint": "fd3e39d61f3a62ed",
    "published_at": "2026-12-23T16:26:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Wari roadside storehouses and maize beer feasting at Pikillacta"
   },
   "wari-terrace-canal-turns-and-maize-store-pits-near-ayacucho": {
@@ -293055,15 +292983,12 @@
   },
   "wind-turbine-technicians-english-blade-inspection-climb-safety": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/wind-turbine-technicians-english-blade-inspection-climb-safety/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T21:30:28Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/wind-turbine-technicians-english-blade-inspection-climb-safety/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/wind-turbine-technicians-english-blade-inspection-climb-safety/"
-   ],
+   "errors": [],
    "fingerprint": "fc737a2a1874e790",
    "published_at": "2026-12-23T16:31:11Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Wind Turbine Technicians in English: Blade Inspection and Climb Safety"
   },
   "wind-turbine-wake-steering-by-yaw-misalignment-and-downstream-power": {
