@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 26961,
+  "catalog_total": 26976,
   "checked_total": 24472,
-  "failed": 17251,
-  "passed": 7221,
-  "remaining_never_checked": 2489,
-  "updated_at": "2026-12-30T23:38:52Z"
+  "failed": 17226,
+  "passed": 7246,
+  "remaining_never_checked": 2504,
+  "updated_at": "2026-12-30T23:58:29Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -6857,15 +6857,12 @@
   },
   "adaptive-sampling-intervals-for-river-level-gauges-during-flash-flood-warnings": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/adaptive-sampling-intervals-for-river-level-gauges-during-flash-flood-warnings/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T23:58:29Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/adaptive-sampling-intervals-for-river-level-gauges-during-flash-flood-warnings/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/adaptive-sampling-intervals-for-river-level-gauges-during-flash-flood-warnings/"
-   ],
+   "errors": [],
    "fingerprint": "2d3c6627eb782f94",
    "published_at": "2026-12-23T14:39:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Adaptive sampling intervals for river level gauges during sudden surge warnings"
   },
   "adar-rna-editing-adenosine-inosine-recoding": {
@@ -30896,15 +30893,12 @@
   },
   "battle-of-the-somme-1916-attrition-artillery-infantry-memory": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/battle-of-the-somme-1916-attrition-artillery-infantry-memory/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T23:58:29Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/battle-of-the-somme-1916-attrition-artillery-infantry-memory/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/battle-of-the-somme-1916-attrition-artillery-infantry-memory/"
-   ],
+   "errors": [],
    "fingerprint": "3261a34a236083b4",
    "published_at": "2026-12-23T14:43:27Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Battle of the Somme in 1916: Attrition, Artillery and Infantry under Industrial Fire"
   },
   "battle-pass-design-and-seasonal-retention-tiers-fomo-and-daily-challenges": {
@@ -36711,15 +36705,12 @@
   },
   "black-sea-anoxic-deep-water-and-mussel-beds-off-varna": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/black-sea-anoxic-deep-water-and-mussel-beds-off-varna/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T23:58:29Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/black-sea-anoxic-deep-water-and-mussel-beds-off-varna/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/black-sea-anoxic-deep-water-and-mussel-beds-off-varna/"
-   ],
+   "errors": [],
    "fingerprint": "9f59f03a8c0fb060",
    "published_at": "2026-12-23T14:34:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Black Sea anoxic deep water and mussel beds off Varna"
   },
   "black-soldier-fly-larvae-waste-conversion": {
@@ -70943,15 +70934,12 @@
   },
   "congo-crisis-1960-1965-lumumba-katanga-un-intervention": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/congo-crisis-1960-1965-lumumba-katanga-un-intervention/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T23:58:29Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/congo-crisis-1960-1965-lumumba-katanga-un-intervention/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/congo-crisis-1960-1965-lumumba-katanga-un-intervention/"
-   ],
+   "errors": [],
    "fingerprint": "23e5c0cda3fae2b1",
    "published_at": "2026-12-23T14:44:58Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Congo Crisis, 1960-1965: Lumumba, Katanga Secession and United Nations Intervention"
   },
   "congo-crisis-and-lumumba-assassination": {
@@ -99184,41 +99172,32 @@
   },
   "english-airline-cabin-crew-safety-demonstrations-meal-service-turbulence-updates": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/english-airline-cabin-crew-safety-demonstrations-meal-service-turbulence-updates/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T23:58:29Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/english-airline-cabin-crew-safety-demonstrations-meal-service-turbulence-updates/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/english-airline-cabin-crew-safety-demonstrations-meal-service-turbulence-updates/"
-   ],
+   "errors": [],
    "fingerprint": "a3d3b8d6046aafdd",
    "published_at": "2026-12-23T14:33:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "English for Airline Cabin Crew: Safety Demonstrations, Meal Service and Turbulence Updates"
   },
   "english-airport-baggage-reclaim-agents-missing-bags-damage-reports-delivery-promises": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/english-airport-baggage-reclaim-agents-missing-bags-damage-reports-delivery-promises/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T23:58:29Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/english-airport-baggage-reclaim-agents-missing-bags-damage-reports-delivery-promises/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/english-airport-baggage-reclaim-agents-missing-bags-damage-reports-delivery-promises/"
-   ],
+   "errors": [],
    "fingerprint": "8f3f258d264a63d7",
    "published_at": "2026-12-23T14:39:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "English for Airport Baggage Reclaim Agents: Missing Bags, Damage Reports and Delivery Promises"
   },
   "english-airport-security-screeners-tray-instructions-body-scans-prohibited-items": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/english-airport-security-screeners-tray-instructions-body-scans-prohibited-items/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T23:58:29Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/english-airport-security-screeners-tray-instructions-body-scans-prohibited-items/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/english-airport-security-screeners-tray-instructions-body-scans-prohibited-items/"
-   ],
+   "errors": [],
    "fingerprint": "8844e439c2dd7451",
    "published_at": "2026-12-23T14:32:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "English for Airport Security Screeners: Tray Instructions, Body Scans and Prohibited Items"
   },
   "english-although-even-though-despite-concession-contrast": {
@@ -99424,15 +99403,12 @@
   },
   "english-bus-fare-inspectors-ticket-checks-penalty-fares-calm-challenges": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/english-bus-fare-inspectors-ticket-checks-penalty-fares-calm-challenges/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T23:58:29Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/english-bus-fare-inspectors-ticket-checks-penalty-fares-calm-challenges/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/english-bus-fare-inspectors-ticket-checks-penalty-fares-calm-challenges/"
-   ],
+   "errors": [],
    "fingerprint": "3b3937da3102ffaf",
    "published_at": "2026-12-23T14:35:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "English for Bus Fare Inspectors: Ticket Checks, Penalty Fares and Calm Challenges"
   },
   "english-bus-station-announcements-delays-platforms": {
@@ -100271,15 +100247,12 @@
   },
   "english-intercity-coach-terminal-boarding-staff-departure-calls-luggage-tags-late-passengers": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/english-intercity-coach-terminal-boarding-staff-departure-calls-luggage-tags-late-passengers/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T23:58:29Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/english-intercity-coach-terminal-boarding-staff-departure-calls-luggage-tags-late-passengers/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/english-intercity-coach-terminal-boarding-staff-departure-calls-luggage-tags-late-passengers/"
-   ],
+   "errors": [],
    "fingerprint": "5a9cf9bbfc4ce720",
    "published_at": "2026-12-23T14:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "English for Intercity Coach Terminal Boarding Staff: Departure Calls, Luggage Tags and Late Passengers"
   },
   "english-interview-questions-retiring-clockmaker-tower-workshop": {
@@ -101240,15 +101213,12 @@
   },
   "english-taxi-drivers-rank-pickups-route-choices-night-fares": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/english-taxi-drivers-rank-pickups-route-choices-night-fares/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T23:58:29Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/english-taxi-drivers-rank-pickups-route-choices-night-fares/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/english-taxi-drivers-rank-pickups-route-choices-night-fares/"
-   ],
+   "errors": [],
    "fingerprint": "87716a085e52c289",
    "published_at": "2026-12-23T14:36:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "English for Taxi Drivers: Rank Pickups, Route Choices and Night Fares"
   },
   "english-taxi-rides-fares-routes-receipts": {
@@ -101361,28 +101331,22 @@
   },
   "english-train-station-information-assistants-connections-delays-platform-guidance": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/english-train-station-information-assistants-connections-delays-platform-guidance/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T23:58:29Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/english-train-station-information-assistants-connections-delays-platform-guidance/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/english-train-station-information-assistants-connections-delays-platform-guidance/"
-   ],
+   "errors": [],
    "fingerprint": "f3d41b89a76ee60e",
    "published_at": "2026-12-23T14:34:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "English for Train Station Information Assistants: Connections, Delays and Platform Guidance"
   },
   "english-tram-drivers-stop-announcements-door-safety-track-obstructions": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/english-tram-drivers-stop-announcements-door-safety-track-obstructions/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T23:58:29Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/english-tram-drivers-stop-announcements-door-safety-track-obstructions/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/english-tram-drivers-stop-announcements-door-safety-track-obstructions/"
-   ],
+   "errors": [],
    "fingerprint": "f6da5ee1e5af0497",
    "published_at": "2026-12-23T14:38:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "English for Tram Drivers: Stop Announcements, Door Safety and Track Obstructions"
   },
   "english-tshirt-slogan-clothing-market-review": {
@@ -135334,15 +135298,12 @@
   },
   "henry-ii-itinerant-justices-assizes-common-law-1166-1189": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/henry-ii-itinerant-justices-assizes-common-law-1166-1189/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T23:58:29Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/henry-ii-itinerant-justices-assizes-common-law-1166-1189/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/henry-ii-itinerant-justices-assizes-common-law-1166-1189/"
-   ],
+   "errors": [],
    "fingerprint": "940b879c55423056",
    "published_at": "2026-12-23T14:35:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Justice on Horseback: Henry II, Itinerant Justices and the Making of English Common Law"
   },
   "henry-of-ghent-illumination-esse-essence": {
@@ -137947,15 +137908,12 @@
   },
   "homestead-act-1862-public-land-settlers-united-states": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/homestead-act-1862-public-land-settlers-united-states/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T23:58:29Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/homestead-act-1862-public-land-settlers-united-states/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/homestead-act-1862-public-land-settlers-united-states/"
-   ],
+   "errors": [],
    "fingerprint": "1c80914710b8696d",
    "published_at": "2026-12-23T14:35:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Free Land, Costly Farms: The Homestead Act and Settler Claims, 1862-1934"
   },
   "homestead-steel-strike-1892-pinkerton-amalgamated-association": {
@@ -147881,15 +147839,12 @@
   },
   "irish-land-acts-tenant-purchase-1870-1909": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/irish-land-acts-tenant-purchase-1870-1909/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T23:58:29Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/irish-land-acts-tenant-purchase-1870-1909/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/irish-land-acts-tenant-purchase-1870-1909/"
-   ],
+   "errors": [],
    "fingerprint": "7fad0d0ea0a409a2",
    "published_at": "2026-12-23T14:33:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "From Rent War to Purchase: The Irish Land Acts and Tenant Ownership, 1870-1909"
   },
   "irish-raised-bogs-sphagnum-turf": {
@@ -150939,15 +150894,12 @@
   },
   "justinian-digest-codification-roman-law-530-565": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/justinian-digest-codification-roman-law-530-565/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T23:58:29Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/justinian-digest-codification-roman-law-530-565/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/justinian-digest-codification-roman-law-530-565/"
-   ],
+   "errors": [],
    "fingerprint": "cbdd68ff6e01c0e2",
    "published_at": "2026-12-23T14:38:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Digesting Rome: Justinian, Tribonian and the Codification of Roman Law, 530-565"
   },
   "jute-malva-fibre-floodplain-parintins-amazonas-1930-1990": {
@@ -155435,15 +155387,12 @@
   },
   "lake-eyre-filling-cycles-and-pelican-breeding-islands-near-marree": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/lake-eyre-filling-cycles-and-pelican-breeding-islands-near-marree/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T23:58:29Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/lake-eyre-filling-cycles-and-pelican-breeding-islands-near-marree/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/lake-eyre-filling-cycles-and-pelican-breeding-islands-near-marree/"
-   ],
+   "errors": [],
    "fingerprint": "67c8b5e21482c86f",
    "published_at": "2026-12-23T14:41:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Lake Eyre filling cycles and pelican breeding islands near Marree"
   },
   "lake-freezing-surface-ice-protecting-fish-below-review": {
@@ -164899,15 +164848,12 @@
   },
   "lubeck-law-baltic-town-charters-trade-1226-1400": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/lubeck-law-baltic-town-charters-trade-1226-1400/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T23:58:29Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/lubeck-law-baltic-town-charters-trade-1226-1400/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/lubeck-law-baltic-town-charters-trade-1226-1400/"
-   ],
+   "errors": [],
    "fingerprint": "47e388312f782c2f",
    "published_at": "2026-12-23T14:32:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Law That Travelled: Lübeck Town Law and Baltic Merchant Cities, 1226-1400"
   },
   "lubin-tate-groups-and-local-class-theory-via-formal-modules": {
@@ -183663,15 +183609,12 @@
   },
   "nato-founding-1949-washington-treaty-article-five-alliance": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/nato-founding-1949-washington-treaty-article-five-alliance/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T23:58:29Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/nato-founding-1949-washington-treaty-article-five-alliance/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/nato-founding-1949-washington-treaty-article-five-alliance/"
-   ],
+   "errors": [],
    "fingerprint": "0303d642ad41b006",
    "published_at": "2026-12-23T14:44:30Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Founding NATO in 1949: The Washington Treaty, Article 5 and the Atlantic Alliance"
   },
   "natterjack-toad-yellow-stripe-running-gait-and-warm-dune-pools": {
@@ -187827,15 +187770,12 @@
   },
   "norman-sicily-diwan-royal-administration-roger-ii-1130-1154": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/norman-sicily-diwan-royal-administration-roger-ii-1130-1154/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T23:58:29Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/norman-sicily-diwan-royal-administration-roger-ii-1130-1154/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/norman-sicily-diwan-royal-administration-roger-ii-1130-1154/"
-   ],
+   "errors": [],
    "fingerprint": "57749261e050c839",
    "published_at": "2026-12-23T14:33:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Governing in Three Languages: The Diwan and Royal Administration of Norman Sicily, 1130-1154"
   },
   "normativity-of-logic-bridge-principles": {
@@ -190768,15 +190708,12 @@
   },
   "olbia-black-sea-grain-trade-greek-colony-600-300-bce": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/olbia-black-sea-grain-trade-greek-colony-600-300-bce/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T23:58:29Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/olbia-black-sea-grain-trade-greek-colony-600-300-bce/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/olbia-black-sea-grain-trade-greek-colony-600-300-bce/"
-   ],
+   "errors": [],
    "fingerprint": "70fce3ea45510428",
    "published_at": "2026-12-23T14:39:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Grain from the Steppe: Olbia, Black Sea Trade and the Greek Colonial World, 600-300 BCE"
   },
   "old-books-vanilla-smell-lignin-degradation-vanillin-volatiles": {
@@ -268757,15 +268694,12 @@
   },
   "tet-offensive-1968-vietnam-war-television-credibility": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/tet-offensive-1968-vietnam-war-television-credibility/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T23:58:29Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/tet-offensive-1968-vietnam-war-television-credibility/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/tet-offensive-1968-vietnam-war-television-credibility/"
-   ],
+   "errors": [],
    "fingerprint": "ef6ae6622849b23d",
    "published_at": "2026-12-23T14:45:10Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Tet Offensive of 1968: Urban Battle, Television and the Credibility Gap in Vietnam"
   },
   "tetrachromatic-ultraviolet-vision-bird-plumage-signals": {
@@ -274068,15 +274002,12 @@
   },
   "tokyo-war-crimes-tribunal-1946-1948-justice-empire": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/tokyo-war-crimes-tribunal-1946-1948-justice-empire/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T23:58:29Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/tokyo-war-crimes-tribunal-1946-1948-justice-empire/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/tokyo-war-crimes-tribunal-1946-1948-justice-empire/"
-   ],
+   "errors": [],
    "fingerprint": "a4f4c85119d59713",
    "published_at": "2026-12-23T14:43:52Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Tokyo War Crimes Tribunal, 1946-1948: Justice, Empire and Selective Prosecution"
   },
   "toleration-disagreement-coexistence-public-reason-philosophy": {
@@ -281079,15 +281010,12 @@
   },
   "united-nations-founding-1945-san-francisco-charter-veto": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/united-nations-founding-1945-san-francisco-charter-veto/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T23:58:29Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/united-nations-founding-1945-san-francisco-charter-veto/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/united-nations-founding-1945-san-francisco-charter-veto/"
-   ],
+   "errors": [],
    "fingerprint": "3253e9ff2789b389",
    "published_at": "2026-12-23T14:44:04Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Founding the United Nations in 1945: San Francisco, the Charter and the Veto Bargain"
   },
   "united-states-constitution-and-federalism": {
@@ -294820,15 +294748,12 @@
   },
   "yalta-conference-1945-allied-diplomacy-poland-germany": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/yalta-conference-1945-allied-diplomacy-poland-germany/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T23:58:29Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/yalta-conference-1945-allied-diplomacy-poland-germany/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/yalta-conference-1945-allied-diplomacy-poland-germany/"
-   ],
+   "errors": [],
    "fingerprint": "aa9795e29434f9fd",
    "published_at": "2026-12-23T14:43:39Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Yalta Conference of 1945: Allied Diplomacy, Poland and the Division of Germany"
   },
   "yangtze-sediment-trapping-dams-delta-erosion-china": {

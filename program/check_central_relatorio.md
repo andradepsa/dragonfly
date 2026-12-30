@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-30 20:38:52 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-30 20:58:29 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 26961
+- catalogo_total: 26976
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-30 20:38:52 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 19752
+- restantes: 19742
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 19752
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 19742
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS learning-outcomes-english-course-handbooks-verbs-evidence
-- titulo: Learning Outcomes in English Course Handbooks: Verbs, Evidence and Assessment Alignment
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/learning-outcomes-english-course-handbooks-verbs-evidence/
+### PASS tet-offensive-1968-vietnam-war-television-credibility
+- titulo: The Tet Offensive of 1968: Urban Battle, Television and the Credibility Gap in Vietnam
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/tet-offensive-1968-vietnam-war-television-credibility/
 - erro: nenhum
 
-### PASS terminology-glossaries-english-multilingual-project-teams
-- titulo: Terminology Glossaries in English for Multilingual Project Teams: Definitions, Equivalents and Forbidden Variants
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/terminology-glossaries-english-multilingual-project-teams/
+### PASS congo-crisis-1960-1965-lumumba-katanga-un-intervention
+- titulo: The Congo Crisis, 1960-1965: Lumumba, Katanga Secession and United Nations Intervention
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/congo-crisis-1960-1965-lumumba-katanga-un-intervention/
 - erro: nenhum
 
-### PASS proofreading-marks-marginal-queries-english-correction-consistency
-- titulo: Proofreading Marks and Marginal Queries in English: Correction, Consistency and Final Checks
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/proofreading-marks-marginal-queries-english-correction-consistency/
+### PASS nato-founding-1949-washington-treaty-article-five-alliance
+- titulo: Founding NATO in 1949: The Washington Treaty, Article 5 and the Atlantic Alliance
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/nato-founding-1949-washington-treaty-article-five-alliance/
 - erro: nenhum
 
-### PASS copyediting-queries-english-author-decisions-house-style
-- titulo: Copyediting Queries in English: Author Decisions, House Style and Meaning Protection
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/copyediting-queries-english-author-decisions-house-style/
+### PASS united-nations-founding-1945-san-francisco-charter-veto
+- titulo: Founding the United Nations in 1945: San Francisco, the Charter and the Veto Bargain
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/united-nations-founding-1945-san-francisco-charter-veto/
 - erro: nenhum
 
-### PASS data-availability-statements-english-access-restrictions-reuse
-- titulo: Data Availability Statements in English: Access Routes, Restrictions and Reuse Conditions
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/data-availability-statements-english-access-restrictions-reuse/
+### PASS tokyo-war-crimes-tribunal-1946-1948-justice-empire
+- titulo: The Tokyo War Crimes Tribunal, 1946-1948: Justice, Empire and Selective Prosecution
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/tokyo-war-crimes-tribunal-1946-1948-justice-empire/
 - erro: nenhum
 
-### PASS research-ethics-committee-queries-english-risk-consent
-- titulo: Research Ethics Committee Queries in English: Risk, Consent and Clarification Requests
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/research-ethics-committee-queries-english-risk-consent/
+### PASS yalta-conference-1945-allied-diplomacy-poland-germany
+- titulo: The Yalta Conference of 1945: Allied Diplomacy, Poland and the Division of Germany
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/yalta-conference-1945-allied-diplomacy-poland-germany/
 - erro: nenhum
 
-### PASS calls-for-papers-journal-special-issues-english-scope-fit
-- titulo: Calls for Papers for Journal Special Issues in English: Scope, Fit and Submission Signals
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/calls-for-papers-journal-special-issues-english-scope-fit/
+### PASS battle-of-the-somme-1916-attrition-artillery-infantry-memory
+- titulo: The Battle of the Somme in 1916: Attrition, Artillery and Infantry under Industrial Fire
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/battle-of-the-somme-1916-attrition-artillery-infantry-memory/
 - erro: nenhum
 
-### PASS laboratory-notebook-entries-english-observation-deviation-reproducibility
-- titulo: Laboratory Notebook Entries in English: Observation, Deviation and Reproducibility in Bench Science
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/laboratory-notebook-entries-english-observation-deviation-reproducibility/
-- erro: nenhum
-
-### PASS citizen-bird-counts-english-dawn-chorus-identification-effort-records
-- titulo: Citizen Bird Counts in English: Dawn Chorus, Identification and Effort
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/citizen-bird-counts-english-dawn-chorus-identification-effort-records/
-- erro: nenhum
-
-### PASS rwenzori-afroalpine-bogs-and-stream-flow-above-kasese
-- titulo: Rwenzori afroalpine bogs and stream flow above Kasese
+### PASS lake-eyre-filling-cycles-and-pelican-breeding-islands-near-marree
+- titulo: Lake Eyre filling cycles and pelican breeding islands near Marree
 - disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/rwenzori-afroalpine-bogs-and-stream-flow-above-kasese/
+- url: https://andradepsa.github.io/dragonfly-geography/articles/lake-eyre-filling-cycles-and-pelican-breeding-islands-near-marree/
 - erro: nenhum
 
-### PASS onion-routing-cover-traffic-for-advice-centre-terminals-shared-by-walk-in-clients
-- titulo: Onion routing cover vehicles for advice centre terminals shared by walk in clients
+### PASS english-intercity-coach-terminal-boarding-staff-departure-calls-luggage-tags-late-passengers
+- titulo: English for Intercity Coach Terminal Boarding Staff: Departure Calls, Luggage Tags and Late Passengers
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/english-intercity-coach-terminal-boarding-staff-departure-calls-luggage-tags-late-passengers/
+- erro: nenhum
+
+### PASS english-airport-baggage-reclaim-agents-missing-bags-damage-reports-delivery-promises
+- titulo: English for Airport Baggage Reclaim Agents: Missing Bags, Damage Reports and Delivery Promises
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/english-airport-baggage-reclaim-agents-missing-bags-damage-reports-delivery-promises/
+- erro: nenhum
+
+### PASS olbia-black-sea-grain-trade-greek-colony-600-300-bce
+- titulo: Grain from the Steppe: Olbia, Black Sea Trade and the Greek Colonial World, 600-300 BCE
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/olbia-black-sea-grain-trade-greek-colony-600-300-bce/
+- erro: nenhum
+
+### PASS adaptive-sampling-intervals-for-river-level-gauges-during-flash-flood-warnings
+- titulo: Adaptive sampling intervals for river level gauges during sudden surge warnings
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/onion-routing-cover-traffic-for-advice-centre-terminals-shared-by-walk-in-clients/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/adaptive-sampling-intervals-for-river-level-gauges-during-flash-flood-warnings/
 - erro: nenhum
 
-### PASS cruzado-plan-price-freeze-inflation-brazil-1986
-- titulo: The Cruzado Plan in Brazil: Price Freeze and Inflation Politics, 1986
+### PASS english-tram-drivers-stop-announcements-door-safety-track-obstructions
+- titulo: English for Tram Drivers: Stop Announcements, Door Safety and Track Obstructions
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/english-tram-drivers-stop-announcements-door-safety-track-obstructions/
+- erro: nenhum
+
+### PASS justinian-digest-codification-roman-law-530-565
+- titulo: Digesting Rome: Justinian, Tribonian and the Codification of Roman Law, 530-565
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/cruzado-plan-price-freeze-inflation-brazil-1986/
+- url: https://andradepsa.github.io/dragonfly-history/articles/justinian-digest-codification-roman-law-530-565/
 - erro: nenhum
 
-### PASS baseball-spectators-urban-leisure-united-states-1869-1920
-- titulo: Baseball Spectators and Urban Leisure in the United States, 1869-1920
+### PASS english-taxi-drivers-rank-pickups-route-choices-night-fares
+- titulo: English for Taxi Drivers: Rank Pickups, Route Choices and Night Fares
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/english-taxi-drivers-rank-pickups-route-choices-night-fares/
+- erro: nenhum
+
+### PASS english-bus-fare-inspectors-ticket-checks-penalty-fares-calm-challenges
+- titulo: English for Bus Fare Inspectors: Ticket Checks, Penalty Fares and Calm Challenges
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/english-bus-fare-inspectors-ticket-checks-penalty-fares-calm-challenges/
+- erro: nenhum
+
+### PASS homestead-act-1862-public-land-settlers-united-states
+- titulo: Free Land, Costly Farms: The Homestead Act and Settler Claims, 1862-1934
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/baseball-spectators-urban-leisure-united-states-1869-1920/
+- url: https://andradepsa.github.io/dragonfly-history/articles/homestead-act-1862-public-land-settlers-united-states/
 - erro: nenhum
 
-### PASS contestado-war-brazil-railway-land-millenarian-1912-1916
-- titulo: The Contestado War in Brazil: Railways, Land and Millenarian Hope, 1912-1916
+### PASS henry-ii-itinerant-justices-assizes-common-law-1166-1189
+- titulo: Justice on Horseback: Henry II, Itinerant Justices and the Making of English Common Law
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/contestado-war-brazil-railway-land-millenarian-1912-1916/
+- url: https://andradepsa.github.io/dragonfly-history/articles/henry-ii-itinerant-justices-assizes-common-law-1166-1189/
 - erro: nenhum
 
-### PASS hokkaido-drift-ice-arrival-and-scallop-grounds-near-abashiri
-- titulo: Hokkaido drift ice arrival and scallop grounds near Abashiri
+### PASS english-train-station-information-assistants-connections-delays-platform-guidance
+- titulo: English for Train Station Information Assistants: Connections, Delays and Platform Guidance
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/english-train-station-information-assistants-connections-delays-platform-guidance/
+- erro: nenhum
+
+### PASS black-sea-anoxic-deep-water-and-mussel-beds-off-varna
+- titulo: Black Sea anoxic deep water and mussel beds off Varna
 - disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/hokkaido-drift-ice-arrival-and-scallop-grounds-near-abashiri/
+- url: https://andradepsa.github.io/dragonfly-geography/articles/black-sea-anoxic-deep-water-and-mussel-beds-off-varna/
 - erro: nenhum
 
-### PASS world-wide-web-cern-1989-1993-hypertext-open-release
-- titulo: The World Wide Web at CERN, 1989-1993: Hypertext, Browsers and the Decision to Give It Away
+### PASS english-airline-cabin-crew-safety-demonstrations-meal-service-turbulence-updates
+- titulo: English for Airline Cabin Crew: Safety Demonstrations, Meal Service and Turbulence Updates
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/english-airline-cabin-crew-safety-demonstrations-meal-service-turbulence-updates/
+- erro: nenhum
+
+### PASS irish-land-acts-tenant-purchase-1870-1909
+- titulo: From Rent War to Purchase: The Irish Land Acts and Tenant Ownership, 1870-1909
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/world-wide-web-cern-1989-1993-hypertext-open-release/
+- url: https://andradepsa.github.io/dragonfly-history/articles/irish-land-acts-tenant-purchase-1870-1909/
 - erro: nenhum
 
-### PASS arpanet-1969-packet-switching-networks-internet-origins
-- titulo: ARPANET in 1969: Packet Switching, Interface Processors and the Origins of the Internet
+### PASS norman-sicily-diwan-royal-administration-roger-ii-1130-1154
+- titulo: Governing in Three Languages: The Diwan and Royal Administration of Norman Sicily, 1130-1154
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/arpanet-1969-packet-switching-networks-internet-origins/
+- url: https://andradepsa.github.io/dragonfly-history/articles/norman-sicily-diwan-royal-administration-roger-ii-1130-1154/
 - erro: nenhum
 
-### PASS apollo-11-moon-landing-1969-guidance-computer-cold-war
-- titulo: Apollo 11 and the Moon Landing in 1969: Guidance Computers, Risk and Cold War Prestige
+### PASS english-airport-security-screeners-tray-instructions-body-scans-prohibited-items
+- titulo: English for Airport Security Screeners: Tray Instructions, Body Scans and Prohibited Items
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/english-airport-security-screeners-tray-instructions-body-scans-prohibited-items/
+- erro: nenhum
+
+### PASS lubeck-law-baltic-town-charters-trade-1226-1400
+- titulo: Law That Travelled: Lübeck Town Law and Baltic Merchant Cities, 1226-1400
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/apollo-11-moon-landing-1969-guidance-computer-cold-war/
-- erro: nenhum
-
-### PASS domestic-servants-household-life-victorian-britain-1837-1901
-- titulo: Domestic Servants and Household Life in Victorian Britain, 1837-1901
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/domestic-servants-household-life-victorian-britain-1837-1901/
-- erro: nenhum
-
-### PASS dna-double-helix-1953-franklin-photo-51-credit
-- titulo: The DNA Double Helix in 1953: Photo 51, Model Building and the Politics of Credit
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/dna-double-helix-1953-franklin-photo-51-credit/
-- erro: nenhum
-
-### PASS manhattan-project-los-alamos-atomic-bomb-science-state
-- titulo: The Manhattan Project and Los Alamos: Atomic Science, Secrecy and the Wartime State
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/manhattan-project-los-alamos-atomic-bomb-science-state/
-- erro: nenhum
-
-### PASS chain-home-radar-britain-1935-1940-air-defence-system
-- titulo: Chain Home Radar in Britain, 1935-1940: Air Defence as a System of Sensors and Control
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/chain-home-radar-britain-1935-1940-air-defence-system/
-- erro: nenhum
-
-### PASS bletchley-park-enigma-codebreaking-ultra-intelligence-war
-- titulo: Bletchley Park and Enigma: Codebreaking, Ultra Intelligence and Secrecy in the Second World War
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/bletchley-park-enigma-codebreaking-ultra-intelligence-war/
-- erro: nenhum
-
-### PASS incremental-view-maintenance-for-theatre-box-office-availability-boards-in-foyers
-- titulo: Incremental view maintenance for theatre box tower availability boards in foyers
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/incremental-view-maintenance-for-theatre-box-office-availability-boards-in-foyers/
-- erro: nenhum
-
-### PASS lancaster-house-agreement-1979-rhodesia-zimbabwe-transition
-- titulo: The Lancaster House Agreement of 1979: Rhodesia, Zimbabwe and Negotiated Decolonisation
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/lancaster-house-agreement-1979-rhodesia-zimbabwe-transition/
+- url: https://andradepsa.github.io/dragonfly-history/articles/lubeck-law-baltic-town-charters-trade-1226-1400/
 - erro: nenhum
