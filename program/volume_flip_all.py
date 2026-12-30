@@ -6,7 +6,7 @@ Regra: >=95% cria/prepara proxima pasta -2,-3...; >=1GB vira active no
 registro volumes-all.json; antiga continua chamada, nada apaga/move.
 Sem token: so mede (dry-run). --apply exige DRAGONFLY_VOLUME_TOKEN/GH_TOKEN.
 """
-import json,os,pathlib,sys,urllib.request,urllib.error
+import base64,json,os,pathlib,sys,urllib.request,urllib.error
 ROOT=pathlib.Path(__file__).resolve().parent.parent
 REG=ROOT/"volumes-all.json"; LIMIT=1_000_000_000; PREPARE=950_000_000; OWNER="andradepsa"
 def next_name(name):
@@ -75,4 +75,8 @@ def main():
             raise SystemExit("sem token: nada criado/virado")
         for name in prep: print(name,ensure_repo(name))
         REG.write_text(json.dumps(reg,ensure_ascii=False,indent=2)+"\n")
+        st,cur=api("GET",f"/repos/{OWNER}/dragonfly/contents/volumes-all.json")
+        if st==200:
+            body={"message":"volume 1GB todas pastas: virada registrada","content":base64.b64encode(REG.read_bytes()).decode(),"sha":cur["sha"]}
+            print("registro API",api("PUT",f"/repos/{OWNER}/dragonfly/contents/volumes-all.json",body)[0])
 if __name__=="__main__": main()
