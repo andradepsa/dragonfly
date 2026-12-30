@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-30 18:53:53 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-30 19:21:09 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 26918
+- catalogo_total: 26931
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-30 18:53:53 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 19809
+- restantes: 19797
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 19809
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 19797
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS naloxone-peer-outreach-english-overdose-reversal-conversations
-- titulo: Naloxone Peer Outreach English: Overdose Reversal, Rescue Breathing and Non-Judgemental Talk
+### PASS iran-iraq-war-1980-1988-shatt-al-arab-chemical-weapons-ceasefire
+- titulo: The Iran-Iraq War, 1980-1988: Shatt al-Arab, Chemical Weapons and Ceasefire
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/iran-iraq-war-1980-1988-shatt-al-arab-chemical-weapons-ceasefire/
+- erro: nenhum
+
+### PASS six-day-war-1967-resolution-242-territory-diplomacy
+- titulo: June 1967 and Resolution 242: Territory, Security and Ambiguous Diplomacy
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/six-day-war-1967-resolution-242-territory-diplomacy/
+- erro: nenhum
+
+### PASS spanish-civil-war-nonintervention-committee-1936-1939-diplomacy
+- titulo: Non-Intervention in Spain, 1936-1939: Committee Diplomacy during Civil War
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/spanish-civil-war-nonintervention-committee-1936-1939-diplomacy/
+- erro: nenhum
+
+### PASS abbasid-tax-farms-and-canal-dredging-crews-in-the-sawad-of-iraq
+- titulo: Abbasid tax farms and canal dredging crews in the Sawad of Iraq
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/abbasid-tax-farms-and-canal-dredging-crews-in-the-sawad-of-iraq/
+- erro: nenhum
+
+### PASS construction-method-statements-in-english-sequence-plant-and-hold-points
+- titulo: Construction Method Statements in English: Sequence, Plant and Hold Points
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/naloxone-peer-outreach-english-overdose-reversal-conversations/
+- url: https://andradepsa.github.io/dragonfly-english/articles/construction-method-statements-in-english-sequence-plant-and-hold-points/
 - erro: nenhum
 
-### PASS burns-scalds-first-aid-english-kitchen-cooling-covering-referral
-- titulo: Burns and Scalds First Aid English in Kitchens: Cooling, Covering and Referral Decisions
+### PASS footnote-second-voice-scholarly-apparatus-narrative-authority-modern-novel
+- titulo: The Footnote as Second Voice: Scholarly Apparatus and Narrative Authority in the Modern Novel
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/footnote-second-voice-scholarly-apparatus-narrative-authority-modern-novel/
+- erro: nenhum
+
+### PASS speedrunning-archival-practice-glitches-routes-preservation
+- titulo: Speedrunning as Archival Practice: Glitches, Routes, and the Preservation of Unintended Play
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/speedrunning-archival-practice-glitches-routes-preservation/
+- erro: nenhum
+
+### PASS speedrun-commentary-english-glitches-routes-marathon-charity
+- titulo: Speedrun Commentary in English: Glitches, Routes and Marathon Charity
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/burns-scalds-first-aid-english-kitchen-cooling-covering-referral/
+- url: https://andradepsa.github.io/dragonfly-english/articles/speedrun-commentary-english-glitches-routes-marathon-charity/
 - erro: nenhum
 
-### PASS choking-first-aid-english-restaurant-staff-back-blows-thrusts
-- titulo: Choking First Aid English for Restaurant Staff: Back Blows, Thrusts and Calling for Help
+### PASS cosplay-convention-english-costume-rules-photography-consent
+- titulo: Cosplay Conventions in English: Costume Rules and Photography Consent
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/choking-first-aid-english-restaurant-staff-back-blows-thrusts/
+- url: https://andradepsa.github.io/dragonfly-english/articles/cosplay-convention-english-costume-rules-photography-consent/
 - erro: nenhum
 
-### PASS anaphylaxis-auto-injector-english-school-staff-adrenaline-steps
-- titulo: Anaphylaxis Auto-Injector English for School Staff: Adrenaline Steps and Calm Instructions
+### PASS error-messages-as-interface-literature-diagnostics-trust-rhetoric-failure
+- titulo: Error Messages as Interface Literature: Diagnostics, Trust, and the Rhetoric of Failure in Software
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/error-messages-as-interface-literature-diagnostics-trust-rhetoric-failure/
+- erro: nenhum
+
+### PASS open-mic-nights-english-signup-lists-hosting-audience-listening
+- titulo: Open Mic Nights in English: Sign-Up Lists, Hosting and Audience Listening
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/anaphylaxis-auto-injector-english-school-staff-adrenaline-steps/
+- url: https://andradepsa.github.io/dragonfly-english/articles/open-mic-nights-english-signup-lists-hosting-audience-listening/
 - erro: nenhum
 
-### PASS fatimid-mint-output-and-gold-dinar-circulation-in-cairo-markets
-- titulo: Fatimid mint output and gold dinar circulation in Cairo markets
+### PASS karaoke-lyrics-english-romanisation-timing-singalong-confidence
+- titulo: Karaoke Lyrics in English: Romanisation, Timing and Singalong Confidence
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/karaoke-lyrics-english-romanisation-timing-singalong-confidence/
+- erro: nenhum
+
+### PASS video-game-patch-notes-english-balance-fixes-player-trust
+- titulo: Video Game Patch Notes in English: Balance, Fixes and Player Trust
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/video-game-patch-notes-english-balance-fixes-player-trust/
+- erro: nenhum
+
+### PASS carolingian-polyptychs-and-vineyard-labour-dues-at-saint-germain-estates
+- titulo: Carolingian polyptychs and vineyard labour dues at Saint Germain estates
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/fatimid-mint-output-and-gold-dinar-circulation-in-cairo-markets/
+- url: https://andradepsa.github.io/dragonfly-history/articles/carolingian-polyptychs-and-vineyard-labour-dues-at-saint-germain-estates/
 - erro: nenhum
 
-### PASS dewey-decimal-classification-library-order-1876-1931
-- titulo: Dewey Decimal Classification and the Ordering of Library Knowledge, 1876-1931
+### PASS beekeeper-pollinator-english-hive-inspections-pesticide-notices
+- titulo: Beekeepers and Pollinators in English: Hive Inspections and Pesticide Notices
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/beekeeper-pollinator-english-hive-inspections-pesticide-notices/
+- erro: nenhum
+
+### PASS asbestos-awareness-english-renovation-dust-licensed-removal
+- titulo: Asbestos Awareness in English: Renovation Dust and Licensed Removal
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/asbestos-awareness-english-renovation-dust-licensed-removal/
+- erro: nenhum
+
+### PASS norovirus-outbreak-notices-english-care-homes-hand-hygiene-visiting
+- titulo: Norovirus Outbreak Notices in English: Care Homes, Hygiene and Visiting
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/norovirus-outbreak-notices-english-care-homes-hand-hygiene-visiting/
+- erro: nenhum
+
+### PASS tick-bite-prevention-english-woodland-walks-lyme-symptoms
+- titulo: Tick Bite Prevention in English: Woodland Walks and Lyme Symptoms
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/tick-bite-prevention-english-woodland-walks-lyme-symptoms/
+- erro: nenhum
+
+### PASS volcanic-ash-advisories-english-masks-roofs-water-tanks
+- titulo: Volcanic Ash Advisories in English: Masks, Roofs and Water Tanks
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/volcanic-ash-advisories-english-masks-roofs-water-tanks/
+- erro: nenhum
+
+### PASS genoese-alum-shipments-and-customs-farms-at-chios
+- titulo: Genoese alum shipments and customs farms at Chios
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/dewey-decimal-classification-library-order-1876-1931/
+- url: https://andradepsa.github.io/dragonfly-history/articles/genoese-alum-shipments-and-customs-farms-at-chios/
 - erro: nenhum
 
-### PASS jet-engine-whittle-von-ohain-turbojet-1937-1952
-- titulo: Whittle, von Ohain and the Parallel Invention of the Turbojet Engine, 1937-1952
+### PASS hittite-royal-annals-and-grain-loans-at-hattusa-storehouses
+- titulo: Hittite royal annals and grain loans at Hattusa storehouses
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/jet-engine-whittle-von-ohain-turbojet-1937-1952/
+- url: https://andradepsa.github.io/dragonfly-history/articles/hittite-royal-annals-and-grain-loans-at-hattusa-storehouses/
 - erro: nenhum
 
-### PASS heian-court-diaries-and-shoen-estate-petitions-in-kyoto-provinces
-- titulo: Heian court diaries and shoen estate petitions in Kyoto provinces
+### PASS boxer-protocol-1901-eight-nation-alliance-beijing-indemnity
+- titulo: The Boxer Protocol of 1901: Eight-Nation Alliance, Indemnity and Qing Sovereignty
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/heian-court-diaries-and-shoen-estate-petitions-in-kyoto-provinces/
+- url: https://andradepsa.github.io/dragonfly-history/articles/boxer-protocol-1901-eight-nation-alliance-beijing-indemnity/
 - erro: nenhum
 
-### PASS ipcc-assessment-climate-science-policy-interface-1988-2007
-- titulo: The IPCC Assessment Process and the Climate Science-Policy Interface, 1988-2007
+### PASS boer-war-1899-1902-vereeniging-concentration-camps-empire
+- titulo: Vereeniging in 1902: Guerrilla War, Concentration Camps and South African Settlement
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/ipcc-assessment-climate-science-policy-interface-1988-2007/
+- url: https://andradepsa.github.io/dragonfly-history/articles/boer-war-1899-1902-vereeniging-concentration-camps-empire/
 - erro: nenhum
 
-### PASS crispr-cas9-genome-editing-discovery-2012-2020
-- titulo: CRISPR-Cas9 Genome Editing from Bacterial Immunity to Programmable Tool, 2012-2020
+### PASS mexican-american-war-1846-1848-guadalupe-hidalgo-cession
+- titulo: Guadalupe Hidalgo in 1848: Conquest, Cession and the Mexican-American War
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/crispr-cas9-genome-editing-discovery-2012-2020/
+- url: https://andradepsa.github.io/dragonfly-history/articles/mexican-american-war-1846-1848-guadalupe-hidalgo-cession/
 - erro: nenhum
 
-### PASS iso-container-standardisation-intermodal-freight-1956-1972
-- titulo: ISO Container Standardisation and the Remaking of Intermodal Freight, 1956-1972
+### PASS treaty-nanking-1842-opium-war-hong-kong-treaty-ports
+- titulo: The Treaty of Nanking in 1842: Opium War Defeat, Hong Kong and Treaty Ports
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/iso-container-standardisation-intermodal-freight-1956-1972/
-- erro: nenhum
-
-### PASS chicago-convention-icao-civil-aviation-order-1944-1947
-- titulo: The Chicago Convention, ICAO and the Making of Civil Aviation Order, 1944-1947
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/chicago-convention-icao-civil-aviation-order-1944-1947/
-- erro: nenhum
-
-### PASS plate-tectonics-revolution-seafloor-spreading-1960-1968
-- titulo: The Plate Tectonics Revolution and Seafloor Spreading Evidence, 1960-1968
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/plate-tectonics-revolution-seafloor-spreading-1960-1968/
-- erro: nenhum
-
-### PASS international-space-station-partnership-assembly-1998-2011
-- titulo: The International Space Station Partnership and Assembly in Orbit, 1998-2011
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/international-space-station-partnership-assembly-1998-2011/
-- erro: nenhum
-
-### PASS gps-navstar-satellite-navigation-civilian-access-1978-2000
-- titulo: GPS Navstar Satellite Navigation and the Politics of Civilian Access, 1978-2000
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/gps-navstar-satellite-navigation-civilian-access-1978-2000/
-- erro: nenhum
-
-### PASS hubble-space-telescope-servicing-missions-optics-repair-1990-2009
-- titulo: Hubble Space Telescope Servicing Missions and the Repair of Orbital Optics, 1990-2009
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/hubble-space-telescope-servicing-missions-optics-repair-1990-2009/
-- erro: nenhum
-
-### PASS extractive-reserves-rubber-tapper-rights-amazonia-brazil-1985-2000
-- titulo: Extractive Reserves and Rubber Tapper Rights in Brazilian Amazonia, 1985-2000
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/extractive-reserves-rubber-tapper-rights-amazonia-brazil-1985-2000/
-- erro: nenhum
-
-### PASS fundeb-education-finance-municipal-schooling-brazil-2007-2020
-- titulo: FUNDEB Education Finance and Municipal Schooling in Brazil, 2007-2020
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/fundeb-education-finance-municipal-schooling-brazil-2007-2020/
-- erro: nenhum
-
-### PASS fiscal-responsibility-law-municipal-budgets-brazil-2000-2012
-- titulo: The Fiscal Responsibility Law and Municipal Budgets in Brazil, 2000-2012
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/fiscal-responsibility-law-municipal-budgets-brazil-2000-2012/
-- erro: nenhum
-
-### PASS national-water-agency-river-basin-governance-brazil-2000-2015
-- titulo: The National Water Agency and River Basin Governance in Brazil, 2000-2015
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/national-water-agency-river-basin-governance-brazil-2000-2015/
-- erro: nenhum
-
-### PASS badiou-philosophy-of-history-under-conditions-of-scarcity
-- titulo: Badiou on Philosophy of History Under Conditions of Scarcity: Concepts, Cases and Consequences
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/badiou-philosophy-of-history-under-conditions-of-scarcity/
-- erro: nenhum
-
-### PASS embraer-state-aircraft-enterprise-privatisation-brazil-1969-1994
-- titulo: Embraer from State Aircraft Enterprise to Privatised Exporter in Brazil, 1969-1994
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/embraer-state-aircraft-enterprise-privatisation-brazil-1969-1994/
-- erro: nenhum
-
-### PASS inflation-targeting-central-bank-credibility-brazil-1999-2010
-- titulo: Inflation Targeting and Central Bank Credibility in Brazil, 1999-2010
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/inflation-targeting-central-bank-credibility-brazil-1999-2010/
-- erro: nenhum
-
-### PASS bolsa-familia-cash-transfers-municipal-administration-brazil-2003-2014
-- titulo: Bolsa Familia Conditional Cash Transfers and Municipal Administration in Brazil, 2003-2014
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/bolsa-familia-cash-transfers-municipal-administration-brazil-2003-2014/
-- erro: nenhum
-
-### PASS ibama-federal-environmental-enforcement-brazil-1989-2002
-- titulo: IBAMA and Federal Environmental Enforcement in Brazil, 1989-2002
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/ibama-federal-environmental-enforcement-brazil-1989-2002/
+- url: https://andradepsa.github.io/dragonfly-history/articles/treaty-nanking-1842-opium-war-hong-kong-treaty-ports/
 - erro: nenhum
