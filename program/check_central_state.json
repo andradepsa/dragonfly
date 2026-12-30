@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 26888,
+  "catalog_total": 26902,
   "checked_total": 24472,
-  "failed": 17426,
-  "passed": 7046,
-  "remaining_never_checked": 2416,
-  "updated_at": "2026-12-30T20:39:08Z"
+  "failed": 17401,
+  "passed": 7071,
+  "remaining_never_checked": 2430,
+  "updated_at": "2026-12-30T21:02:31Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -11758,15 +11758,12 @@
   },
   "allotment-compost-workshops-english-greens-browns-turning-heaps": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/allotment-compost-workshops-english-greens-browns-turning-heaps/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T21:02:31Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/allotment-compost-workshops-english-greens-browns-turning-heaps/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/allotment-compost-workshops-english-greens-browns-turning-heaps/"
-   ],
+   "errors": [],
    "fingerprint": "57852b21788a445b",
    "published_at": "2026-12-23T16:34:18Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Allotment Compost Workshops in English: Greens, Browns and Turning Heaps"
   },
   "allotment-garden-waiting-list-plot-succession-stewardship-sociology": {
@@ -32886,15 +32883,12 @@
   },
   "belousov-zhabotinsky-oscillating-reaction-bromate-malonic-acid-oregonator-spiral-waves": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/belousov-zhabotinsky-oscillating-reaction-bromate-malonic-acid-oregonator-spiral-waves/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T21:02:31Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/belousov-zhabotinsky-oscillating-reaction-bromate-malonic-acid-oregonator-spiral-waves/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/belousov-zhabotinsky-oscillating-reaction-bromate-malonic-acid-oregonator-spiral-waves/"
-   ],
+   "errors": [],
    "fingerprint": "754f71327352a38d",
    "published_at": "2026-12-23T16:42:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Belousov-Zhabotinsky Reaction: Bromate, Malonic Acid, the Oregonator and Spiral Waves"
   },
   "beloved-rememory-dialect-canon": {
@@ -51797,15 +51791,12 @@
   },
   "carthage-harbours-trade-mediterranean-punic-city": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/carthage-harbours-trade-mediterranean-punic-city/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T21:02:31Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/carthage-harbours-trade-mediterranean-punic-city/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/carthage-harbours-trade-mediterranean-punic-city/"
-   ],
+   "errors": [],
    "fingerprint": "f00c9322045ddc71",
    "published_at": "2026-12-23T17:04:48Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Carthage Harbours and Trade: A Punic City Between Africa and the Sea"
   },
   "carthaginian-trade-colonies-western-mediterranean-ports": {
@@ -53201,15 +53192,12 @@
   },
   "cavalhada-festivals-goias-horsemen-moors-christians-brazil": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/cavalhada-festivals-goias-horsemen-moors-christians-brazil/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T21:02:31Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/cavalhada-festivals-goias-horsemen-moors-christians-brazil/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/cavalhada-festivals-goias-horsemen-moors-christians-brazil/"
-   ],
+   "errors": [],
    "fingerprint": "c7a8c7d724037777",
    "published_at": "2026-12-23T17:02:54Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cavalhada Festivals in Goias: Horsemen, Moors and Christians on Parade"
   },
   "cavalhada-pirenopolis-moors-christians-horsemen": {
@@ -83947,15 +83935,12 @@
   },
   "delphi-oracle-pilgrims-consultations-ancient-greece": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/delphi-oracle-pilgrims-consultations-ancient-greece/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T21:02:31Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/delphi-oracle-pilgrims-consultations-ancient-greece/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/delphi-oracle-pilgrims-consultations-ancient-greece/"
-   ],
+   "errors": [],
    "fingerprint": "b4f4b6a7cc2433f6",
    "published_at": "2026-12-23T17:03:34Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Delphi Oracle and Pilgrims: Consultation, Ambiguity and Greek Cities"
   },
   "delta-debugging-ddmin-test-count-failure-subset-size-input-length": {
@@ -92024,15 +92009,12 @@
   },
   "drought-reservoirs-in-the-brazilian-northeast-dnocs-acudes-and-water-politics": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/drought-reservoirs-in-the-brazilian-northeast-dnocs-acudes-and-water-politics/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T21:02:31Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/drought-reservoirs-in-the-brazilian-northeast-dnocs-acudes-and-water-politics/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/drought-reservoirs-in-the-brazilian-northeast-dnocs-acudes-and-water-politics/"
-   ],
+   "errors": [],
    "fingerprint": "41047b864dc4e4eb",
    "published_at": "2026-12-23T17:06:44Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Drought Reservoirs in the Brazilian Northeast: DNOCS, Acudes and Water Politics"
   },
   "drought-tolerant-maize-breeding-root-architecture": {
@@ -99551,15 +99533,12 @@
   },
   "english-bike-share-technicians-fault-reports-docking-battery-swaps": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/english-bike-share-technicians-fault-reports-docking-battery-swaps/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T21:02:31Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/english-bike-share-technicians-fault-reports-docking-battery-swaps/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/english-bike-share-technicians-fault-reports-docking-battery-swaps/"
-   ],
+   "errors": [],
    "fingerprint": "f8073efdd7bcfb0f",
    "published_at": "2026-12-23T16:32:40Z",
-   "status": "fail",
+   "status": "pass",
    "title": "English for Bike-Share Technicians: Fault Reports, Docking Failures and Battery Swaps"
   },
   "english-boarding-announcement-repeating-gate-changes-for-tired-travellers": {
@@ -126451,15 +126430,12 @@
   },
   "goryeo-celadon-kilns-court-taste-korea-1000-1300": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/goryeo-celadon-kilns-court-taste-korea-1000-1300/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T21:02:31Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/goryeo-celadon-kilns-court-taste-korea-1000-1300/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/goryeo-celadon-kilns-court-taste-korea-1000-1300/"
-   ],
+   "errors": [],
    "fingerprint": "41fa894947e28b53",
    "published_at": "2026-12-23T17:03:53Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Goryeo Celadon Kilns: Court Taste, Inlay and Korean Ceramics"
   },
   "goss-zeta-values-and-bernoulli-carlitz-numbers-over-rational-rings": {
@@ -149084,15 +149060,12 @@
   },
   "itaipu-transmission-lines-and-the-integration-of-brazilian-electricity-1974-1991": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/itaipu-transmission-lines-and-the-integration-of-brazilian-electricity-1974-1991/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T21:02:31Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/itaipu-transmission-lines-and-the-integration-of-brazilian-electricity-1974-1991/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/itaipu-transmission-lines-and-the-integration-of-brazilian-electricity-1974-1991/"
-   ],
+   "errors": [],
    "fingerprint": "6102a2515df1e559",
    "published_at": "2026-12-23T17:06:13Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Itaipu Transmission Lines and the Integration of Brazilian Electricity, 1974-1991"
   },
   "italian-colonos-coffee-estates-family-labor-brazil-1886-1930": {
@@ -155944,15 +155917,12 @@
   },
   "lamplighters-gas-streets-brazilian-cities-1850-1930": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/lamplighters-gas-streets-brazilian-cities-1850-1930/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T21:02:31Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/lamplighters-gas-streets-brazilian-cities-1850-1930/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/lamplighters-gas-streets-brazilian-cities-1850-1930/"
-   ],
+   "errors": [],
    "fingerprint": "24700d8d2d04d1fe",
    "published_at": "2026-12-23T17:02:44Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Lamplighters of Gas Streets: Night Rounds and the Making of Urban Light"
   },
   "lamplighters-tending-gas-lamps-in-a-historic-quarter": {
@@ -157194,15 +157164,12 @@
   },
   "late-roman-villa-mosaics-and-tenant-rents-in-the-orontes-valley": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/late-roman-villa-mosaics-and-tenant-rents-in-the-orontes-valley/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T21:02:31Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/late-roman-villa-mosaics-and-tenant-rents-in-the-orontes-valley/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/late-roman-villa-mosaics-and-tenant-rents-in-the-orontes-valley/"
-   ],
+   "errors": [],
    "fingerprint": "3f6497b5ffa14804",
    "published_at": "2026-12-23T16:54:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Late Roman villa mosaics and tenant rents in the Orontes valley"
   },
   "lateral-line-fish-water-motion-detection": {
@@ -167111,15 +167078,12 @@
   },
   "majapahit-ports-spice-trade-java-1293-1527": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/majapahit-ports-spice-trade-java-1293-1527/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T21:02:31Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/majapahit-ports-spice-trade-java-1293-1527/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/majapahit-ports-spice-trade-java-1293-1527/"
-   ],
+   "errors": [],
    "fingerprint": "43b8b1552d6480d7",
    "published_at": "2026-12-23T17:05:11Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Majapahit Ports and Spice Trade: Java Courts and Island Seas"
   },
   "majapahit-rice-tax-villages-and-ferry-crossing-tolls-in-eastern-java": {
@@ -178340,15 +178304,12 @@
   },
   "mohenjo-daro-drainage-wells-indus-city-life": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/mohenjo-daro-drainage-wells-indus-city-life/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T21:02:31Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/mohenjo-daro-drainage-wells-indus-city-life/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/mohenjo-daro-drainage-wells-indus-city-life/"
-   ],
+   "errors": [],
    "fingerprint": "ecb8b46b4267fac9",
    "published_at": "2026-12-23T17:04:25Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Mohenjo-daro Drains and Wells: Indus City Life in Brick"
   },
   "mohs-hardness-scale-ten-minerals-scratch-test-ordinal-ranking-census": {
@@ -182728,15 +182689,12 @@
   },
   "mycenaean-pylos-linear-b-palace-rations-scribes": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/mycenaean-pylos-linear-b-palace-rations-scribes/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T21:02:31Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/mycenaean-pylos-linear-b-palace-rations-scribes/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/mycenaean-pylos-linear-b-palace-rations-scribes/"
-   ],
+   "errors": [],
    "fingerprint": "ea9c1bc890f01420",
    "published_at": "2026-12-23T17:04:36Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Mycenaean Pylos in Linear B: Palace Rations, Land and Scribes"
   },
   "mycobacterium-waxy-envelope-resisting-macrophage-killing-inside-phagosome-compartments": {
@@ -190946,15 +190904,12 @@
   },
   "oil-refinery-control-rooms-english-alarm-floods-shift-logs": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/oil-refinery-control-rooms-english-alarm-floods-shift-logs/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T21:02:31Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/oil-refinery-control-rooms-english-alarm-floods-shift-logs/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/oil-refinery-control-rooms-english-alarm-floods-shift-logs/"
-   ],
+   "errors": [],
    "fingerprint": "d251106948125777",
    "published_at": "2026-12-23T16:31:21Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Oil Refinery Control Rooms in English: Alarm Floods and Shift Logs"
   },
   "oil-spill-boom-deployment-ocean-cleanup-game-design": {
@@ -202676,15 +202631,12 @@
   },
   "pharmaceutical-cleanrooms-english-gowning-deviations-batch-records": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/pharmaceutical-cleanrooms-english-gowning-deviations-batch-records/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T21:02:31Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/pharmaceutical-cleanrooms-english-gowning-deviations-batch-records/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/pharmaceutical-cleanrooms-english-gowning-deviations-batch-records/"
-   ],
+   "errors": [],
    "fingerprint": "57cd81cc8bb3de76",
    "published_at": "2026-12-23T16:31:30Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Pharmaceutical Cleanrooms in English: Gowning, Deviations and Batch Records"
   },
   "pharmaceutical-crystallisation-seeding-metastable-zone-width-control": {
@@ -217508,15 +217460,12 @@
   },
   "qanat-underground-channels-persian-plateau-water-sharing": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/qanat-underground-channels-persian-plateau-water-sharing/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T21:02:31Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/qanat-underground-channels-persian-plateau-water-sharing/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/qanat-underground-channels-persian-plateau-water-sharing/"
-   ],
+   "errors": [],
    "fingerprint": "c36a52bcf246d1f6",
    "published_at": "2026-12-23T17:04:03Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Qanat Underground Channels: Persian Plateau Water and Shared Maintenance"
   },
   "qbism-quantum-bayesian-agent-centered-probability": {
@@ -220854,15 +220803,12 @@
   },
   "rajput-fort-granaries-and-water-tanks-at-chittorgarh": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/rajput-fort-granaries-and-water-tanks-at-chittorgarh/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T21:02:31Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/rajput-fort-granaries-and-water-tanks-at-chittorgarh/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/rajput-fort-granaries-and-water-tanks-at-chittorgarh/"
-   ],
+   "errors": [],
    "fingerprint": "f2a9eb5f2d074608",
    "published_at": "2026-12-23T16:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Rajput fort granaries and water tanks at Chittorgarh"
   },
   "ramalina-farinacea-shrubby-lichen-coastal-rocks-bark": {
@@ -234549,15 +234495,12 @@
   },
   "sagnac-effect-rotating-ring-interferometer-counterpropagating-beams-gyroscope": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/sagnac-effect-rotating-ring-interferometer-counterpropagating-beams-gyroscope/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T21:02:31Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/sagnac-effect-rotating-ring-interferometer-counterpropagating-beams-gyroscope/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/sagnac-effect-rotating-ring-interferometer-counterpropagating-beams-gyroscope/"
-   ],
+   "errors": [],
    "fingerprint": "f1ae3e33040c24ef",
    "published_at": "2026-12-23T16:55:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The finish line moves: the Sagnac effect, rotating ring interferometers and optical gyroscopes"
   },
   "sago-palm-processors-washing-starch-beside-a-slow-swamp-river": {
@@ -246187,15 +246130,12 @@
   },
   "ship-bunkering-operations-english-fuel-delivery-notes-sampling": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/ship-bunkering-operations-english-fuel-delivery-notes-sampling/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T21:02:31Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/ship-bunkering-operations-english-fuel-delivery-notes-sampling/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/ship-bunkering-operations-english-fuel-delivery-notes-sampling/"
-   ],
+   "errors": [],
    "fingerprint": "f6340c1b6bb1053f",
    "published_at": "2026-12-23T16:31:38Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Ship Bunkering Operations in English: Fuel Delivery Notes and Sampling"
   },
   "ship-of-theseus-gradual-replacement-material-constitution-philosophy": {
@@ -266122,15 +266062,12 @@
   },
   "tang-dynasty-salt-commissioners-and-canal-grain-fleets-at-yangzhou": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/tang-dynasty-salt-commissioners-and-canal-grain-fleets-at-yangzhou/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T21:02:31Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/tang-dynasty-salt-commissioners-and-canal-grain-fleets-at-yangzhou/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/tang-dynasty-salt-commissioners-and-canal-grain-fleets-at-yangzhou/"
-   ],
+   "errors": [],
    "fingerprint": "f4cad585fcc4c8bb",
    "published_at": "2026-12-23T17:01:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Tang dynasty salt commissioners and canal grain fleets at Yangzhou"
   },
   "tango-port-city-migration-working-class-sociability-buenos-aires-1880-1930": {
@@ -268613,15 +268550,12 @@
   },
   "teotihuacan-apartment-compounds-urban-neighbourhoods-mexico": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/teotihuacan-apartment-compounds-urban-neighbourhoods-mexico/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T21:02:31Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/teotihuacan-apartment-compounds-urban-neighbourhoods-mexico/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/teotihuacan-apartment-compounds-urban-neighbourhoods-mexico/"
-   ],
+   "errors": [],
    "fingerprint": "69e1263a6df6b36e",
    "published_at": "2026-12-23T17:04:13Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Teotihuacan Apartment Compounds: Neighbourhoods, Workshops and Urban Life"
   },
   "tepui-summit-endemic-plants-fire": {
@@ -271283,15 +271217,12 @@
   },
   "the-trans-amazonian-highway-after-1970-colonisation-roads-and-forest-frontiers": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/the-trans-amazonian-highway-after-1970-colonisation-roads-and-forest-frontiers/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T21:02:31Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/the-trans-amazonian-highway-after-1970-colonisation-roads-and-forest-frontiers/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/the-trans-amazonian-highway-after-1970-colonisation-roads-and-forest-frontiers/"
-   ],
+   "errors": [],
    "fingerprint": "40a377a54c65bb86",
    "published_at": "2026-12-23T17:05:43Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Trans-Amazonian Highway after 1970: Colonisation Roads and Forest Frontiers"
   },
   "the-trial-and-court-corridors-that-swallow-an-accused-clerk-in-kafka": {
@@ -278313,15 +278244,12 @@
   },
   "tropeiros-muleteers-roads-inns-interior-brazil-1700-1900": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/tropeiros-muleteers-roads-inns-interior-brazil-1700-1900/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T21:02:31Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/tropeiros-muleteers-roads-inns-interior-brazil-1700-1900/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/tropeiros-muleteers-roads-inns-interior-brazil-1700-1900/"
-   ],
+   "errors": [],
    "fingerprint": "58f64714326ea465",
    "published_at": "2026-12-23T17:03:23Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Tropeiros and Mule Trains: Roads, Inns and Interior Trade"
   },
   "trophic-cascades-after-wolf-return-reshape-riverside-vegetation-browsing": {
@@ -286179,15 +286107,12 @@
   },
   "violeiros-viola-caipira-makers-players-brazil-1900-1980": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/violeiros-viola-caipira-makers-players-brazil-1900-1980/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T21:02:31Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/violeiros-viola-caipira-makers-players-brazil-1900-1980/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/violeiros-viola-caipira-makers-players-brazil-1900-1980/"
-   ],
+   "errors": [],
    "fingerprint": "c64cd396e916ec7b",
    "published_at": "2026-12-23T17:03:13Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Violeiros and the Viola Caipira: Makers, Tunings and Rural Song"
   },
   "violet-carpenter-bee-xylocopa-violacea-wood-excavation-and": {
