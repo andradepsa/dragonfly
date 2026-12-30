@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 26949,
+  "catalog_total": 26961,
   "checked_total": 24472,
-  "failed": 17276,
-  "passed": 7196,
-  "remaining_never_checked": 2477,
-  "updated_at": "2026-12-30T22:55:33Z"
+  "failed": 17251,
+  "passed": 7221,
+  "remaining_never_checked": 2489,
+  "updated_at": "2026-12-30T23:38:52Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -18432,15 +18432,12 @@
   },
   "apollo-11-moon-landing-1969-guidance-computer-cold-war": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/apollo-11-moon-landing-1969-guidance-computer-cold-war/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T23:38:52Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/apollo-11-moon-landing-1969-guidance-computer-cold-war/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/apollo-11-moon-landing-1969-guidance-computer-cold-war/"
-   ],
+   "errors": [],
    "fingerprint": "3a75b596adc3ad50",
    "published_at": "2026-12-23T14:47:12Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Apollo 11 and the Moon Landing in 1969: Guidance Computers, Risk and Cold War Prestige"
   },
   "apollo-guidance-computer-memory-was-woven-by-hand-into-rope-cores": {
@@ -21301,15 +21298,12 @@
   },
   "arpanet-1969-packet-switching-networks-internet-origins": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/arpanet-1969-packet-switching-networks-internet-origins/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T23:38:52Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/arpanet-1969-packet-switching-networks-internet-origins/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/arpanet-1969-packet-switching-networks-internet-origins/"
-   ],
+   "errors": [],
    "fingerprint": "05d9982279b629cc",
    "published_at": "2026-12-23T14:47:26Z",
-   "status": "fail",
+   "status": "pass",
    "title": "ARPANET in 1969: Packet Switching, Interface Processors and the Origins of the Internet"
   },
   "arquivo-nacional-brazil-documents-memory-1838-2011": {
@@ -30115,15 +30109,12 @@
   },
   "baseball-spectators-urban-leisure-united-states-1869-1920": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/baseball-spectators-urban-leisure-united-states-1869-1920/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T23:38:52Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/baseball-spectators-urban-leisure-united-states-1869-1920/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/baseball-spectators-urban-leisure-united-states-1869-1920/"
-   ],
+   "errors": [],
    "fingerprint": "d93581f5b4deb510",
    "published_at": "2026-12-23T14:49:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Baseball Spectators and Urban Leisure in the United States, 1869-1920"
   },
   "basel-convention-1989-hazardous-waste-shipments-dumping": {
@@ -37243,15 +37234,12 @@
   },
   "bletchley-park-enigma-codebreaking-ultra-intelligence-war": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/bletchley-park-enigma-codebreaking-ultra-intelligence-war/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T23:38:52Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/bletchley-park-enigma-codebreaking-ultra-intelligence-war/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/bletchley-park-enigma-codebreaking-ultra-intelligence-war/"
-   ],
+   "errors": [],
    "fingerprint": "5d7047b641ba7d35",
    "published_at": "2026-12-23T14:46:05Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bletchley Park and Enigma: Codebreaking, Ultra Intelligence and Secrecy in the Second World War"
   },
   "blind-accordionist-moved-station-pitch-sighted-performers-keep-using": {
@@ -47780,15 +47768,12 @@
   },
   "calls-for-papers-journal-special-issues-english-scope-fit": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/calls-for-papers-journal-special-issues-english-scope-fit/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T23:38:52Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/calls-for-papers-journal-special-issues-english-scope-fit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/calls-for-papers-journal-special-issues-english-scope-fit/"
-   ],
+   "errors": [],
    "fingerprint": "81dcb4e0f2845570",
    "published_at": "2026-12-23T14:56:06Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Calls for Papers for Journal Special Issues in English: Scope, Fit and Submission Signals"
   },
   "calmodulin-calcium-sensing-reshaping-target-enzyme-activity": {
@@ -55116,15 +55101,12 @@
   },
   "chain-home-radar-britain-1935-1940-air-defence-system": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/chain-home-radar-britain-1935-1940-air-defence-system/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T23:38:52Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/chain-home-radar-britain-1935-1940-air-defence-system/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/chain-home-radar-britain-1935-1940-air-defence-system/"
-   ],
+   "errors": [],
    "fingerprint": "f853b66c484e0ff4",
    "published_at": "2026-12-23T14:46:20Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Chain Home Radar in Britain, 1935-1940: Air Defence as a System of Sensors and Control"
   },
   "chain-message-forwarding-geometric-growth-saturation-review": {
@@ -60787,15 +60769,12 @@
   },
   "citizen-bird-counts-english-dawn-chorus-identification-effort-records": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/citizen-bird-counts-english-dawn-chorus-identification-effort-records/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T23:38:52Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/citizen-bird-counts-english-dawn-chorus-identification-effort-records/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/citizen-bird-counts-english-dawn-chorus-identification-effort-records/"
-   ],
+   "errors": [],
    "fingerprint": "38dea56f8637258c",
    "published_at": "2026-12-23T14:55:48Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Citizen Bird Counts in English: Dawn Chorus, Identification and Effort"
   },
   "citizen-bird-counts-knowledge-philosophy-review": {
@@ -72143,15 +72122,12 @@
   },
   "contestado-war-brazil-railway-land-millenarian-1912-1916": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/contestado-war-brazil-railway-land-millenarian-1912-1916/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T23:38:52Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/contestado-war-brazil-railway-land-millenarian-1912-1916/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/contestado-war-brazil-railway-land-millenarian-1912-1916/"
-   ],
+   "errors": [],
    "fingerprint": "11e38f0be8ec6050",
    "published_at": "2026-12-23T14:48:49Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Contestado War in Brazil: Railways, Land and Millenarian Hope, 1912-1916"
   },
   "contested-memorial-classroom-history-teaching": {
@@ -73932,15 +73908,12 @@
   },
   "copyediting-queries-english-author-decisions-house-style": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/copyediting-queries-english-author-decisions-house-style/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T23:38:52Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/copyediting-queries-english-author-decisions-house-style/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/copyediting-queries-english-author-decisions-house-style/"
-   ],
+   "errors": [],
    "fingerprint": "d0f6d6e0737aa980",
    "published_at": "2026-12-23T14:56:33Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Copyediting Queries in English: Author Decisions, House Style and Meaning Protection"
   },
   "copyright-clones-and-gameplay-protection-mechanics-unprotected-expression-protected": {
@@ -77909,15 +77882,12 @@
   },
   "cruzado-plan-price-freeze-inflation-brazil-1986": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/cruzado-plan-price-freeze-inflation-brazil-1986/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T23:38:52Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/cruzado-plan-price-freeze-inflation-brazil-1986/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/cruzado-plan-price-freeze-inflation-brazil-1986/"
-   ],
+   "errors": [],
    "fingerprint": "296af9496973778c",
    "published_at": "2026-12-23T14:49:55Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Cruzado Plan in Brazil: Price Freeze and Inflation Politics, 1986"
   },
   "cryoconite-granules-melt-dark-holes-into-glacier-ice-surfaces": {
@@ -81038,15 +81008,12 @@
   },
   "data-availability-statements-english-access-restrictions-reuse": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/data-availability-statements-english-access-restrictions-reuse/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T23:38:52Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/data-availability-statements-english-access-restrictions-reuse/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/data-availability-statements-english-access-restrictions-reuse/"
-   ],
+   "errors": [],
    "fingerprint": "c35c2921c1ee5f01",
    "published_at": "2026-12-23T14:56:25Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Data Availability Statements in English: Access Routes, Restrictions and Reuse Conditions"
   },
   "data-center-water-use-drought-communities": {
@@ -89142,15 +89109,12 @@
   },
   "dna-double-helix-1953-franklin-photo-51-credit": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/dna-double-helix-1953-franklin-photo-51-credit/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T23:38:52Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/dna-double-helix-1953-franklin-photo-51-credit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/dna-double-helix-1953-franklin-photo-51-credit/"
-   ],
+   "errors": [],
    "fingerprint": "9aacfaa63659aad4",
    "published_at": "2026-12-23T14:46:56Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The DNA Double Helix in 1953: Photo 51, Model Building and the Politics of Credit"
   },
   "dna-mechanics-persistence-length-packaging": {
@@ -89964,15 +89928,12 @@
   },
   "domestic-servants-household-life-victorian-britain-1837-1901": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/domestic-servants-household-life-victorian-britain-1837-1901/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T23:38:52Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/domestic-servants-household-life-victorian-britain-1837-1901/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/domestic-servants-household-life-victorian-britain-1837-1901/"
-   ],
+   "errors": [],
    "fingerprint": "c8fc6f6b3db8f1d8",
    "published_at": "2026-12-23T14:47:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Domestic Servants and Household Life in Victorian Britain, 1837-1901"
   },
   "domestic-servants-reference-letters-and-the-character-economy-of-hiring": {
@@ -137428,15 +137389,12 @@
   },
   "hokkaido-drift-ice-arrival-and-scallop-grounds-near-abashiri": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/hokkaido-drift-ice-arrival-and-scallop-grounds-near-abashiri/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T23:38:52Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/hokkaido-drift-ice-arrival-and-scallop-grounds-near-abashiri/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/hokkaido-drift-ice-arrival-and-scallop-grounds-near-abashiri/"
-   ],
+   "errors": [],
    "fingerprint": "4268a2c78be7bf8b",
    "published_at": "2026-12-23T14:48:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Hokkaido drift ice arrival and scallop grounds near Abashiri"
   },
   "holambra-dutch-flower-growers-auction-greenhouses-1948-2000": {
@@ -144096,15 +144054,12 @@
   },
   "incremental-view-maintenance-for-theatre-box-office-availability-boards-in-foyers": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/incremental-view-maintenance-for-theatre-box-office-availability-boards-in-foyers/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T23:38:52Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/incremental-view-maintenance-for-theatre-box-office-availability-boards-in-foyers/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/incremental-view-maintenance-for-theatre-box-office-availability-boards-in-foyers/"
-   ],
+   "errors": [],
    "fingerprint": "2da6d9fdcb135685",
    "published_at": "2026-12-23T14:46:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Incremental view maintenance for theatre box tower availability boards in foyers"
   },
   "indefinite-article-a-an-initial-sound-spelling-english-choice": {
@@ -155113,15 +155068,12 @@
   },
   "laboratory-notebook-entries-english-observation-deviation-reproducibility": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/laboratory-notebook-entries-english-observation-deviation-reproducibility/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T23:38:52Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/laboratory-notebook-entries-english-observation-deviation-reproducibility/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/laboratory-notebook-entries-english-observation-deviation-reproducibility/"
-   ],
+   "errors": [],
    "fingerprint": "a9dc98e25a6f2262",
    "published_at": "2026-12-23T14:55:57Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Laboratory Notebook Entries in English: Observation, Deviation and Reproducibility in Bench Science"
   },
   "laboratory-report-laudo-exame-reference-values-portuguese": {
@@ -155775,15 +155727,12 @@
   },
   "lancaster-house-agreement-1979-rhodesia-zimbabwe-transition": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/lancaster-house-agreement-1979-rhodesia-zimbabwe-transition/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T23:38:52Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/lancaster-house-agreement-1979-rhodesia-zimbabwe-transition/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/lancaster-house-agreement-1979-rhodesia-zimbabwe-transition/"
-   ],
+   "errors": [],
    "fingerprint": "0b1cffedd3c54af5",
    "published_at": "2026-12-23T14:45:24Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Lancaster House Agreement of 1979: Rhodesia, Zimbabwe and Negotiated Decolonisation"
   },
   "lancelet-notochord-swimming-burrowing-in-coarse-sand-beds": {
@@ -158339,15 +158288,12 @@
   },
   "learning-outcomes-english-course-handbooks-verbs-evidence": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/learning-outcomes-english-course-handbooks-verbs-evidence/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T23:38:52Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/learning-outcomes-english-course-handbooks-verbs-evidence/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/learning-outcomes-english-course-handbooks-verbs-evidence/"
-   ],
+   "errors": [],
    "fingerprint": "c2a0b626c23de1fa",
    "published_at": "2026-12-23T14:57:01Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Learning Outcomes in English Course Handbooks: Verbs, Evidence and Assessment Alignment"
   },
   "learning-science-fair-english-with-poster-talks-peer-feedback-and-pronunciation-clinics": {
@@ -168269,15 +168215,12 @@
   },
   "manhattan-project-los-alamos-atomic-bomb-science-state": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/manhattan-project-los-alamos-atomic-bomb-science-state/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T23:38:52Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/manhattan-project-los-alamos-atomic-bomb-science-state/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/manhattan-project-los-alamos-atomic-bomb-science-state/"
-   ],
+   "errors": [],
    "fingerprint": "9ad172d018824f3f",
    "published_at": "2026-12-23T14:46:35Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Manhattan Project and Los Alamos: Atomic Science, Secrecy and the Wartime State"
   },
   "manila-galleon-acapulco-silver-silk-pacific-trade-1565-1815": {
@@ -191579,15 +191522,12 @@
   },
   "onion-routing-cover-traffic-for-advice-centre-terminals-shared-by-walk-in-clients": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/onion-routing-cover-traffic-for-advice-centre-terminals-shared-by-walk-in-clients/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T23:38:52Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/onion-routing-cover-traffic-for-advice-centre-terminals-shared-by-walk-in-clients/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/onion-routing-cover-traffic-for-advice-centre-terminals-shared-by-walk-in-clients/"
-   ],
+   "errors": [],
    "fingerprint": "a559cce4013b5946",
    "published_at": "2026-12-23T14:53:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Onion routing cover vehicles for advice centre terminals shared by walk in clients"
   },
   "onion-slices-making-eyes-water-while-chopping-for-dinner": {
@@ -214665,15 +214605,12 @@
   },
   "proofreading-marks-marginal-queries-english-correction-consistency": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/proofreading-marks-marginal-queries-english-correction-consistency/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T23:38:52Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/proofreading-marks-marginal-queries-english-correction-consistency/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/proofreading-marks-marginal-queries-english-correction-consistency/"
-   ],
+   "errors": [],
    "fingerprint": "f60b943a0bf79c87",
    "published_at": "2026-12-23T14:56:42Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Proofreading Marks and Marginal Queries in English: Correction, Consistency and Final Checks"
   },
   "propagating-rosemary-cuttings-in-gritty-compost-on-a-windowsill": {
@@ -226367,15 +226304,12 @@
   },
   "research-ethics-committee-queries-english-risk-consent": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/research-ethics-committee-queries-english-risk-consent/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T23:38:52Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/research-ethics-committee-queries-english-risk-consent/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/research-ethics-committee-queries-english-risk-consent/"
-   ],
+   "errors": [],
    "fingerprint": "e7505b439320f3bf",
    "published_at": "2026-12-23T14:56:15Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Research Ethics Committee Queries in English: Risk, Consent and Clarification Requests"
   },
   "research-ethics-consent-vulnerable-participants": {
@@ -233626,15 +233560,12 @@
   },
   "rwenzori-afroalpine-bogs-and-stream-flow-above-kasese": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/rwenzori-afroalpine-bogs-and-stream-flow-above-kasese/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T23:38:52Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/rwenzori-afroalpine-bogs-and-stream-flow-above-kasese/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/rwenzori-afroalpine-bogs-and-stream-flow-above-kasese/"
-   ],
+   "errors": [],
    "fingerprint": "7be9753b2e8827ff",
    "published_at": "2026-12-23T14:55:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Rwenzori afroalpine bogs and stream flow above Kasese"
   },
   "rwenzori-glacier-valley-farming": {
@@ -268366,15 +268297,12 @@
   },
   "terminology-glossaries-english-multilingual-project-teams": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/terminology-glossaries-english-multilingual-project-teams/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T23:38:52Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/terminology-glossaries-english-multilingual-project-teams/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/terminology-glossaries-english-multilingual-project-teams/"
-   ],
+   "errors": [],
    "fingerprint": "9f2a6d7bb9842737",
    "published_at": "2026-12-23T14:56:52Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Terminology Glossaries in English for Multilingual Project Teams: Definitions, Equivalents and Forbidden Variants"
   },
   "terminus-turnaround-rolling-stock-crew-rostering-train-station-management-game-design": {
@@ -294116,15 +294044,12 @@
   },
   "world-wide-web-cern-1989-1993-hypertext-open-release": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/world-wide-web-cern-1989-1993-hypertext-open-release/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T23:38:52Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/world-wide-web-cern-1989-1993-hypertext-open-release/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/world-wide-web-cern-1989-1993-hypertext-open-release/"
-   ],
+   "errors": [],
    "fingerprint": "9ec1eea8c2c1a8da",
    "published_at": "2026-12-23T14:47:46Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The World Wide Web at CERN, 1989-1993: Hypertext, Browsers and the Decision to Give It Away"
   },
   "worm-bins-english-bedding-feeding-scraps-harvesting-castings": {
