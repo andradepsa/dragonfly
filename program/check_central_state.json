@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 26462,
+  "catalog_total": 26471,
   "checked_total": 24472,
-  "failed": 18101,
-  "passed": 6371,
-  "remaining_never_checked": 1990,
-  "updated_at": "2026-12-30T06:53:26Z"
+  "failed": 18076,
+  "passed": 6396,
+  "remaining_never_checked": 1999,
+  "updated_at": "2026-12-30T07:21:00Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -16086,15 +16086,12 @@
   },
   "animalcules-delft-leeuwenhoek-single-lens-microscopes-1673-1723": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/animalcules-delft-leeuwenhoek-single-lens-microscopes-1673-1723/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T07:21:00Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/animalcules-delft-leeuwenhoek-single-lens-microscopes-1673-1723/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/animalcules-delft-leeuwenhoek-single-lens-microscopes-1673-1723/"
-   ],
+   "errors": [],
    "fingerprint": "8e3372895e33978b",
    "published_at": "2026-12-23T21:32:27Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Animalcules in Delft: Leeuwenhoek, Single-Lens Microscopes and a New World, 1673-1723"
   },
   "animated-explainer-videos-english-voiceover-metaphor-systems": {
@@ -22518,15 +22515,12 @@
   },
   "asmr-whisper-videos-english-triggers-consent-sleep-routines": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/asmr-whisper-videos-english-triggers-consent-sleep-routines/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T07:21:00Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/asmr-whisper-videos-english-triggers-consent-sleep-routines/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/asmr-whisper-videos-english-triggers-consent-sleep-routines/"
-   ],
+   "errors": [],
    "fingerprint": "40c3b319d2012de2",
    "published_at": "2026-12-23T21:25:37Z",
-   "status": "fail",
+   "status": "pass",
    "title": "ASMR Whisper Videos in English: Triggers, Consent Cues and Sleep Routines"
   },
   "aspartame-breaking-down-in-warm-cans-of-diet-soda": {
@@ -26364,15 +26358,12 @@
   },
   "ayrton-senna-formula-one-television-national-hero-brazil-1984-1994": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/ayrton-senna-formula-one-television-national-hero-brazil-1984-1994/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T07:21:00Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/ayrton-senna-formula-one-television-national-hero-brazil-1984-1994/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/ayrton-senna-formula-one-television-national-hero-brazil-1984-1994/"
-   ],
+   "errors": [],
    "fingerprint": "725a66d868cac9bc",
    "published_at": "2026-12-23T21:31:12Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Ayrton Senna and Formula One Television: Speed, Faith and National Heroism in Brazil, 1984-1994"
   },
   "aytmatov-day-hundred-years-steppe": {
@@ -34146,15 +34137,12 @@
   },
   "better-living-chemistry-nylon-dupont-synthetic-fibre-1935-1945": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/better-living-chemistry-nylon-dupont-synthetic-fibre-1935-1945/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T07:21:00Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/better-living-chemistry-nylon-dupont-synthetic-fibre-1935-1945/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/better-living-chemistry-nylon-dupont-synthetic-fibre-1935-1945/"
-   ],
+   "errors": [],
    "fingerprint": "6f34d9a9c0461b65",
    "published_at": "2026-12-23T21:33:30Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Better Living through Chemistry: Nylon, DuPont and the Synthetic Fibre Age, 1935-1945"
   },
   "bettongs-dig-for-truffles-and-spread-fungal-spores-through-forest-soil": {
@@ -50988,15 +50976,12 @@
   },
   "cardiac-perfusionists-english-cardiopulmonary-bypass-alarms-handovers": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/cardiac-perfusionists-english-cardiopulmonary-bypass-alarms-handovers/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T07:21:00Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/cardiac-perfusionists-english-cardiopulmonary-bypass-alarms-handovers/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/cardiac-perfusionists-english-cardiopulmonary-bypass-alarms-handovers/"
-   ],
+   "errors": [],
    "fingerprint": "c1060e87f5183ff6",
    "published_at": "2026-12-23T21:27:06Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cardiac Perfusionists and English at the Pump: Cardiopulmonary Bypass Alarms, Readbacks and Handovers"
   },
   "cardiac-rehabilitation-nurses-english-exercise-chest-pain-medicines": {
@@ -51421,15 +51406,12 @@
   },
   "carmen-miranda-radio-hollywood-baiana-image-brazil-1930-1955": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/carmen-miranda-radio-hollywood-baiana-image-brazil-1930-1955/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T07:21:00Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/carmen-miranda-radio-hollywood-baiana-image-brazil-1930-1955/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/carmen-miranda-radio-hollywood-baiana-image-brazil-1930-1955/"
-   ],
+   "errors": [],
    "fingerprint": "4a89ef070dd9900d",
    "published_at": "2026-12-23T21:30:42Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Carmen Miranda from Radio to Hollywood: The Baiana Image, Samba and Transnational Stardom, 1930-1955"
   },
   "carmen-pereira-meus-tres-amores": {
@@ -68651,15 +68633,12 @@
   },
   "community-land-trust-share-offers-english-local-investment-risk-democratic-control": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/community-land-trust-share-offers-english-local-investment-risk-democratic-control/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T07:21:00Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/community-land-trust-share-offers-english-local-investment-risk-democratic-control/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/community-land-trust-share-offers-english-local-investment-risk-democratic-control/"
-   ],
+   "errors": [],
    "fingerprint": "8aacc1df62faaf42",
    "published_at": "2026-12-23T21:40:25Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Community Land Trust Share Offers in English: Local Investment, Risk and Democratic Control"
   },
   "community-laundrettes-washing-access-cost-dignity-health": {
@@ -72736,15 +72715,12 @@
   },
   "continent-adrift-wegener-continental-drift-geological-resistance-1912-1930": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/continent-adrift-wegener-continental-drift-geological-resistance-1912-1930/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T07:21:00Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/continent-adrift-wegener-continental-drift-geological-resistance-1912-1930/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/continent-adrift-wegener-continental-drift-geological-resistance-1912-1930/"
-   ],
+   "errors": [],
    "fingerprint": "ac970cf28dad6287",
    "published_at": "2026-12-23T21:32:58Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A Continent Adrift: Wegener, Continental Drift and Geological Resistance, 1912-1930"
   },
   "continuar-presupposition-physiotherapy-instructions-portuguese": {
@@ -117280,15 +117256,12 @@
   },
   "fossils-sale-lyme-regis-mary-anning-geology-excluded-expertise-1811-1847": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/fossils-sale-lyme-regis-mary-anning-geology-excluded-expertise-1811-1847/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T07:21:00Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/fossils-sale-lyme-regis-mary-anning-geology-excluded-expertise-1811-1847/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/fossils-sale-lyme-regis-mary-anning-geology-excluded-expertise-1811-1847/"
-   ],
+   "errors": [],
    "fingerprint": "eec5d73747f022f5",
    "published_at": "2026-12-23T21:33:14Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Fossils for Sale in Lyme Regis: Mary Anning, Geology and Excluded Expertise, 1811-1847"
   },
   "foster-carer-home-assessment-intimacy-state-scrutiny-sociology": {
@@ -151459,28 +151432,22 @@
   },
   "jornal-do-brasil-graphic-reform-design-rio-1956-1968": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/jornal-do-brasil-graphic-reform-design-rio-1956-1968/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T07:21:00Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/jornal-do-brasil-graphic-reform-design-rio-1956-1968/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/jornal-do-brasil-graphic-reform-design-rio-1956-1968/"
-   ],
+   "errors": [],
    "fingerprint": "e8c19ba0bde1ac64",
    "published_at": "2026-12-23T21:30:22Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Jornal do Brasil Graphic Reform: Design, Photography and Modern Journalism in Rio, 1956-1968"
   },
   "jornal-nacional-tv-globo-nightly-news-brazil-1969-1989": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/jornal-nacional-tv-globo-nightly-news-brazil-1969-1989/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T07:21:00Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/jornal-nacional-tv-globo-nightly-news-brazil-1969-1989/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/jornal-nacional-tv-globo-nightly-news-brazil-1969-1989/"
-   ],
+   "errors": [],
    "fingerprint": "3a8b0c5569d78b15",
    "published_at": "2026-12-23T21:31:37Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Jornal Nacional and TV Globo: Nightly News, Satellite Integration and Dictatorship in Brazil, 1969-1989"
   },
   "josef-k-arrested-without-charge-in-the-trial-by-franz-kafka": {
@@ -163191,15 +163158,12 @@
   },
   "linnaeus-apostles-binomial-names-global-correspondence-1735-1778": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/linnaeus-apostles-binomial-names-global-correspondence-1735-1778/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T07:21:00Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/linnaeus-apostles-binomial-names-global-correspondence-1735-1778/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/linnaeus-apostles-binomial-names-global-correspondence-1735-1778/"
-   ],
+   "errors": [],
    "fingerprint": "807e2942f0b5f851",
    "published_at": "2026-12-23T21:31:58Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Linnaeus and His Apostles: Binomial Names and a Global Correspondence, 1735-1778"
   },
   "linocut-printmaking-ink-rolling-and-the-carved-lines-that-stay-white": {
@@ -163426,15 +163390,12 @@
   },
   "listening-earthquakes-john-milne-seismograph-stations-1880-1914": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/listening-earthquakes-john-milne-seismograph-stations-1880-1914/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T07:21:00Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/listening-earthquakes-john-milne-seismograph-stations-1880-1914/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/listening-earthquakes-john-milne-seismograph-stations-1880-1914/"
-   ],
+   "errors": [],
    "fingerprint": "76063af3aa584c82",
    "published_at": "2026-12-23T21:32:42Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Listening for Earthquakes: John Milne, Seismograph Stations and International Seismology, 1880-1914"
   },
   "listening-station-discovery-conversion-record-store-management-game-design": {
@@ -169644,15 +169605,12 @@
   },
   "manguebeat-recife-chico-science-maracatu-rock-1991-1997": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/manguebeat-recife-chico-science-maracatu-rock-1991-1997/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T07:21:00Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/manguebeat-recife-chico-science-maracatu-rock-1991-1997/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/manguebeat-recife-chico-science-maracatu-rock-1991-1997/"
-   ],
+   "errors": [],
    "fingerprint": "21a8176ace538cf0",
    "published_at": "2026-12-23T21:30:52Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Manguebeat in Recife: Maracatu Drums, Mangrove Ecology and Rock Modernity in Brazil, 1991-1997"
   },
   "manha-beside-mania-in-a-diary-page-and-a-nasal-sound-spelled-with-nh": {
@@ -170294,15 +170252,12 @@
   },
   "maracana-stadium-1950-world-cup-final-uruguay-brazil-memory": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/maracana-stadium-1950-world-cup-final-uruguay-brazil-memory/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T07:21:00Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/maracana-stadium-1950-world-cup-final-uruguay-brazil-memory/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/maracana-stadium-1950-world-cup-final-uruguay-brazil-memory/"
-   ],
+   "errors": [],
    "fingerprint": "eeb50ad278fe29ca",
    "published_at": "2026-12-23T21:30:03Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Maracana Stadium and the 1950 World Cup Final: Concrete, Crowds and National Mourning in Brazil"
   },
   "maracatu-nacao-recife-carnival-black-court-heritage": {
@@ -171974,15 +171929,12 @@
   },
   "masp-museum-lina-bo-bardi-glass-easels-brazil-1947-1968": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/masp-museum-lina-bo-bardi-glass-easels-brazil-1947-1968/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T07:21:00Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/masp-museum-lina-bo-bardi-glass-easels-brazil-1947-1968/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/masp-museum-lina-bo-bardi-glass-easels-brazil-1947-1968/"
-   ],
+   "errors": [],
    "fingerprint": "69bf321d2d236cd3",
    "published_at": "2026-12-23T21:31:02Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The MASP Museum and Lina Bo Bardi: Glass Easels, Red Pillars and Public Culture in Brazil, 1947-1968"
   },
   "mass-count-coercion-packaging-grinding-quantifier-context-english-judgement": {
@@ -195732,15 +195684,12 @@
   },
   "oscar-schmidt-basketball-1987-pan-american-gold-brazil": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/oscar-schmidt-basketball-1987-pan-american-gold-brazil/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T07:21:00Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/oscar-schmidt-basketball-1987-pan-american-gold-brazil/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/oscar-schmidt-basketball-1987-pan-american-gold-brazil/"
-   ],
+   "errors": [],
    "fingerprint": "6ee716edd4e665a1",
    "published_at": "2026-12-23T21:31:22Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Oscar Schmidt and Brazilian Basketball: The 1987 Pan American Gold and a Scoring Life, 1977-1996"
   },
   "oscar-wilde-earnest-wit-identity-comedy-drama-review": {
@@ -210184,15 +210133,12 @@
   },
   "police-without-borders-interpol-fingerprint-files-1923-1956": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/police-without-borders-interpol-fingerprint-files-1923-1956/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T07:21:00Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/police-without-borders-interpol-fingerprint-files-1923-1956/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/police-without-borders-interpol-fingerprint-files-1923-1956/"
-   ],
+   "errors": [],
    "fingerprint": "6c782f8f60ab7d2d",
    "published_at": "2026-12-23T21:33:47Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Police without Borders: Interpol, Fingerprint Files and International Policing, 1923-1956"
   },
   "policy-exclusion-wording-in-virtual-meeting-recordings": {
@@ -223026,15 +222972,12 @@
   },
   "rater-training-benchmark-performances-english-writing-assessment": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/rater-training-benchmark-performances-english-writing-assessment/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T07:21:00Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/rater-training-benchmark-performances-english-writing-assessment/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/rater-training-benchmark-performances-english-writing-assessment/"
-   ],
+   "errors": [],
    "fingerprint": "fa0ad31329afa8f9",
    "published_at": "2026-12-23T21:25:28Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Rater Training with Benchmark Performances in English Writing Assessment: Calibration, Drift and Fairness"
   },
   "rather-than-queue-twice-she-bought-both-tickets-in-choices-at-a-ferry-terminal": {
@@ -238990,15 +238933,12 @@
   },
   "schengen-agreement-1985-border-free-europe-diplomacy": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/schengen-agreement-1985-border-free-europe-diplomacy/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T07:21:00Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/schengen-agreement-1985-border-free-europe-diplomacy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/schengen-agreement-1985-border-free-europe-diplomacy/"
-   ],
+   "errors": [],
    "fingerprint": "86c8da3598ec295a",
    "published_at": "2026-12-23T21:29:24Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Schengen Agreement of 1985: Border-Free Europe, Security Fears and Compensating Controls"
   },
   "schinus-terebinthifolia-aroeira-berries-and-coastal-restinga-ecology": {
@@ -262185,15 +262125,12 @@
   },
   "street-party-road-closure-applications-english-resident-consent-barriers-access": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/street-party-road-closure-applications-english-resident-consent-barriers-access/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T07:21:00Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/street-party-road-closure-applications-english-resident-consent-barriers-access/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/street-party-road-closure-applications-english-resident-consent-barriers-access/"
-   ],
+   "errors": [],
    "fingerprint": "65a5ce69ffc5d0f3",
    "published_at": "2026-12-23T21:39:59Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Street Party Road Closure Applications in English: Resident Consent, Barriers and Access"
   },
   "street-party-road-closure-neighbour-recognition-temporary-commons-sociology": {
@@ -277483,15 +277420,12 @@
   },
   "town-twinning-host-family-briefings-english-hospitality-language-safeguarding": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/town-twinning-host-family-briefings-english-hospitality-language-safeguarding/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T07:21:00Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/town-twinning-host-family-briefings-english-hospitality-language-safeguarding/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/town-twinning-host-family-briefings-english-hospitality-language-safeguarding/"
-   ],
+   "errors": [],
    "fingerprint": "8abef042ce267000",
    "published_at": "2026-12-23T21:40:15Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Town Twinning Host Family Briefings in English: Hospitality, Language and Safeguarding"
   },
   "townsend-avalanche-growth-and-secondary-emission-at-a-cathode-surface": {
@@ -286133,15 +286067,12 @@
   },
   "vault-end-world-svalbard-global-seed-vault-2008-2020": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/vault-end-world-svalbard-global-seed-vault-2008-2020/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T07:21:00Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/vault-end-world-svalbard-global-seed-vault-2008-2020/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/vault-end-world-svalbard-global-seed-vault-2008-2020/"
-   ],
+   "errors": [],
    "fingerprint": "1f12627bd2933c76",
    "published_at": "2026-12-23T21:34:03Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A Vault at the End of the World: The Svalbard Global Seed Vault, 2008-2020"
   },
   "vazella-pourtalesi-glass-sponge-reefs-canada": {
@@ -286391,15 +286322,12 @@
   },
   "veja-magazine-editora-abril-censorship-dictatorship-brazil-1968-1992": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/veja-magazine-editora-abril-censorship-dictatorship-brazil-1968-1992/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T07:21:00Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/veja-magazine-editora-abril-censorship-dictatorship-brazil-1968-1992/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/veja-magazine-editora-abril-censorship-dictatorship-brazil-1968-1992/"
-   ],
+   "errors": [],
    "fingerprint": "184b5cdd87d45875",
    "published_at": "2026-12-23T21:30:13Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Veja Magazine and Editora Abril: Weekly News, Censorship and Middle-Class Politics in Brazil, 1968-1992"
   },
   "velamen-dead-cells-sponging-rain-on-epiphytic-orchid-roots": {
@@ -290672,15 +290600,12 @@
   },
   "warm-hub-welcome-notices-english-free-heat-food-dignity-without-stigma": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/warm-hub-welcome-notices-english-free-heat-food-dignity-without-stigma/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T07:21:00Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/warm-hub-welcome-notices-english-free-heat-food-dignity-without-stigma/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/warm-hub-welcome-notices-english-free-heat-food-dignity-without-stigma/"
-   ],
+   "errors": [],
    "fingerprint": "8e25deec0ee9aecd",
    "published_at": "2026-12-23T21:40:34Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Warm Hub Welcome Notices in English: Free Heat, Food and Dignity Without Stigma"
   },
   "warm-nests-produce-female-turtles-through-temperature-dependent-sex-determination": {
