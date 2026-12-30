@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-30 12:44:37 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-30 12:58:12 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 26701
+- catalogo_total: 26711
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-30 12:44:37 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 19917
+- restantes: 19902
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 19917
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 19902
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS deferred-replica-delivery-queues-for-clinic-appointment-records-during-link-outages
-- titulo: Deferred replica delivery queues for clinic appointment records during link outages
+### PASS causal-broadcast-ordering-for-emergency-radio-message-relays-across-valleys
+- titulo: Causal broadcast ordering for emergency radio message relays across valleys
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/deferred-replica-delivery-queues-for-clinic-appointment-records-during-link-outages/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/causal-broadcast-ordering-for-emergency-radio-message-relays-across-valleys/
 - erro: nenhum
 
-### PASS soap-micelle-formation-and-critical-micelle-concentration-in-hard-water-solutions
-- titulo: Soap micelle formation and critical micelle concentration in hard water solutions
+### PASS semmelweis-hand-hygiene-vienna-maternity-1847-1861
+- titulo: Semmelweis, Hand Hygiene and Puerperal Fever in Vienna Maternity Wards, 1847-1861
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/semmelweis-hand-hygiene-vienna-maternity-1847-1861/
+- erro: nenhum
+
+### PASS lithium-ion-battery-portable-electronics-electric-vehicles-1980-2019
+- titulo: Lithium-Ion Batteries from Intercalation Chemistry to Portable Electronics and Electric Vehicles, 1980-2019
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/lithium-ion-battery-portable-electronics-electric-vehicles-1980-2019/
+- erro: nenhum
+
+### PASS hms-challenger-expedition-deep-sea-oceanography-1872-1876
+- titulo: HMS Challenger Expedition and the Making of Deep-Sea Oceanography, 1872-1876
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/hms-challenger-expedition-deep-sea-oceanography-1872-1876/
+- erro: nenhum
+
+### PASS in-vitro-fertilisation-louise-brown-oldham-1978-reproductive-medicine
+- titulo: In Vitro Fertilisation and the Birth of Louise Brown in Oldham: Reproductive Medicine after 1978
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/in-vitro-fertilisation-louise-brown-oldham-1978-reproductive-medicine/
+- erro: nenhum
+
+### PASS hydrogel-swelling-behaviour-of-polyacrylamide-networks-across-salt-concentration-gradients
+- titulo: Hydrogel swelling behaviour of polyacrylamide networks across salt concentration gradients
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/soap-micelle-formation-and-critical-micelle-concentration-in-hard-water-solutions/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/hydrogel-swelling-behaviour-of-polyacrylamide-networks-across-salt-concentration-gradients/
 - erro: nenhum
 
-### PASS carbon-black-reinforcement-mechanisms-inside-styrene-butadiene-rubber-tyre-compounds
-- titulo: Carbon black reinforcement mechanisms inside styrene butadiene rubber tyre compounds
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/carbon-black-reinforcement-mechanisms-inside-styrene-butadiene-rubber-tyre-compounds/
-- erro: nenhum
-
-### PASS glazing-a-handmade-ceramic-mug-before-kiln-firing
-- titulo: Glazing a handmade ceramic mug before kiln firing
+### PASS hanging-a-hammock-between-two-sturdy-garden-trees
+- titulo: Hanging a hammock between two sturdy garden trees
 - disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/glazing-a-handmade-ceramic-mug-before-kiln-firing/
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/hanging-a-hammock-between-two-sturdy-garden-trees/
 - erro: nenhum
 
-### PASS hedeby-birka-emporia-baltic-trade-800-1050
-- titulo: Hedeby and Birka as Baltic Emporia: Craft, Coinage and Exchange, 800-1050
+### PASS oral-rehydration-therapy-cholera-bangladesh-global-child-health-1968-1990
+- titulo: Oral Rehydration Therapy from Cholera Research in Bangladesh to Global Child Health, 1968-1990
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/hedeby-birka-emporia-baltic-trade-800-1050/
+- url: https://andradepsa.github.io/dragonfly-history/articles/oral-rehydration-therapy-cholera-bangladesh-global-child-health-1968-1990/
 - erro: nenhum
 
-### PASS grand-canal-grain-transport-china-605-1279
-- titulo: Grand Canal Grain Transport and Imperial Supply in China, 605-1279
+### PASS keeling-curve-mauna-loa-carbon-dioxide-measurements-1958-2005
+- titulo: The Keeling Curve at Mauna Loa: Carbon Dioxide Measurements and Climate Evidence, 1958-2005
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/grand-canal-grain-transport-china-605-1279/
+- url: https://andradepsa.github.io/dragonfly-history/articles/keeling-curve-mauna-loa-carbon-dioxide-measurements-1958-2005/
 - erro: nenhum
 
-### PASS marbling-paper-sheets-on-a-tray-of-thickened-water
-- titulo: Marbling paper sheets on a tray of thickened water
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/marbling-paper-sheets-on-a-tray-of-thickened-water/
-- erro: nenhum
-
-### PASS fabriano-paper-mills-watermarks-italy-1276-1450
-- titulo: Fabriano Paper Mills, Watermarks and the Italian Book Trade, 1276-1450
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/fabriano-paper-mills-watermarks-italy-1276-1450/
-- erro: nenhum
-
-### PASS cistercian-granges-watermills-northern-england-1130-1400
-- titulo: Cistercian Granges and Watermills in Northern England, 1130-1400
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/cistercian-granges-watermills-northern-england-1130-1400/
-- erro: nenhum
-
-### PASS aluminium-anodising-pore-growth-in-sulfuric-acid-baths-under-controlled-voltage-ramps
-- titulo: Aluminium anodising pore growth in sulfuric acid baths under controlled voltage ramps
+### PASS addition-cure-silicone-elastomers-crosslinked-by-platinum-catalysed-hydrosilylation-reactions
+- titulo: Addition cure silicone elastomers crosslinked by platinum catalysed hydrosilylation reactions
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/aluminium-anodising-pore-growth-in-sulfuric-acid-baths-under-controlled-voltage-ramps/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/addition-cure-silicone-elastomers-crosslinked-by-platinum-catalysed-hydrosilylation-reactions/
 - erro: nenhum
 
-### PASS chinampa-raised-fields-lake-xochimilco-1300-1500
-- titulo: Chinampa Raised Fields and Urban Food Supply at Lake Xochimilco, 1300-1500
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/chinampa-raised-fields-lake-xochimilco-1300-1500/
-- erro: nenhum
-
-### PASS sheep-shearers-esquiladores-rio-grande-sul-border-1900-1970
-- titulo: Shearing Gangs on the Border: Esquiladores, Wool Clips and Estancia Seasons in Rio Grande do Sul, 1900-1970
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/sheep-shearers-esquiladores-rio-grande-sul-border-1900-1970/
-- erro: nenhum
-
-### PASS steel-rust-formation-under-chloride-laden-marine-atmospheres-and-protective-patina-growth
-- titulo: Steel rust formation under chloride laden marine atmospheres and protective patina growth
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/steel-rust-formation-under-chloride-laden-marine-atmospheres-and-protective-patina-growth/
-- erro: nenhum
-
-### PASS pinhao-araucaria-collectors-southern-forests-1900-1980
-- titulo: Winter Pinhao Harvests: Araucaria Collectors, Forest Foods and Town Markets in the South, 1900-1980
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/pinhao-araucaria-collectors-southern-forests-1900-1980/
-- erro: nenhum
-
-### PASS garimpeiros-alluvial-gold-goias-rivers-1960-1995
-- titulo: Pans, Dredges and River Gold: Garimpeiros in Goias between Rush and Regulation, 1960-1995
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/garimpeiros-alluvial-gold-goias-rivers-1960-1995/
-- erro: nenhum
-
-### PASS baru-nut-collectors-cerrado-goias-commons-1950-2010
-- titulo: Baru Nuts and Cerrado Commons: Collectors, Cattle Pastures and New Markets in Goias, 1950-2010
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/baru-nut-collectors-cerrado-goias-commons-1950-2010/
-- erro: nenhum
-
-### PASS cashew-nut-processing-women-ceara-factories-1950-2000
-- titulo: Shelling Cashews by Hand: Women Workers, Caustic Oil and Factory Discipline in Ceara, 1950-2000
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/cashew-nut-processing-women-ceara-factories-1950-2000/
-- erro: nenhum
-
-### PASS carnauba-wax-workers-piaui-palm-groves-1900-1970
-- titulo: Powder from the Palm: Carnauba Wax Workers and Seasonal Labour in Piaui, 1900-1970
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/carnauba-wax-workers-piaui-palm-groves-1900-1970/
-- erro: nenhum
-
-### PASS ceramic-glaze-melting-behaviour-of-feldspar-quartz-kaolin-mixtures-during-kiln-heating
-- titulo: Ceramic glaze melting behaviour of feldspar quartz kaolin mixtures during kiln heating
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/ceramic-glaze-melting-behaviour-of-feldspar-quartz-kaolin-mixtures-during-kiln-heating/
-- erro: nenhum
-
-### PASS knitting-a-scarf-in-garter-stitch-with-chunky-wool
-- titulo: Knitting a scarf in garter stitch with chunky wool
+### PASS tying-a-bowline-knot-in-a-length-of-climbing-rope
+- titulo: Tying a bowline knot in a length of climbing rope
 - disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/knitting-a-scarf-in-garter-stitch-with-chunky-wool/
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/tying-a-bowline-knot-in-a-length-of-climbing-rope/
 - erro: nenhum
 
-### PASS acai-climbers-peconha-floodplain-para-amapa-1900-2005
-- titulo: Climbing for Acai: Peconha Harvesters, Floodplain Palms and River Markets in Para and Amapa, 1900-2005
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/acai-climbers-peconha-floodplain-para-amapa-1900-2005/
+### PASS cricket-umpire-english-contested-decision-explanations-captains
+- titulo: Explaining Contested Decisions in English: Cricket Umpire Communication With Captains and Players
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/cricket-umpire-english-contested-decision-explanations-captains/
 - erro: nenhum
 
-### PASS bell-laboratories-silicon-solar-cell-photovoltaic-power-1954-2024
-- titulo: Bell Laboratories Silicon Solar Cell and the Rise of Photovoltaic Power, 1954-2024
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/bell-laboratories-silicon-solar-cell-photovoltaic-power-1954-2024/
+### PASS fire-alarm-testing-notices-english-residential-blocks-sounders
+- titulo: English Fire Alarm Testing Notices in Residential Blocks: Times, Sounders and False Alarms
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/fire-alarm-testing-notices-english-residential-blocks-sounders/
 - erro: nenhum
 
-### PASS willem-kolff-artificial-kidney-dialysis-netherlands-1943-1960
-- titulo: Willem Kolff, the Artificial Kidney and the Making of Dialysis in the Netherlands, 1943-1960
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/willem-kolff-artificial-kidney-dialysis-netherlands-1943-1960/
+### PASS planned-electricity-outage-notices-english-residents-restoration
+- titulo: Planned Electricity Outage Notices in English: Preparation, Vulnerable Residents and Restoration
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/planned-electricity-outage-notices-english-residents-restoration/
 - erro: nenhum
 
-### PASS rachel-carson-silent-spring-pesticide-regulation-1962-1972
-- titulo: Rachel Carson, Silent Spring and Pesticide Regulation in the United States, 1962-1972
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/rachel-carson-silent-spring-pesticide-regulation-1962-1972/
+### PASS parcel-locker-instructions-english-collection-codes-compartments
+- titulo: English Parcel Locker Instructions: Collection Codes, Compartments and Failed Deliveries
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/parcel-locker-instructions-english-collection-codes-compartments/
 - erro: nenhum
 
-### PASS weeding-a-gravel-path-by-hand-after-rain
-- titulo: Weeding a gravel path by hand after rain
+### PASS doorstep-caller-notices-english-cold-calling-identity-refusals
+- titulo: English Doorstep Caller Notices: No Cold Calling, Identity Checks and Refusals
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/doorstep-caller-notices-english-cold-calling-identity-refusals/
+- erro: nenhum
+
+### PASS polyester-resin-crosslinking-with-styrene-monomer-and-peroxide-initiator-packages
+- titulo: Polyester resin crosslinking with styrene monomer and peroxide initiator packages
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/polyester-resin-crosslinking-with-styrene-monomer-and-peroxide-initiator-packages/
+- erro: nenhum
+
+### PASS reading-a-compass-bearing-from-a-folded-paper-map
+- titulo: Reading a compass bearing from a folded paper map
 - disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/weeding-a-gravel-path-by-hand-after-rain/
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/reading-a-compass-bearing-from-a-folded-paper-map/
+- erro: nenhum
+
+### PASS quic-datagram-loss-tolerance-for-live-caption-streams-at-council-meetings
+- titulo: QUIC datagram loss tolerance for live caption streams at council meetings
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/quic-datagram-loss-tolerance-for-live-caption-streams-at-council-meetings/
+- erro: nenhum
+
+### PASS neighbourhood-newsletters-english-notices-events-local-services
+- titulo: Writing English Neighbourhood Newsletters: Notices, Events and Local Services
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/neighbourhood-newsletters-english-notices-events-local-services/
+- erro: nenhum
+
+### PASS abandoned-vehicle-reports-english-condition-removal-notices
+- titulo: Reporting Abandoned Vehicles in English: Condition, Ownership Checks and Removal
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/abandoned-vehicle-reports-english-condition-removal-notices/
+- erro: nenhum
+
+### PASS graffiti-removal-requests-english-surfaces-consent-offensive-content
+- titulo: English Graffiti Removal Requests: Surfaces, Offensive Content and Consent
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/graffiti-removal-requests-english-surfaces-consent-offensive-content/
+- erro: nenhum
+
+### PASS street-lighting-fault-reports-english-lamp-numbers-safety
+- titulo: Reporting Street Lighting Faults in English: Locations, Lamp Numbers and Safety
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/street-lighting-fault-reports-english-lamp-numbers-safety/
+- erro: nenhum
+
+### PASS penalty-charge-notices-english-deadlines-discounts-appeals
+- titulo: Reading English Penalty Charge Notices: Deadlines, Discounts and Appeals
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/penalty-charge-notices-english-deadlines-discounts-appeals/
+- erro: nenhum
+
+### PASS municipal-service-counter-tickets-english-queue-calls-documents
+- titulo: English at Municipal Service Counters: Queue Tickets, Calls and Documents
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/municipal-service-counter-tickets-english-queue-calls-documents/
 - erro: nenhum

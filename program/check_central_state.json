@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 26701,
+  "catalog_total": 26711,
   "checked_total": 24472,
-  "failed": 17676,
-  "passed": 6796,
-  "remaining_never_checked": 2229,
-  "updated_at": "2026-12-30T15:44:37Z"
+  "failed": 17651,
+  "passed": 6821,
+  "remaining_never_checked": 2239,
+  "updated_at": "2026-12-30T15:58:12Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -4233,15 +4233,12 @@
   },
   "abandoned-vehicle-reports-english-condition-removal-notices": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/abandoned-vehicle-reports-english-condition-removal-notices/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T15:58:12Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/abandoned-vehicle-reports-english-condition-removal-notices/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/abandoned-vehicle-reports-english-condition-removal-notices/"
-   ],
+   "errors": [],
    "fingerprint": "b042cc88f0c2f3b3",
    "published_at": "2026-12-23T18:41:44Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Reporting Abandoned Vehicles in English: Condition, Ownership Checks and Removal"
   },
   "abandoning-books-permission-reader-identity": {
@@ -6954,15 +6951,12 @@
   },
   "addition-cure-silicone-elastomers-crosslinked-by-platinum-catalysed-hydrosilylation-reactions": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/addition-cure-silicone-elastomers-crosslinked-by-platinum-catalysed-hydrosilylation-reactions/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T15:58:12Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/addition-cure-silicone-elastomers-crosslinked-by-platinum-catalysed-hydrosilylation-reactions/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/addition-cure-silicone-elastomers-crosslinked-by-platinum-catalysed-hydrosilylation-reactions/"
-   ],
+   "errors": [],
    "fingerprint": "6b3a7f5458ddb94e",
    "published_at": "2026-12-23T18:43:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Addition cure silicone elastomers crosslinked by platinum catalysed hydrosilylation reactions"
   },
   "address-forms-voce-tu-senhor-l2-portuguese": {
@@ -53120,15 +53114,12 @@
   },
   "causal-broadcast-ordering-for-emergency-radio-message-relays-across-valleys": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/causal-broadcast-ordering-for-emergency-radio-message-relays-across-valleys/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T15:58:12Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/causal-broadcast-ordering-for-emergency-radio-message-relays-across-valleys/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/causal-broadcast-ordering-for-emergency-radio-message-relays-across-valleys/"
-   ],
+   "errors": [],
    "fingerprint": "0f05dac802604318",
    "published_at": "2026-12-23T18:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Causal broadcast ordering for emergency radio message relays across valleys"
   },
   "causal-connective-swapped-argument-changes-direction": {
@@ -77324,15 +77315,12 @@
   },
   "cricket-umpire-english-contested-decision-explanations-captains": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/cricket-umpire-english-contested-decision-explanations-captains/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T15:58:12Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/cricket-umpire-english-contested-decision-explanations-captains/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/cricket-umpire-english-contested-decision-explanations-captains/"
-   ],
+   "errors": [],
    "fingerprint": "2cca63228c57f3da",
    "published_at": "2026-12-23T18:42:47Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Explaining Contested Decisions in English: Cricket Umpire Communication With Captains and Players"
   },
   "cricket-umpires-appeals-rituals-authority-accepted-tradition": {
@@ -90793,15 +90781,12 @@
   },
   "doorstep-caller-notices-english-cold-calling-identity-refusals": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/doorstep-caller-notices-english-cold-calling-identity-refusals/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T15:58:12Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/doorstep-caller-notices-english-cold-calling-identity-refusals/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/doorstep-caller-notices-english-cold-calling-identity-refusals/"
-   ],
+   "errors": [],
    "fingerprint": "aa5706b34b780ce6",
    "published_at": "2026-12-23T18:42:04Z",
-   "status": "fail",
+   "status": "pass",
    "title": "English Doorstep Caller Notices: No Cold Calling, Identity Checks and Refusals"
   },
   "doorstep-canvassers-english-voter-conversations-leaflet-drops-turnout-reminders": {
@@ -112356,15 +112341,12 @@
   },
   "fire-alarm-testing-notices-english-residential-blocks-sounders": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/fire-alarm-testing-notices-english-residential-blocks-sounders/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T15:58:12Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/fire-alarm-testing-notices-english-residential-blocks-sounders/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/fire-alarm-testing-notices-english-residential-blocks-sounders/"
-   ],
+   "errors": [],
    "fingerprint": "fca5bf97988cd59a",
    "published_at": "2026-12-23T18:42:36Z",
-   "status": "fail",
+   "status": "pass",
    "title": "English Fire Alarm Testing Notices in Residential Blocks: Times, Sounders and False Alarms"
   },
   "fire-ant-rafts-floating-whole-colonies-through-flood-waters": {
@@ -127272,15 +127254,12 @@
   },
   "graffiti-removal-requests-english-surfaces-consent-offensive-content": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/graffiti-removal-requests-english-surfaces-consent-offensive-content/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T15:58:12Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/graffiti-removal-requests-english-surfaces-consent-offensive-content/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/graffiti-removal-requests-english-surfaces-consent-offensive-content/"
-   ],
+   "errors": [],
    "fingerprint": "3143d78bf648a956",
    "published_at": "2026-12-23T18:41:34Z",
-   "status": "fail",
+   "status": "pass",
    "title": "English Graffiti Removal Requests: Surfaces, Offensive Content and Consent"
   },
   "graffiti-writers-train-yards-fame-measured-risky-visibility": {
@@ -133116,15 +133095,12 @@
   },
   "hanging-a-hammock-between-two-sturdy-garden-trees": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/hanging-a-hammock-between-two-sturdy-garden-trees/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T15:58:12Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/hanging-a-hammock-between-two-sturdy-garden-trees/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/hanging-a-hammock-between-two-sturdy-garden-trees/"
-   ],
+   "errors": [],
    "fingerprint": "783500c5f58264db",
    "published_at": "2026-12-23T18:44:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Hanging a hammock between two sturdy garden trees"
   },
   "hanging-a-heavy-mirror-on-a-hollow-plasterboard-wall-with-toggle-anchors": {
@@ -137714,15 +137690,12 @@
   },
   "hms-challenger-expedition-deep-sea-oceanography-1872-1876": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/hms-challenger-expedition-deep-sea-oceanography-1872-1876/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T15:58:12Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/hms-challenger-expedition-deep-sea-oceanography-1872-1876/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/hms-challenger-expedition-deep-sea-oceanography-1872-1876/"
-   ],
+   "errors": [],
    "fingerprint": "2db1ef0f576e90ae",
    "published_at": "2026-12-23T18:44:31Z",
-   "status": "fail",
+   "status": "pass",
    "title": "HMS Challenger Expedition and the Making of Deep-Sea Oceanography, 1872-1876"
   },
   "hnsw-vector-indexing-for-legal-aid-document-search": {
@@ -141932,15 +141905,12 @@
   },
   "hydrogel-swelling-behaviour-of-polyacrylamide-networks-across-salt-concentration-gradients": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/hydrogel-swelling-behaviour-of-polyacrylamide-networks-across-salt-concentration-gradients/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T15:58:12Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/hydrogel-swelling-behaviour-of-polyacrylamide-networks-across-salt-concentration-gradients/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/hydrogel-swelling-behaviour-of-polyacrylamide-networks-across-salt-concentration-gradients/"
-   ],
+   "errors": [],
    "fingerprint": "2b65758faf9e2ba0",
    "published_at": "2026-12-23T18:44:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Hydrogel swelling behaviour of polyacrylamide networks across salt concentration gradients"
   },
   "hydrogen-1s-2s-precision-spectroscopy": {
@@ -144272,15 +144242,12 @@
   },
   "in-vitro-fertilisation-louise-brown-oldham-1978-reproductive-medicine": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/in-vitro-fertilisation-louise-brown-oldham-1978-reproductive-medicine/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T15:58:12Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/in-vitro-fertilisation-louise-brown-oldham-1978-reproductive-medicine/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/in-vitro-fertilisation-louise-brown-oldham-1978-reproductive-medicine/"
-   ],
+   "errors": [],
    "fingerprint": "634ceca4333074ab",
    "published_at": "2026-12-23T18:44:09Z",
-   "status": "fail",
+   "status": "pass",
    "title": "In Vitro Fertilisation and the Birth of Louise Brown in Oldham: Reproductive Medicine after 1978"
   },
   "inbreeding-depression-selfing-syndrome-evolution": {
@@ -152583,15 +152550,12 @@
   },
   "keeling-curve-mauna-loa-carbon-dioxide-measurements-1958-2005": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/keeling-curve-mauna-loa-carbon-dioxide-measurements-1958-2005/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T15:58:12Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/keeling-curve-mauna-loa-carbon-dioxide-measurements-1958-2005/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/keeling-curve-mauna-loa-carbon-dioxide-measurements-1958-2005/"
-   ],
+   "errors": [],
    "fingerprint": "5e3206ddb667c026",
    "published_at": "2026-12-23T18:43:47Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Keeling Curve at Mauna Loa: Carbon Dioxide Measurements and Climate Evidence, 1958-2005"
   },
   "keep-talking-and-nobody-explodes-one-player-defusing-a-bomb-guided-by-a-printed-manual": {
@@ -163044,15 +163008,12 @@
   },
   "lithium-ion-battery-portable-electronics-electric-vehicles-1980-2019": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/lithium-ion-battery-portable-electronics-electric-vehicles-1980-2019/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T15:58:12Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/lithium-ion-battery-portable-electronics-electric-vehicles-1980-2019/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/lithium-ion-battery-portable-electronics-electric-vehicles-1980-2019/"
-   ],
+   "errors": [],
    "fingerprint": "74a2b3a48b37a294",
    "published_at": "2026-12-23T18:44:42Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Lithium-Ion Batteries from Intercalation Chemistry to Portable Electronics and Electric Vehicles, 1980-2019"
   },
   "lithium-ion-degradation-solid-electrolyte-interphase": {
@@ -182001,15 +181962,12 @@
   },
   "municipal-service-counter-tickets-english-queue-calls-documents": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/municipal-service-counter-tickets-english-queue-calls-documents/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T15:58:12Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/municipal-service-counter-tickets-english-queue-calls-documents/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/municipal-service-counter-tickets-english-queue-calls-documents/"
-   ],
+   "errors": [],
    "fingerprint": "cdab94a2fbcbadaa",
    "published_at": "2026-12-23T18:41:04Z",
-   "status": "fail",
+   "status": "pass",
    "title": "English at Municipal Service Counters: Queue Tickets, Calls and Documents"
   },
   "municipal-stables-manure-depots-stable-waste-brazil-1870-1950": {
@@ -185223,15 +185181,12 @@
   },
   "neighbourhood-newsletters-english-notices-events-local-services": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/neighbourhood-newsletters-english-notices-events-local-services/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T15:58:12Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/neighbourhood-newsletters-english-notices-events-local-services/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/neighbourhood-newsletters-english-notices-events-local-services/"
-   ],
+   "errors": [],
    "fingerprint": "780a60c8afde6ef2",
    "published_at": "2026-12-23T18:41:54Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Writing English Neighbourhood Newsletters: Notices, Events and Local Services"
   },
   "neighbourhood-noise-readings-evening-hours-frequency-sleep-complaints": {
@@ -193669,15 +193624,12 @@
   },
   "oral-rehydration-therapy-cholera-bangladesh-global-child-health-1968-1990": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/oral-rehydration-therapy-cholera-bangladesh-global-child-health-1968-1990/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T15:58:12Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/oral-rehydration-therapy-cholera-bangladesh-global-child-health-1968-1990/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/oral-rehydration-therapy-cholera-bangladesh-global-child-health-1968-1990/"
-   ],
+   "errors": [],
    "fingerprint": "5926a5820ff529a6",
    "published_at": "2026-12-23T18:43:57Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Oral Rehydration Therapy from Cholera Research in Bangladesh to Global Child Health, 1968-1990"
   },
   "orange-groves-packing-houses-rio-de-janeiro-lowlands-1920-1970": {
@@ -198135,15 +198087,12 @@
   },
   "parcel-locker-instructions-english-collection-codes-compartments": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/parcel-locker-instructions-english-collection-codes-compartments/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T15:58:12Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/parcel-locker-instructions-english-collection-codes-compartments/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/parcel-locker-instructions-english-collection-codes-compartments/"
-   ],
+   "errors": [],
    "fingerprint": "b0c2c5f359f7900f",
    "published_at": "2026-12-23T18:42:14Z",
-   "status": "fail",
+   "status": "pass",
    "title": "English Parcel Locker Instructions: Collection Codes, Compartments and Failed Deliveries"
   },
   "parcel-locker-placement-coverage-pickup-network-game-design": {
@@ -201046,15 +200995,12 @@
   },
   "penalty-charge-notices-english-deadlines-discounts-appeals": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/penalty-charge-notices-english-deadlines-discounts-appeals/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T15:58:12Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/penalty-charge-notices-english-deadlines-discounts-appeals/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/penalty-charge-notices-english-deadlines-discounts-appeals/"
-   ],
+   "errors": [],
    "fingerprint": "7f5929316e00dbd9",
    "published_at": "2026-12-23T18:41:14Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Reading English Penalty Charge Notices: Deadlines, Discounts and Appeals"
   },
   "penalty-kick-placement-zones-and-goalkeeper-dive-choices": {
@@ -206867,15 +206813,12 @@
   },
   "planned-electricity-outage-notices-english-residents-restoration": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/planned-electricity-outage-notices-english-residents-restoration/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T15:58:12Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/planned-electricity-outage-notices-english-residents-restoration/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/planned-electricity-outage-notices-english-residents-restoration/"
-   ],
+   "errors": [],
    "fingerprint": "304cf46a5152ad43",
    "published_at": "2026-12-23T18:42:25Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Planned Electricity Outage Notices in English: Preparation, Vulnerable Residents and Restoration"
   },
   "planned-relocation-fiji-climate": {
@@ -209701,15 +209644,12 @@
   },
   "polyester-resin-crosslinking-with-styrene-monomer-and-peroxide-initiator-packages": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/polyester-resin-crosslinking-with-styrene-monomer-and-peroxide-initiator-packages/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T15:58:12Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/polyester-resin-crosslinking-with-styrene-monomer-and-peroxide-initiator-packages/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/polyester-resin-crosslinking-with-styrene-monomer-and-peroxide-initiator-packages/"
-   ],
+   "errors": [],
    "fingerprint": "4aca4f50a280fdd5",
    "published_at": "2026-12-23T18:42:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Polyester resin crosslinking with styrene monomer and peroxide initiator packages"
   },
   "polyethylene-branching-control-in-chromium-catalysed-slurry-polymerisation-reactors": {
@@ -219331,15 +219271,12 @@
   },
   "quic-datagram-loss-tolerance-for-live-caption-streams-at-council-meetings": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/quic-datagram-loss-tolerance-for-live-caption-streams-at-council-meetings/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T15:58:12Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/quic-datagram-loss-tolerance-for-live-caption-streams-at-council-meetings/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/quic-datagram-loss-tolerance-for-live-caption-streams-at-council-meetings/"
-   ],
+   "errors": [],
    "fingerprint": "1309178fcc87b9e9",
    "published_at": "2026-12-23T18:42:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "QUIC datagram loss tolerance for live caption streams at council meetings"
   },
   "quic-stream-multiplexing-avoiding-head-of-line-blocking-in-video-lessons": {
@@ -222469,15 +222406,12 @@
   },
   "reading-a-compass-bearing-from-a-folded-paper-map": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/reading-a-compass-bearing-from-a-folded-paper-map/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T15:58:12Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/reading-a-compass-bearing-from-a-folded-paper-map/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/reading-a-compass-bearing-from-a-folded-paper-map/"
-   ],
+   "errors": [],
    "fingerprint": "ddd83b01d5518ebb",
    "published_at": "2026-12-23T18:42:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Reading a compass bearing from a folded paper map"
   },
   "reading-a-festival-site-map-and-the-exits-hidden-behind-food-stalls": {
@@ -243772,15 +243706,12 @@
   },
   "semmelweis-hand-hygiene-vienna-maternity-1847-1861": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/semmelweis-hand-hygiene-vienna-maternity-1847-1861/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T15:58:12Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/semmelweis-hand-hygiene-vienna-maternity-1847-1861/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/semmelweis-hand-hygiene-vienna-maternity-1847-1861/"
-   ],
+   "errors": [],
    "fingerprint": "2726dece9c053ce7",
    "published_at": "2026-12-23T18:44:54Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Semmelweis, Hand Hygiene and Puerperal Fever in Vienna Maternity Wards, 1847-1861"
   },
   "sempre-que-and-the-bell-that-gathers-children-from-the-yard": {
@@ -260912,15 +260843,12 @@
   },
   "street-lighting-fault-reports-english-lamp-numbers-safety": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/street-lighting-fault-reports-english-lamp-numbers-safety/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T15:58:12Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/street-lighting-fault-reports-english-lamp-numbers-safety/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/street-lighting-fault-reports-english-lamp-numbers-safety/"
-   ],
+   "errors": [],
    "fingerprint": "1f1613c19c932fc8",
    "published_at": "2026-12-23T18:41:23Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Reporting Street Lighting Faults in English: Locations, Lamp Numbers and Safety"
   },
   "street-lighting-night-watchmen-brazilian-towns-1850-1920": {
@@ -280804,15 +280732,12 @@
   },
   "tying-a-bowline-knot-in-a-length-of-climbing-rope": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/tying-a-bowline-knot-in-a-length-of-climbing-rope/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T15:58:12Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/tying-a-bowline-knot-in-a-length-of-climbing-rope/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/tying-a-bowline-knot-in-a-length-of-climbing-rope/"
-   ],
+   "errors": [],
    "fingerprint": "681143afaeb01822",
    "published_at": "2026-12-23T18:43:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Tying a bowline knot in a length of climbing rope"
   },
   "tying-bean-plants-to-canes-as-stems-climb": {
