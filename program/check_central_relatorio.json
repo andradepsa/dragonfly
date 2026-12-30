@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-30 05:08:32 -03",
+  "gerado_em": "2026-12-30 05:35:31 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 26492,
+    "catalogo_total": 26503,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,49 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 20058
+    "restantes": 20044
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 20058",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 20044",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "animated-explainer-videos-english-voiceover-metaphor-systems",
-      "title": "Animated Explainer Videos in English: Voiceover, Metaphor and Complex Systems",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/animated-explainer-videos-english-voiceover-metaphor-systems/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "public-service-announcements-english-road-safety-repetition-persuasion",
-      "title": "Public Service Announcements in English: Road Safety, Repetition and Civic Persuasion",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/public-service-announcements-english-road-safety-repetition-persuasion/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "sudan-trevisan-vadhan-hardness-and-pseudorandom-generators-from-extractors",
-      "title": "Sudan Trevisan Vadhan hardness and pseudorandom generators from extractors",
+      "slug": "alon-boppana-bound-and-ramanujan-graphs-over-congruence-quotients",
+      "title": "Alon Boppana bound and Ramanujan graphs over congruence quotients",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/sudan-trevisan-vadhan-hardness-and-pseudorandom-generators-from-extractors/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/alon-boppana-bound-and-ramanujan-graphs-over-congruence-quotients/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -68,100 +38,10 @@
       "erros": []
     },
     {
-      "slug": "refrigerator-repairmen-geladeiras-cold-chain-brazil-1930-1980",
-      "title": "Refrigerator Repairmen and the Cold Chain: Compressors, Kitchens and Food in Brazil, 1930-1980",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/refrigerator-repairmen-geladeiras-cold-chain-brazil-1930-1980/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "office-messengers-continuos-paper-routes-brazil-1900-1970",
-      "title": "Office Messengers and Paper Routes: Errands, Trust and Bureaucracy in Brazil, 1900-1970",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/office-messengers-continuos-paper-routes-brazil-1900-1970/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "guruswami-sudan-list-decoding-and-multiplicity-codes-over-large-alphabets",
-      "title": "Guruswami Sudan list decoding and multiplicity codes over large alphabets",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/guruswami-sudan-list-decoding-and-multiplicity-codes-over-large-alphabets/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "hearse-drivers-cocheiros-funerals-mourning-brazil-1850-1950",
-      "title": "Hearse Drivers and Funeral Processions: Horses, Mourning and Urban Order in Brazil, 1850-1950",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/hearse-drivers-cocheiros-funerals-mourning-brazil-1850-1950/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "glaziers-vidraceiros-shopfronts-window-glass-brazil-1880-1960",
-      "title": "Glaziers and Shopfront Glass: Transparency, Breakage and Street Retail in Brazil, 1880-1960",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/glaziers-vidraceiros-shopfronts-window-glass-brazil-1880-1960/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "dinur-agreement-testing-and-high-rate-locally-testable-codes",
-      "title": "Dinur agreement testing and high rate locally testable codes",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/dinur-agreement-testing-and-high-rate-locally-testable-codes/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "compiler-inlining-heuristics-for-numerical-kernels-in-weather-modelling-codes",
-      "title": "Compiler inlining heuristics for numerical kernels in weather modelling codes",
+      "slug": "recommender-cold-start-handling-for-new-readers-in-a-public-library-catalogue",
+      "title": "Recommender cold start handling for new readers in a public library catalogue",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/compiler-inlining-heuristics-for-numerical-kernels-in-weather-modelling-codes/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/recommender-cold-start-handling-for-new-readers-in-a-public-library-catalogue/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -173,70 +53,10 @@
       "erros": []
     },
     {
-      "slug": "los-angeles-aqueduct-owens-valley-water-1908-1913",
-      "title": "Los Angeles Aqueduct: Owens Valley Water, Urban Growth and Rural Loss, 1908-1913",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/los-angeles-aqueduct-owens-valley-water-1908-1913/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "thames-barrier-london-flood-defence-1974-1982",
-      "title": "Thames Barrier: Rising Tides, Steel Gates and Flood Defence for London, 1974-1982",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/thames-barrier-london-flood-defence-1974-1982/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "delta-works-netherlands-flood-barriers-1953-1997",
-      "title": "Delta Works: Storm-Surge Barriers, Estuaries and Dutch Flood Safety, 1953-1997",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/delta-works-netherlands-flood-barriers-1953-1997/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "canadian-pacific-railway-prairie-settlement-1881-1885",
-      "title": "Canadian Pacific Railway: Prairie Settlement, Mountain Passes and National Unity, 1881-1885",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/canadian-pacific-railway-prairie-settlement-1881-1885/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "kaufman-oppenheim-cosystolic-expansion-and-local-spectral-bounds",
-      "title": "Kaufman Oppenheim cosystolic expansion and local spectral bounds",
+      "slug": "cheeger-constants-and-laplacian-gaps-on-bounded-degree-expanders",
+      "title": "Cheeger constants and Laplacian gaps on bounded degree expanders",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/kaufman-oppenheim-cosystolic-expansion-and-local-spectral-bounds/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/cheeger-constants-and-laplacian-gaps-on-bounded-degree-expanders/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -248,10 +68,10 @@
       "erros": []
     },
     {
-      "slug": "trans-siberian-railway-empire-settlement-1891-1916",
-      "title": "Trans-Siberian Railway: Empire, Settlers and Frozen Rivers across Russia, 1891-1916",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/trans-siberian-railway-empire-settlement-1891-1916/",
+      "slug": "edit-distance-banding-for-spell-checking-in-historical-newspaper-archives",
+      "title": "Edit distance banding for spell checking in historical newspaper archives",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/edit-distance-banding-for-spell-checking-in-historical-newspaper-archives/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -263,70 +83,10 @@
       "erros": []
     },
     {
-      "slug": "baghdad-railway-anatolia-mesopotamia-empire-1903-1940",
-      "title": "Baghdad Railway: Anatolian Grain, German Capital and Ottoman Empire, 1903-1940",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/baghdad-railway-anatolia-mesopotamia-empire-1903-1940/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "welland-canal-niagara-shipping-locks-1829-1932",
-      "title": "Welland Canal: Niagara Locks, Grain Fleets and Canadian Trade, 1829-1932",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/welland-canal-niagara-shipping-locks-1829-1932/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "manchester-ship-canal-port-industry-1887-1894",
-      "title": "Manchester Ship Canal: Ocean Ships, Cotton Mills and an Inland Port, 1887-1894",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/manchester-ship-canal-port-industry-1887-1894/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "kiel-canal-germany-baltic-north-sea-1887-1895",
-      "title": "Kiel Canal: Warships, Merchantmen and the Baltic Shortcut in Germany, 1887-1895",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/kiel-canal-germany-baltic-north-sea-1887-1895/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "lubotzky-samuels-vishne-complexes-and-high-dimensional-expanders",
-      "title": "Lubotzky Samuels Vishne complexes and high dimensional expanders",
+      "slug": "naor-young-inequality-and-cut-metrics-under-terminal-embeddings",
+      "title": "Naor Young inequality and cut metrics under terminal embeddings",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/lubotzky-samuels-vishne-complexes-and-high-dimensional-expanders/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/naor-young-inequality-and-cut-metrics-under-terminal-embeddings/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,10 +98,10 @@
       "erros": []
     },
     {
-      "slug": "antt-land-transport-agency-highways-railways-brazil-2001-2015",
-      "title": "ANTT Land Transport Agency: Highway Concessions, Railways and Passenger Rights in Brazil, 2001-2015",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/antt-land-transport-agency-highways-railways-brazil-2001-2015/",
+      "slug": "bourgain-embedding-and-metric-cotype-bounds-for-banach-spaces",
+      "title": "Bourgain embedding and metric cotype bounds for Banach spaces",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/bourgain-embedding-and-metric-cotype-bounds-for-banach-spaces/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +113,10 @@
       "erros": []
     },
     {
-      "slug": "cheque-clearing-house-banco-do-brasil-1921-1970",
-      "title": "Cheque Clearing House: Banco do Brasil, Paper Payments and Urban Commerce, 1921-1970",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/cheque-clearing-house-banco-do-brasil-1921-1970/",
+      "slug": "journal-commit-spacing-for-dashcam-storage-on-urban-buses",
+      "title": "Journal commit spacing for dashcam storage on urban buses",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/journal-commit-spacing-for-dashcam-storage-on-urban-buses/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +128,10 @@
       "erros": []
     },
     {
-      "slug": "fgv-economic-research-inflation-indices-brazil-1944-1970",
-      "title": "FGV Economic Research: Inflation Indices, National Accounts and Technocracy in Brazil, 1944-1970",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/fgv-economic-research-inflation-indices-brazil-1944-1970/",
+      "slug": "taelman-units-and-class-module-indices-over-global-rings",
+      "title": "Taelman units and class module indices over global rings",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/taelman-units-and-class-module-indices-over-global-rings/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +143,250 @@
       "erros": []
     },
     {
-      "slug": "brady-plan-debt-restructuring-brazil-1992-1994",
-      "title": "Brady Plan Debt Restructuring: Bank Creditors, Collateral Bonds and Brazil, 1992-1994",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/brady-plan-debt-restructuring-brazil-1992-1994/",
+      "slug": "synthetic-presenter-disclosure-labels-english-trust-likeness-consent",
+      "title": "Synthetic Presenter Disclosure Labels in English: Trust, Likeness and Viewer Consent",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/synthetic-presenter-disclosure-labels-english-trust-likeness-consent/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "news-app-push-notifications-english-breaking-alerts-restraint-trust",
+      "title": "News App Push Notifications in English: Breaking Alerts, Restraint and Reader Trust",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/news-app-push-notifications-english-breaking-alerts-restraint-trust/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "hayes-modules-and-sign-normalized-rank-one-modules",
+      "title": "Hayes modules and sign normalized rank one modules",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/hayes-modules-and-sign-normalized-rank-one-modules/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "football-club-matchday-posts-english-line-ups-momentum-supporters",
+      "title": "Football Club Matchday Posts in English: Line-Ups, Momentum and Supporter Address",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/football-club-matchday-posts-english-line-ups-momentum-supporters/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "university-open-day-livestreams-english-tours-questions-belonging",
+      "title": "University Open-Day Livestreams in English: Campus Tours, Questions and Belonging",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/university-open-day-livestreams-english-tours-questions-belonging/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "election-candidate-short-videos-english-captions-promises-address",
+      "title": "Election Candidate Short Videos in English: Captions, Promises and Constituency Address",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/election-candidate-short-videos-english-captions-promises-address/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "emergency-alert-text-messages-english-location-action-all-clear",
+      "title": "Emergency Alert Text Messages in English: Location, Action Verbs and the All-Clear",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/emergency-alert-text-messages-english-location-action-all-clear/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "genre-based-english-writing-modelling-joint-construction",
+      "title": "Genre-Based English Writing Instruction: Modelling, Joint Construction and Independent Texts",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/genre-based-english-writing-modelling-joint-construction/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "written-corrective-feedback-english-focused-correction-use",
+      "title": "Written Corrective Feedback in English: Focused Correction Learners Actually Use",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/written-corrective-feedback-english-focused-correction-use/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "goss-zeta-values-and-bernoulli-carlitz-numbers-over-rational-rings",
+      "title": "Goss zeta values and Bernoulli Carlitz numbers over rational rings",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/goss-zeta-values-and-bernoulli-carlitz-numbers-over-rational-rings/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "image-caption-grounding-for-museum-photographs-described-to-blind-visitors",
+      "title": "Image caption grounding for museum photographs described to blind visitors",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/image-caption-grounding-for-museum-photographs-described-to-blind-visitors/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "wait-time-english-classroom-questioning-silence-thinking",
+      "title": "Wait Time in English Classroom Questioning: Silence, Thinking and Wider Participation",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/wait-time-english-classroom-questioning-silence-thinking/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "exit-tickets-hinge-questions-english-formative-decisions",
+      "title": "Exit Tickets and Hinge Questions in English: Minute-by-Minute Formative Decisions",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/exit-tickets-hinge-questions-english-formative-decisions/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "flipped-english-lessons-explanation-home-practice-class",
+      "title": "Flipped English Lessons: Moving Explanation Home and Practice into Class",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/flipped-english-lessons-explanation-home-practice-class/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "virtual-exchange-english-learners-structured-online-dialogue",
+      "title": "Virtual Exchange for English Learners: Structured Online Dialogue Across Borders",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/virtual-exchange-english-learners-structured-online-dialogue/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "anderson-motives-and-transcendence-of-special-values-in-positive-characteristic",
+      "title": "Anderson motives and transcendence of special values in positive characteristic",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/anderson-motives-and-transcendence-of-special-values-in-positive-characteristic/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "k-means-seeding-stability-for-customer-segmentation-in-a-credit-union",
+      "title": "K means seeding stability for customer segmentation in a credit union",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/k-means-seeding-stability-for-customer-segmentation-in-a-credit-union/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 26492,
+  "catalog_total": 26503,
   "checked_total": 24472,
-  "failed": 18026,
-  "passed": 6446,
-  "remaining_never_checked": 2020,
-  "updated_at": "2026-12-30T08:08:32Z"
+  "failed": 18001,
+  "passed": 6471,
+  "remaining_never_checked": 2031,
+  "updated_at": "2026-12-30T08:35:31Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -12118,15 +12118,12 @@
   },
   "alon-boppana-bound-and-ramanujan-graphs-over-congruence-quotients": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/alon-boppana-bound-and-ramanujan-graphs-over-congruence-quotients/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T08:35:31Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/alon-boppana-bound-and-ramanujan-graphs-over-congruence-quotients/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/alon-boppana-bound-and-ramanujan-graphs-over-congruence-quotients/"
-   ],
+   "errors": [],
    "fingerprint": "f7c6297ddb6a3c58",
    "published_at": "2026-12-23T20:54:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Alon Boppana bound and Ramanujan graphs over congruence quotients"
   },
   "alon-combinatorial-nullstellensatz-and-polynomial-method-in-combinatorics": {
@@ -15415,15 +15412,12 @@
   },
   "anderson-motives-and-transcendence-of-special-values-in-positive-characteristic": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/anderson-motives-and-transcendence-of-special-values-in-positive-characteristic/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T08:35:31Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/anderson-motives-and-transcendence-of-special-values-in-positive-characteristic/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/anderson-motives-and-transcendence-of-special-values-in-positive-characteristic/"
-   ],
+   "errors": [],
    "fingerprint": "a92f6b5c06ce1fb6",
    "published_at": "2026-12-23T20:46:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Anderson motives and transcendence of special values in positive characteristic"
   },
   "anderson-relational-equality-in-a-school-admissions-lottery-office": {
@@ -41267,15 +41261,12 @@
   },
   "bourgain-embedding-and-metric-cotype-bounds-for-banach-spaces": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/bourgain-embedding-and-metric-cotype-bounds-for-banach-spaces/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T08:35:31Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/bourgain-embedding-and-metric-cotype-bounds-for-banach-spaces/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/bourgain-embedding-and-metric-cotype-bounds-for-banach-spaces/"
-   ],
+   "errors": [],
    "fingerprint": "46cb6a7efd749c0d",
    "published_at": "2026-12-23T20:50:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bourgain embedding and metric cotype bounds for Banach spaces"
   },
   "bourgain-furstenberg-katz-tao-sum-product-estimates-in-arithmetic-combinatorics": {
@@ -57291,15 +57282,12 @@
   },
   "cheeger-constants-and-laplacian-gaps-on-bounded-degree-expanders": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/cheeger-constants-and-laplacian-gaps-on-bounded-degree-expanders/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T08:35:31Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/cheeger-constants-and-laplacian-gaps-on-bounded-degree-expanders/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/cheeger-constants-and-laplacian-gaps-on-bounded-degree-expanders/"
-   ],
+   "errors": [],
    "fingerprint": "d7cb6c6c90f8fea3",
    "published_at": "2026-12-23T20:53:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cheeger constants and Laplacian gaps on bounded degree expanders"
   },
   "cheese-calcium-lactate-crystal-growth-on-cheddar-surfaces-during-storage": {
@@ -95564,15 +95552,12 @@
   },
   "edit-distance-banding-for-spell-checking-in-historical-newspaper-archives": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/edit-distance-banding-for-spell-checking-in-historical-newspaper-archives/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T08:35:31Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/edit-distance-banding-for-spell-checking-in-historical-newspaper-archives/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/edit-distance-banding-for-spell-checking-in-historical-newspaper-archives/"
-   ],
+   "errors": [],
    "fingerprint": "0db2ebfaba798c24",
    "published_at": "2026-12-23T20:53:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Edit distance banding for spell checking in historical newspaper archives"
   },
   "edit-distance-suggestions-in-a-spellchecker-for-herbal-remedy-names": {
@@ -96753,15 +96738,12 @@
   },
   "election-candidate-short-videos-english-captions-promises-address": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/election-candidate-short-videos-english-captions-promises-address/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T08:35:31Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/election-candidate-short-videos-english-captions-promises-address/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/election-candidate-short-videos-english-captions-promises-address/"
-   ],
+   "errors": [],
    "fingerprint": "0809e03f13ce2c8f",
    "published_at": "2026-12-23T20:47:33Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Election Candidate Short Videos in English: Captions, Promises and Constituency Address"
   },
   "election-canvassers-doorstep-refusals-reading-neighbourhood-political-moods": {
@@ -98694,15 +98676,12 @@
   },
   "emergency-alert-text-messages-english-location-action-all-clear": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/emergency-alert-text-messages-english-location-action-all-clear/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T08:35:31Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/emergency-alert-text-messages-english-location-action-all-clear/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/emergency-alert-text-messages-english-location-action-all-clear/"
-   ],
+   "errors": [],
    "fingerprint": "d606e2f6cccfcdb2",
    "published_at": "2026-12-23T20:47:24Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Emergency Alert Text Messages in English: Location, Action Verbs and the All-Clear"
   },
   "emergency-dispatchers-caller-panic-emotional-control-headsets": {
@@ -106729,15 +106708,12 @@
   },
   "exit-tickets-hinge-questions-english-formative-decisions": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/exit-tickets-hinge-questions-english-formative-decisions/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T08:35:31Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/exit-tickets-hinge-questions-english-formative-decisions/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/exit-tickets-hinge-questions-english-formative-decisions/"
-   ],
+   "errors": [],
    "fingerprint": "d5b68f0464789149",
    "published_at": "2026-12-23T20:46:28Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Exit Tickets and Hinge Questions in English: Minute-by-Minute Formative Decisions"
   },
   "exoplanet-atmospheric-escape-signatures-in-helium-triplet-absorption-transits": {
@@ -114226,15 +114202,12 @@
   },
   "flipped-english-lessons-explanation-home-practice-class": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/flipped-english-lessons-explanation-home-practice-class/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T08:35:31Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/flipped-english-lessons-explanation-home-practice-class/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/flipped-english-lessons-explanation-home-practice-class/"
-   ],
+   "errors": [],
    "fingerprint": "2d711e5df9694050",
    "published_at": "2026-12-23T20:46:19Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Flipped English Lessons: Moving Explanation Home and Practice into Class"
   },
   "floating-astronaut-space-station-gravity-free-fall-game": {
@@ -115986,15 +115959,12 @@
   },
   "football-club-matchday-posts-english-line-ups-momentum-supporters": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/football-club-matchday-posts-english-line-ups-momentum-supporters/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T08:35:31Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/football-club-matchday-posts-english-line-ups-momentum-supporters/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/football-club-matchday-posts-english-line-ups-momentum-supporters/"
-   ],
+   "errors": [],
    "fingerprint": "1b5b61594dcea9de",
    "published_at": "2026-12-23T20:47:52Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Football Club Matchday Posts in English: Line-Ups, Momentum and Supporter Address"
   },
   "football-coach-benches-star-player-mocked-younger-teammate-accent": {
@@ -123484,15 +123454,12 @@
   },
   "genre-based-english-writing-modelling-joint-construction": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/genre-based-english-writing-modelling-joint-construction/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T08:35:31Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/genre-based-english-writing-modelling-joint-construction/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/genre-based-english-writing-modelling-joint-construction/"
-   ],
+   "errors": [],
    "fingerprint": "496bbb21314084df",
    "published_at": "2026-12-23T20:47:15Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Genre-Based English Writing Instruction: Modelling, Joint Construction and Independent Texts"
   },
   "gente-and-jeito-in-the-spelling-choice-between-g-and-j": {
@@ -127151,15 +127118,12 @@
   },
   "goss-zeta-values-and-bernoulli-carlitz-numbers-over-rational-rings": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/goss-zeta-values-and-bernoulli-carlitz-numbers-over-rational-rings/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T08:35:31Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/goss-zeta-values-and-bernoulli-carlitz-numbers-over-rational-rings/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/goss-zeta-values-and-bernoulli-carlitz-numbers-over-rational-rings/"
-   ],
+   "errors": [],
    "fingerprint": "43a09dbed32d9d92",
    "published_at": "2026-12-23T20:47:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Goss zeta values and Bernoulli Carlitz numbers over rational rings"
   },
   "gossip-failure-detection-for-glacier-crevasse-sensor-relays-during-winter-storms": {
@@ -134691,15 +134655,12 @@
   },
   "hayes-modules-and-sign-normalized-rank-one-modules": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/hayes-modules-and-sign-normalized-rank-one-modules/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T08:35:31Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/hayes-modules-and-sign-normalized-rank-one-modules/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/hayes-modules-and-sign-normalized-rank-one-modules/"
-   ],
+   "errors": [],
    "fingerprint": "c9c54d760957bd15",
    "published_at": "2026-12-23T20:48:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Hayes modules and sign normalized rank one modules"
   },
   "hayles-cognitive-nonconscious-technical-cognition-unthought": {
@@ -144158,15 +144119,12 @@
   },
   "image-caption-grounding-for-museum-photographs-described-to-blind-visitors": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/image-caption-grounding-for-museum-photographs-described-to-blind-visitors/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T08:35:31Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/image-caption-grounding-for-museum-photographs-described-to-blind-visitors/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/image-caption-grounding-for-museum-photographs-described-to-blind-visitors/"
-   ],
+   "errors": [],
    "fingerprint": "0420eec6889fcbd2",
    "published_at": "2026-12-23T20:47:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Image caption grounding for museum photographs described to blind visitors"
   },
   "image-upscaling-frame-generation-latency-artifacts-design": {
@@ -151514,15 +151472,12 @@
   },
   "journal-commit-spacing-for-dashcam-storage-on-urban-buses": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/journal-commit-spacing-for-dashcam-storage-on-urban-buses/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T08:35:31Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/journal-commit-spacing-for-dashcam-storage-on-urban-buses/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/journal-commit-spacing-for-dashcam-storage-on-urban-buses/"
-   ],
+   "errors": [],
    "fingerprint": "c4c981fdf6a6ffd8",
    "published_at": "2026-12-23T20:50:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Journal commit spacing for dashcam storage on urban buses"
   },
   "journaling-file-systems-ordering-metadata-updates-after-sudden-shutdown": {
@@ -152158,15 +152113,12 @@
   },
   "k-means-seeding-stability-for-customer-segmentation-in-a-credit-union": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/k-means-seeding-stability-for-customer-segmentation-in-a-credit-union/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T08:35:31Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/k-means-seeding-stability-for-customer-segmentation-in-a-credit-union/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/k-means-seeding-stability-for-customer-segmentation-in-a-credit-union/"
-   ],
+   "errors": [],
    "fingerprint": "68d99573163f4f53",
    "published_at": "2026-12-23T20:46:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "K means seeding stability for customer segmentation in a credit union"
   },
   "k-nearest-neighbours-matching-lost-dogs-with-shelter-intake-records": {
@@ -184643,15 +184595,12 @@
   },
   "naor-young-inequality-and-cut-metrics-under-terminal-embeddings": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/naor-young-inequality-and-cut-metrics-under-terminal-embeddings/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T08:35:31Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/naor-young-inequality-and-cut-metrics-under-terminal-embeddings/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/naor-young-inequality-and-cut-metrics-under-terminal-embeddings/"
-   ],
+   "errors": [],
    "fingerprint": "23b5d99a5fb9ad69",
    "published_at": "2026-12-23T20:52:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Naor Young inequality and cut metrics under terminal embeddings"
   },
   "napoleonic-code-legal-export-revolution-reform-and-counter-revolution": {
@@ -187002,15 +186951,12 @@
   },
   "news-app-push-notifications-english-breaking-alerts-restraint-trust": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/news-app-push-notifications-english-breaking-alerts-restraint-trust/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T08:35:31Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/news-app-push-notifications-english-breaking-alerts-restraint-trust/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/news-app-push-notifications-english-breaking-alerts-restraint-trust/"
-   ],
+   "errors": [],
    "fingerprint": "ea35185fb08434cf",
    "published_at": "2026-12-23T20:48:21Z",
-   "status": "fail",
+   "status": "pass",
    "title": "News App Push Notifications in English: Breaking Alerts, Restraint and Reader Trust"
   },
   "news-chart-missing-axis-small-rise-exaggeration-review": {
@@ -224090,15 +224036,12 @@
   },
   "recommender-cold-start-handling-for-new-readers-in-a-public-library-catalogue": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/recommender-cold-start-handling-for-new-readers-in-a-public-library-catalogue/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T08:35:31Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/recommender-cold-start-handling-for-new-readers-in-a-public-library-catalogue/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/recommender-cold-start-handling-for-new-readers-in-a-public-library-catalogue/"
-   ],
+   "errors": [],
    "fingerprint": "63c38ebbdb34da2b",
    "published_at": "2026-12-23T20:54:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Recommender cold start handling for new readers in a public library catalogue"
   },
   "reconquista-and-iberian-frontier-societies": {
@@ -266785,15 +266728,12 @@
   },
   "synthetic-presenter-disclosure-labels-english-trust-likeness-consent": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/synthetic-presenter-disclosure-labels-english-trust-likeness-consent/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T08:35:31Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/synthetic-presenter-disclosure-labels-english-trust-likeness-consent/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/synthetic-presenter-disclosure-labels-english-trust-likeness-consent/"
-   ],
+   "errors": [],
    "fingerprint": "5a04411a5448c4d9",
    "published_at": "2026-12-23T20:48:31Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Synthetic Presenter Disclosure Labels in English: Trust, Likeness and Viewer Consent"
   },
   "synthetic-superlative-issimo-review": {
@@ -267141,15 +267081,12 @@
   },
   "taelman-units-and-class-module-indices-over-global-rings": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/taelman-units-and-class-module-indices-over-global-rings/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T08:35:31Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/taelman-units-and-class-module-indices-over-global-rings/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/taelman-units-and-class-module-indices-over-global-rings/"
-   ],
+   "errors": [],
    "fingerprint": "57068679a54771a1",
    "published_at": "2026-12-23T20:49:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Taelman units and class module indices over global rings"
   },
   "tafoni-cavity-depth-salt-weathering-aspect-coastal-sandstone-geography": {
@@ -283532,15 +283469,12 @@
   },
   "university-open-day-livestreams-english-tours-questions-belonging": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/university-open-day-livestreams-english-tours-questions-belonging/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T08:35:31Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/university-open-day-livestreams-english-tours-questions-belonging/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/university-open-day-livestreams-english-tours-questions-belonging/"
-   ],
+   "errors": [],
    "fingerprint": "69303ab4ecb0df26",
    "published_at": "2026-12-23T20:47:43Z",
-   "status": "fail",
+   "status": "pass",
    "title": "University Open-Day Livestreams in English: Campus Tours, Questions and Belonging"
   },
   "university-scholarships-mechanisms-general-knowledge": {
@@ -287992,15 +287926,12 @@
   },
   "virtual-exchange-english-learners-structured-online-dialogue": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/virtual-exchange-english-learners-structured-online-dialogue/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T08:35:31Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/virtual-exchange-english-learners-structured-online-dialogue/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/virtual-exchange-english-learners-structured-online-dialogue/"
-   ],
+   "errors": [],
    "fingerprint": "44a7f1bb0005c5cb",
    "published_at": "2026-12-23T20:46:10Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Virtual Exchange for English Learners: Structured Online Dialogue Across Borders"
   },
   "virtual-influencers-child-advertising-disclosure": {
@@ -289756,15 +289687,12 @@
   },
   "wait-time-english-classroom-questioning-silence-thinking": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/wait-time-english-classroom-questioning-silence-thinking/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T08:35:31Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/wait-time-english-classroom-questioning-silence-thinking/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/wait-time-english-classroom-questioning-silence-thinking/"
-   ],
+   "errors": [],
    "fingerprint": "7a692976d5def732",
    "published_at": "2026-12-23T20:46:37Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Wait Time in English Classroom Questioning: Silence, Thinking and Wider Participation"
   },
   "waiter-section-assignment-station-load-balancing-restaurant-game": {
@@ -296643,15 +296571,12 @@
   },
   "written-corrective-feedback-english-focused-correction-use": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/written-corrective-feedback-english-focused-correction-use/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T08:35:31Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/written-corrective-feedback-english-focused-correction-use/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/written-corrective-feedback-english-focused-correction-use/"
-   ],
+   "errors": [],
    "fingerprint": "ef4a2399cf86a5b1",
    "published_at": "2026-12-23T20:47:05Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Written Corrective Feedback in English: Focused Correction Learners Actually Use"
   },
   "wunderlich-clinical-thermometry-fever-charts-1868": {
