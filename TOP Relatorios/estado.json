@@ -36,18 +36,35 @@
    "ultimo_relatorio": "2026-12-28"
   }
  },
- "impressao": "1e83480adfad02dc3450565bd9ab7f468a88dbeb7ec948a2b94d4bfe6ace969d",
- "impressao_anterior": "612ec233d18fd375feaa58268b5cca74492dbebc34cc07e4ffe686758584c06d",
- "quarentena": {},
+ "impressao": "55966ec8f6a41e6f8cad13f8933095d9ca18eead6b690500adf453d8fbba6e32",
+ "impressao_anterior": "1e83480adfad02dc3450565bd9ab7f468a88dbeb7ec948a2b94d4bfe6ace969d",
+ "quarentena": {
+  "086de24b32fb934a": {
+   "regra": "postagem-chegando",
+   "top": 10
+  },
+  "57d3f805cfd74728": {
+   "regra": "publica-14",
+   "top": 12
+  },
+  "7421ac6a5a021534": {
+   "regra": "publicacao-sem-falha-repetida",
+   "top": 1
+  },
+  "db06b1b04ba7fe65": {
+   "regra": "falha-relatada",
+   "top": 6
+  }
+ },
  "resumo": {
   "1": [
-   true,
+   null,
    true,
    true
   ],
   "10": [
    true,
-   true,
+   null,
    true
   ],
   "11": [
@@ -56,7 +73,7 @@
    true
   ],
   "12": [
-   true,
+   null,
    true,
    true
   ],
@@ -197,7 +214,7 @@
   ],
   "6": [
    true,
-   true,
+   null,
    true
   ],
   "7": [
