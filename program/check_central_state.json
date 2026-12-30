@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 26439,
+  "catalog_total": 26443,
   "checked_total": 24472,
-  "failed": 18201,
-  "passed": 6271,
-  "remaining_never_checked": 1967,
-  "updated_at": "2026-12-30T06:02:24Z"
+  "failed": 18176,
+  "passed": 6296,
+  "remaining_never_checked": 1971,
+  "updated_at": "2026-12-30T06:14:34Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -7276,15 +7276,12 @@
   },
   "admiralty-hydrographic-office-coastal-surveys-charts-beaufort-1829-1855": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/admiralty-hydrographic-office-coastal-surveys-charts-beaufort-1829-1855/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T06:14:34Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/admiralty-hydrographic-office-coastal-surveys-charts-beaufort-1829-1855/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/admiralty-hydrographic-office-coastal-surveys-charts-beaufort-1829-1855/"
-   ],
+   "errors": [],
    "fingerprint": "9eb607f4a71758af",
    "published_at": "2026-12-23T22:30:35Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Charting Dangerous Coasts: The Admiralty Hydrographic Office, Francis Beaufort and Naval Surveys, 1829-1855"
   },
   "admission-control-for-emergency-broadcast-encoders-on-shared-backbones": {
@@ -31681,15 +31678,12 @@
   },
   "beagle-channel-mediation-1984-argentina-chile-maritime-border": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/beagle-channel-mediation-1984-argentina-chile-maritime-border/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T06:14:34Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/beagle-channel-mediation-1984-argentina-chile-maritime-border/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/beagle-channel-mediation-1984-argentina-chile-maritime-border/"
-   ],
+   "errors": [],
    "fingerprint": "4ddda01e127a0704",
    "published_at": "2026-12-23T22:26:09Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Papal Mediation in the Beagle Channel: Argentina, Chile and Southern Maritime Borders, 1977-1984"
   },
   "beam-search-decoding-speech-when-acoustic-scores-and-language-priors-disagree": {
@@ -32083,15 +32077,12 @@
   },
   "beaver-reintroduction-meetings-english-dams-flooding-fears-monitoring-walks": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/beaver-reintroduction-meetings-english-dams-flooding-fears-monitoring-walks/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T06:14:34Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/beaver-reintroduction-meetings-english-dams-flooding-fears-monitoring-walks/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/beaver-reintroduction-meetings-english-dams-flooding-fears-monitoring-walks/"
-   ],
+   "errors": [],
    "fingerprint": "ea4fd3a19355ddfe",
    "published_at": "2026-12-23T22:18:38Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Beaver Reintroduction Meetings in English: Dams, Flooding Fears and Monitoring Walks"
   },
   "becarac-slavonia-witty-couplet-singing": {
@@ -54220,15 +54211,12 @@
   },
   "cellular-prisons-workshop-labour-houses-correction-brazil-1830-1950": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/cellular-prisons-workshop-labour-houses-correction-brazil-1830-1950/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T06:14:34Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/cellular-prisons-workshop-labour-houses-correction-brazil-1830-1950/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/cellular-prisons-workshop-labour-houses-correction-brazil-1830-1950/"
-   ],
+   "errors": [],
    "fingerprint": "72bcfba6866c22fb",
    "published_at": "2026-12-23T22:29:06Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cellular Prisons and Workshop Labour in Brazilian Houses of Correction, 1830-1950"
   },
   "cellular-respiration-mitochondria-atp-and-metabolic-regulation": {
@@ -61320,15 +61308,12 @@
   },
   "citizen-particulate-sensors-english-placement-calibration-checks-public-maps": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/citizen-particulate-sensors-english-placement-calibration-checks-public-maps/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T06:14:34Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/citizen-particulate-sensors-english-placement-calibration-checks-public-maps/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/citizen-particulate-sensors-english-placement-calibration-checks-public-maps/"
-   ],
+   "errors": [],
    "fingerprint": "8f27732d179fbc5a",
    "published_at": "2026-12-23T22:18:05Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Citizen Particulate Sensors in English: Placement, Calibration Checks and Public Maps"
   },
   "citizen-science-biodiversity-monitoring-data-quality": {
@@ -70940,15 +70925,12 @@
   },
   "concrete-pump-operators-english-hose-couplings-blockages-washout-areas": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/concrete-pump-operators-english-hose-couplings-blockages-washout-areas/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T06:14:34Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/concrete-pump-operators-english-hose-couplings-blockages-washout-areas/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/concrete-pump-operators-english-hose-couplings-blockages-washout-areas/"
-   ],
+   "errors": [],
    "fingerprint": "70e43b2b97451002",
    "published_at": "2026-12-23T22:35:09Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Concrete Pump Operators in English: Hose Couplings, Blockages and Washout Areas"
   },
   "concrete-shielding-sealed-source": {
@@ -93602,15 +93584,12 @@
   },
   "durand-line-1893-afghanistan-british-india-tribal-frontier": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/durand-line-1893-afghanistan-british-india-tribal-frontier/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T06:14:34Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/durand-line-1893-afghanistan-british-india-tribal-frontier/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/durand-line-1893-afghanistan-british-india-tribal-frontier/"
-   ],
+   "errors": [],
    "fingerprint": "b09c87f10d0b2756",
    "published_at": "2026-12-23T22:25:06Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Drawing the Durand Line: Afghanistan, British India and a Tribal Frontier, 1893-1947"
   },
   "durandus-modes-relation-cognition": {
@@ -113070,15 +113049,12 @@
   },
   "fire-insurance-surveys-warehouse-prevention-brazilian-ports-1880-1960": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/fire-insurance-surveys-warehouse-prevention-brazilian-ports-1880-1960/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T06:14:34Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/fire-insurance-surveys-warehouse-prevention-brazilian-ports-1880-1960/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/fire-insurance-surveys-warehouse-prevention-brazilian-ports-1880-1960/"
-   ],
+   "errors": [],
    "fingerprint": "c3a0504123897b42",
    "published_at": "2026-12-23T22:27:36Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Fire Insurance Surveys and Warehouse Fire Prevention in Brazilian Ports, 1880-1960"
   },
   "fire-lookout-tokens-spot-smoke-before-the-wind-shifts-game": {
@@ -120757,15 +120733,12 @@
   },
   "gadsden-purchase-1853-united-states-mexico-desert-border": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/gadsden-purchase-1853-united-states-mexico-desert-border/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T06:14:34Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/gadsden-purchase-1853-united-states-mexico-desert-border/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/gadsden-purchase-1853-united-states-mexico-desert-border/"
-   ],
+   "errors": [],
    "fingerprint": "c38fed644b9fb08f",
    "published_at": "2026-12-23T22:24:54Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Railroads and a Desert Line: The Gadsden Purchase and the United States-Mexico Border, 1853-1854"
   },
   "gagarin-orbited-earth-aboard-vostok-in-1961-and-returned-by-parachute": {
@@ -149344,15 +149317,12 @@
   },
   "iron-glass-covered-markets-municipal-food-retail-brazil-1860-1950": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/iron-glass-covered-markets-municipal-food-retail-brazil-1860-1950/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T06:14:34Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/iron-glass-covered-markets-municipal-food-retail-brazil-1860-1950/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/iron-glass-covered-markets-municipal-food-retail-brazil-1860-1950/"
-   ],
+   "errors": [],
    "fingerprint": "a028af4d4622e756",
    "published_at": "2026-12-23T22:28:20Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Iron-and-Glass Covered Markets and Municipal Food Retail in Brazil, 1860-1950"
   },
   "iron-molybdate-oxidation-of-methanol-toward-formaldehyde-in-tubular-reactors": {
@@ -154004,15 +153974,12 @@
   },
   "kew-gardens-hooker-botanical-empire-plant-transfer-1841-1885": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/kew-gardens-hooker-botanical-empire-plant-transfer-1841-1885/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T06:14:34Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/kew-gardens-hooker-botanical-empire-plant-transfer-1841-1885/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/kew-gardens-hooker-botanical-empire-plant-transfer-1841-1885/"
-   ],
+   "errors": [],
    "fingerprint": "63ad065356a14168",
    "published_at": "2026-12-23T22:31:13Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Kew Gardens under the Hookers: Botanical Empire, Plant Transfer and Colonial Gardens, 1841-1885"
   },
   "kew-observatory-magnetic-crusade-british-empire-1839-1871": {
@@ -182989,15 +182956,12 @@
   },
   "municipal-stables-manure-depots-stable-waste-brazil-1870-1950": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/municipal-stables-manure-depots-stable-waste-brazil-1870-1950/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T06:14:34Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/municipal-stables-manure-depots-stable-waste-brazil-1870-1950/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/municipal-stables-manure-depots-stable-waste-brazil-1870-1950/"
-   ],
+   "errors": [],
    "fingerprint": "9a088c318b4e68f9",
    "published_at": "2026-12-23T22:29:25Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Municipal Stables, Manure Depots and Stable Waste Removal in Brazil, 1870-1950"
   },
   "municipal-stadiums-named-politicians-interior-brazil-1950-2000": {
@@ -186125,15 +186089,12 @@
   },
   "neighbourhood-food-scrap-drop-offs-english-buckets-odour-control-compost-sharing": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/neighbourhood-food-scrap-drop-offs-english-buckets-odour-control-compost-sharing/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T06:14:34Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/neighbourhood-food-scrap-drop-offs-english-buckets-odour-control-compost-sharing/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/neighbourhood-food-scrap-drop-offs-english-buckets-odour-control-compost-sharing/"
-   ],
+   "errors": [],
    "fingerprint": "2d7fc461b430d100",
    "published_at": "2026-12-23T22:17:55Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Neighbourhood Food-Scrap Drop-Offs in English: Buckets, Odour Control and Compost Sharing"
   },
   "neighbourhood-income-map-centre-five-times-periphery-sociology-review": {
@@ -199548,15 +199509,12 @@
   },
   "paris-museum-natural-history-collections-revolution-empire-1793-1850": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/paris-museum-natural-history-collections-revolution-empire-1793-1850/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T06:14:34Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/paris-museum-natural-history-collections-revolution-empire-1793-1850/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/paris-museum-natural-history-collections-revolution-empire-1793-1850/"
-   ],
+   "errors": [],
    "fingerprint": "372a0d28aa91a185",
    "published_at": "2026-12-23T22:30:54Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A Republic of Specimens: The Paris Museum of Natural History from Revolution to Empire, 1793-1850"
   },
   "paris-peace-treaties-1947-italy-finland-romania-bulgaria-hungary": {
@@ -210637,15 +210595,12 @@
   },
   "pollinator-corridors-english-flower-strips-hedgerow-gaps-mowing-calendars": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/pollinator-corridors-english-flower-strips-hedgerow-gaps-mowing-calendars/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T06:14:34Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/pollinator-corridors-english-flower-strips-hedgerow-gaps-mowing-calendars/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/pollinator-corridors-english-flower-strips-hedgerow-gaps-mowing-calendars/"
-   ],
+   "errors": [],
    "fingerprint": "51a172e293405710",
    "published_at": "2026-12-23T22:18:26Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Pollinator Corridors in English: Flower Strips, Hedgerow Gaps and Mowing Calendars"
   },
   "pollinator-hedgerow-field-margin-habitat-provision": {
@@ -234473,15 +234428,12 @@
   },
   "royal-geographical-society-london-expedition-sponsorship-maps-1830-1870": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/royal-geographical-society-london-expedition-sponsorship-maps-1830-1870/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T06:14:34Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/royal-geographical-society-london-expedition-sponsorship-maps-1830-1870/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/royal-geographical-society-london-expedition-sponsorship-maps-1830-1870/"
-   ],
+   "errors": [],
    "fingerprint": "e3f74e1c56643d96",
    "published_at": "2026-12-23T22:29:46Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Royal Geographical Society in London: Expedition Sponsorship, Map Rooms and Imperial Knowledge, 1830-1870"
   },
   "royal-missi-inspections-and-demesne-accounts-in-frankish-estates": {
@@ -242511,15 +242463,12 @@
   },
   "sea-turtle-nest-patrols-english-night-beaches-tracks-hatchling-releases": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/sea-turtle-nest-patrols-english-night-beaches-tracks-hatchling-releases/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T06:14:34Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/sea-turtle-nest-patrols-english-night-beaches-tracks-hatchling-releases/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/sea-turtle-nest-patrols-english-night-beaches-tracks-hatchling-releases/"
-   ],
+   "errors": [],
    "fingerprint": "03e611fff5ab7328",
    "published_at": "2026-12-23T22:18:16Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sea Turtle Nest Patrols in English: Night Beaches, Tracks and Hatchling Releases"
   },
   "sea-turtle-nest-relocation-sand-temperature-sex-ratio-hatchling-light-conservation-game-design": {
@@ -249952,15 +249901,12 @@
   },
   "simla-agreement-1972-kashmir-line-of-control-india-pakistan": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/simla-agreement-1972-kashmir-line-of-control-india-pakistan/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T06:14:34Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/simla-agreement-1972-kashmir-line-of-control-india-pakistan/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/simla-agreement-1972-kashmir-line-of-control-india-pakistan/"
-   ],
+   "errors": [],
    "fingerprint": "4ccabf814dd97f31",
    "published_at": "2026-12-23T22:25:43Z",
-   "status": "fail",
+   "status": "pass",
    "title": "From Ceasefire Line to Line of Control: Simla Agreement, Kashmir and India-Pakistan Borders, 1971-1999"
   },
   "simmons-smith-cyclopropanation-of-alkene-with-diiodomethane-and-zinc-copper": {
@@ -250677,15 +250623,12 @@
   },
   "sisterhoods-lay-boards-ward-finance-charity-hospitals-brazil-1850-1960": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/sisterhoods-lay-boards-ward-finance-charity-hospitals-brazil-1850-1960/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T06:14:34Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/sisterhoods-lay-boards-ward-finance-charity-hospitals-brazil-1850-1960/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/sisterhoods-lay-boards-ward-finance-charity-hospitals-brazil-1850-1960/"
-   ],
+   "errors": [],
    "fingerprint": "06055ba638637e5c",
    "published_at": "2026-12-23T22:28:39Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sisterhoods, Lay Boards and Ward Finance in Brazilian Charity Hospitals, 1850-1960"
   },
   "sisters-captioning-faded-ferry-photograph-tea-caddy": {
@@ -263291,15 +263234,12 @@
   },
   "struve-geodetic-arc-triangulation-europe-meridian-measurement-1816-1855": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/struve-geodetic-arc-triangulation-europe-meridian-measurement-1816-1855/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T06:14:34Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/struve-geodetic-arc-triangulation-europe-meridian-measurement-1816-1855/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/struve-geodetic-arc-triangulation-europe-meridian-measurement-1816-1855/"
-   ],
+   "errors": [],
    "fingerprint": "6c21efc56684b855",
    "published_at": "2026-12-23T22:30:15Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Measuring a Meridian across Empires: The Struve Geodetic Arc and Triangulation in Northern Europe, 1816-1855"
   },
   "struvite-crystals-clogging-pipes-at-sewage-digesters": {
@@ -277365,15 +277305,12 @@
   },
   "torrijos-carter-treaties-1977-panama-canal-sovereignty": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/torrijos-carter-treaties-1977-panama-canal-sovereignty/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T06:14:34Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/torrijos-carter-treaties-1977-panama-canal-sovereignty/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/torrijos-carter-treaties-1977-panama-canal-sovereignty/"
-   ],
+   "errors": [],
    "fingerprint": "d0c06c82648ec757",
    "published_at": "2026-12-23T22:25:57Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Returning a Canal Zone: Torrijos-Carter Treaties, Panama Sovereignty and Hemispheric Borders, 1977-1999"
   },
   "tortilla-flat-and-a-house-inherited-by-a-paisano-in-steinbeck": {
@@ -279536,15 +279473,12 @@
   },
   "treaty-breda-1667-anglo-dutch-war-new-netherland-surinam": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/treaty-breda-1667-anglo-dutch-war-new-netherland-surinam/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T06:14:34Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/treaty-breda-1667-anglo-dutch-war-new-netherland-surinam/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/treaty-breda-1667-anglo-dutch-war-new-netherland-surinam/"
-   ],
+   "errors": [],
    "fingerprint": "69dd599b9284c18b",
    "published_at": "2026-12-23T22:24:28Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Trading Colonies at Breda: Anglo-Dutch War, New Netherland, Surinam and Maritime Borders, 1665-1674"
   },
   "treaty-campo-formio-1797-france-austria-venice-partition-italy": {
@@ -279588,15 +279522,12 @@
   },
   "treaty-kars-1921-turkey-soviet-caucasus-border": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/treaty-kars-1921-turkey-soviet-caucasus-border/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T06:14:34Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/treaty-kars-1921-turkey-soviet-caucasus-border/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/treaty-kars-1921-turkey-soviet-caucasus-border/"
-   ],
+   "errors": [],
    "fingerprint": "92a7a7b6068519e6",
    "published_at": "2026-12-23T22:25:18Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Mountains Divided at Kars: Turkey, Soviet Republics and the Caucasus Border, 1921-1991"
   },
   "treaty-madrid-guarani-war-iberian-frontier-1750-1756": {
@@ -279627,15 +279558,12 @@
   },
   "treaty-nerchinsk-1689-qing-russia-amur-frontier": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/treaty-nerchinsk-1689-qing-russia-amur-frontier/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T06:14:34Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/treaty-nerchinsk-1689-qing-russia-amur-frontier/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/treaty-nerchinsk-1689-qing-russia-amur-frontier/"
-   ],
+   "errors": [],
    "fingerprint": "9411239d63ba0996",
    "published_at": "2026-12-23T22:24:42Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A River Frontier at Nerchinsk: Qing China, Muscovite Russia and the Amur Border, 1685-1727"
   },
   "treaty-of-petropolis-1903-acre-brazil-bolivia-rubber-border-diplomacy": {
@@ -287461,15 +287389,12 @@
   },
   "veterinary-inspection-cold-storage-municipal-abattoirs-brazil-1900-1960": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/veterinary-inspection-cold-storage-municipal-abattoirs-brazil-1900-1960/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T06:14:34Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/veterinary-inspection-cold-storage-municipal-abattoirs-brazil-1900-1960/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/veterinary-inspection-cold-storage-municipal-abattoirs-brazil-1900-1960/"
-   ],
+   "errors": [],
    "fingerprint": "1b7b9d25306b9233",
    "published_at": "2026-12-23T22:27:07Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Veterinary Inspection and Cold Storage at Brazilian Municipal Abattoirs, 1900-1960"
   },
   "veterinary-nurses-grieving-owners-emotional-labour-animal-death": {
