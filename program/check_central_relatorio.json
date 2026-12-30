@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-30 02:43:53 -03",
+  "gerado_em": "2026-12-30 03:02:24 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 26434,
+    "catalogo_total": 26439,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,304 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 20200
+    "restantes": 20180
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 20200",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 20180",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "cat-qubit-bit-error-suppression-in-driven-superconducting-resonators-with-engineered-dissipation",
-      "title": "Cat qubit bit error suppression in driven superconducting resonators with engineered dissipation",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/cat-qubit-bit-error-suppression-in-driven-superconducting-resonators-with-engineered-dissipation/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "radiolarian-silica-skeletons-sinking-carbon-toward-ocean-depths",
-      "title": "Radiolarian silica skeletons sinking carbon toward ocean depths",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/radiolarian-silica-skeletons-sinking-carbon-toward-ocean-depths/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "transmon-qubit-charge-dispersion-suppression-in-tantalum-capacitor-pads-with-surface-treatment",
-      "title": "Transmon qubit charge dispersion suppression in tantalum capacitor pads with surface treatment",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/transmon-qubit-charge-dispersion-suppression-in-tantalum-capacitor-pads-with-surface-treatment/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "siphonophore-zooid-colonies-dividing-labour-among-specialised-polyps",
-      "title": "Siphonophore zooid colonies dividing labour among specialised polyps",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/siphonophore-zooid-colonies-dividing-labour-among-specialised-polyps/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "box-jelly-rhopalia-lens-eyes-guiding-swims-around-roots",
-      "title": "Box jelly rhopalia lens eyes guiding swims around roots",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/box-jelly-rhopalia-lens-eyes-guiding-swims-around-roots/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "excitonic-pairing-gap-scale-in-titanium-diselenide-crystals-under-copper-intercalation",
-      "title": "Excitonic pairing gap scale in titanium diselenide crystals under copper intercalation",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/excitonic-pairing-gap-scale-in-titanium-diselenide-crystals-under-copper-intercalation/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "turritopsis-medusa-reverting-toward-polyp-stage-after-injury",
-      "title": "Turritopsis medusa reverting toward polyp stage after injury",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/turritopsis-medusa-reverting-toward-polyp-stage-after-injury/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "phonon-angular-momentum-splitting-in-chiral-tellurium-crystals-under-circular-raman-excitation",
-      "title": "Phonon angular momentum splitting in chiral tellurium crystals under circular Raman excitation",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/phonon-angular-momentum-splitting-in-chiral-tellurium-crystals-under-circular-raman-excitation/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "wood-frog-glucose-loading-tissues-ahead-of-winter-ice",
-      "title": "Wood frog glucose loading tissues ahead of winter ice",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/wood-frog-glucose-loading-tissues-ahead-of-winter-ice/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "charge-order-wavevector-selection-in-nickelate-layers-under-compressive-epitaxial-strain",
-      "title": "Charge order wavevector selection in nickelate layers under compressive epitaxial strain",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/charge-order-wavevector-selection-in-nickelate-layers-under-compressive-epitaxial-strain/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "scaly-foot-snail-iron-armour-around-hydrothermal-vents",
-      "title": "Scaly foot snail iron armour around hydrothermal vents",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/scaly-foot-snail-iron-armour-around-hydrothermal-vents/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "barreleye-transparent-dome-housing-tubular-upward-eyes",
-      "title": "Barreleye transparent dome housing tubular upward eyes",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/barreleye-transparent-dome-housing-tubular-upward-eyes/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "quantum-spin-hall-edge-conductance-in-tungsten-ditelluride-monolayers-at-charge-neutrality",
-      "title": "Quantum spin Hall edge conductance in tungsten ditelluride monolayers at charge neutrality",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/quantum-spin-hall-edge-conductance-in-tungsten-ditelluride-monolayers-at-charge-neutrality/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "myctophid-lantern-organs-matching-downwelling-ocean-light",
-      "title": "Myctophid lantern organs matching downwelling ocean light",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/myctophid-lantern-organs-matching-downwelling-ocean-light/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "magnon-decay-linewidth-in-chromium-triiodide-monolayers-under-gate-controlled-doping",
-      "title": "Magnon decay linewidth in chromium triiodide monolayers under gate controlled doping",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/magnon-decay-linewidth-in-chromium-triiodide-monolayers-under-gate-controlled-doping/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "arachnocampa-glowworm-snares-glowing-inside-cave-ceilings",
-      "title": "Arachnocampa glowworm snares glowing inside cave ceilings",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/arachnocampa-glowworm-snares-glowing-inside-cave-ceilings/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "orbital-selective-mott-crossover-in-strained-ruthenium-oxide-layers-on-titanate-substrates",
-      "title": "Orbital selective Mott crossover in strained ruthenium oxide layers on titanate substrates",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/orbital-selective-mott-crossover-in-strained-ruthenium-oxide-layers-on-titanate-substrates/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "star-nosed-mole-eimer-organs-mapping-touch-at-speed",
-      "title": "Star nosed mole Eimer organs mapping touch at speed",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/star-nosed-mole-eimer-organs-mapping-touch-at-speed/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "mudskipper-skin-breathing-and-raised-eyes-on-tidal-mud",
-      "title": "Mudskipper skin breathing and raised eyes on tidal mud",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/mudskipper-skin-breathing-and-raised-eyes-on-tidal-mud/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "brussels-sugar-convention-1902-bounties-international-commission",
-      "title": "Sweetening Free Trade by Treaty: The Brussels Sugar Convention of 1902",
+      "slug": "webster-ashburton-treaty-1842-maine-new-brunswick-boundary",
+      "title": "A Line Through Timber Country: The Webster-Ashburton Treaty of 1842",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/brussels-sugar-convention-1902-bounties-international-commission/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/webster-ashburton-treaty-1842-maine-new-brunswick-boundary/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "phylloxera-convention-berne-1881-vineyard-plant-protection",
-      "title": "A Louse Crosses Borders: The Berne Phylloxera Convention and Plant Protection",
+      "slug": "rush-bagot-agreement-1817-great-lakes-naval-disarmament",
+      "title": "Disarming the Lakes: The Rush-Bagot Agreement and Naval Restraint, 1817-1871",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/phylloxera-convention-berne-1881-vineyard-plant-protection/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/rush-bagot-agreement-1817-great-lakes-naval-disarmament/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,10 +53,10 @@
       "erros": []
     },
     {
-      "slug": "bering-sea-fur-seal-arbitration-paris-1893-conservation",
-      "title": "Seals, Sovereignty and Science: The Bering Sea Fur Seal Arbitration, 1893",
+      "slug": "latin-monetary-union-franc-coinage-convention-1865-1927",
+      "title": "One Franc, Many Treasuries: The Latin Monetary Union and Coinage Diplomacy, 1865-1927",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/bering-sea-fur-seal-arbitration-paris-1893-conservation/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/latin-monetary-union-franc-coinage-convention-1865-1927/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +68,10 @@
       "erros": []
     },
     {
-      "slug": "north-sea-fisheries-convention-1882-hague-policing-trawlers",
-      "title": "Policing Trawlers Beyond the Shore: The North Sea Fisheries Convention, 1882",
+      "slug": "water-soaked-manioc-meal-river-markets-para-1900-2000",
+      "title": "Water-Soaked Meal and River Markets: Manioc Foodways and Trade in Para, 1900-2000",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/north-sea-fisheries-convention-1882-hague-policing-trawlers/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/water-soaked-manioc-meal-river-markets-para-1900-2000/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +83,10 @@
       "erros": []
     },
     {
-      "slug": "clayton-bulwer-treaty-1850-central-america-canal-rivalry",
-      "title": "Neither Empire Alone: The Clayton-Bulwer Treaty and Canal Rivalry, 1850-1901",
+      "slug": "lobster-diving-jangada-fishers-ceara-export-trade-1955-2000",
+      "title": "Diving for Export: Lobster Boats, Jangada Fishers and Risk on the Ceara Coast, 1955-2000",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/clayton-bulwer-treaty-1850-central-america-canal-rivalry/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/lobster-diving-jangada-fishers-ceara-export-trade-1955-2000/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +98,295 @@
       "erros": []
     },
     {
-      "slug": "oregon-treaty-1846-forty-ninth-parallel-pacific-northwest",
-      "title": "Fifty-Four Forty or Fight, Then Compromise: The Oregon Treaty of 1846",
+      "slug": "charqueadas-river-trade-corumba-pantanal-cattle-1880-1960",
+      "title": "Salt Meat and River Steamers: Charqueadas, Cattle Trade and Corumba in the Pantanal, 1880-1960",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/oregon-treaty-1846-forty-ninth-parallel-pacific-northwest/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/charqueadas-river-trade-corumba-pantanal-cattle-1880-1960/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "conilon-coffee-smallholders-cooperatives-espirito-santo-1960-2005",
+      "title": "Robusta on Small Farms: Conilon Coffee, Cooperatives and Family Labour in Espirito Santo, 1960-2005",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/conilon-coffee-smallholders-cooperatives-espirito-santo-1960-2005/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "sugar-quotas-cane-suppliers-usina-consolidation-pernambuco-1933-1975",
+      "title": "Quotas and Cane Suppliers: Mill Consolidation under Sugar Regulation in Pernambuco, 1933-1975",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/sugar-quotas-cane-suppliers-usina-consolidation-pernambuco-1933-1975/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "brazil-nut-processing-factories-belem-export-standards-1940-2000",
+      "title": "Shelling the Forest Harvest: Brazil Nut Factories and Export Standards in Belem, 1940-2000",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/brazil-nut-processing-factories-belem-export-standards-1940-2000/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "mate-institute-milling-standards-parana-argentina-trade-1938-1970",
+      "title": "The Mate Institute, Milling Standards and Argentine Trade in Parana, 1938-1970",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/mate-institute-milling-standards-parana-argentina-trade-1938-1970/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "joseph-banks-naturalist-correspondents-seeds-letters-1768-1820",
+      "title": "Joseph Banks and the Paper Empire: Naturalist Correspondents, Seeds and Letters, 1768-1820",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/joseph-banks-naturalist-correspondents-seeds-letters-1768-1820/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "layard-nineveh-assyrian-excavations-british-museum-1845-1851",
+      "title": "Digging Nineveh: Austen Henry Layard, Assyrian Excavations and the British Museum, 1845-1851",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/layard-nineveh-assyrian-excavations-british-museum-1845-1851/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "imperial-academy-sciences-st-petersburg-siberian-expeditions-1724-1800",
+      "title": "The Imperial Academy of Sciences in St Petersburg and Siberian Expeditions, 1724-1800",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/imperial-academy-sciences-st-petersburg-siberian-expeditions-1724-1800/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "niger-river-mapping-lander-baikie-steam-navigation-1830-1857",
+      "title": "Mapping the Niger River: Lander, Baikie, Steam Navigation and African Knowledge, 1830-1857",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/niger-river-mapping-lander-baikie-steam-navigation-1830-1857/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "james-clark-ross-erebus-antarctic-magnetic-exploration-1839-1843",
+      "title": "Sailing to the Magnetic South: James Clark Ross, HMS Erebus and Antarctic Exploration, 1839-1843",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/james-clark-ross-erebus-antarctic-magnetic-exploration-1839-1843/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "author-contribution-statements-english-credit-roles-teams",
+      "title": "Author Contribution Statements in English: Credit Roles Without Inflated Claims",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/author-contribution-statements-english-credit-roles-teams/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "shelf-edge-price-disputes-english-till-overrides-date-checks-queue-care",
+      "title": "Shelf-Edge Price Disputes in English: Till Overrides, Date Checks and Queue Care",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/shelf-edge-price-disputes-english-till-overrides-date-checks-queue-care/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "sensory-friendly-shopping-hours-english-dimmed-lights-quiet-tills-calm-queues",
+      "title": "Sensory-Friendly Shopping Hours in English: Dimmed Lights, Quiet Tills and Calm Queues",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/sensory-friendly-shopping-hours-english-dimmed-lights-quiet-tills-calm-queues/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "large-print-audio-menus-english-reading-dishes-aloud-without-taking-over",
+      "title": "Large-Print and Audio Menus in English: Reading Dishes Aloud Without Taking Over",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/large-print-audio-menus-english-reading-dishes-aloud-without-taking-over/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "hotel-minibar-disputes-english-sealed-stock-billing-evidence-fair-refunds",
+      "title": "Hotel Minibar Disputes in English: Sealed Stock, Billing Evidence and Fair Refunds",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/hotel-minibar-disputes-english-sealed-stock-billing-evidence-fair-refunds/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "hotel-laundry-desks-english-turnaround-times-stain-reports-lost-garments",
+      "title": "Hotel Laundry Desks in English: Turnaround Times, Stain Reports and Lost Garments",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/hotel-laundry-desks-english-turnaround-times-stain-reports-lost-garments/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "gift-card-enquiries-english-balances-expiry-dates-lost-card-fraud-checks",
+      "title": "Gift-Card Enquiries in English: Balances, Expiry Dates and Lost-Card Fraud Checks",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/gift-card-enquiries-english-balances-expiry-dates-lost-card-fraud-checks/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "fitting-room-attendants-english-garment-counts-privacy-accessible-cubicles",
+      "title": "Fitting-Room Attendants in English: Garment Counts, Privacy and Accessible Cubicles",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/fitting-room-attendants-english-garment-counts-privacy-accessible-cubicles/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "click-and-collect-handovers-english-substitutions-chilled-bags-identity-checks",
+      "title": "Click-and-Collect Handovers in English: Substitutions, Chilled Bags and Identity Checks",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/click-and-collect-handovers-english-substitutions-chilled-bags-identity-checks/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "assistance-dogs-cafes-english-seating-water-bowls-allergy-conflicts",
+      "title": "Assistance Dogs in Cafes in English: Seating, Water Bowls and Allergy Conflicts",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/assistance-dogs-cafes-english-seating-water-bowls-allergy-conflicts/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
