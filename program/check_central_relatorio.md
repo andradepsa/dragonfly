@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-30 01:13:32 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-30 02:00:31 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 26392
+- catalogo_total: 26419
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-30 01:13:32 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 20233
+- restantes: 20235
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 20233
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 20235
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS coronal-loop-heating-rate-from-small-reconnection-event-energy-distributions-in-active-regions
-- titulo: Coronal loop heating rate from small reconnection event energy distributions in active regions
+### PASS muon-collider-beam-induced-background-rate-in-detector-caverns-with-tungsten-shielding-nozzles
+- titulo: Muon collider beam induced background rate in detector caverns with tungsten shielding nozzles
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/coronal-loop-heating-rate-from-small-reconnection-event-energy-distributions-in-active-regions/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/muon-collider-beam-induced-background-rate-in-detector-caverns-with-tungsten-shielding-nozzles/
 - erro: nenhum
 
-### PASS osteoclast-acid-pits-resorbing-mineralised-bone-matrix-surfaces
-- titulo: Osteoclast acid pits resorbing mineralised bone matrix surfaces
+### PASS elysia-sea-slug-chloroplasts-sustaining-photosynthesis-inside-animal-cells
+- titulo: Elysia sea slug chloroplasts sustaining photosynthesis inside animal cells
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/osteoclast-acid-pits-resorbing-mineralised-bone-matrix-surfaces/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/elysia-sea-slug-chloroplasts-sustaining-photosynthesis-inside-animal-cells/
 - erro: nenhum
 
-### PASS hall-thruster-plume-divergence-angle-under-cathode-coupling-voltage-variation
-- titulo: Hall thruster plume divergence angle under cathode coupling voltage variation
+### PASS neutrino-oscillation-phase-shift-in-dense-matter-near-supernova-shock-fronts
+- titulo: Neutrino oscillation phase shift in dense matter near supernova shock fronts
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/hall-thruster-plume-divergence-angle-under-cathode-coupling-voltage-variation/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/neutrino-oscillation-phase-shift-in-dense-matter-near-supernova-shock-fronts/
 - erro: nenhum
 
-### PASS platelet-plugs-sealing-torn-vessel-walls-within-minutes
-- titulo: Platelet plugs sealing torn vessel walls within minutes
+### PASS manta-ray-cephalic-lobes-funnelling-plankton-toward-mouth
+- titulo: Manta ray cephalic lobes funnelling plankton toward mouth
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/platelet-plugs-sealing-torn-vessel-walls-within-minutes/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/manta-ray-cephalic-lobes-funnelling-plankton-toward-mouth/
 - erro: nenhum
 
-### PASS magnetized-liner-inertial-fusion-neutron-yield-variation-with-axial-magnetic-bias-strength
-- titulo: Magnetized liner inertial fusion neutron yield variation with axial magnetic bias strength
+### PASS lensing-reconstruction-bias-in-microwave-background-polarization-surveys-with-dust-masking
+- titulo: Lensing reconstruction bias in microwave background polarization surveys with dust masking
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/magnetized-liner-inertial-fusion-neutron-yield-variation-with-axial-magnetic-bias-strength/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/lensing-reconstruction-bias-in-microwave-background-polarization-surveys-with-dust-masking/
 - erro: nenhum
 
-### PASS colon-butyrate-nourishing-barrier-cells-and-calming-immune-tone
-- titulo: Colon butyrate nourishing barrier cells and calming immune tone
+### PASS stickleback-pelvic-reduction-evolving-repeatedly-in-freshwater-lakes
+- titulo: Stickleback pelvic reduction evolving repeatedly in freshwater lakes
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/colon-butyrate-nourishing-barrier-cells-and-calming-immune-tone/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/stickleback-pelvic-reduction-evolving-repeatedly-in-freshwater-lakes/
 - erro: nenhum
 
-### PASS pancreatic-zymogen-activation-cascades-digesting-meals-inside-gut
-- titulo: Pancreatic zymogen activation cascades digesting meals inside gut
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/pancreatic-zymogen-activation-cascades-digesting-meals-inside-gut/
-- erro: nenhum
-
-### PASS stellarator-island-divertor-heat-load-spreading-under-resonant-error-corrections
-- titulo: Stellarator island divertor heat load spreading under resonant error corrections
+### PASS galaxy-cluster-cool-core-entropy-excess-from-x-ray-surface-brightness-deprojection
+- titulo: Galaxy cluster cool core entropy excess from X ray surface brightness deprojection
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/stellarator-island-divertor-heat-load-spreading-under-resonant-error-corrections/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/galaxy-cluster-cool-core-entropy-excess-from-x-ray-surface-brightness-deprojection/
 - erro: nenhum
 
-### PASS cyclin-pulses-driving-mitotic-entry-through-kinase-activation
-- titulo: Cyclin pulses driving mitotic entry through kinase activation
+### PASS crocodile-parental-calls-guiding-hatchlings-from-nest-mounds
+- titulo: Crocodile parental calls guiding hatchlings from nest mounds
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/cyclin-pulses-driving-mitotic-entry-through-kinase-activation/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/crocodile-parental-calls-guiding-hatchlings-from-nest-mounds/
 - erro: nenhum
 
-### PASS tokamak-pedestal-pressure-gradient-limit-in-high-beta-plasmas-with-resonant-perturbations
-- titulo: Tokamak pedestal pressure gradient limit in high beta plasmas with resonant perturbations
+### PASS white-dwarf-metal-accretion-rate-from-ultraviolet-absorption-lines-in-polluted-atmospheres
+- titulo: White dwarf metal accretion rate from ultraviolet absorption lines in polluted atmospheres
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/tokamak-pedestal-pressure-gradient-limit-in-high-beta-plasmas-with-resonant-perturbations/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/white-dwarf-metal-accretion-rate-from-ultraviolet-absorption-lines-in-polluted-atmospheres/
 - erro: nenhum
 
-### PASS calmodulin-calcium-sensing-reshaping-target-enzyme-activity
-- titulo: Calmodulin calcium sensing reshaping target enzyme activity
+### PASS chameleon-tongue-projection-capturing-insects-at-body-length-range
+- titulo: Chameleon tongue projection capturing insects at body length range
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/calmodulin-calcium-sensing-reshaping-target-enzyme-activity/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/chameleon-tongue-projection-capturing-insects-at-body-length-range/
 - erro: nenhum
 
-### PASS polycomb-repression-memory-maintaining-cell-identity-through-divisions
-- titulo: Polycomb repression memory maintaining cell identity through divisions
+### PASS asteroid-spin-period-change-from-yarkovsky-thermal-recoil-over-decadal-astrometry
+- titulo: Asteroid spin period change from Yarkovsky thermal recoil over decadal astrometry
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/asteroid-spin-period-change-from-yarkovsky-thermal-recoil-over-decadal-astrometry/
+- erro: nenhum
+
+### PASS hummingbird-nightly-torpor-conserving-energy-between-nectar-meals
+- titulo: Hummingbird nightly torpor conserving energy between nectar meals
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/polycomb-repression-memory-maintaining-cell-identity-through-divisions/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/hummingbird-nightly-torpor-conserving-energy-between-nectar-meals/
 - erro: nenhum
 
-### PASS double-beta-decay-background-index-in-germanium-detector-arrays-underground
-- titulo: Double beta decay background index in germanium detector arrays underground
+### PASS mars-dust-devil-pressure-drop-magnitude-from-surface-weather-station-encounters
+- titulo: Mars dust devil pressure drop magnitude from surface weather station encounters
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/double-beta-decay-background-index-in-germanium-detector-arrays-underground/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/mars-dust-devil-pressure-drop-magnitude-from-surface-weather-station-encounters/
 - erro: nenhum
 
-### PASS dark-sector-mediator-search-reach-in-beam-dump-experiments-with-decay-volume-geometry
-- titulo: Dark sector mediator search reach in beam dump experiments with decay volume geometry
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/dark-sector-mediator-search-reach-in-beam-dump-experiments-with-decay-volume-geometry/
-- erro: nenhum
-
-### PASS dynein-cilia-bending-waves-and-left-right-organ-placement
-- titulo: Dynein cilia bending waves and left right organ placement
+### PASS deinococcus-genome-reassembly-after-radiation-shattering-dna-strands
+- titulo: Deinococcus genome reassembly after radiation shattering DNA strands
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/dynein-cilia-bending-waves-and-left-right-organ-placement/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/deinococcus-genome-reassembly-after-radiation-shattering-dna-strands/
 - erro: nenhum
 
-### PASS tau-lepton-anomalous-magnetic-moment-sensitivity-in-ultra-peripheral-heavy-ion-collisions
-- titulo: Tau lepton anomalous magnetic moment sensitivity in ultra peripheral heavy ion collisions
+### PASS lunar-regolith-compaction-strength-from-penetrometer-tests-in-polar-shadowed-craters
+- titulo: Lunar regolith compaction strength from penetrometer tests in polar shadowed craters
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/tau-lepton-anomalous-magnetic-moment-sensitivity-in-ultra-peripheral-heavy-ion-collisions/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/lunar-regolith-compaction-strength-from-penetrometer-tests-in-polar-shadowed-craters/
 - erro: nenhum
 
-### PASS kinesin-cargo-stepping-hand-over-hand-along-axon-tracks
-- titulo: Kinesin cargo stepping hand over hand along axon tracks
+### PASS heliospheric-magnetic-switchback-occurrence-rate-dependence-on-solar-wind-stream-origin
+- titulo: Heliospheric magnetic switchback occurrence rate dependence on solar wind stream origin
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/heliospheric-magnetic-switchback-occurrence-rate-dependence-on-solar-wind-stream-origin/
+- erro: nenhum
+
+### PASS anabaena-heterocyst-chains-sharing-captured-nitrogen-with-neighbours
+- titulo: Anabaena heterocyst chains sharing captured nitrogen with neighbours
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/kinesin-cargo-stepping-hand-over-hand-along-axon-tracks/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/anabaena-heterocyst-chains-sharing-captured-nitrogen-with-neighbours/
 - erro: nenhum
 
-### PASS electron-cloud-density-growth-in-positron-damping-rings-with-grooved-chamber-walls
-- titulo: Electron cloud density growth in positron damping rings with grooved chamber walls
+### PASS microsporidia-polar-tube-harpoon-injecting-sporoplasm-into-cells
+- titulo: Microsporidia polar tube harpoon injecting sporoplasm into cells
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/microsporidia-polar-tube-harpoon-injecting-sporoplasm-into-cells/
+- erro: nenhum
+
+### PASS boundary-value-problems-in-sensor-network-coverage-parallel-decomposition-and-communication-costs
+- titulo: Boundary Value Problems in Sensor network coverage: Parallel decomposition and communication costs
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/boundary-value-problems-in-sensor-network-coverage-parallel-decomposition-and-communication-costs/
+- erro: nenhum
+
+### PASS exoplanet-phase-curve-amplitude-in-ultra-hot-jupiters-with-eastward-hotspot-displacement
+- titulo: Exoplanet phase curve amplitude in ultra hot Jupiters with eastward hotspot displacement
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/electron-cloud-density-growth-in-positron-damping-rings-with-grooved-chamber-walls/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/exoplanet-phase-curve-amplitude-in-ultra-hot-jupiters-with-eastward-hotspot-displacement/
 - erro: nenhum
 
-### PASS parry-timing-windows-in-role-playing-campaigns-how-turn-order-creates-hidden-advantages
-- titulo: Parry timing windows in role playing campaigns: How turn order creates hidden advantages
+### PASS ergot-sclerotia-alkaloids-deterring-herbivores-from-infected-rye
+- titulo: Ergot sclerotia alkaloids deterring herbivores from infected rye
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/ergot-sclerotia-alkaloids-deterring-herbivores-from-infected-rye/
+- erro: nenhum
+
+### PASS set-collection-with-wild-cards-in-after-school-coding-clubs-why-physical-components-change
+- titulo: Set collection with wild cards in after school coding clubs: Why physical components change digital habits
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/parry-timing-windows-in-role-playing-campaigns-how-turn-order-creates-hidden-advantages/
+- url: https://andradepsa.github.io/dragonfly-game/articles/set-collection-with-wild-cards-in-after-school-coding-clubs-why-physical-components-change/
 - erro: nenhum
 
-### PASS proton-beam-halo-collimation-loss-in-synchrotron-rings-with-crystal-channeling-elements
-- titulo: Proton beam halo collimation loss in synchrotron rings with crystal channeling elements
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/proton-beam-halo-collimation-loss-in-synchrotron-rings-with-crystal-channeling-elements/
-- erro: nenhum
-
-### PASS groel-barrel-chambers-folding-proteins-through-atp-cycles
-- titulo: GroEL barrel chambers folding proteins through ATP cycles
+### PASS puccinia-rust-cycles-alternating-between-barberry-and-wheat-hosts
+- titulo: Puccinia rust cycles alternating between barberry and wheat hosts
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/groel-barrel-chambers-folding-proteins-through-atp-cycles/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/puccinia-rust-cycles-alternating-between-barberry-and-wheat-hosts/
 - erro: nenhum
 
-### PASS antiproton-deceleration-capture-yield-in-penning-traps-with-electron-cooling-stages
-- titulo: Antiproton deceleration capture yield in Penning traps with electron cooling stages
+### PASS mid-infrared-gas-sensor-detection-limit-in-hollow-waveguide-cells-with-multipass-geometry
+- titulo: Mid infrared gas sensor detection limit in hollow waveguide cells with multipass geometry
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/antiproton-deceleration-capture-yield-in-penning-traps-with-electron-cooling-stages/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/mid-infrared-gas-sensor-detection-limit-in-hollow-waveguide-cells-with-multipass-geometry/
 - erro: nenhum
 
-### PASS chlamydia-elementary-bodies-entering-host-cells-within-vacuoles
-- titulo: Chlamydia elementary bodies entering host cells within vacuoles
+### PASS cryptococcus-capsule-shielding-yeast-cells-inside-lung-tissue
+- titulo: Cryptococcus capsule shielding yeast cells inside lung tissue
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/chlamydia-elementary-bodies-entering-host-cells-within-vacuoles/
-- erro: nenhum
-
-### PASS charm-baryon-lifetime-hierarchy-from-displaced-vertex-decays-in-proton-collisions
-- titulo: Charm baryon lifetime hierarchy from displaced vertex decays in proton collisions
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/charm-baryon-lifetime-hierarchy-from-displaced-vertex-decays-in-proton-collisions/
-- erro: nenhum
-
-### PASS streptomyces-antibiotic-production-inside-branching-soil-mycelia
-- titulo: Streptomyces antibiotic production inside branching soil mycelia
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/streptomyces-antibiotic-production-inside-branching-soil-mycelia/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/cryptococcus-capsule-shielding-yeast-cells-inside-lung-tissue/
 - erro: nenhum

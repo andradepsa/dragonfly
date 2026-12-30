@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 26392,
+  "catalog_total": 26419,
   "checked_total": 24472,
-  "failed": 18301,
-  "passed": 6171,
-  "remaining_never_checked": 1920,
-  "updated_at": "2026-12-30T04:13:32Z"
+  "failed": 18276,
+  "passed": 6196,
+  "remaining_never_checked": 1947,
+  "updated_at": "2026-12-30T05:00:31Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -14627,15 +14627,12 @@
   },
   "anabaena-heterocyst-chains-sharing-captured-nitrogen-with-neighbours": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/anabaena-heterocyst-chains-sharing-captured-nitrogen-with-neighbours/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T05:00:31Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/anabaena-heterocyst-chains-sharing-captured-nitrogen-with-neighbours/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/anabaena-heterocyst-chains-sharing-captured-nitrogen-with-neighbours/"
-   ],
+   "errors": [],
    "fingerprint": "bdf4da0b20d1e7cd",
    "published_at": "2026-12-24T00:32:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Anabaena heterocyst chains sharing captured nitrogen with neighbours"
   },
   "anabaena-heterocyst-patterning-hetr-pats-septal-junction-nitrogen-fixation": {
@@ -23146,15 +23143,12 @@
   },
   "asteroid-spin-period-change-from-yarkovsky-thermal-recoil-over-decadal-astrometry": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/asteroid-spin-period-change-from-yarkovsky-thermal-recoil-over-decadal-astrometry/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T05:00:31Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/asteroid-spin-period-change-from-yarkovsky-thermal-recoil-over-decadal-astrometry/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/asteroid-spin-period-change-from-yarkovsky-thermal-recoil-over-decadal-astrometry/"
-   ],
+   "errors": [],
    "fingerprint": "bc0c8d9a3d557fa7",
    "published_at": "2026-12-24T00:35:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Asteroid spin period change from Yarkovsky thermal recoil over decadal astrometry"
   },
   "asteroid-yarkovsky-thermal-recoil-drift-and-orbit-prediction-uncertainty": {
@@ -41276,15 +41270,12 @@
   },
   "boundary-value-problems-in-sensor-network-coverage-parallel-decomposition-and-communication-costs": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/boundary-value-problems-in-sensor-network-coverage-parallel-decomposition-and-communication-costs/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T05:00:31Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/boundary-value-problems-in-sensor-network-coverage-parallel-decomposition-and-communication-costs/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/boundary-value-problems-in-sensor-network-coverage-parallel-decomposition-and-communication-costs/"
-   ],
+   "errors": [],
    "fingerprint": "f32ad8d6d2677a10",
    "published_at": "2026-12-24T00:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Boundary Value Problems in Sensor network coverage: Parallel decomposition and communication costs"
   },
   "bounded-model-checking-unrolling-transition-relations-to-hunt-counterexamples": {
@@ -55882,15 +55873,12 @@
   },
   "chameleon-tongue-projection-capturing-insects-at-body-length-range": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/chameleon-tongue-projection-capturing-insects-at-body-length-range/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T05:00:31Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/chameleon-tongue-projection-capturing-insects-at-body-length-range/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/chameleon-tongue-projection-capturing-insects-at-body-length-range/"
-   ],
+   "errors": [],
    "fingerprint": "fbb709d27b58d103",
    "published_at": "2026-12-24T00:36:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Chameleon tongue projection capturing insects at body length range"
   },
   "chamizal-rio-grande-shifting-boundary": {
@@ -78102,15 +78090,12 @@
   },
   "crocodile-parental-calls-guiding-hatchlings-from-nest-mounds": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/crocodile-parental-calls-guiding-hatchlings-from-nest-mounds/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T05:00:31Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/crocodile-parental-calls-guiding-hatchlings-from-nest-mounds/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/crocodile-parental-calls-guiding-hatchlings-from-nest-mounds/"
-   ],
+   "errors": [],
    "fingerprint": "85f96eedcbd64b0b",
    "published_at": "2026-12-24T00:37:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Crocodile parental calls guiding hatchlings from nest mounds"
   },
   "crocodilian-mothers-answer-hatchling-calls-and-carry-young-to-water": {
@@ -78729,15 +78714,12 @@
   },
   "cryptococcus-capsule-shielding-yeast-cells-inside-lung-tissue": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/cryptococcus-capsule-shielding-yeast-cells-inside-lung-tissue/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T05:00:31Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/cryptococcus-capsule-shielding-yeast-cells-inside-lung-tissue/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/cryptococcus-capsule-shielding-yeast-cells-inside-lung-tissue/"
-   ],
+   "errors": [],
    "fingerprint": "3983b974080b1d05",
    "published_at": "2026-12-24T00:28:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cryptococcus capsule shielding yeast cells inside lung tissue"
   },
   "cryptographic-agility-inventories-for-quarry-blasting-permit-registers": {
@@ -83992,15 +83974,12 @@
   },
   "deinococcus-genome-reassembly-after-radiation-shattering-dna-strands": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/deinococcus-genome-reassembly-after-radiation-shattering-dna-strands/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T05:00:31Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/deinococcus-genome-reassembly-after-radiation-shattering-dna-strands/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/deinococcus-genome-reassembly-after-radiation-shattering-dna-strands/"
-   ],
+   "errors": [],
    "fingerprint": "87a122be3228b103",
    "published_at": "2026-12-24T00:34:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Deinococcus genome reassembly after radiation shattering DNA strands"
   },
   "deinococcus-radiodurans-dna-repair-radiation-resistance": {
@@ -98374,15 +98353,12 @@
   },
   "elysia-sea-slug-chloroplasts-sustaining-photosynthesis-inside-animal-cells": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/elysia-sea-slug-chloroplasts-sustaining-photosynthesis-inside-animal-cells/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T05:00:31Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/elysia-sea-slug-chloroplasts-sustaining-photosynthesis-inside-animal-cells/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/elysia-sea-slug-chloroplasts-sustaining-photosynthesis-inside-animal-cells/"
-   ],
+   "errors": [],
    "fingerprint": "a4b5e4854057d8bb",
    "published_at": "2026-12-24T00:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Elysia sea slug chloroplasts sustaining photosynthesis inside animal cells"
   },
   "em-atraso-and-the-bus-arriving-after-a-school-bell-rings": {
@@ -104122,15 +104098,12 @@
   },
   "ergot-sclerotia-alkaloids-deterring-herbivores-from-infected-rye": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/ergot-sclerotia-alkaloids-deterring-herbivores-from-infected-rye/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T05:00:31Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/ergot-sclerotia-alkaloids-deterring-herbivores-from-infected-rye/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/ergot-sclerotia-alkaloids-deterring-herbivores-from-infected-rye/"
-   ],
+   "errors": [],
    "fingerprint": "52449e613a79c72d",
    "published_at": "2026-12-24T00:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Ergot sclerotia alkaloids deterring herbivores from infected rye"
   },
   "eric-carle-hungry-caterpillar-counting-transformation-picture-book-review": {
@@ -107033,15 +107006,12 @@
   },
   "exoplanet-phase-curve-amplitude-in-ultra-hot-jupiters-with-eastward-hotspot-displacement": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/exoplanet-phase-curve-amplitude-in-ultra-hot-jupiters-with-eastward-hotspot-displacement/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T05:00:31Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/exoplanet-phase-curve-amplitude-in-ultra-hot-jupiters-with-eastward-hotspot-displacement/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/exoplanet-phase-curve-amplitude-in-ultra-hot-jupiters-with-eastward-hotspot-displacement/"
-   ],
+   "errors": [],
    "fingerprint": "be72bc0a24e51335",
    "published_at": "2026-12-24T00:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Exoplanet phase curve amplitude in ultra hot Jupiters with eastward hotspot displacement"
   },
   "exoplanet-transit-depth-limb-darkening-and-atmospheric-scale-height-inference": {
@@ -120983,15 +120953,12 @@
   },
   "galaxy-cluster-cool-core-entropy-excess-from-x-ray-surface-brightness-deprojection": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/galaxy-cluster-cool-core-entropy-excess-from-x-ray-surface-brightness-deprojection/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T05:00:31Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/galaxy-cluster-cool-core-entropy-excess-from-x-ray-surface-brightness-deprojection/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/galaxy-cluster-cool-core-entropy-excess-from-x-ray-surface-brightness-deprojection/"
-   ],
+   "errors": [],
    "fingerprint": "cdb316bb88ce427a",
    "published_at": "2026-12-24T00:37:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Galaxy cluster cool core entropy excess from X ray surface brightness deprojection"
   },
   "gale-shapley-deferred-acceptance-matching-residents-to-hospital-posts": {
@@ -136381,15 +136348,12 @@
   },
   "heliospheric-magnetic-switchback-occurrence-rate-dependence-on-solar-wind-stream-origin": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/heliospheric-magnetic-switchback-occurrence-rate-dependence-on-solar-wind-stream-origin/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T05:00:31Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/heliospheric-magnetic-switchback-occurrence-rate-dependence-on-solar-wind-stream-origin/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/heliospheric-magnetic-switchback-occurrence-rate-dependence-on-solar-wind-stream-origin/"
-   ],
+   "errors": [],
    "fingerprint": "80254cfb9fbaf246",
    "published_at": "2026-12-24T00:32:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Heliospheric magnetic switchback occurrence rate dependence on solar wind stream origin"
   },
   "helium-inertness-balloon-gas": {
@@ -142165,15 +142129,12 @@
   },
   "hummingbird-nightly-torpor-conserving-energy-between-nectar-meals": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/hummingbird-nightly-torpor-conserving-energy-between-nectar-meals/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T05:00:31Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/hummingbird-nightly-torpor-conserving-energy-between-nectar-meals/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/hummingbird-nightly-torpor-conserving-energy-between-nectar-meals/"
-   ],
+   "errors": [],
    "fingerprint": "be10b3da135d9039",
    "published_at": "2026-12-24T00:35:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Hummingbird nightly torpor conserving energy between nectar meals"
   },
   "hummingbird-nocturnal-torpor-heterothermic-spectrum-energy-savings-rewarming": {
@@ -161016,15 +160977,12 @@
   },
   "lensing-reconstruction-bias-in-microwave-background-polarization-surveys-with-dust-masking": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/lensing-reconstruction-bias-in-microwave-background-polarization-surveys-with-dust-masking/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T05:00:31Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/lensing-reconstruction-bias-in-microwave-background-polarization-surveys-with-dust-masking/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/lensing-reconstruction-bias-in-microwave-background-polarization-surveys-with-dust-masking/"
-   ],
+   "errors": [],
    "fingerprint": "ce49b3988afad1a8",
    "published_at": "2026-12-24T00:38:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Lensing reconstruction bias in microwave background polarization surveys with dust masking"
   },
   "leopard-gecko-rocky-desert-fat-tail-and-eyelid-vision": {
@@ -166923,15 +166881,12 @@
   },
   "lunar-regolith-compaction-strength-from-penetrometer-tests-in-polar-shadowed-craters": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/lunar-regolith-compaction-strength-from-penetrometer-tests-in-polar-shadowed-craters/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T05:00:31Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/lunar-regolith-compaction-strength-from-penetrometer-tests-in-polar-shadowed-craters/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/lunar-regolith-compaction-strength-from-penetrometer-tests-in-polar-shadowed-craters/"
-   ],
+   "errors": [],
    "fingerprint": "2092633e914468c3",
    "published_at": "2026-12-24T00:33:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Lunar regolith compaction strength from penetrometer tests in polar shadowed craters"
   },
   "lung-gas-exchange-alveoli-ventilation-and-oxygen": {
@@ -170075,15 +170030,12 @@
   },
   "manta-ray-cephalic-lobes-funnelling-plankton-toward-mouth": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/manta-ray-cephalic-lobes-funnelling-plankton-toward-mouth/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T05:00:31Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/manta-ray-cephalic-lobes-funnelling-plankton-toward-mouth/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/manta-ray-cephalic-lobes-funnelling-plankton-toward-mouth/"
-   ],
+   "errors": [],
    "fingerprint": "a4148ba534eea721",
    "published_at": "2026-12-24T00:39:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Manta ray cephalic lobes funnelling plankton toward mouth"
   },
   "manter-contato-collocation-contact-portuguese": {
@@ -172049,15 +172001,12 @@
   },
   "mars-dust-devil-pressure-drop-magnitude-from-surface-weather-station-encounters": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/mars-dust-devil-pressure-drop-magnitude-from-surface-weather-station-encounters/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T05:00:31Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/mars-dust-devil-pressure-drop-magnitude-from-surface-weather-station-encounters/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/mars-dust-devil-pressure-drop-magnitude-from-surface-weather-station-encounters/"
-   ],
+   "errors": [],
    "fingerprint": "a413a1712607dc42",
    "published_at": "2026-12-24T00:34:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Mars dust devil pressure drop magnitude from surface weather station encounters"
   },
   "marseille-mediterranean-port-urban": {
@@ -177385,15 +177334,12 @@
   },
   "microsporidia-polar-tube-harpoon-injecting-sporoplasm-into-cells": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/microsporidia-polar-tube-harpoon-injecting-sporoplasm-into-cells/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T05:00:31Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/microsporidia-polar-tube-harpoon-injecting-sporoplasm-into-cells/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/microsporidia-polar-tube-harpoon-injecting-sporoplasm-into-cells/"
-   ],
+   "errors": [],
    "fingerprint": "92b70d8a92c63f28",
    "published_at": "2026-12-24T00:31:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Microsporidia polar tube harpoon injecting sporoplasm into cells"
   },
   "microsporidian-polar-tube-invasion-spore-ejection-host-cell-entry": {
@@ -177503,15 +177449,12 @@
   },
   "mid-infrared-gas-sensor-detection-limit-in-hollow-waveguide-cells-with-multipass-geometry": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/mid-infrared-gas-sensor-detection-limit-in-hollow-waveguide-cells-with-multipass-geometry/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T05:00:31Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/mid-infrared-gas-sensor-detection-limit-in-hollow-waveguide-cells-with-multipass-geometry/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/mid-infrared-gas-sensor-detection-limit-in-hollow-waveguide-cells-with-multipass-geometry/"
-   ],
+   "errors": [],
    "fingerprint": "3654467791cf0117",
    "published_at": "2026-12-24T00:28:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Mid infrared gas sensor detection limit in hollow waveguide cells with multipass geometry"
   },
   "midday-shadow-estimating-pole-height-physics-review": {
@@ -183263,15 +183206,12 @@
   },
   "muon-collider-beam-induced-background-rate-in-detector-caverns-with-tungsten-shielding-nozzles": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/muon-collider-beam-induced-background-rate-in-detector-caverns-with-tungsten-shielding-nozzles/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T05:00:31Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/muon-collider-beam-induced-background-rate-in-detector-caverns-with-tungsten-shielding-nozzles/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/muon-collider-beam-induced-background-rate-in-detector-caverns-with-tungsten-shielding-nozzles/"
-   ],
+   "errors": [],
    "fingerprint": "56ece55b93a77011",
    "published_at": "2026-12-24T00:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Muon collider beam induced background rate in detector caverns with tungsten shielding nozzles"
   },
   "muon-magnetic-anomaly-lattice-qcd-window-observable-cross-checks": {
@@ -187139,15 +187079,12 @@
   },
   "neutrino-oscillation-phase-shift-in-dense-matter-near-supernova-shock-fronts": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/neutrino-oscillation-phase-shift-in-dense-matter-near-supernova-shock-fronts/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T05:00:31Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/neutrino-oscillation-phase-shift-in-dense-matter-near-supernova-shock-fronts/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/neutrino-oscillation-phase-shift-in-dense-matter-near-supernova-shock-fronts/"
-   ],
+   "errors": [],
    "fingerprint": "dd15d82a9cef674b",
    "published_at": "2026-12-24T00:39:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Neutrino oscillation phase shift in dense matter near supernova shock fronts"
   },
   "neutrino-oscillations-mass": {
@@ -218603,15 +218540,12 @@
   },
   "puccinia-rust-cycles-alternating-between-barberry-and-wheat-hosts": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/puccinia-rust-cycles-alternating-between-barberry-and-wheat-hosts/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T05:00:31Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/puccinia-rust-cycles-alternating-between-barberry-and-wheat-hosts/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/puccinia-rust-cycles-alternating-between-barberry-and-wheat-hosts/"
-   ],
+   "errors": [],
    "fingerprint": "4c56610f16b9b179",
    "published_at": "2026-12-24T00:29:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Puccinia rust cycles alternating between barberry and wheat hosts"
   },
   "puerto-rico-role-selection-and-shipping-choosing-roles-that-benefit-every-player-differently": {
@@ -246385,15 +246319,12 @@
   },
   "set-collection-with-wild-cards-in-after-school-coding-clubs-why-physical-components-change": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/set-collection-with-wild-cards-in-after-school-coding-clubs-why-physical-components-change/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T05:00:31Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/set-collection-with-wild-cards-in-after-school-coding-clubs-why-physical-components-change/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/set-collection-with-wild-cards-in-after-school-coding-clubs-why-physical-components-change/"
-   ],
+   "errors": [],
    "fingerprint": "6f35e8690b5477cf",
    "published_at": "2026-12-24T00:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Set collection with wild cards in after school coding clubs: Why physical components change digital habits"
   },
   "set-operations-unions-intersections-complements-venn-counting": {
@@ -261313,15 +261244,12 @@
   },
   "stickleback-pelvic-reduction-evolving-repeatedly-in-freshwater-lakes": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/stickleback-pelvic-reduction-evolving-repeatedly-in-freshwater-lakes/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T05:00:31Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/stickleback-pelvic-reduction-evolving-repeatedly-in-freshwater-lakes/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/stickleback-pelvic-reduction-evolving-repeatedly-in-freshwater-lakes/"
-   ],
+   "errors": [],
    "fingerprint": "a9f6d5d05e7d4629",
    "published_at": "2026-12-24T00:38:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Stickleback pelvic reduction evolving repeatedly in freshwater lakes"
   },
   "stigonema-ocellatum-lichen-cyanobiont-branching": {
@@ -294542,15 +294470,12 @@
   },
   "white-dwarf-metal-accretion-rate-from-ultraviolet-absorption-lines-in-polluted-atmospheres": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/white-dwarf-metal-accretion-rate-from-ultraviolet-absorption-lines-in-polluted-atmospheres/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T05:00:31Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/white-dwarf-metal-accretion-rate-from-ultraviolet-absorption-lines-in-polluted-atmospheres/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/white-dwarf-metal-accretion-rate-from-ultraviolet-absorption-lines-in-polluted-atmospheres/"
-   ],
+   "errors": [],
    "fingerprint": "a92824227899504d",
    "published_at": "2026-12-24T00:36:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "White dwarf metal accretion rate from ultraviolet absorption lines in polluted atmospheres"
   },
   "white-dwarf-pollution-rates-from-rocky-debris-discs-around-polluted-stars": {
