@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-29 21:34:12 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-29 21:46:54 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 26294
+- catalogo_total: 26299
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-29 21:34:12 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 20385
+- restantes: 20365
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 20385
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 20365
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS brutus-weighing-tyranny-against-loyalty-in-an-orchard-before-dawn
-- titulo: Brutus weighing tyranny against loyalty in an orchard before dawn
+### PASS sir-john-rising-from-the-ground-to-claim-a-prince-kill-at-shrewsbury
+- titulo: Sir John rising from the ground to claim a prince kill at Shrewsbury
 - disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/brutus-weighing-tyranny-against-loyalty-in-an-orchard-before-dawn/
+- url: https://andradepsa.github.io/dragonfly-literature/articles/sir-john-rising-from-the-ground-to-claim-a-prince-kill-at-shrewsbury/
 - erro: nenhum
 
-### PASS cleopatra-dressing-as-a-queen-to-meet-death-in-a-monument-at-alexandria
-- titulo: Cleopatra dressing as a queen to meet death in a monument at Alexandria
+### PASS anne-elliot-reading-a-hurried-letter-in-a-bath-concert-room
+- titulo: Anne Elliot reading a hurried letter in a Bath concert room
 - disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/cleopatra-dressing-as-a-queen-to-meet-death-in-a-monument-at-alexandria/
+- url: https://andradepsa.github.io/dragonfly-literature/articles/anne-elliot-reading-a-hurried-letter-in-a-bath-concert-room/
 - erro: nenhum
 
-### PASS cordelia-answering-nothing-in-a-throne-room-divided-by-a-map
-- titulo: Cordelia answering nothing in a throne room divided by a map
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/cordelia-answering-nothing-in-a-throne-room-divided-by-a-map/
+### PASS braiding-long-hair-into-a-single-plait-before-swimming
+- titulo: Braiding long hair into a single plait before swimming
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/braiding-long-hair-into-a-single-plait-before-swimming/
 - erro: nenhum
 
-### PASS desdemona-singing-of-a-willow-tree-on-the-night-before-murder
-- titulo: Desdemona singing of a willow tree on the night before murder
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/desdemona-singing-of-a-willow-tree-on-the-night-before-murder/
+### PASS cleaning-a-fish-tank-filter-sponge-in-removed-tank-water
+- titulo: Cleaning a fish tank filter sponge in removed tank water
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/cleaning-a-fish-tank-filter-sponge-in-removed-tank-water/
 - erro: nenhum
 
-### PASS fabrizio-watching-lamp-signals-from-a-prison-tower-in-parma
-- titulo: Fabrizio watching lamp signals from a prison tower in Parma
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/fabrizio-watching-lamp-signals-from-a-prison-tower-in-parma/
+### PASS collecting-warm-eggs-from-a-hen-coop-each-morning
+- titulo: Collecting warm eggs from a hen coop each morning
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/collecting-warm-eggs-from-a-hen-coop-each-morning/
 - erro: nenhum
 
-### PASS hector-removing-a-plumed-helmet-so-his-baby-son-stops-crying
-- titulo: Hector removing a plumed helmet so his baby son stops crying
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/hector-removing-a-plumed-helmet-so-his-baby-son-stops-crying/
+### PASS cracking-a-mature-coconut-with-the-back-of-a-cleaver
+- titulo: Cracking a mature coconut with the back of a cleaver
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/cracking-a-mature-coconut-with-the-back-of-a-cleaver/
 - erro: nenhum
 
-### PASS jake-barnes-and-brett-ashley-parting-in-a-taxi-through-madrid-streets
-- titulo: Jake Barnes and Brett Ashley parting in a taxi through Madrid streets
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/jake-barnes-and-brett-ashley-parting-in-a-taxi-through-madrid-streets/
+### PASS culturing-milk-kefir-grains-on-a-shaded-kitchen-counter
+- titulo: Culturing milk kefir grains on a shaded kitchen counter
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/culturing-milk-kefir-grains-on-a-shaded-kitchen-counter/
 - erro: nenhum
 
-### PASS janie-telling-phoebe-a-life-story-on-a-porch-at-dusk-in-eatonville
-- titulo: Janie telling Phoebe a life story on a porch at dusk in Eatonville
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/janie-telling-phoebe-a-life-story-on-a-porch-at-dusk-in-eatonville/
+### PASS drying-apple-rings-threaded-on-string-near-the-stove
+- titulo: Drying apple rings threaded on string near the stove
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/drying-apple-rings-threaded-on-string-near-the-stove/
 - erro: nenhum
 
-### PASS julien-sorel-grasping-a-hand-in-a-dark-garden-at-verrieres
-- titulo: Julien Sorel grasping a hand in a dark garden at Verrieres
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/julien-sorel-grasping-a-hand-in-a-dark-garden-at-verrieres/
+### PASS drying-wet-walking-boots-stuffed-with-crumpled-newspaper
+- titulo: Drying wet walking boots stuffed with crumpled newspaper
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/drying-wet-walking-boots-stuffed-with-crumpled-newspaper/
 - erro: nenhum
 
-### PASS kino-hiding-a-great-pearl-from-buyers-who-pretend-to-scorn-it
-- titulo: Kino hiding a great pearl from buyers who pretend to scorn it
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/kino-hiding-a-great-pearl-from-buyers-who-pretend-to-scorn-it/
+### PASS dusting-ceiling-fan-blades-inside-an-old-pillowcase
+- titulo: Dusting ceiling fan blades inside an old pillowcase
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/dusting-ceiling-fan-blades-inside-an-old-pillowcase/
 - erro: nenhum
 
-### PASS levin-swinging-a-scythe-among-peasants-in-a-summer-meadow
-- titulo: Levin swinging a scythe among peasants in a summer meadow
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/levin-swinging-a-scythe-among-peasants-in-a-summer-meadow/
+### PASS fastening-cloth-nappies-with-safety-pins-and-waterproof-covers
+- titulo: Fastening cloth nappies with safety pins and waterproof covers
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/fastening-cloth-nappies-with-safety-pins-and-waterproof-covers/
 - erro: nenhum
 
-### PASS medea-weighing-revenge-against-her-children-in-a-corinth-courtyard
-- titulo: Medea weighing revenge against her children in a Corinth courtyard
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/medea-weighing-revenge-against-her-children-in-a-corinth-courtyard/
+### PASS freezing-vegetable-stock-in-muffin-trays-for-portioned-cubes
+- titulo: Freezing vegetable stock in muffin trays for portioned cubes
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/freezing-vegetable-stock-in-muffin-trays-for-portioned-cubes/
 - erro: nenhum
 
-### PASS molly-bloom-saying-yes-again-in-bed-as-dawn-nears-a-dublin-house
-- titulo: Molly Bloom saying yes again in bed as dawn nears a Dublin house
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/molly-bloom-saying-yes-again-in-bed-as-dawn-nears-a-dublin-house/
+### PASS grating-whole-nutmeg-over-warm-milk-before-bedtime
+- titulo: Grating whole nutmeg over warm milk before bedtime
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/grating-whole-nutmeg-over-warm-milk-before-bedtime/
 - erro: nenhum
 
-### PASS nick-adams-pitching-a-tent-beside-a-burned-town-and-a-cold-river
-- titulo: Nick Adams pitching a tent beside a burned town and a cold river
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/nick-adams-pitching-a-tent-beside-a-burned-town-and-a-cold-river/
+### PASS grooming-a-horse-hoof-with-a-pick-before-riding
+- titulo: Grooming a horse hoof with a pick before riding
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/grooming-a-horse-hoof-with-a-pick-before-riding/
 - erro: nenhum
 
-### PASS oblomov-sinking-deeper-into-a-sofa-while-stolz-urges-a-journey
-- titulo: Oblomov sinking deeper into a sofa while Stolz urges a journey
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/oblomov-sinking-deeper-into-a-sofa-while-stolz-urges-a-journey/
+### PASS labelling-charging-cables-with-coloured-tape-flags-at-both-ends
+- titulo: Labelling charging cables with coloured tape flags at both ends
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/labelling-charging-cables-with-coloured-tape-flags-at-both-ends/
 - erro: nenhum
 
-### PASS oedipus-demanding-the-truth-from-a-shepherd-outside-the-palace-gates
-- titulo: Oedipus demanding the truth from a shepherd outside the palace gates
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/oedipus-demanding-the-truth-from-a-shepherd-outside-the-palace-gates/
+### PASS labelling-freezer-drawers-by-month-with-masking-tape
+- titulo: Labelling freezer drawers by month with masking tape
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/labelling-freezer-drawers-by-month-with-masking-tape/
 - erro: nenhum
 
-### PASS ophelia-handing-out-herbs-while-singing-in-a-danish-court
-- titulo: Ophelia handing out herbs while singing in a Danish court
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/ophelia-handing-out-herbs-while-singing-in-a-danish-court/
+### PASS lacing-hiking-boots-with-a-heel-lock-loop-for-descents
+- titulo: Lacing hiking boots with a heel lock loop for descents
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/lacing-hiking-boots-with-a-heel-lock-loop-for-descents/
 - erro: nenhum
 
-### PASS portia-pleading-mercy-in-a-venetian-court-while-dressed-as-a-lawyer
-- titulo: Portia pleading mercy in a Venetian court while dressed as a lawyer
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/portia-pleading-mercy-in-a-venetian-court-while-dressed-as-a-lawyer/
+### PASS making-breadcrumbs-from-stale-loaf-ends-in-a-food-processor
+- titulo: Making breadcrumbs from stale loaf ends in a food processor
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/making-breadcrumbs-from-stale-loaf-ends-in-a-food-processor/
 - erro: nenhum
 
-### PASS queequeg-carving-his-sea-chest-lid-while-recovering-aboard-the-pequod
-- titulo: Queequeg carving his sea chest lid while recovering aboard the Pequod
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/queequeg-carving-his-sea-chest-lid-while-recovering-aboard-the-pequod/
+### PASS marking-carrot-rows-with-string-stretched-between-pegs
+- titulo: Marking carrot rows with string stretched between pegs
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/marking-carrot-rows-with-string-stretched-between-pegs/
 - erro: nenhum
 
-### PASS the-pardoner-telling-of-three-rioters-and-gold-beneath-an-oak-tree
-- titulo: The Pardoner telling of three rioters and gold beneath an oak tree
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/the-pardoner-telling-of-three-rioters-and-gold-beneath-an-oak-tree/
+### PASS melting-beeswax-with-almond-oil-for-homemade-lip-balm
+- titulo: Melting beeswax with almond oil for homemade lip balm
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/melting-beeswax-with-almond-oil-for-homemade-lip-balm/
 - erro: nenhum
 
-### PASS the-wife-of-bath-arguing-mastery-in-marriage-on-the-road-to-canterbury
-- titulo: The Wife of Bath arguing mastery in marriage on the road to Canterbury
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/the-wife-of-bath-arguing-mastery-in-marriage-on-the-road-to-canterbury/
+### PASS milking-a-dairy-goat-by-hand-into-a-steel-pail
+- titulo: Milking a dairy goat by hand into a steel pail
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/milking-a-dairy-goat-by-hand-into-a-steel-pail/
 - erro: nenhum
 
-### PASS viola-carrying-a-ring-back-to-olivia-while-dressed-as-cesario
-- titulo: Viola carrying a ring back to Olivia while dressed as Cesario
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/viola-carrying-a-ring-back-to-olivia-while-dressed-as-cesario/
+### PASS organising-spice-jars-alphabetically-on-a-narrow-pantry-shelf
+- titulo: Organising spice jars alphabetically on a narrow pantry shelf
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/organising-spice-jars-alphabetically-on-a-narrow-pantry-shelf/
 - erro: nenhum
 
-### PASS emma-woodhouse-wounding-miss-bates-with-a-joke-at-a-box-hill-picnic
-- titulo: Emma Woodhouse wounding Miss Bates with a joke at a Box Hill picnic
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/emma-woodhouse-wounding-miss-bates-with-a-joke-at-a-box-hill-picnic/
+### PASS packing-a-school-bag-the-night-before-term-starts
+- titulo: Packing a school bag the night before term starts
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/packing-a-school-bag-the-night-before-term-starts/
 - erro: nenhum
 
-### PASS lily-briscoe-laying-down-a-brush-after-a-vision-on-a-lawn
-- titulo: Lily Briscoe laying down a brush after a vision on a lawn
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/lily-briscoe-laying-down-a-brush-after-a-vision-on-a-lawn/
+### PASS peeling-boiled-eggs-under-a-thin-stream-of-cold-water
+- titulo: Peeling boiled eggs under a thin stream of cold water
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/peeling-boiled-eggs-under-a-thin-stream-of-cold-water/
 - erro: nenhum
 
-### PASS santiago-clubbing-sharks-around-a-ruined-marlin-near-the-shore
-- titulo: Santiago clubbing sharks around a ruined marlin near the shore
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/santiago-clubbing-sharks-around-a-ruined-marlin-near-the-shore/
+### PASS pressing-garden-flowers-between-heavy-book-pages-for-cards
+- titulo: Pressing garden flowers between heavy book pages for cards
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/pressing-garden-flowers-between-heavy-book-pages-for-cards/
 - erro: nenhum
