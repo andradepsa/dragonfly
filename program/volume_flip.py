@@ -432,7 +432,9 @@ def test():
 def main():
     mode = sys.argv[1] if len(sys.argv) > 1 else "--check"
     if mode == "--test":
-        return test()
+        rc = test()
+        subprocess.run([sys.executable, str(ROOT / "program" / "volume_flip_all.py"), "--test"], check=False)
+        return rc
     vol = json.loads((ROOT / "volumes.json").read_text())
     if mode == "--prepare-existing":
         for name, e in entries(vol):
@@ -460,6 +462,9 @@ def main():
         update_projects(new)
         (ROOT / "volumes.json").write_text(json.dumps(new, ensure_ascii=False, indent=2) + "\n")
         print("volumes.json atualizado com novo active e volumes criados/preparados")
+    # Paulo 2026-12-30: mesmo padrao TOP9 para todas pastas/projetos
+    subprocess.run([sys.executable, str(ROOT / "program" / "volume_flip_all.py"),
+                    "--apply" if mode == "--apply" else "--check"], check=False)
     return 0
 
 
