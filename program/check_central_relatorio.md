@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-30 07:32:34 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-30 08:27:55 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 26550
+- catalogo_total: 26565
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-30 07:32:34 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 19941
+- restantes: 19931
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 19941
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 19931
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS coopers-tanoeiros-barrels-casks-brazilian-ports-1800-1960
-- titulo: Hoops, Staves and Salt Air: Coopers, Tanoeiros and Barrels in Brazilian Ports, 1800-1960
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/coopers-tanoeiros-barrels-casks-brazilian-ports-1800-1960/
+### PASS loss-adjusters-english-fire-damage-claims-interim-payments-reinstatement-costs
+- titulo: Loss Adjusters in English: Fire Damage Claims, Interim Payments and Reinstatement Costs
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/loss-adjusters-english-fire-damage-claims-interim-payments-reinstatement-costs/
 - erro: nenhum
 
-### PASS temporal-table-versioning-for-land-parcel-boundaries-revised-after-surveys
-- titulo: Temporal table versioning for land parcel boundaries revised after surveys
+### PASS bailiffs-english-enforcement-visits-controlled-goods-agreements-vulnerable-debtors
+- titulo: Bailiffs in English: Enforcement Visits, Controlled Goods Agreements and Vulnerable Debtors
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/bailiffs-english-enforcement-visits-controlled-goods-agreements-vulnerable-debtors/
+- erro: nenhum
+
+### PASS pawnbrokers-english-pledge-valuations-redemption-periods-unclaimed-goods
+- titulo: Pawnbrokers in English: Pledge Valuations, Redemption Periods and Unclaimed Goods
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/pawnbrokers-english-pledge-valuations-redemption-periods-unclaimed-goods/
+- erro: nenhum
+
+### PASS plasterers-english-wall-preparation-skim-coats-drying-times-quotes
+- titulo: Plasterers in English: Wall Preparation, Skim Coats, Drying Times and Quotes
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/plasterers-english-wall-preparation-skim-coats-drying-times-quotes/
+- erro: nenhum
+
+### PASS greengrocers-english-seasonal-produce-ripeness-advice-waste-reduction
+- titulo: Greengrocers in English: Seasonal Produce, Ripeness Advice and Waste Reduction
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/greengrocers-english-seasonal-produce-ripeness-advice-waste-reduction/
+- erro: nenhum
+
+### PASS kennel-cattery-attendants-english-boarding-intake-feeding-routines-owner-updates
+- titulo: Kennel and Cattery Attendants in English: Boarding Intake, Feeding Routines and Owner Updates
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/kennel-cattery-attendants-english-boarding-intake-feeding-routines-owner-updates/
+- erro: nenhum
+
+### PASS osteopaths-english-case-history-palpation-treatment-plans-consent
+- titulo: Osteopaths in English: Case Histories, Palpation Findings and Treatment Plans
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/osteopaths-english-case-history-palpation-treatment-plans-consent/
+- erro: nenhum
+
+### PASS dental-hygienists-english-plaque-charts-prevention-advice-recall-visits
+- titulo: Dental Hygienists in English: Plaque Charts, Prevention Advice and Recall Visits
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/dental-hygienists-english-plaque-charts-prevention-advice-recall-visits/
+- erro: nenhum
+
+### PASS contract-cheating-english-essay-mills-detection-prevention
+- titulo: Contract Cheating in English: Essay Mills, Detection and Assessment Design
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/contract-cheating-english-essay-mills-detection-prevention/
+- erro: nenhum
+
+### PASS test-equating-english-parallel-forms-score-comparability
+- titulo: Test Equating in English: Parallel Forms and Score Comparability
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/test-equating-english-parallel-forms-score-comparability/
+- erro: nenhum
+
+### PASS secure-enclave-key-wrapping-for-payment-terminals-in-market-stalls
+- titulo: Secure enclave key wrapping for payment terminals in market stalls
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/temporal-table-versioning-for-land-parcel-boundaries-revised-after-surveys/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/secure-enclave-key-wrapping-for-payment-terminals-in-market-stalls/
 - erro: nenhum
 
-### PASS lapidaries-gem-cutters-minas-gerais-brazil-1800-1970
-- titulo: Cutting Light from Stone: Lapidaries and Gem Cutters in Minas Gerais, Brazil, 1800-1970
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/lapidaries-gem-cutters-minas-gerais-brazil-1800-1970/
-- erro: nenhum
-
-### PASS ceylon-pearl-fisheries-oyster-banks-divers-revenue-1800-1900
-- titulo: Divers over the Paars: Ceylon Pearl Fisheries, Oyster Banks and Colonial Revenue, 1800-1900
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/ceylon-pearl-fisheries-oyster-banks-divers-revenue-1800-1900/
-- erro: nenhum
-
-### PASS pacific-sandalwood-rushes-fiji-hawaii-canton-1804-1850
-- titulo: Fragrant Heartwood for Canton: Pacific Sandalwood Rushes in Fiji and Hawaii, 1804-1850
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/pacific-sandalwood-rushes-fiji-hawaii-canton-1804-1850/
-- erro: nenhum
-
-### PASS zanzibar-ivory-caravans-omani-merchants-elephants-1820-1890
-- titulo: Caravans to the Coast: Zanzibar Ivory, Omani Merchants and Elephant Frontiers, 1820-1890
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/zanzibar-ivory-caravans-omani-merchants-elephants-1820-1890/
-- erro: nenhum
-
-### PASS gutta-percha-collectors-singapore-submarine-cables-1843-1900
-- titulo: Insulating the Oceans: Gutta-Percha Collectors, Singapore Traders and Submarine Cables, 1843-1900
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/gutta-percha-collectors-singapore-submarine-cables-1843-1900/
-- erro: nenhum
-
-### PASS taiwan-camphor-forests-treaty-ports-monopoly-1850-1895
-- titulo: Camphor Forests and Treaty Ports: Taiwan, Qing Monopoly and British Pressure, 1850-1895
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/taiwan-camphor-forests-treaty-ports-monopoly-1850-1895/
-- erro: nenhum
-
-### PASS assam-tea-plantations-migrant-labour-contracts-1839-1900
-- titulo: Garden Lines and Coolie Contracts: Assam Tea Plantations and Migrant Labour, 1839-1900
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/assam-tea-plantations-migrant-labour-contracts-1839-1900/
-- erro: nenhum
-
-### PASS andean-cinchona-quinine-factories-java-plantations-1630-1890
-- titulo: Bark, Fever and Empire: Andean Cinchona, Quinine Factories and Java Plantations, 1630-1890
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/andean-cinchona-quinine-factories-java-plantations-1630-1890/
-- erro: nenhum
-
-### PASS phishing-resistant-recovery-codes-for-community-bank-customers-without-smartphones
-- titulo: Phishing resistant recovery codes for community bank customers without smartphones
+### PASS secondary-index-maintenance-costs-in-sensor-archives-with-late-arrivals
+- titulo: Secondary index maintenance costs in sensor archives with late arrivals
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/phishing-resistant-recovery-codes-for-community-bank-customers-without-smartphones/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/secondary-index-maintenance-costs-in-sensor-archives-with-late-arrivals/
 - erro: nenhum
 
-### PASS peruvian-guano-exports-state-credit-fertilizer-1840-1879
-- titulo: Bird Islands and State Credit: Peruvian Guano Exports and Fertilizer Markets, 1840-1879
+### PASS marabaixo-amapa-divine-spirit-ladainhas-mazagao
+- titulo: Marabaixo in Amapa: Ladainhas, Drums and Divine Spirit Devotion from Mazagao to Macapa
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/peruvian-guano-exports-state-credit-fertilizer-1840-1879/
+- url: https://andradepsa.github.io/dragonfly-history/articles/marabaixo-amapa-divine-spirit-ladainhas-mazagao/
 - erro: nenhum
 
-### PASS oaxaca-cochineal-repartimiento-credit-dye-markets-1750-1821
-- titulo: Scarlet Insects on Nopal: Oaxaca Cochineal, Repartimiento Credit and Global Dye Markets, 1750-1821
+### PASS tambor-de-mina-maranhao-voduns-casa-das-minas
+- titulo: Tambor de Mina in Maranhao: Voduns, Casa das Minas and Afro-Brazilian Sacred Houses
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/oaxaca-cochineal-repartimiento-credit-dye-markets-1750-1821/
+- url: https://andradepsa.github.io/dragonfly-history/articles/tambor-de-mina-maranhao-voduns-casa-das-minas/
 - erro: nenhum
 
-### PASS bengal-indigo-planters-peasant-contracts-revolt-1770-1860
-- titulo: Blue Dye and Debt: Bengal Indigo Planters, Peasant Contracts and Revolt, 1770-1860
+### PASS taieiras-cheganca-laranjeiras-sergipe-rosary-queens
+- titulo: Taieiras and Cheganca in Laranjeiras: Rosary Queens, Naval Play and Sergipe Heritage
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/bengal-indigo-planters-peasant-contracts-revolt-1770-1860/
+- url: https://andradepsa.github.io/dragonfly-history/articles/taieiras-cheganca-laranjeiras-sergipe-rosary-queens/
 - erro: nenhum
 
-### PASS approximate-quantile-sketches-for-bus-journey-times-stored-by-transport-authorities
-- titulo: Approximate quantile sketches for bus journey times stored by transport authorities
+### PASS caboclinhos-pernambuco-carnival-indigenous-imagery-preaca
+- titulo: Caboclinhos of Pernambuco Carnival: Preaca, Feathers and Indigenous Imagery in the Streets
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/caboclinhos-pernambuco-carnival-indigenous-imagery-preaca/
+- erro: nenhum
+
+### PASS afoxe-filhos-de-gandhy-salvador-carnival-ijexa-bahia
+- titulo: Afoxe Filhos de Gandhy in Salvador: Ijexa Rhythm, Dockworkers and Black Carnival Peace
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/afoxe-filhos-de-gandhy-salvador-carnival-ijexa-bahia/
+- erro: nenhum
+
+### PASS divino-espirito-santo-pirenopolis-folias-emperor-goias
+- titulo: The Divine Holy Spirit Festival of Pirenopolis: Folias, Emperor and Rural Routes in Goias
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/divino-espirito-santo-pirenopolis-folias-emperor-goias/
+- erro: nenhum
+
+### PASS sao-joao-caruaru-june-festival-forro-pernambuco
+- titulo: Sao Joao of Caruaru in Pernambuco: Forro, Corn Food and the Politics of a June Festival
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/sao-joao-caruaru-june-festival-forro-pernambuco/
+- erro: nenhum
+
+### PASS juazeiro-do-norte-padre-cicero-romarias-ceara-devotion
+- titulo: Juazeiro do Norte and Padre Cicero: Romarias, Work and Devotion in the Cariri of Ceara
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/juazeiro-do-norte-padre-cicero-romarias-ceara-devotion/
+- erro: nenhum
+
+### PASS bom-jesus-da-lapa-cave-pilgrimage-romeiros-bahia
+- titulo: Bom Jesus da Lapa and the Cave Pilgrimage: Romeiros, Vows and River Roads in Bahia
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/bom-jesus-da-lapa-cave-pilgrimage-romeiros-bahia/
+- erro: nenhum
+
+### PASS honeytoken-placement-in-hospital-record-systems-to-detect-snooping
+- titulo: Honeytoken placement in hospital record systems to detect snooping
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/approximate-quantile-sketches-for-bus-journey-times-stored-by-transport-authorities/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/honeytoken-placement-in-hospital-record-systems-to-detect-snooping/
 - erro: nenhum
 
-### PASS digital-forensics-examiners-english-custody-hashes-expert-reports
-- titulo: Digital Forensics Examiners in English: Chain of Custody, Image Hashes and Expert Reports
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/digital-forensics-examiners-english-custody-hashes-expert-reports/
+### PASS marujada-braganca-saint-benedict-afro-amazonian-festival-para
+- titulo: The Marujada of Braganca in Para: Saint Benedict, Sailor Dance and Afro-Amazonian Memory
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/marujada-braganca-saint-benedict-afro-amazonian-festival-para/
 - erro: nenhum
 
-### PASS penetration-testers-english-scope-rules-severity-retest
-- titulo: Penetration Testers in English: Scope Rules, Finding Severity and Retest Evidence
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/penetration-testers-english-scope-rules-severity-retest/
+### PASS german-meteor-expedition-south-atlantic-1925-1927
+- titulo: The German Meteor Expedition: Echo Sounding and the South Atlantic Floor, 1925-1927
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/german-meteor-expedition-south-atlantic-1925-1927/
 - erro: nenhum
 
-### PASS brand-consultants-english-naming-workshops-tone-of-voice-identity-guidelines
-- titulo: Brand Consultants in English: Naming Workshops, Tone of Voice and Identity Guidelines
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/brand-consultants-english-naming-workshops-tone-of-voice-identity-guidelines/
-- erro: nenhum
-
-### PASS doorstep-canvassers-english-voter-conversations-leaflet-drops-turnout-reminders
-- titulo: Doorstep Canvassers in English: Voter Conversations, Leaflet Drops and Turnout Reminders
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/doorstep-canvassers-english-voter-conversations-leaflet-drops-turnout-reminders/
-- erro: nenhum
-
-### PASS lobbyists-english-policy-briefings-parliamentary-meetings-transparency-registers
-- titulo: Lobbyists in English: Policy Briefings, Parliamentary Meetings and Transparency Registers
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/lobbyists-english-policy-briefings-parliamentary-meetings-transparency-registers/
-- erro: nenhum
-
-### PASS crisis-communicators-english-holding-statements-rumour-control-stakeholder-updates
-- titulo: Crisis Communicators in English: Holding Statements, Rumour Control and Stakeholder Updates
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/crisis-communicators-english-holding-statements-rumour-control-stakeholder-updates/
-- erro: nenhum
-
-### PASS media-trainers-english-bridging-techniques-hostile-interviews-message-discipline
-- titulo: Media Trainers in English: Bridging Techniques, Hostile Interviews and Message Discipline
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/media-trainers-english-bridging-techniques-hostile-interviews-message-discipline/
-- erro: nenhum
-
-### PASS press-release-writers-english-news-hooks-quotations-embargo-times-journalists
-- titulo: Press Release Writers in English: News Hooks, Quotations, Embargo Times and Journalists
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/press-release-writers-english-news-hooks-quotations-embargo-times-journalists/
-- erro: nenhum
-
-### PASS billboard-copywriters-english-six-word-headlines-roadside-reading-brand-recall
-- titulo: Billboard Copywriters in English: Six-Word Headlines, Roadside Reading and Brand Recall
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/billboard-copywriters-english-six-word-headlines-roadside-reading-brand-recall/
-- erro: nenhum
-
-### PASS webinar-presenters-english-slide-pacing-chat-questions-follow-up-emails
-- titulo: Webinar Presenters in English: Slide Pacing, Chat Questions and Follow-Up Emails
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/webinar-presenters-english-slide-pacing-chat-questions-follow-up-emails/
+### PASS scripps-institution-oceanography-la-jolla-1903-1940
+- titulo: Scripps Institution of Oceanography: From Marine Station to Ocean Science at La Jolla, 1903-1940
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/scripps-institution-oceanography-la-jolla-1903-1940/
 - erro: nenhum

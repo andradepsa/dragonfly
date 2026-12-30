@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-30 07:32:34 -03",
+  "gerado_em": "2026-12-30 08:27:55 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 26550,
+    "catalogo_total": 26565,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,19 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 19941
+    "restantes": 19931
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 19941",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 19931",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "coopers-tanoeiros-barrels-casks-brazilian-ports-1800-1960",
-      "title": "Hoops, Staves and Salt Air: Coopers, Tanoeiros and Barrels in Brazilian Ports, 1800-1960",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/coopers-tanoeiros-barrels-casks-brazilian-ports-1800-1960/",
+      "slug": "loss-adjusters-english-fire-damage-claims-interim-payments-reinstatement-costs",
+      "title": "Loss Adjusters in English: Fire Damage Claims, Interim Payments and Reinstatement Costs",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/loss-adjusters-english-fire-damage-claims-interim-payments-reinstatement-costs/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -38,10 +38,145 @@
       "erros": []
     },
     {
-      "slug": "temporal-table-versioning-for-land-parcel-boundaries-revised-after-surveys",
-      "title": "Temporal table versioning for land parcel boundaries revised after surveys",
+      "slug": "bailiffs-english-enforcement-visits-controlled-goods-agreements-vulnerable-debtors",
+      "title": "Bailiffs in English: Enforcement Visits, Controlled Goods Agreements and Vulnerable Debtors",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/bailiffs-english-enforcement-visits-controlled-goods-agreements-vulnerable-debtors/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "pawnbrokers-english-pledge-valuations-redemption-periods-unclaimed-goods",
+      "title": "Pawnbrokers in English: Pledge Valuations, Redemption Periods and Unclaimed Goods",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/pawnbrokers-english-pledge-valuations-redemption-periods-unclaimed-goods/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "plasterers-english-wall-preparation-skim-coats-drying-times-quotes",
+      "title": "Plasterers in English: Wall Preparation, Skim Coats, Drying Times and Quotes",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/plasterers-english-wall-preparation-skim-coats-drying-times-quotes/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "greengrocers-english-seasonal-produce-ripeness-advice-waste-reduction",
+      "title": "Greengrocers in English: Seasonal Produce, Ripeness Advice and Waste Reduction",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/greengrocers-english-seasonal-produce-ripeness-advice-waste-reduction/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "kennel-cattery-attendants-english-boarding-intake-feeding-routines-owner-updates",
+      "title": "Kennel and Cattery Attendants in English: Boarding Intake, Feeding Routines and Owner Updates",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/kennel-cattery-attendants-english-boarding-intake-feeding-routines-owner-updates/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "osteopaths-english-case-history-palpation-treatment-plans-consent",
+      "title": "Osteopaths in English: Case Histories, Palpation Findings and Treatment Plans",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/osteopaths-english-case-history-palpation-treatment-plans-consent/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "dental-hygienists-english-plaque-charts-prevention-advice-recall-visits",
+      "title": "Dental Hygienists in English: Plaque Charts, Prevention Advice and Recall Visits",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/dental-hygienists-english-plaque-charts-prevention-advice-recall-visits/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "contract-cheating-english-essay-mills-detection-prevention",
+      "title": "Contract Cheating in English: Essay Mills, Detection and Assessment Design",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/contract-cheating-english-essay-mills-detection-prevention/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "test-equating-english-parallel-forms-score-comparability",
+      "title": "Test Equating in English: Parallel Forms and Score Comparability",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/test-equating-english-parallel-forms-score-comparability/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "secure-enclave-key-wrapping-for-payment-terminals-in-market-stalls",
+      "title": "Secure enclave key wrapping for payment terminals in market stalls",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/temporal-table-versioning-for-land-parcel-boundaries-revised-after-surveys/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/secure-enclave-key-wrapping-for-payment-terminals-in-market-stalls/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -53,130 +188,10 @@
       "erros": []
     },
     {
-      "slug": "lapidaries-gem-cutters-minas-gerais-brazil-1800-1970",
-      "title": "Cutting Light from Stone: Lapidaries and Gem Cutters in Minas Gerais, Brazil, 1800-1970",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/lapidaries-gem-cutters-minas-gerais-brazil-1800-1970/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "ceylon-pearl-fisheries-oyster-banks-divers-revenue-1800-1900",
-      "title": "Divers over the Paars: Ceylon Pearl Fisheries, Oyster Banks and Colonial Revenue, 1800-1900",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/ceylon-pearl-fisheries-oyster-banks-divers-revenue-1800-1900/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "pacific-sandalwood-rushes-fiji-hawaii-canton-1804-1850",
-      "title": "Fragrant Heartwood for Canton: Pacific Sandalwood Rushes in Fiji and Hawaii, 1804-1850",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/pacific-sandalwood-rushes-fiji-hawaii-canton-1804-1850/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "zanzibar-ivory-caravans-omani-merchants-elephants-1820-1890",
-      "title": "Caravans to the Coast: Zanzibar Ivory, Omani Merchants and Elephant Frontiers, 1820-1890",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/zanzibar-ivory-caravans-omani-merchants-elephants-1820-1890/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "gutta-percha-collectors-singapore-submarine-cables-1843-1900",
-      "title": "Insulating the Oceans: Gutta-Percha Collectors, Singapore Traders and Submarine Cables, 1843-1900",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/gutta-percha-collectors-singapore-submarine-cables-1843-1900/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "taiwan-camphor-forests-treaty-ports-monopoly-1850-1895",
-      "title": "Camphor Forests and Treaty Ports: Taiwan, Qing Monopoly and British Pressure, 1850-1895",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/taiwan-camphor-forests-treaty-ports-monopoly-1850-1895/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "assam-tea-plantations-migrant-labour-contracts-1839-1900",
-      "title": "Garden Lines and Coolie Contracts: Assam Tea Plantations and Migrant Labour, 1839-1900",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/assam-tea-plantations-migrant-labour-contracts-1839-1900/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "andean-cinchona-quinine-factories-java-plantations-1630-1890",
-      "title": "Bark, Fever and Empire: Andean Cinchona, Quinine Factories and Java Plantations, 1630-1890",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/andean-cinchona-quinine-factories-java-plantations-1630-1890/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "phishing-resistant-recovery-codes-for-community-bank-customers-without-smartphones",
-      "title": "Phishing resistant recovery codes for community bank customers without smartphones",
+      "slug": "secondary-index-maintenance-costs-in-sensor-archives-with-late-arrivals",
+      "title": "Secondary index maintenance costs in sensor archives with late arrivals",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/phishing-resistant-recovery-codes-for-community-bank-customers-without-smartphones/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/secondary-index-maintenance-costs-in-sensor-archives-with-late-arrivals/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -188,10 +203,10 @@
       "erros": []
     },
     {
-      "slug": "peruvian-guano-exports-state-credit-fertilizer-1840-1879",
-      "title": "Bird Islands and State Credit: Peruvian Guano Exports and Fertilizer Markets, 1840-1879",
+      "slug": "marabaixo-amapa-divine-spirit-ladainhas-mazagao",
+      "title": "Marabaixo in Amapa: Ladainhas, Drums and Divine Spirit Devotion from Mazagao to Macapa",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/peruvian-guano-exports-state-credit-fertilizer-1840-1879/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/marabaixo-amapa-divine-spirit-ladainhas-mazagao/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -203,10 +218,10 @@
       "erros": []
     },
     {
-      "slug": "oaxaca-cochineal-repartimiento-credit-dye-markets-1750-1821",
-      "title": "Scarlet Insects on Nopal: Oaxaca Cochineal, Repartimiento Credit and Global Dye Markets, 1750-1821",
+      "slug": "tambor-de-mina-maranhao-voduns-casa-das-minas",
+      "title": "Tambor de Mina in Maranhao: Voduns, Casa das Minas and Afro-Brazilian Sacred Houses",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/oaxaca-cochineal-repartimiento-credit-dye-markets-1750-1821/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/tambor-de-mina-maranhao-voduns-casa-das-minas/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -218,10 +233,10 @@
       "erros": []
     },
     {
-      "slug": "bengal-indigo-planters-peasant-contracts-revolt-1770-1860",
-      "title": "Blue Dye and Debt: Bengal Indigo Planters, Peasant Contracts and Revolt, 1770-1860",
+      "slug": "taieiras-cheganca-laranjeiras-sergipe-rosary-queens",
+      "title": "Taieiras and Cheganca in Laranjeiras: Rosary Queens, Naval Play and Sergipe Heritage",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/bengal-indigo-planters-peasant-contracts-revolt-1770-1860/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/taieiras-cheganca-laranjeiras-sergipe-rosary-queens/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -233,10 +248,100 @@
       "erros": []
     },
     {
-      "slug": "approximate-quantile-sketches-for-bus-journey-times-stored-by-transport-authorities",
-      "title": "Approximate quantile sketches for bus journey times stored by transport authorities",
+      "slug": "caboclinhos-pernambuco-carnival-indigenous-imagery-preaca",
+      "title": "Caboclinhos of Pernambuco Carnival: Preaca, Feathers and Indigenous Imagery in the Streets",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/caboclinhos-pernambuco-carnival-indigenous-imagery-preaca/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "afoxe-filhos-de-gandhy-salvador-carnival-ijexa-bahia",
+      "title": "Afoxe Filhos de Gandhy in Salvador: Ijexa Rhythm, Dockworkers and Black Carnival Peace",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/afoxe-filhos-de-gandhy-salvador-carnival-ijexa-bahia/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "divino-espirito-santo-pirenopolis-folias-emperor-goias",
+      "title": "The Divine Holy Spirit Festival of Pirenopolis: Folias, Emperor and Rural Routes in Goias",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/divino-espirito-santo-pirenopolis-folias-emperor-goias/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "sao-joao-caruaru-june-festival-forro-pernambuco",
+      "title": "Sao Joao of Caruaru in Pernambuco: Forro, Corn Food and the Politics of a June Festival",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/sao-joao-caruaru-june-festival-forro-pernambuco/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "juazeiro-do-norte-padre-cicero-romarias-ceara-devotion",
+      "title": "Juazeiro do Norte and Padre Cicero: Romarias, Work and Devotion in the Cariri of Ceara",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/juazeiro-do-norte-padre-cicero-romarias-ceara-devotion/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "bom-jesus-da-lapa-cave-pilgrimage-romeiros-bahia",
+      "title": "Bom Jesus da Lapa and the Cave Pilgrimage: Romeiros, Vows and River Roads in Bahia",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/bom-jesus-da-lapa-cave-pilgrimage-romeiros-bahia/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "honeytoken-placement-in-hospital-record-systems-to-detect-snooping",
+      "title": "Honeytoken placement in hospital record systems to detect snooping",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/approximate-quantile-sketches-for-bus-journey-times-stored-by-transport-authorities/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/honeytoken-placement-in-hospital-record-systems-to-detect-snooping/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -248,10 +353,10 @@
       "erros": []
     },
     {
-      "slug": "digital-forensics-examiners-english-custody-hashes-expert-reports",
-      "title": "Digital Forensics Examiners in English: Chain of Custody, Image Hashes and Expert Reports",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/digital-forensics-examiners-english-custody-hashes-expert-reports/",
+      "slug": "marujada-braganca-saint-benedict-afro-amazonian-festival-para",
+      "title": "The Marujada of Braganca in Para: Saint Benedict, Sailor Dance and Afro-Amazonian Memory",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/marujada-braganca-saint-benedict-afro-amazonian-festival-para/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -263,10 +368,10 @@
       "erros": []
     },
     {
-      "slug": "penetration-testers-english-scope-rules-severity-retest",
-      "title": "Penetration Testers in English: Scope Rules, Finding Severity and Retest Evidence",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/penetration-testers-english-scope-rules-severity-retest/",
+      "slug": "german-meteor-expedition-south-atlantic-1925-1927",
+      "title": "The German Meteor Expedition: Echo Sounding and the South Atlantic Floor, 1925-1927",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/german-meteor-expedition-south-atlantic-1925-1927/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -278,115 +383,10 @@
       "erros": []
     },
     {
-      "slug": "brand-consultants-english-naming-workshops-tone-of-voice-identity-guidelines",
-      "title": "Brand Consultants in English: Naming Workshops, Tone of Voice and Identity Guidelines",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/brand-consultants-english-naming-workshops-tone-of-voice-identity-guidelines/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "doorstep-canvassers-english-voter-conversations-leaflet-drops-turnout-reminders",
-      "title": "Doorstep Canvassers in English: Voter Conversations, Leaflet Drops and Turnout Reminders",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/doorstep-canvassers-english-voter-conversations-leaflet-drops-turnout-reminders/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "lobbyists-english-policy-briefings-parliamentary-meetings-transparency-registers",
-      "title": "Lobbyists in English: Policy Briefings, Parliamentary Meetings and Transparency Registers",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/lobbyists-english-policy-briefings-parliamentary-meetings-transparency-registers/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "crisis-communicators-english-holding-statements-rumour-control-stakeholder-updates",
-      "title": "Crisis Communicators in English: Holding Statements, Rumour Control and Stakeholder Updates",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/crisis-communicators-english-holding-statements-rumour-control-stakeholder-updates/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "media-trainers-english-bridging-techniques-hostile-interviews-message-discipline",
-      "title": "Media Trainers in English: Bridging Techniques, Hostile Interviews and Message Discipline",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/media-trainers-english-bridging-techniques-hostile-interviews-message-discipline/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "press-release-writers-english-news-hooks-quotations-embargo-times-journalists",
-      "title": "Press Release Writers in English: News Hooks, Quotations, Embargo Times and Journalists",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/press-release-writers-english-news-hooks-quotations-embargo-times-journalists/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "billboard-copywriters-english-six-word-headlines-roadside-reading-brand-recall",
-      "title": "Billboard Copywriters in English: Six-Word Headlines, Roadside Reading and Brand Recall",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/billboard-copywriters-english-six-word-headlines-roadside-reading-brand-recall/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "webinar-presenters-english-slide-pacing-chat-questions-follow-up-emails",
-      "title": "Webinar Presenters in English: Slide Pacing, Chat Questions and Follow-Up Emails",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/webinar-presenters-english-slide-pacing-chat-questions-follow-up-emails/",
+      "slug": "scripps-institution-oceanography-la-jolla-1903-1940",
+      "title": "Scripps Institution of Oceanography: From Marine Station to Ocean Science at La Jolla, 1903-1940",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/scripps-institution-oceanography-la-jolla-1903-1940/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
