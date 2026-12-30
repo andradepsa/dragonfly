@@ -5,22 +5,16 @@
   "papers": 24534
  },
  "erros": {
-  "24e5e3381caedbbb": {
-   "primeiro": "2026-12-30",
-   "regra": "falha-relatada",
-   "top": 6,
-   "ultimo_relatorio": "2026-12-30"
-  },
   "2e6de29ceeb598ef": {
    "primeiro": "2026-12-30",
    "regra": "programas-com-indice",
    "top": 35,
    "ultimo_relatorio": "2026-12-30"
   },
-  "72c8f46f34c2fbd7": {
+  "e21b1f3d7449c8ca": {
    "primeiro": "2026-12-30",
-   "regra": "publicacao-sem-falha-repetida",
-   "top": 1,
+   "regra": "ultimo-lote-recente",
+   "top": 5,
    "ultimo_relatorio": "2026-12-30"
   },
   "e3bb7cbc260caf4b": {
@@ -29,23 +23,11 @@
    "top": 9,
    "ultimo_relatorio": "2026-12-30"
   },
-  "f0ba2371ff35556a": {
-   "primeiro": "2026-12-30",
-   "regra": "nenhuma-vermelha-escondida",
-   "top": 28,
-   "ultimo_relatorio": "2026-12-30"
-  },
   "f229673c2070f180": {
    "primeiro": "2026-12-29",
    "regra": "indice-completo",
    "top": 35,
    "ultimo_relatorio": "2026-12-29"
-  },
-  "f7117b7500cc7676": {
-   "primeiro": "2026-12-30",
-   "regra": "publica-14",
-   "top": 12,
-   "ultimo_relatorio": "2026-12-30"
   },
   "ff9270a6ab486b68": {
    "primeiro": "2026-12-28",
@@ -54,27 +36,18 @@
    "ultimo_relatorio": "2026-12-30"
   }
  },
- "impressao": "4aa2e2457b85bb436a66d255f34ad017de579003543e0f0251077becf489c082",
- "impressao_anterior": "1d0cdf1fb2af8de5da59f26fca6c0375327dee5169f624b31d9df5cbd6a82de6",
- "quarentena": {
-  "086de24b32fb934a": {
-   "regra": "postagem-chegando",
-   "top": 10
-  },
-  "a2bd2cc3bc876276": {
-   "regra": "ultimo-lote-recente",
-   "top": 5
-  }
- },
+ "impressao": "f8cc28aacf68c5330e8d521380748bba6d4b810fc809ccafd2b1ff8ad4c3c892",
+ "impressao_anterior": "4aa2e2457b85bb436a66d255f34ad017de579003543e0f0251077becf489c082",
+ "quarentena": {},
  "resumo": {
   "1": [
-   false,
+   true,
    true,
    true
   ],
   "10": [
    true,
-   null,
+   true,
    true
   ],
   "11": [
@@ -83,7 +56,7 @@
    true
   ],
   "12": [
-   false,
+   true,
    true,
    true
   ],
@@ -170,7 +143,7 @@
   "28": [
    true,
    true,
-   false
+   true
   ],
   "29": [
    true,
@@ -220,11 +193,11 @@
   "5": [
    true,
    true,
-   null
+   false
   ],
   "6": [
    true,
-   false,
+   true,
    true
   ],
   "7": [
