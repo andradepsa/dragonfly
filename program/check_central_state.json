@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 26681,
+  "catalog_total": 26694,
   "checked_total": 24472,
-  "failed": 17726,
-  "passed": 6746,
-  "remaining_never_checked": 2209,
-  "updated_at": "2026-12-30T14:59:26Z"
+  "failed": 17701,
+  "passed": 6771,
+  "remaining_never_checked": 2222,
+  "updated_at": "2026-12-30T15:25:47Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -16827,15 +16827,12 @@
   },
   "anthocyanin-colour-changes-across-acidity-levels-in-red-cabbage-indicator-extracts": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/anthocyanin-colour-changes-across-acidity-levels-in-red-cabbage-indicator-extracts/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T15:25:47Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/anthocyanin-colour-changes-across-acidity-levels-in-red-cabbage-indicator-extracts/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/anthocyanin-colour-changes-across-acidity-levels-in-red-cabbage-indicator-extracts/"
-   ],
+   "errors": [],
    "fingerprint": "b21008849008f7b5",
    "published_at": "2026-12-23T18:54:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Anthocyanin colour changes across acidity levels in red cabbage indicator extracts"
   },
   "anthology-excerpt-fragmentation-textbooks": {
@@ -22604,15 +22601,12 @@
   },
   "aspirin-hydrolysis-rates-in-aqueous-media-with-controlled-acidity-across-storage-temperature-ranges": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/aspirin-hydrolysis-rates-in-aqueous-media-with-controlled-acidity-across-storage-temperature-ranges/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T15:25:47Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/aspirin-hydrolysis-rates-in-aqueous-media-with-controlled-acidity-across-storage-temperature-ranges/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/aspirin-hydrolysis-rates-in-aqueous-media-with-controlled-acidity-across-storage-temperature-ranges/"
-   ],
+   "errors": [],
    "fingerprint": "9e154a9659d26c5d",
    "published_at": "2026-12-23T18:55:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Aspirin hydrolysis rates in aqueous media with controlled acidity across storage temperature ranges"
   },
   "aspirin-synthesis-history-pharmacology": {
@@ -43845,15 +43839,12 @@
   },
   "brushing-a-dog-teeth-with-a-finger-brush-weekly": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/brushing-a-dog-teeth-with-a-finger-brush-weekly/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T15:25:47Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/brushing-a-dog-teeth-with-a-finger-brush-weekly/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/brushing-a-dog-teeth-with-a-finger-brush-weekly/"
-   ],
+   "errors": [],
    "fingerprint": "eebf787957b9a210",
    "published_at": "2026-12-23T18:56:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Brushing a dog teeth with a finger brush weekly"
   },
   "brushing-a-long-haired-dog-before-bath-time": {
@@ -50340,15 +50331,12 @@
   },
   "caramelisation-of-sucrose-syrups-and-hydroxymethylfurfural-generation-during-candy-manufacture": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/caramelisation-of-sucrose-syrups-and-hydroxymethylfurfural-generation-during-candy-manufacture/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T15:25:47Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/caramelisation-of-sucrose-syrups-and-hydroxymethylfurfural-generation-during-candy-manufacture/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/caramelisation-of-sucrose-syrups-and-hydroxymethylfurfural-generation-during-candy-manufacture/"
-   ],
+   "errors": [],
    "fingerprint": "e0399eeb0e557752",
    "published_at": "2026-12-23T18:53:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Caramelisation of sucrose syrups and hydroxymethylfurfural generation during candy manufacture"
   },
   "carassius-carassius-crucian-carp-anoxia-ethanol-pyruvate-decarboxylase-winter": {
@@ -52213,15 +52201,12 @@
   },
   "casein-precipitation-at-isoelectric-point-during-yoghurt-acid-gel-formation-stages": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/casein-precipitation-at-isoelectric-point-during-yoghurt-acid-gel-formation-stages/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T15:25:47Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/casein-precipitation-at-isoelectric-point-during-yoghurt-acid-gel-formation-stages/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/casein-precipitation-at-isoelectric-point-during-yoghurt-acid-gel-formation-stages/"
-   ],
+   "errors": [],
    "fingerprint": "0de8c9e490920a63",
    "published_at": "2026-12-23T18:58:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Casein precipitation at isoelectric point during yoghurt acid gel formation stages"
   },
   "casey-place-memory-getting-back-into-place": {
@@ -55897,15 +55882,12 @@
   },
   "channel-width-selection-for-warehouse-scanners-among-metal-shelving": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/channel-width-selection-for-warehouse-scanners-among-metal-shelving/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T15:25:47Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/channel-width-selection-for-warehouse-scanners-among-metal-shelving/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/channel-width-selection-for-warehouse-scanners-among-metal-shelving/"
-   ],
+   "errors": [],
    "fingerprint": "017a5047115a393d",
    "published_at": "2026-12-23T18:56:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Channel width selection for warehouse scanners among metal shelving"
   },
   "chant-structure-in-freelance-pitch-emails": {
@@ -59383,15 +59365,12 @@
   },
   "chlorophyll-magnesium-loss-during-blanching-converting-green-pigments-toward-pheophytin-tones": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/chlorophyll-magnesium-loss-during-blanching-converting-green-pigments-toward-pheophytin-tones/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T15:25:47Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/chlorophyll-magnesium-loss-during-blanching-converting-green-pigments-toward-pheophytin-tones/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/chlorophyll-magnesium-loss-during-blanching-converting-green-pigments-toward-pheophytin-tones/"
-   ],
+   "errors": [],
    "fingerprint": "c353d6330298126a",
    "published_at": "2026-12-23T18:57:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Chlorophyll magnesium loss during blanching converting green pigments toward pheophytin tones"
   },
   "chloroplast-avoidance-movement-shields-leaves-from-excess-sunlight": {
@@ -60610,15 +60589,12 @@
   },
   "cider-makers-english-orchard-blends-fermentation-tannin-balance": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/cider-makers-english-orchard-blends-fermentation-tannin-balance/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T15:25:47Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/cider-makers-english-orchard-blends-fermentation-tannin-balance/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/cider-makers-english-orchard-blends-fermentation-tannin-balance/"
-   ],
+   "errors": [],
    "fingerprint": "9af84d55c3dbe836",
    "published_at": "2026-12-23T18:56:44Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Small-batch cider makers and English for orchard blends, fermentation and tannin balance"
   },
   "cidinha-da-silva-exu-new-york-afro-brazilian-stories": {
@@ -63583,15 +63559,12 @@
   },
   "clock-skew-bounds-for-distributed-auction-closing-across-regional-servers": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/clock-skew-bounds-for-distributed-auction-closing-across-regional-servers/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T15:25:47Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/clock-skew-bounds-for-distributed-auction-closing-across-regional-servers/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/clock-skew-bounds-for-distributed-auction-closing-across-regional-servers/"
-   ],
+   "errors": [],
    "fingerprint": "bc68e4e66aed08cb",
    "published_at": "2026-12-23T18:59:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Clock skew bounds for distributed auction closing across regional servers"
   },
   "clonal-haematopoiesis-dnmt3a-somatic-mutation-ageing": {
@@ -99789,15 +99762,12 @@
   },
   "english-audiologists-hearing-tests-hearing-aids-tinnitus-counselling": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/english-audiologists-hearing-tests-hearing-aids-tinnitus-counselling/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T15:25:47Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/english-audiologists-hearing-tests-hearing-aids-tinnitus-counselling/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/english-audiologists-hearing-tests-hearing-aids-tinnitus-counselling/"
-   ],
+   "errors": [],
    "fingerprint": "04ce30965423d511",
    "published_at": "2026-12-23T18:57:42Z",
-   "status": "fail",
+   "status": "pass",
    "title": "English for Audiologists: Hearing Tests, Hearing Aids and Tinnitus Counselling"
   },
   "english-beekeeping-glossary-cards-visiting-school-pupils": {
@@ -99907,15 +99877,12 @@
   },
   "english-cardiac-physiologists-ecg-recording-monitoring-exercise-testing": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/english-cardiac-physiologists-ecg-recording-monitoring-exercise-testing/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T15:25:47Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/english-cardiac-physiologists-ecg-recording-monitoring-exercise-testing/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/english-cardiac-physiologists-ecg-recording-monitoring-exercise-testing/"
-   ],
+   "errors": [],
    "fingerprint": "23ddfdf7dfd36e89",
    "published_at": "2026-12-23T18:58:02Z",
-   "status": "fail",
+   "status": "pass",
    "title": "English for Cardiac Physiologists: ECG Recording, Monitoring and Exercise Testing"
   },
   "english-causative-have-get-services-responsibility-instruction": {
@@ -101114,28 +101081,22 @@
   },
   "english-occupational-therapists-home-visits-daily-activities-equipment": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/english-occupational-therapists-home-visits-daily-activities-equipment/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T15:25:47Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/english-occupational-therapists-home-visits-daily-activities-equipment/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/english-occupational-therapists-home-visits-daily-activities-equipment/"
-   ],
+   "errors": [],
    "fingerprint": "d90b52236eb58ec9",
    "published_at": "2026-12-23T18:57:22Z",
-   "status": "fail",
+   "status": "pass",
    "title": "English for Occupational Therapists: Home Visits, Daily Activities and Equipment"
   },
   "english-orthoptists-eye-movement-testing-vision-screening-referral": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/english-orthoptists-eye-movement-testing-vision-screening-referral/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T15:25:47Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/english-orthoptists-eye-movement-testing-vision-screening-referral/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/english-orthoptists-eye-movement-testing-vision-screening-referral/"
-   ],
+   "errors": [],
    "fingerprint": "41921bb0251ed8bc",
    "published_at": "2026-12-23T18:57:03Z",
-   "status": "fail",
+   "status": "pass",
    "title": "English for Orthoptists: Eye Movement Testing, Vision Screening and Referral"
   },
   "english-packing-list-geology-field-trip-salt-flat": {
@@ -101261,15 +101222,12 @@
   },
   "english-podiatrists-foot-assessment-ulcer-prevention-advice": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/english-podiatrists-foot-assessment-ulcer-prevention-advice/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T15:25:47Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/english-podiatrists-foot-assessment-ulcer-prevention-advice/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/english-podiatrists-foot-assessment-ulcer-prevention-advice/"
-   ],
+   "errors": [],
    "fingerprint": "2e4d98dfa8744b6d",
    "published_at": "2026-12-23T18:56:54Z",
-   "status": "fail",
+   "status": "pass",
    "title": "English for Podiatrists: Foot Assessment, Ulcer Prevention and Patient Advice"
   },
   "english-policy-briefs-evidence-recommendations-decision-makers": {
@@ -101379,15 +101337,12 @@
   },
   "english-prosthetists-orthotists-fitting-alignment-mobility-training": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/english-prosthetists-orthotists-fitting-alignment-mobility-training/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T15:25:47Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/english-prosthetists-orthotists-fitting-alignment-mobility-training/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/english-prosthetists-orthotists-fitting-alignment-mobility-training/"
-   ],
+   "errors": [],
    "fingerprint": "1cde0d815ce54d7a",
    "published_at": "2026-12-23T18:57:32Z",
-   "status": "fail",
+   "status": "pass",
    "title": "English for Prosthetists and Orthotists: Fitting, Alignment and Mobility Training"
   },
   "english-quantifiers-few-little-plenty-scope-usage": {
@@ -101484,15 +101439,12 @@
   },
   "english-respiratory-physiologists-spirometry-coaching-lung-function-reports": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/english-respiratory-physiologists-spirometry-coaching-lung-function-reports/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T15:25:47Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/english-respiratory-physiologists-spirometry-coaching-lung-function-reports/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/english-respiratory-physiologists-spirometry-coaching-lung-function-reports/"
-   ],
+   "errors": [],
    "fingerprint": "e81475866782fa43",
    "published_at": "2026-12-23T18:57:52Z",
-   "status": "fail",
+   "status": "pass",
    "title": "English for Respiratory Physiologists: Spirometry Coaching and Lung Function Reports"
   },
   "english-scrabble-tile-distribution-points-vowels-blank-census": {
@@ -101599,15 +101551,12 @@
   },
   "english-speech-language-therapists-swallowing-voice-communication-goals": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/english-speech-language-therapists-swallowing-voice-communication-goals/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T15:25:47Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/english-speech-language-therapists-swallowing-voice-communication-goals/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/english-speech-language-therapists-swallowing-voice-communication-goals/"
-   ],
+   "errors": [],
    "fingerprint": "3f9aabf068e2007f",
    "published_at": "2026-12-23T18:57:12Z",
-   "status": "fail",
+   "status": "pass",
    "title": "English for Speech-Language Therapists: Swallowing, Voice and Communication Goals"
   },
   "english-sports-volunteer-fan-directions-gate-seat-bag-check-audit": {
@@ -106339,15 +106288,12 @@
   },
   "exercising-at-home-with-looped-resistance-bands": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/exercising-at-home-with-looped-resistance-bands/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T15:25:47Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/exercising-at-home-with-looped-resistance-bands/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/exercising-at-home-with-looped-resistance-bands/"
-   ],
+   "errors": [],
    "fingerprint": "7467bf62f106147d",
    "published_at": "2026-12-23T18:58:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Exercising at home with looped resistance bands"
   },
   "exhaust-pile-reshuffle-timing-deckbuilder-design": {
@@ -143684,15 +143630,12 @@
   },
   "ile-ife-glass-beads-workshops-west-africa-1000-1400": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/ile-ife-glass-beads-workshops-west-africa-1000-1400/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T15:25:47Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/ile-ife-glass-beads-workshops-west-africa-1000-1400/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/ile-ife-glass-beads-workshops-west-africa-1000-1400/"
-   ],
+   "errors": [],
    "fingerprint": "7020c7dbe047267b",
    "published_at": "2026-12-23T18:58:44Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Ile-Ife Glass Bead Workshops and West African Exchange, 1000-1400"
   },
   "illegal-logging-patrol-allocation-ranger-forest-conservation-game-design": {
@@ -152792,15 +152735,12 @@
   },
   "keeping-a-household-budget-ledger-in-a-ruled-notebook": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/keeping-a-household-budget-ledger-in-a-ruled-notebook/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T15:25:47Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/keeping-a-household-budget-ledger-in-a-ruled-notebook/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/keeping-a-household-budget-ledger-in-a-ruled-notebook/"
-   ],
+   "errors": [],
    "fingerprint": "709ea0e510706ba2",
    "published_at": "2026-12-23T18:52:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Keeping a household budget ledger in a ruled notebook"
   },
   "keeping-a-houseplant-alive-through-a-dark-winter-indoors": {
@@ -152831,15 +152771,12 @@
   },
   "keeping-a-morning-journal-before-checking-any-messages": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/keeping-a-morning-journal-before-checking-any-messages/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T15:25:47Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/keeping-a-morning-journal-before-checking-any-messages/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/keeping-a-morning-journal-before-checking-any-messages/"
-   ],
+   "errors": [],
    "fingerprint": "be026ed6c413c159",
    "published_at": "2026-12-23T18:59:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Keeping a morning journal before checking any messages"
   },
   "keeping-a-promise-to-attend-a-dull-recital-for-a-nervous-child": {
@@ -201307,15 +201244,12 @@
   },
   "penicillin-beta-lactam-ring-opening-under-alkaline-hydrolysis-and-enzyme-attack": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/penicillin-beta-lactam-ring-opening-under-alkaline-hydrolysis-and-enzyme-attack/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T15:25:47Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/penicillin-beta-lactam-ring-opening-under-alkaline-hydrolysis-and-enzyme-attack/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/penicillin-beta-lactam-ring-opening-under-alkaline-hydrolysis-and-enzyme-attack/"
-   ],
+   "errors": [],
    "fingerprint": "734bd761bdf808a9",
    "published_at": "2026-12-23T18:56:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Penicillin beta lactam ring opening under alkaline hydrolysis and enzyme attack"
   },
   "penicillin-hydrolysis-in-aqueous-pharmaceutical-waste-streams": {
@@ -211359,15 +211293,12 @@
   },
   "portuguese-factory-warehouses-and-pepper-contracts-at-cochin": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/portuguese-factory-warehouses-and-pepper-contracts-at-cochin/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T15:25:47Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/portuguese-factory-warehouses-and-pepper-contracts-at-cochin/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/portuguese-factory-warehouses-and-pepper-contracts-at-cochin/"
-   ],
+   "errors": [],
    "fingerprint": "ec068aab03e6f392",
    "published_at": "2026-12-23T18:53:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Portuguese factory warehouses and pepper contracts at Cochin"
   },
   "portuguese-fishing-boat-name-painted-stern-blessing": {
@@ -277008,15 +276939,12 @@
   },
   "training-a-puppy-to-recall-to-a-whistle-in-the-park": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/training-a-puppy-to-recall-to-a-whistle-in-the-park/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T15:25:47Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/training-a-puppy-to-recall-to-a-whistle-in-the-park/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/training-a-puppy-to-recall-to-a-whistle-in-the-park/"
-   ],
+   "errors": [],
    "fingerprint": "b01d802020746bcf",
    "published_at": "2026-12-23T18:55:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Training a puppy to recall to a whistle in the park"
   },
   "training-a-sheepdog-to-gather-ewes-from-a-bracken-slope": {
@@ -278925,15 +278853,12 @@
   },
   "trimming-rabbit-nails-with-small-animal-clippers": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/trimming-rabbit-nails-with-small-animal-clippers/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T15:25:47Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/trimming-rabbit-nails-with-small-animal-clippers/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/trimming-rabbit-nails-with-small-animal-clippers/"
-   ],
+   "errors": [],
    "fingerprint": "628a4597198af578",
    "published_at": "2026-12-23T18:57:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Trimming rabbit nails with small animal clippers"
   },
   "trimming-toenails-straight-across-after-a-warm-shower": {
