@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 26284,
+  "catalog_total": 26294,
   "checked_total": 24472,
-  "failed": 18576,
-  "passed": 5896,
-  "remaining_never_checked": 1812,
-  "updated_at": "2026-12-30T00:14:50Z"
+  "failed": 18551,
+  "passed": 5921,
+  "remaining_never_checked": 1822,
+  "updated_at": "2026-12-30T00:34:12Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -44204,15 +44204,12 @@
   },
   "brutus-weighing-tyranny-against-loyalty-in-an-orchard-before-dawn": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/brutus-weighing-tyranny-against-loyalty-in-an-orchard-before-dawn/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T00:34:12Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/brutus-weighing-tyranny-against-loyalty-in-an-orchard-before-dawn/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/brutus-weighing-tyranny-against-loyalty-in-an-orchard-before-dawn/"
-   ],
+   "errors": [],
    "fingerprint": "f96bdcc92d51b12c",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Brutus weighing tyranny against loyalty in an orchard before dawn"
   },
   "bryozoan-avicularium-snap-jaws-defending-colony-surfaces-from-settling-larvae": {
@@ -63172,15 +63169,12 @@
   },
   "cleopatra-dressing-as-a-queen-to-meet-death-in-a-monument-at-alexandria": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/cleopatra-dressing-as-a-queen-to-meet-death-in-a-monument-at-alexandria/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T00:34:12Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/cleopatra-dressing-as-a-queen-to-meet-death-in-a-monument-at-alexandria/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/cleopatra-dressing-as-a-queen-to-meet-death-in-a-monument-at-alexandria/"
-   ],
+   "errors": [],
    "fingerprint": "3baef618478f14af",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cleopatra dressing as a queen to meet death in a monument at Alexandria"
   },
   "clergy-abuse-institutional-accountability-repair": {
@@ -75237,15 +75231,12 @@
   },
   "cordelia-answering-nothing-in-a-throne-room-divided-by-a-map": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/cordelia-answering-nothing-in-a-throne-room-divided-by-a-map/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T00:34:12Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/cordelia-answering-nothing-in-a-throne-room-divided-by-a-map/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/cordelia-answering-nothing-in-a-throne-room-divided-by-a-map/"
-   ],
+   "errors": [],
    "fingerprint": "5c9d2d25cc1293a3",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cordelia answering nothing in a throne room divided by a map"
   },
   "cordillera-blanca-glacier-lakes-and-debris-flow-channels-above-huaraz": {
@@ -86079,15 +86070,12 @@
   },
   "desdemona-singing-of-a-willow-tree-on-the-night-before-murder": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/desdemona-singing-of-a-willow-tree-on-the-night-before-murder/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T00:34:12Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/desdemona-singing-of-a-willow-tree-on-the-night-before-murder/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/desdemona-singing-of-a-willow-tree-on-the-night-before-murder/"
-   ],
+   "errors": [],
    "fingerprint": "c6e8635ed9aa0092",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Desdemona singing of a willow tree on the night before murder"
   },
   "desejavel-experiencia-in-a-job-advertisement-and-a-requirement-softened-on-purpose": {
@@ -99415,15 +99403,12 @@
   },
   "emma-woodhouse-wounding-miss-bates-with-a-joke-at-a-box-hill-picnic": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/emma-woodhouse-wounding-miss-bates-with-a-joke-at-a-box-hill-picnic/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T00:34:12Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/emma-woodhouse-wounding-miss-bates-with-a-joke-at-a-box-hill-picnic/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/emma-woodhouse-wounding-miss-bates-with-a-joke-at-a-box-hill-picnic/"
-   ],
+   "errors": [],
    "fingerprint": "76a5661d35172ca4",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Emma Woodhouse wounding Miss Bates with a joke at a Box Hill picnic"
   },
   "emoji-meaning-ambiguity-digital-communication": {
@@ -108309,15 +108294,12 @@
   },
   "fabrizio-watching-lamp-signals-from-a-prison-tower-in-parma": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/fabrizio-watching-lamp-signals-from-a-prison-tower-in-parma/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T00:34:12Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/fabrizio-watching-lamp-signals-from-a-prison-tower-in-parma/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/fabrizio-watching-lamp-signals-from-a-prison-tower-in-parma/"
-   ],
+   "errors": [],
    "fingerprint": "9bc6d61517ea07f6",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Fabrizio watching lamp signals from a prison tower in Parma"
   },
   "fabry-perot-etalon-finesse-free-spectral-range-linewidth-reflectivity": {
@@ -136191,15 +136173,12 @@
   },
   "hector-removing-a-plumed-helmet-so-his-baby-son-stops-crying": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/hector-removing-a-plumed-helmet-so-his-baby-son-stops-crying/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T00:34:12Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/hector-removing-a-plumed-helmet-so-his-baby-son-stops-crying/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/hector-removing-a-plumed-helmet-so-his-baby-son-stops-crying/"
-   ],
+   "errors": [],
    "fingerprint": "e7a6949402280379",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Hector removing a plumed helmet so his baby son stops crying"
   },
   "hedda-gabler-pistols-boredom-and-manipulation-in-henrik-ibsen": {
@@ -151053,15 +151032,12 @@
   },
   "jake-barnes-and-brett-ashley-parting-in-a-taxi-through-madrid-streets": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/jake-barnes-and-brett-ashley-parting-in-a-taxi-through-madrid-streets/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T00:34:12Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/jake-barnes-and-brett-ashley-parting-in-a-taxi-through-madrid-streets/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/jake-barnes-and-brett-ashley-parting-in-a-taxi-through-madrid-streets/"
-   ],
+   "errors": [],
    "fingerprint": "64c251848ca6ca4f",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Jake Barnes and Brett Ashley parting in a taxi through Madrid streets"
   },
   "jalapao-sandstone-mesas-and-spring-fed-streams-near-mateiros": {
@@ -151197,15 +151173,12 @@
   },
   "janie-telling-phoebe-a-life-story-on-a-porch-at-dusk-in-eatonville": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/janie-telling-phoebe-a-life-story-on-a-porch-at-dusk-in-eatonville/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T00:34:12Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/janie-telling-phoebe-a-life-story-on-a-porch-at-dusk-in-eatonville/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/janie-telling-phoebe-a-life-story-on-a-porch-at-dusk-in-eatonville/"
-   ],
+   "errors": [],
    "fingerprint": "8bd8238b6cdabbe0",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Janie telling Phoebe a life story on a porch at dusk in Eatonville"
   },
   "janio-quadros-resignation-parliamentarism-crisis-brazil-1961-1963": {
@@ -152507,15 +152480,12 @@
   },
   "julien-sorel-grasping-a-hand-in-a-dark-garden-at-verrieres": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/julien-sorel-grasping-a-hand-in-a-dark-garden-at-verrieres/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T00:34:12Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/julien-sorel-grasping-a-hand-in-a-dark-garden-at-verrieres/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/julien-sorel-grasping-a-hand-in-a-dark-garden-at-verrieres/"
-   ],
+   "errors": [],
    "fingerprint": "c6318718ad48a625",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Julien Sorel grasping a hand in a dark garden at Verrieres"
   },
   "july-carrying-keys-to-rooms-that-were-never-his": {
@@ -155316,15 +155286,12 @@
   },
   "kino-hiding-a-great-pearl-from-buyers-who-pretend-to-scorn-it": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/kino-hiding-a-great-pearl-from-buyers-who-pretend-to-scorn-it/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T00:34:12Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/kino-hiding-a-great-pearl-from-buyers-who-pretend-to-scorn-it/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/kino-hiding-a-great-pearl-from-buyers-who-pretend-to-scorn-it/"
-   ],
+   "errors": [],
    "fingerprint": "20440194e4aa84ae",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Kino hiding a great pearl from buyers who pretend to scorn it"
   },
   "kinorhynch-mud-dragons-meiofauna-sediment-grains": {
@@ -161848,15 +161815,12 @@
   },
   "levin-swinging-a-scythe-among-peasants-in-a-summer-meadow": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/levin-swinging-a-scythe-among-peasants-in-a-summer-meadow/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T00:34:12Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/levin-swinging-a-scythe-among-peasants-in-a-summer-meadow/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/levin-swinging-a-scythe-among-peasants-in-a-summer-meadow/"
-   ],
+   "errors": [],
    "fingerprint": "1699dfd4920bf2b4",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Levin swinging a scythe among peasants in a summer meadow"
   },
   "levinas-and-the-face-beside-a-nurse-washing-a-patient-who-cannot-speak": {
@@ -163380,15 +163344,12 @@
   },
   "lily-briscoe-laying-down-a-brush-after-a-vision-on-a-lawn": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/lily-briscoe-laying-down-a-brush-after-a-vision-on-a-lawn/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T00:34:12Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/lily-briscoe-laying-down-a-brush-after-a-vision-on-a-lawn/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/lily-briscoe-laying-down-a-brush-after-a-vision-on-a-lawn/"
-   ],
+   "errors": [],
    "fingerprint": "1b4e0af8812bad79",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Lily Briscoe laying down a brush after a vision on a lawn"
   },
   "lima-coastal-desert-water": {
@@ -174192,15 +174153,12 @@
   },
   "medea-weighing-revenge-against-her-children-in-a-corinth-courtyard": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/medea-weighing-revenge-against-her-children-in-a-corinth-courtyard/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T00:34:12Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/medea-weighing-revenge-against-her-children-in-a-corinth-courtyard/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/medea-weighing-revenge-against-her-children-in-a-corinth-courtyard/"
-   ],
+   "errors": [],
    "fingerprint": "77b4ff01c9e10e3b",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Medea weighing revenge against her children in a Corinth courtyard"
   },
   "media-literacy-games-and-fake-news-source-checking-headlines-and-image-context": {
@@ -180642,15 +180600,12 @@
   },
   "molly-bloom-saying-yes-again-in-bed-as-dawn-nears-a-dublin-house": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/molly-bloom-saying-yes-again-in-bed-as-dawn-nears-a-dublin-house/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T00:34:12Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/molly-bloom-saying-yes-again-in-bed-as-dawn-nears-a-dublin-house/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/molly-bloom-saying-yes-again-in-bed-as-dawn-nears-a-dublin-house/"
-   ],
+   "errors": [],
    "fingerprint": "472d1a366e6d6db9",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Molly Bloom saying yes again in bed as dawn nears a Dublin house"
   },
   "moment-inertia-measurement-torsional-pendulum": {
@@ -188278,15 +188233,12 @@
   },
   "nick-adams-pitching-a-tent-beside-a-burned-town-and-a-cold-river": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/nick-adams-pitching-a-tent-beside-a-burned-town-and-a-cold-river/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T00:34:12Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/nick-adams-pitching-a-tent-beside-a-burned-town-and-a-cold-river/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/nick-adams-pitching-a-tent-beside-a-burned-town-and-a-cold-river/"
-   ],
+   "errors": [],
    "fingerprint": "0ffc8bfc5c1b62f1",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Nick Adams pitching a tent beside a burned town and a cold river"
   },
   "nickel-cadmium-battery-charging-reactions-and-cadmium-hydroxide-conversion": {
@@ -192176,15 +192128,12 @@
   },
   "oblomov-sinking-deeper-into-a-sofa-while-stolz-urges-a-journey": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/oblomov-sinking-deeper-into-a-sofa-while-stolz-urges-a-journey/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T00:34:12Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/oblomov-sinking-deeper-into-a-sofa-while-stolz-urges-a-journey/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/oblomov-sinking-deeper-into-a-sofa-while-stolz-urges-a-journey/"
-   ],
+   "errors": [],
    "fingerprint": "3b185717995bb8c1",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Oblomov sinking deeper into a sofa while Stolz urges a journey"
   },
   "obrigado-and-obrigada-in-thanks-that-agree-with-the-speaker": {
@@ -192767,15 +192716,12 @@
   },
   "oedipus-demanding-the-truth-from-a-shepherd-outside-the-palace-gates": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/oedipus-demanding-the-truth-from-a-shepherd-outside-the-palace-gates/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T00:34:12Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/oedipus-demanding-the-truth-from-a-shepherd-outside-the-palace-gates/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/oedipus-demanding-the-truth-from-a-shepherd-outside-the-palace-gates/"
-   ],
+   "errors": [],
    "fingerprint": "a99b52e66cc7144f",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Oedipus demanding the truth from a shepherd outside the palace gates"
   },
   "oedipus-rex-oracle-investigation-blindness-sophocles": {
@@ -194886,15 +194832,12 @@
   },
   "ophelia-handing-out-herbs-while-singing-in-a-danish-court": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/ophelia-handing-out-herbs-while-singing-in-a-danish-court/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T00:34:12Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/ophelia-handing-out-herbs-while-singing-in-a-danish-court/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/ophelia-handing-out-herbs-while-singing-in-a-danish-court/"
-   ],
+   "errors": [],
    "fingerprint": "16ec5c5ef6bab101",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Ophelia handing out herbs while singing in a Danish court"
   },
   "ophiocoma-brittle-star-vision-arm-regeneration": {
@@ -212954,15 +212897,12 @@
   },
   "portia-pleading-mercy-in-a-venetian-court-while-dressed-as-a-lawyer": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/portia-pleading-mercy-in-a-venetian-court-while-dressed-as-a-lawyer/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T00:34:12Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/portia-pleading-mercy-in-a-venetian-court-while-dressed-as-a-lawyer/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/portia-pleading-mercy-in-a-venetian-court-while-dressed-as-a-lawyer/"
-   ],
+   "errors": [],
    "fingerprint": "e917530aa47f2891",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Portia pleading mercy in a Venetian court while dressed as a lawyer"
   },
   "portland-cement-clinker-phase-formation-in-rotary-kiln-burning-zones": {
@@ -221092,15 +221032,12 @@
   },
   "queequeg-carving-his-sea-chest-lid-while-recovering-aboard-the-pequod": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/queequeg-carving-his-sea-chest-lid-while-recovering-aboard-the-pequod/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T00:34:12Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/queequeg-carving-his-sea-chest-lid-while-recovering-aboard-the-pequod/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/queequeg-carving-his-sea-chest-lid-while-recovering-aboard-the-pequod/"
-   ],
+   "errors": [],
    "fingerprint": "3c1dc3b29ad643aa",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Queequeg carving his sea chest lid while recovering aboard the Pequod"
   },
   "quem-dera-eu-pudesse-and-the-counterfactual-wish-that-looks-backward": {
@@ -238910,15 +238847,12 @@
   },
   "santiago-clubbing-sharks-around-a-ruined-marlin-near-the-shore": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/santiago-clubbing-sharks-around-a-ruined-marlin-near-the-shore/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T00:34:12Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/santiago-clubbing-sharks-around-a-ruined-marlin-near-the-shore/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/santiago-clubbing-sharks-around-a-ruined-marlin-near-the-shore/"
-   ],
+   "errors": [],
    "fingerprint": "cd6edfc3c7245669",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Santiago clubbing sharks around a ruined marlin near the shore"
   },
   "santos-boxing-gyms-sailors-port-workers-1920-1960": {
@@ -273853,15 +273787,12 @@
   },
   "the-pardoner-telling-of-three-rioters-and-gold-beneath-an-oak-tree": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/the-pardoner-telling-of-three-rioters-and-gold-beneath-an-oak-tree/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T00:34:12Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/the-pardoner-telling-of-three-rioters-and-gold-beneath-an-oak-tree/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/the-pardoner-telling-of-three-rioters-and-gold-beneath-an-oak-tree/"
-   ],
+   "errors": [],
    "fingerprint": "b64248d2f8a702d9",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Pardoner telling of three rioters and gold beneath an oak tree"
   },
   "the-password-manager-for-a-small-shop-team-shared-vaults-roles-and-leaving-employees": {
@@ -274524,15 +274455,12 @@
   },
   "the-wife-of-bath-arguing-mastery-in-marriage-on-the-road-to-canterbury": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/the-wife-of-bath-arguing-mastery-in-marriage-on-the-road-to-canterbury/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T00:34:12Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/the-wife-of-bath-arguing-mastery-in-marriage-on-the-road-to-canterbury/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/the-wife-of-bath-arguing-mastery-in-marriage-on-the-road-to-canterbury/"
-   ],
+   "errors": [],
    "fingerprint": "954cdfe41f863085",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Wife of Bath arguing mastery in marriage on the road to Canterbury"
   },
   "the-wild-duck-and-an-attic-loft-where-a-wounded-bird-hides-in-ibsen": {
@@ -289460,15 +289388,12 @@
   },
   "viola-carrying-a-ring-back-to-olivia-while-dressed-as-cesario": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/viola-carrying-a-ring-back-to-olivia-while-dressed-as-cesario/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T00:34:12Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/viola-carrying-a-ring-back-to-olivia-while-dressed-as-cesario/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/viola-carrying-a-ring-back-to-olivia-while-dressed-as-cesario/"
-   ],
+   "errors": [],
    "fingerprint": "a684e77cbd9c4f5b",
    "published_at": "2026-12-24T02:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Viola carrying a ring back to Olivia while dressed as Cesario"
   },
   "violeiros-viola-caipira-makers-players-brazil-1900-1980": {
