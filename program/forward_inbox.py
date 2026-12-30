@@ -194,8 +194,8 @@ def main():
     if not inbox:
         out(True)  # nothing to publish here, skip publishing in the full volume
         return 0
-    token = (os.environ.get("CENTRAL_SYNC_TOKEN")
-             or os.environ.get("DRAGONFLY_VOLUME_TOKEN")
+    token = (os.environ.get("DRAGONFLY_VOLUME_TOKEN")
+             or os.environ.get("CENTRAL_SYNC_TOKEN")
              or os.environ.get("GH_TOKEN") or "")
     if not token:
         raise SystemExit("ERRO virada: sem token para encaminhar (CENTRAL_SYNC_TOKEN/DRAGONFLY_VOLUME_TOKEN); inbox intacta, nada publicado na pasta cheia")
