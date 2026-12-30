@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 26344,
+  "catalog_total": 26366,
   "checked_total": 24472,
-  "failed": 18426,
-  "passed": 6046,
-  "remaining_never_checked": 1872,
-  "updated_at": "2026-12-30T02:42:25Z"
+  "failed": 18401,
+  "passed": 6071,
+  "remaining_never_checked": 1894,
+  "updated_at": "2026-12-30T03:15:25Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -262,15 +262,12 @@
   },
   "a-blind-man-guiding-a-hand-across-a-cathedral-drawing": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/a-blind-man-guiding-a-hand-across-a-cathedral-drawing/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T03:15:25Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/a-blind-man-guiding-a-hand-across-a-cathedral-drawing/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/a-blind-man-guiding-a-hand-across-a-cathedral-drawing/"
-   ],
+   "errors": [],
    "fingerprint": "edea1b0e3a9079ab",
    "published_at": "2026-12-24T01:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A blind man guiding a hand across a cathedral drawing"
   },
   "a-board-game-race-decided-by-two-dice-sums-probabilities-and-the-advantage-of-seven": {
@@ -1071,15 +1068,12 @@
   },
   "a-father-writing-to-his-son-about-the-body-and-baltimore": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/a-father-writing-to-his-son-about-the-body-and-baltimore/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T03:15:25Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/a-father-writing-to-his-son-about-the-body-and-baltimore/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/a-father-writing-to-his-son-about-the-body-and-baltimore/"
-   ],
+   "errors": [],
    "fingerprint": "3511cac30b2a1bb1",
    "published_at": "2026-12-24T01:48:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A father writing to his son about the body and Baltimore"
   },
   "a-ferry-captain-refusing-an-overloaded-festival-boat-at-dusk": {
@@ -4408,15 +4402,12 @@
   },
   "abel-returning-mute-to-a-pueblo-after-war-and-prison": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/abel-returning-mute-to-a-pueblo-after-war-and-prison/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T03:15:25Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/abel-returning-mute-to-a-pueblo-after-war-and-prison/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/abel-returning-mute-to-a-pueblo-after-war-and-prison/"
-   ],
+   "errors": [],
    "fingerprint": "324644aa8aeb62f3",
    "published_at": "2026-12-24T01:37:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Abel returning mute to a pueblo after war and prison"
   },
   "abelian-sandpile-cycle-line-avalanche-census-subcritical-sink": {
@@ -16282,15 +16273,12 @@
   },
   "anna-wulf-sorting-a-life-among-four-coloured-notebooks": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/anna-wulf-sorting-a-life-among-four-coloured-notebooks/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T03:15:25Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/anna-wulf-sorting-a-life-among-four-coloured-notebooks/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/anna-wulf-sorting-a-life-among-four-coloured-notebooks/"
-   ],
+   "errors": [],
    "fingerprint": "f767fbabfec17e64",
    "published_at": "2026-12-24T01:38:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Anna Wulf sorting a life among four coloured notebooks"
   },
   "annales-school-braudel-longue-duree": {
@@ -35905,15 +35893,12 @@
   },
   "biogas-desulfurisation-over-iron-oxide-coated-woodchip-media-beds": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/biogas-desulfurisation-over-iron-oxide-coated-woodchip-media-beds/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T03:15:25Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/biogas-desulfurisation-over-iron-oxide-coated-woodchip-media-beds/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/biogas-desulfurisation-over-iron-oxide-coated-woodchip-media-beds/"
-   ],
+   "errors": [],
    "fingerprint": "7f270acf92cc28c8",
    "published_at": "2026-12-24T01:42:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Biogas desulfurisation over iron oxide coated woodchip media beds"
   },
   "biogas-upgrading-amine-scrubbing-solvent-degradation-by-oxygen-ingress": {
@@ -65109,15 +65094,12 @@
   },
   "cocoa-butter-polymorphic-crystal-transitions-during-chocolate-tempering-cycles": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/cocoa-butter-polymorphic-crystal-transitions-during-chocolate-tempering-cycles/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T03:15:25Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/cocoa-butter-polymorphic-crystal-transitions-during-chocolate-tempering-cycles/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/cocoa-butter-polymorphic-crystal-transitions-during-chocolate-tempering-cycles/"
-   ],
+   "errors": [],
    "fingerprint": "071c26bc59ffd530",
    "published_at": "2026-12-24T01:47:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cocoa butter polymorphic crystal transitions during chocolate tempering cycles"
   },
   "cocoa-child-labor-supply-chain-duties": {
@@ -71883,15 +71865,12 @@
   },
   "connell-and-marianne-misreading-each-other-between-sligo-and-dublin": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/connell-and-marianne-misreading-each-other-between-sligo-and-dublin/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T03:15:25Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/connell-and-marianne-misreading-each-other-between-sligo-and-dublin/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/connell-and-marianne-misreading-each-other-between-sligo-and-dublin/"
-   ],
+   "errors": [],
    "fingerprint": "866d74f5f5b881c7",
    "published_at": "2026-12-24T01:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Connell and Marianne misreading each other between Sligo and Dublin"
   },
   "connexin43-gap-junction-cardiac-conduction": {
@@ -74524,15 +74503,12 @@
   },
   "copper-smelting-matte-conversion-toward-blister-copper-in-pierce-smith-converters": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/copper-smelting-matte-conversion-toward-blister-copper-in-pierce-smith-converters/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T03:15:25Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/copper-smelting-matte-conversion-toward-blister-copper-in-pierce-smith-converters/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/copper-smelting-matte-conversion-toward-blister-copper-in-pierce-smith-converters/"
-   ],
+   "errors": [],
    "fingerprint": "8bafecd52a1b223f",
    "published_at": "2026-12-24T01:36:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Copper smelting matte conversion toward blister copper in Pierce Smith converters"
   },
   "copper-solvent-extraction-crud-growth-and-organic-entrainment": {
@@ -78894,15 +78870,12 @@
   },
   "crystallisation-of-ammonium-sulfate-from-caprolactam-plant-mother-liquors": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/crystallisation-of-ammonium-sulfate-from-caprolactam-plant-mother-liquors/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T03:15:25Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/crystallisation-of-ammonium-sulfate-from-caprolactam-plant-mother-liquors/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/crystallisation-of-ammonium-sulfate-from-caprolactam-plant-mother-liquors/"
-   ],
+   "errors": [],
    "fingerprint": "1da73976ebd71273",
    "published_at": "2026-12-24T01:49:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Crystallisation of ammonium sulfate from caprolactam plant mother liquors"
   },
   "csn-steel-privatisation-industrial-policy-brazil-1993": {
@@ -108468,15 +108441,12 @@
   },
   "fail-forward-quest-design-in-educational-classroom-games-when-achievements-distort-natural-play": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/fail-forward-quest-design-in-educational-classroom-games-when-achievements-distort-natural-play/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T03:15:25Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/fail-forward-quest-design-in-educational-classroom-games-when-achievements-distort-natural-play/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/fail-forward-quest-design-in-educational-classroom-games-when-achievements-distort-natural-play/"
-   ],
+   "errors": [],
    "fingerprint": "e106c32c47214601",
    "published_at": "2026-12-24T01:47:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Fail forward quest design in educational classroom games: When achievements distort natural play"
   },
   "fair-play-clues-golden-age-detective-fiction-evidence-readers-test": {
@@ -127080,15 +127050,12 @@
   },
   "gogol-refusing-the-name-his-parents-carried-from-calcutta": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/gogol-refusing-the-name-his-parents-carried-from-calcutta/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T03:15:25Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/gogol-refusing-the-name-his-parents-carried-from-calcutta/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/gogol-refusing-the-name-his-parents-carried-from-calcutta/"
-   ],
+   "errors": [],
    "fingerprint": "30bba1bc26983f20",
    "published_at": "2026-12-24T01:39:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Gogol refusing the name his parents carried from Calcutta"
   },
   "goiania-as-a-planned-capital-avenues-drainage-and-the-new-state-seat": {
@@ -151669,15 +151636,12 @@
   },
   "joe-kavalier-drawing-an-escapist-who-slips-every-chain": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/joe-kavalier-drawing-an-escapist-who-slips-every-chain/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T03:15:25Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/joe-kavalier-drawing-an-escapist-who-slips-every-chain/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/joe-kavalier-drawing-an-escapist-who-slips-every-chain/"
-   ],
+   "errors": [],
    "fingerprint": "14ef5375f87781ac",
    "published_at": "2026-12-24T01:46:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Joe Kavalier drawing an escapist who slips every chain"
   },
   "johannesburg-minibus-taxi-rank-marshals-queues": {
@@ -152334,15 +152298,12 @@
   },
   "july-carrying-keys-to-rooms-that-were-never-his": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/july-carrying-keys-to-rooms-that-were-never-his/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T03:15:25Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/july-carrying-keys-to-rooms-that-were-never-his/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/july-carrying-keys-to-rooms-that-were-never-his/"
-   ],
+   "errors": [],
    "fingerprint": "e9a1d89d035a4535",
    "published_at": "2026-12-24T01:41:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "July carrying keys to rooms that were never his"
   },
   "jump-consistent-hash-bucket-growth-key-movement-imbalance-memory": {
@@ -179510,15 +179471,12 @@
   },
   "mizoguchi-circling-a-golden-pavilion-he-cannot-possess": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/mizoguchi-circling-a-golden-pavilion-he-cannot-possess/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T03:15:25Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/mizoguchi-circling-a-golden-pavilion-he-cannot-possess/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/mizoguchi-circling-a-golden-pavilion-he-cannot-possess/"
-   ],
+   "errors": [],
    "fingerprint": "3d3485e412bbbc7e",
    "published_at": "2026-12-24T01:36:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Mizoguchi circling a golden pavilion he cannot possess"
   },
   "mkwawa-hehe-resistance-german-east-africa": {
@@ -186225,15 +186183,12 @@
   },
   "ned-merrill-swimming-home-through-suburban-pools": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/ned-merrill-swimming-home-through-suburban-pools/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T03:15:25Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/ned-merrill-swimming-home-through-suburban-pools/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/ned-merrill-swimming-home-through-suburban-pools/"
-   ],
+   "errors": [],
    "fingerprint": "02681e6facc82d5a",
    "published_at": "2026-12-24T01:47:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Ned Merrill swimming home through suburban pools"
   },
   "need-not-have-bought-tickets-in-regrets-at-a-museum-desk": {
@@ -189236,15 +189191,12 @@
   },
   "nitrite-curing-reactions-in-ham-and-nitrosomyoglobin-pigment-stability": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/nitrite-curing-reactions-in-ham-and-nitrosomyoglobin-pigment-stability/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T03:15:25Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/nitrite-curing-reactions-in-ham-and-nitrosomyoglobin-pigment-stability/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/nitrite-curing-reactions-in-ham-and-nitrosomyoglobin-pigment-stability/"
-   ],
+   "errors": [],
    "fingerprint": "e636cb8475402b33",
    "published_at": "2026-12-24T01:46:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Nitrite curing reactions in ham and nitrosomyoglobin pigment stability"
   },
   "nitrocellulose-nail-polish-solvent-evaporation-chemistry-review": {
@@ -202153,15 +202105,12 @@
   },
   "pectin-extraction-from-citrus-peel-with-hot-dilute-nitric-acid": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/pectin-extraction-from-citrus-peel-with-hot-dilute-nitric-acid/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T03:15:25Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/pectin-extraction-from-citrus-peel-with-hot-dilute-nitric-acid/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/pectin-extraction-from-citrus-peel-with-hot-dilute-nitric-acid/"
-   ],
+   "errors": [],
    "fingerprint": "b601721b7d6cc12b",
    "published_at": "2026-12-24T01:44:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Pectin extraction from citrus peel with hot dilute nitric acid"
   },
   "pectin-sugar-acid-balance-fruit-jam-chemistry-review": {
@@ -203058,15 +203007,12 @@
   },
   "perchlorate-bioreduction-in-packed-bed-reactors-with-acetate-donor-dosing": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/perchlorate-bioreduction-in-packed-bed-reactors-with-acetate-donor-dosing/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T03:15:25Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/perchlorate-bioreduction-in-packed-bed-reactors-with-acetate-donor-dosing/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/perchlorate-bioreduction-in-packed-bed-reactors-with-acetate-donor-dosing/"
-   ],
+   "errors": [],
    "fingerprint": "898a8c05c2f4615c",
    "published_at": "2026-12-24T01:41:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Perchlorate bioreduction in packed bed reactors with acetate donor dosing"
   },
   "percolation-networks-critical-thresholds": {
@@ -205937,15 +205883,12 @@
   },
   "photocatalytic-degradation-of-carbamazepine-residues-on-titanium-dioxide-slurries": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/photocatalytic-degradation-of-carbamazepine-residues-on-titanium-dioxide-slurries/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T03:15:25Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/photocatalytic-degradation-of-carbamazepine-residues-on-titanium-dioxide-slurries/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/photocatalytic-degradation-of-carbamazepine-residues-on-titanium-dioxide-slurries/"
-   ],
+   "errors": [],
    "fingerprint": "8d647476b970f983",
    "published_at": "2026-12-24T01:39:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Photocatalytic degradation of carbamazepine residues on titanium dioxide slurries"
   },
   "photocatalytic-hydrogen-evolution-over-platinum-loaded-titanium-dioxide-in-methanol-water": {
@@ -238669,15 +238612,12 @@
   },
   "sarah-staring-out-to-sea-from-the-cobb-at-lyme": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/sarah-staring-out-to-sea-from-the-cobb-at-lyme/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T03:15:25Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/sarah-staring-out-to-sea-from-the-cobb-at-lyme/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/sarah-staring-out-to-sea-from-the-cobb-at-lyme/"
-   ],
+   "errors": [],
    "fingerprint": "7811c4a2c8232662",
    "published_at": "2026-12-24T01:43:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sarah staring out to sea from the Cobb at Lyme"
   },
   "saraiva-law-1881-direct-elections-literacy-exclusion-brazil": {
@@ -245177,15 +245117,12 @@
   },
   "selenium-removal-from-industrial-wastewater-by-iron-coprecipitation-treatment": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/selenium-removal-from-industrial-wastewater-by-iron-coprecipitation-treatment/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T03:15:25Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/selenium-removal-from-industrial-wastewater-by-iron-coprecipitation-treatment/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/selenium-removal-from-industrial-wastewater-by-iron-coprecipitation-treatment/"
-   ],
+   "errors": [],
    "fingerprint": "5bf0eec5ed24d8f7",
    "published_at": "2026-12-24T01:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Selenium removal from industrial wastewater by iron coprecipitation treatment"
   },
   "self-assessment-english-can-do-statements-calibration": {
@@ -269486,15 +269423,12 @@
   },
   "tayo-gathering-stories-to-heal-a-drought-stricken-land": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/tayo-gathering-stories-to-heal-a-drought-stricken-land/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T03:15:25Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/tayo-gathering-stories-to-heal-a-drought-stricken-land/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/tayo-gathering-stories-to-heal-a-drought-stricken-land/"
-   ],
+   "errors": [],
    "fingerprint": "de9312bfa130d12f",
    "published_at": "2026-12-24T01:49:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Tayo gathering stories to heal a drought stricken land"
   },
   "tayra-canopy-raids-fruit-caching-forest-hunting": {
@@ -274989,15 +274923,12 @@
   },
   "thomas-cromwell-counting-wool-and-souls-at-a-counting-house-desk": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/thomas-cromwell-counting-wool-and-souls-at-a-counting-house-desk/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T03:15:25Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/thomas-cromwell-counting-wool-and-souls-at-a-counting-house-desk/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/thomas-cromwell-counting-wool-and-souls-at-a-counting-house-desk/"
-   ],
+   "errors": [],
    "fingerprint": "b74cd14e5cd52c0b",
    "published_at": "2026-12-24T01:44:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Thomas Cromwell counting wool and souls at a counting house desk"
   },
   "thompson-sampling-allocating-tutoring-hints-between-two-strategies": {
@@ -282791,15 +282722,12 @@
   },
   "two-scholars-chasing-letters-between-victorian-poets": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/two-scholars-chasing-letters-between-victorian-poets/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T03:15:25Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/two-scholars-chasing-letters-between-victorian-poets/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/two-scholars-chasing-letters-between-victorian-poets/"
-   ],
+   "errors": [],
    "fingerprint": "759936a83e98bb33",
    "published_at": "2026-12-24T01:42:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Two scholars chasing letters between Victorian poets"
   },
   "two-toed-amphiuma-minute-limbs-mud-burrows-and-swamp-predation": {
@@ -286194,15 +286122,12 @@
   },
   "vacuum-distillation-separation-of-crude-oil-residue-toward-lubricant-base-stocks": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/vacuum-distillation-separation-of-crude-oil-residue-toward-lubricant-base-stocks/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T03:15:25Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/vacuum-distillation-separation-of-crude-oil-residue-toward-lubricant-base-stocks/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/vacuum-distillation-separation-of-crude-oil-residue-toward-lubricant-base-stocks/"
-   ],
+   "errors": [],
    "fingerprint": "305c8c6ff421b5e6",
    "published_at": "2026-12-24T01:48:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Vacuum distillation separation of crude oil residue toward lubricant base stocks"
   },
   "vacuum-flask-radiation-losses-through-the-stopper": {
