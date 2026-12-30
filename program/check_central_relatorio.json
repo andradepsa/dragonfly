@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-30 19:21:09 -03",
+  "gerado_em": "2026-12-30 19:42:16 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 26931,
+    "catalogo_total": 26945,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,19 +14,34 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 19797
+    "restantes": 19786
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 19797",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 19786",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "iran-iraq-war-1980-1988-shatt-al-arab-chemical-weapons-ceasefire",
-      "title": "The Iran-Iraq War, 1980-1988: Shatt al-Arab, Chemical Weapons and Ceasefire",
+      "slug": "yukon-river-breakup-ice-jams-and-floodplain-spruce-stands-near-dawson-city",
+      "title": "Yukon river breakup ice jams and floodplain spruce stands near Dawson City",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/yukon-river-breakup-ice-jams-and-floodplain-spruce-stands-near-dawson-city/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "sisal-rope-makers-twisted-fibre-bahia-brazil-1900-1980",
+      "title": "Sisal Rope Makers and Twisted Fibre in Bahia, Brazil, 1900-1980",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/iran-iraq-war-1980-1988-shatt-al-arab-chemical-weapons-ceasefire/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/sisal-rope-makers-twisted-fibre-bahia-brazil-1900-1980/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -38,10 +53,10 @@
       "erros": []
     },
     {
-      "slug": "six-day-war-1967-resolution-242-territory-diplomacy",
-      "title": "June 1967 and Resolution 242: Territory, Security and Ambiguous Diplomacy",
+      "slug": "secondhand-bookshops-sebistas-books-moving-brazil-1900-1980",
+      "title": "Secondhand Bookshops and the Sebistas Who Kept Books Moving in Brazil, 1900-1980",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/six-day-war-1967-resolution-242-territory-diplomacy/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/secondhand-bookshops-sebistas-books-moving-brazil-1900-1980/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -53,10 +68,10 @@
       "erros": []
     },
     {
-      "slug": "spanish-civil-war-nonintervention-committee-1936-1939-diplomacy",
-      "title": "Non-Intervention in Spain, 1936-1939: Committee Diplomacy during Civil War",
+      "slug": "firework-makers-june-festival-nights-brazilian-towns-1880-1970",
+      "title": "Firework Makers and June Festival Nights in Brazilian Towns, 1880-1970",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/spanish-civil-war-nonintervention-committee-1936-1939-diplomacy/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/firework-makers-june-festival-nights-brazilian-towns-1880-1970/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -68,10 +83,10 @@
       "erros": []
     },
     {
-      "slug": "abbasid-tax-farms-and-canal-dredging-crews-in-the-sawad-of-iraq",
-      "title": "Abbasid tax farms and canal dredging crews in the Sawad of Iraq",
+      "slug": "repentista-verse-duellists-viola-challenges-northeastern-brazil-1880-1970",
+      "title": "Repentista Verse Duellists and Viola Challenges in Northeastern Brazil, 1880-1970",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/abbasid-tax-farms-and-canal-dredging-crews-in-the-sawad-of-iraq/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/repentista-verse-duellists-viola-challenges-northeastern-brazil-1880-1970/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -83,145 +98,10 @@
       "erros": []
     },
     {
-      "slug": "construction-method-statements-in-english-sequence-plant-and-hold-points",
-      "title": "Construction Method Statements in English: Sequence, Plant and Hold Points",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/construction-method-statements-in-english-sequence-plant-and-hold-points/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "footnote-second-voice-scholarly-apparatus-narrative-authority-modern-novel",
-      "title": "The Footnote as Second Voice: Scholarly Apparatus and Narrative Authority in the Modern Novel",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/footnote-second-voice-scholarly-apparatus-narrative-authority-modern-novel/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "speedrunning-archival-practice-glitches-routes-preservation",
-      "title": "Speedrunning as Archival Practice: Glitches, Routes, and the Preservation of Unintended Play",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/speedrunning-archival-practice-glitches-routes-preservation/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "speedrun-commentary-english-glitches-routes-marathon-charity",
-      "title": "Speedrun Commentary in English: Glitches, Routes and Marathon Charity",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/speedrun-commentary-english-glitches-routes-marathon-charity/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "cosplay-convention-english-costume-rules-photography-consent",
-      "title": "Cosplay Conventions in English: Costume Rules and Photography Consent",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/cosplay-convention-english-costume-rules-photography-consent/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "error-messages-as-interface-literature-diagnostics-trust-rhetoric-failure",
-      "title": "Error Messages as Interface Literature: Diagnostics, Trust, and the Rhetoric of Failure in Software",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/error-messages-as-interface-literature-diagnostics-trust-rhetoric-failure/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "open-mic-nights-english-signup-lists-hosting-audience-listening",
-      "title": "Open Mic Nights in English: Sign-Up Lists, Hosting and Audience Listening",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/open-mic-nights-english-signup-lists-hosting-audience-listening/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "karaoke-lyrics-english-romanisation-timing-singalong-confidence",
-      "title": "Karaoke Lyrics in English: Romanisation, Timing and Singalong Confidence",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/karaoke-lyrics-english-romanisation-timing-singalong-confidence/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "video-game-patch-notes-english-balance-fixes-player-trust",
-      "title": "Video Game Patch Notes in English: Balance, Fixes and Player Trust",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/video-game-patch-notes-english-balance-fixes-player-trust/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "carolingian-polyptychs-and-vineyard-labour-dues-at-saint-germain-estates",
-      "title": "Carolingian polyptychs and vineyard labour dues at Saint Germain estates",
+      "slug": "bagan-temples-tanks-donations-dry-zone",
+      "title": "Merit in Brick and Water: Bagan Temples, Tanks and Donations in the Dry Zone",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/carolingian-polyptychs-and-vineyard-labour-dues-at-saint-germain-estates/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/bagan-temples-tanks-donations-dry-zone/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -233,10 +113,115 @@
       "erros": []
     },
     {
-      "slug": "beekeeper-pollinator-english-hive-inspections-pesticide-notices",
-      "title": "Beekeepers and Pollinators in English: Hive Inspections and Pesticide Notices",
+      "slug": "khazar-atil-volga-trade-steppe-diplomacy",
+      "title": "Tolls at the River Mouth: Khazar Atil, Steppe Diplomacy and Volga Trade",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/khazar-atil-volga-trade-steppe-diplomacy/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "christian-makuria-old-dongola-medieval-nile",
+      "title": "Between Cataracts and Empires: Christian Makuria, Old Dongola and the Medieval Nile",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/christian-makuria-old-dongola-medieval-nile/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "chola-processional-bronzes-temple-festivals-casting",
+      "title": "Gods That Travelled: Chola Processional Bronzes, Temple Festivals and Lost-Wax Casting",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/chola-processional-bronzes-temple-festivals-casting/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "mapungubwe-gold-cattle-indian-ocean-exchange",
+      "title": "Gold on the Hill: Mapungubwe, Cattle Wealth and Indian Ocean Exchange",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/mapungubwe-gold-cattle-indian-ocean-exchange/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "tiwanaku-raised-fields-lake-titicaca-frost",
+      "title": "Warm Water Against Frost: Tiwanaku Raised Fields around Lake Titicaca",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/tiwanaku-raised-fields-lake-titicaca-frost/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "garamantian-foggara-irrigation-fezzan-sahara",
+      "title": "Underground Rivers of the Fezzan: Garamantian Foggara Irrigation and Saharan Statecraft",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/garamantian-foggara-irrigation-fezzan-sahara/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "nabataean-cisterns-dams-pipelines-petra-water",
+      "title": "Stored Rain and Caravan Power: Nabataean Cisterns, Dams and Pipelines at Petra",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/nabataean-cisterns-dams-pipelines-petra-water/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "radon-testing-english-home-kits-ventilation-action-levels",
+      "title": "Radon Testing in English: Home Kits, Ventilation and Action Levels",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/beekeeper-pollinator-english-hive-inspections-pesticide-notices/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/radon-testing-english-home-kits-ventilation-action-levels/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -248,10 +233,10 @@
       "erros": []
     },
     {
-      "slug": "asbestos-awareness-english-renovation-dust-licensed-removal",
-      "title": "Asbestos Awareness in English: Renovation Dust and Licensed Removal",
+      "slug": "lightning-safety-english-outdoor-events-suspension-resumption",
+      "title": "Lightning Safety in English: Suspending and Resuming Outdoor Events",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/asbestos-awareness-english-renovation-dust-licensed-removal/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/lightning-safety-english-outdoor-events-suspension-resumption/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -263,10 +248,10 @@
       "erros": []
     },
     {
-      "slug": "norovirus-outbreak-notices-english-care-homes-hand-hygiene-visiting",
-      "title": "Norovirus Outbreak Notices in English: Care Homes, Hygiene and Visiting",
+      "slug": "child-benefit-claims-online-english-eligibility-renewals-overpayments",
+      "title": "Claiming Child Benefit Online in English: Eligibility, Renewals and Overpayments",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/norovirus-outbreak-notices-english-care-homes-hand-hygiene-visiting/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/child-benefit-claims-online-english-eligibility-renewals-overpayments/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -278,10 +263,10 @@
       "erros": []
     },
     {
-      "slug": "tick-bite-prevention-english-woodland-walks-lyme-symptoms",
-      "title": "Tick Bite Prevention in English: Woodland Walks and Lyme Symptoms",
+      "slug": "online-birth-registration-english-certificates-corrections-registrar-appointments",
+      "title": "Registering a Birth Online in English: Certificates, Corrections and Registrar Appointments",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/tick-bite-prevention-english-woodland-walks-lyme-symptoms/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/online-birth-registration-english-certificates-corrections-registrar-appointments/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -293,10 +278,25 @@
       "erros": []
     },
     {
-      "slug": "volcanic-ash-advisories-english-masks-roofs-water-tanks",
-      "title": "Volcanic Ash Advisories in English: Masks, Roofs and Water Tanks",
+      "slug": "caucasus-mud-volcanoes-and-badland-gullies-near-gobustan",
+      "title": "Caucasus mud volcanoes and badland gullies near Gobustan",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/caucasus-mud-volcanoes-and-badland-gullies-near-gobustan/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "budget-variance-explanations-english-forecasts-assumptions-corrective-actions",
+      "title": "Budget Variance Explanations in English: Forecasts, Assumptions and Corrective Actions",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/volcanic-ash-advisories-english-masks-roofs-water-tanks/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/budget-variance-explanations-english-forecasts-assumptions-corrective-actions/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,10 +308,10 @@
       "erros": []
     },
     {
-      "slug": "genoese-alum-shipments-and-customs-farms-at-chios",
-      "title": "Genoese alum shipments and customs farms at Chios",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/genoese-alum-shipments-and-customs-farms-at-chios/",
+      "slug": "motorway-toll-plaza-english-payment-lanes-receipts",
+      "title": "Motorway Toll Plaza English: Payment Lanes, Receipts and Wrong-Lane Help",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/motorway-toll-plaza-english-payment-lanes-receipts/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,10 +323,10 @@
       "erros": []
     },
     {
-      "slug": "hittite-royal-annals-and-grain-loans-at-hattusa-storehouses",
-      "title": "Hittite royal annals and grain loans at Hattusa storehouses",
+      "slug": "degola-credential-verification-congress-elections-brazil-1894-1930",
+      "title": "Degola and Credential Verification: Congress Certifying Elections in Brazil, 1894-1930",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/hittite-royal-annals-and-grain-loans-at-hattusa-storehouses/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/degola-credential-verification-congress-elections-brazil-1894-1930/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,10 +338,10 @@
       "erros": []
     },
     {
-      "slug": "boxer-protocol-1901-eight-nation-alliance-beijing-indemnity",
-      "title": "The Boxer Protocol of 1901: Eight-Nation Alliance, Indemnity and Qing Sovereignty",
+      "slug": "amnesty-law-1979-exiles-return-impunity-brazil",
+      "title": "The 1979 Amnesty Law in Brazil: Returning Exiles, Political Opening and Impunity",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/boxer-protocol-1901-eight-nation-alliance-beijing-indemnity/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/amnesty-law-1979-exiles-return-impunity-brazil/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +353,10 @@
       "erros": []
     },
     {
-      "slug": "boer-war-1899-1902-vereeniging-concentration-camps-empire",
-      "title": "Vereeniging in 1902: Guerrilla War, Concentration Camps and South African Settlement",
+      "slug": "cabanagem-revolt-para-amazon-popular-rule-1835-1840",
+      "title": "The Cabanagem in Para, 1835-1840: Amazonian Rebellion and the Fragility of Imperial Rule",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/boer-war-1899-1902-vereeniging-concentration-camps-empire/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/cabanagem-revolt-para-amazon-popular-rule-1835-1840/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +368,10 @@
       "erros": []
     },
     {
-      "slug": "mexican-american-war-1846-1848-guadalupe-hidalgo-cession",
-      "title": "Guadalupe Hidalgo in 1848: Conquest, Cession and the Mexican-American War",
+      "slug": "praieira-revolt-pernambuco-liberals-popular-politics-1848-1850",
+      "title": "The Praieira Revolt in Pernambuco, 1848-1850: Liberals, Artisans and Popular Politics",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/mexican-american-war-1846-1848-guadalupe-hidalgo-cession/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/praieira-revolt-pernambuco-liberals-popular-politics-1848-1850/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +383,10 @@
       "erros": []
     },
     {
-      "slug": "treaty-nanking-1842-opium-war-hong-kong-treaty-ports",
-      "title": "The Treaty of Nanking in 1842: Opium War Defeat, Hong Kong and Treaty Ports",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/treaty-nanking-1842-opium-war-hong-kong-treaty-ports/",
+      "slug": "torres-strait-seagrass-meadows-and-dugong-grazing-trails-near-thursday-island",
+      "title": "Torres Strait seagrass meadows and dugong grazing trails near Thursday Island",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/torres-strait-seagrass-meadows-and-dugong-grazing-trails-near-thursday-island/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
