@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 26378,
+  "catalog_total": 26386,
   "checked_total": 24472,
-  "failed": 18351,
-  "passed": 6121,
-  "remaining_never_checked": 1906,
-  "updated_at": "2026-12-30T03:40:52Z"
+  "failed": 18326,
+  "passed": 6146,
+  "remaining_never_checked": 1914,
+  "updated_at": "2026-12-30T03:59:18Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -5721,15 +5721,12 @@
   },
   "acetal-protection-of-heptanal-with-pentaerythritol-under-acid-catalysis": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/acetal-protection-of-heptanal-with-pentaerythritol-under-acid-catalysis/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T03:59:18Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/acetal-protection-of-heptanal-with-pentaerythritol-under-acid-catalysis/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/acetal-protection-of-heptanal-with-pentaerythritol-under-acid-catalysis/"
-   ],
+   "errors": [],
    "fingerprint": "d3da8a842b5a6037",
    "published_at": "2026-12-24T01:02:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Acetal protection of heptanal with pentaerythritol under acid catalysis"
   },
   "acetate-film-vinegar-syndrome-cold-storage-triage-archive-game-design": {
@@ -21533,15 +21530,12 @@
   },
   "arriving-exhausted-and-leaving-hopeful-in-travel-blog-openings": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/arriving-exhausted-and-leaving-hopeful-in-travel-blog-openings/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T03:59:18Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/arriving-exhausted-and-leaving-hopeful-in-travel-blog-openings/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/arriving-exhausted-and-leaving-hopeful-in-travel-blog-openings/"
-   ],
+   "errors": [],
    "fingerprint": "0c2f394e6005cbaa",
    "published_at": "2026-12-24T01:05:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Arriving exhausted and leaving hopeful in travel blog openings"
   },
   "arrow-of-god-a-moon-calendar-and-a-priest-caught-by-empire": {
@@ -27603,15 +27597,12 @@
   },
   "baeyer-villiger-oxidation-of-cyclohexanone-with-peracetic-acid-toward-caprolactone": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/baeyer-villiger-oxidation-of-cyclohexanone-with-peracetic-acid-toward-caprolactone/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T03:59:18Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/baeyer-villiger-oxidation-of-cyclohexanone-with-peracetic-acid-toward-caprolactone/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/baeyer-villiger-oxidation-of-cyclohexanone-with-peracetic-acid-toward-caprolactone/"
-   ],
+   "errors": [],
    "fingerprint": "ef2f770519f94fb8",
    "published_at": "2026-12-24T01:05:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Baeyer Villiger oxidation of cyclohexanone with peracetic acid toward caprolactone"
   },
   "bag-building-and-draw-probabilities-adding-tokens-to-a-bag-drawn-each-round": {
@@ -40682,15 +40673,12 @@
   },
   "borohydride-reduction-of-vanillin-toward-vanillyl-alcohol-in-alkaline-water": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/borohydride-reduction-of-vanillin-toward-vanillyl-alcohol-in-alkaline-water/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T03:59:18Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/borohydride-reduction-of-vanillin-toward-vanillyl-alcohol-in-alkaline-water/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/borohydride-reduction-of-vanillin-toward-vanillyl-alcohol-in-alkaline-water/"
-   ],
+   "errors": [],
    "fingerprint": "a57a456829450e06",
    "published_at": "2026-12-24T01:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Borohydride reduction of vanillin toward vanillyl alcohol in alkaline water"
   },
   "boron-doped-diamond-electrodes-oxidising-pharmaceutical-residues-in-wastewater": {
@@ -75774,15 +75762,12 @@
   },
   "cortisol-feedback-dampening-stress-axis-pulses-after-challenges": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/cortisol-feedback-dampening-stress-axis-pulses-after-challenges/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T03:59:18Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/cortisol-feedback-dampening-stress-axis-pulses-after-challenges/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/cortisol-feedback-dampening-stress-axis-pulses-after-challenges/"
-   ],
+   "errors": [],
    "fingerprint": "fe14e7cca823bcb0",
    "published_at": "2026-12-24T00:58:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cortisol feedback dampening stress axis pulses after challenges"
   },
   "corumba-puerto-quijarro-bolivia-border": {
@@ -87276,15 +87261,12 @@
   },
   "diazo-coupling-between-sulfanilic-acid-and-beta-naphthol-toward-azo-dye": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/diazo-coupling-between-sulfanilic-acid-and-beta-naphthol-toward-azo-dye/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T03:59:18Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/diazo-coupling-between-sulfanilic-acid-and-beta-naphthol-toward-azo-dye/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/diazo-coupling-between-sulfanilic-acid-and-beta-naphthol-toward-azo-dye/"
-   ],
+   "errors": [],
    "fingerprint": "4cc785e4449d6a0d",
    "published_at": "2026-12-24T01:01:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Diazo coupling between sulfanilic acid and beta naphthol toward azo dye"
   },
   "diazotisation-thermal-hazard-control-through-nitrite-dosing-accumulation-limits": {
@@ -124667,15 +124649,12 @@
   },
   "getting-promoted-and-getting-soaked-in-workplace-chat-after-a-storm": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/getting-promoted-and-getting-soaked-in-workplace-chat-after-a-storm/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T03:59:18Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/getting-promoted-and-getting-soaked-in-workplace-chat-after-a-storm/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/getting-promoted-and-getting-soaked-in-workplace-chat-after-a-storm/"
-   ],
+   "errors": [],
    "fingerprint": "f41cee72f65e26ec",
    "published_at": "2026-12-24T01:02:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Getting promoted and getting soaked in workplace chat after a storm"
   },
   "getulio-vargas-suicide-letter-crisis-brazil-1954": {
@@ -132586,15 +132565,12 @@
   },
   "had-i-known-sooner-in-apology-letters-from-hotel-managers": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/had-i-known-sooner-in-apology-letters-from-hotel-managers/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T03:59:18Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/had-i-known-sooner-in-apology-letters-from-hotel-managers/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/had-i-known-sooner-in-apology-letters-from-hotel-managers/"
-   ],
+   "errors": [],
    "fingerprint": "60c10d8dd4db2988",
    "published_at": "2026-12-24T01:01:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Had I known sooner in apology letters from hotel managers"
   },
   "hades-escaping-the-underworld-with-boons-from-olympian-gods": {
@@ -134989,15 +134965,12 @@
   },
   "having-the-roof-mended-before-winter-in-arrangements-with-local-builders": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/having-the-roof-mended-before-winter-in-arrangements-with-local-builders/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T03:59:18Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/having-the-roof-mended-before-winter-in-arrangements-with-local-builders/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/having-the-roof-mended-before-winter-in-arrangements-with-local-builders/"
-   ],
+   "errors": [],
    "fingerprint": "44350ef2053523ca",
    "published_at": "2026-12-24T01:07:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Having the roof mended before winter in arrangements with local builders"
   },
   "hawaii-ohia-rapid-death-fungal-invasion": {
@@ -135503,15 +135476,12 @@
   },
   "hearts-queen-avoidance-in-fighting-game-tournaments-why-replay-value-survives-solved-strategies": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/hearts-queen-avoidance-in-fighting-game-tournaments-why-replay-value-survives-solved-strategies/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T03:59:18Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/hearts-queen-avoidance-in-fighting-game-tournaments-why-replay-value-survives-solved-strategies/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/hearts-queen-avoidance-in-fighting-game-tournaments-why-replay-value-survives-solved-strategies/"
-   ],
+   "errors": [],
    "fingerprint": "ec2cb9b963bbffb7",
    "published_at": "2026-12-24T01:01:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Hearts queen avoidance in fighting game tournaments: Why replay value survives solved strategies"
   },
   "heat-breaks-piece-rates-farm-crews-harvesting-extreme-temperatures": {
@@ -137393,15 +137363,12 @@
   },
   "hex-grid-movement-costs-in-party-games-for-families-why-trailing-players-stay-engaged-or-quit": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/hex-grid-movement-costs-in-party-games-for-families-why-trailing-players-stay-engaged-or-quit/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T03:59:18Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/hex-grid-movement-costs-in-party-games-for-families-why-trailing-players-stay-engaged-or-quit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/hex-grid-movement-costs-in-party-games-for-families-why-trailing-players-stay-engaged-or-quit/"
-   ],
+   "errors": [],
    "fingerprint": "264db8b223e0c401",
    "published_at": "2026-12-24T01:02:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Hex grid movement costs in party games for families: Why trailing players stay engaged or quit"
   },
   "hexagonal-garden-path-triangular-pavers-cuts-waste-spares": {
@@ -141306,15 +141273,12 @@
   },
   "how-used-to-and-would-divide-childhood-memories-on-a-reminiscence-programme": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/how-used-to-and-would-divide-childhood-memories-on-a-reminiscence-programme/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T03:59:18Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/how-used-to-and-would-divide-childhood-memories-on-a-reminiscence-programme/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/how-used-to-and-would-divide-childhood-memories-on-a-reminiscence-programme/"
-   ],
+   "errors": [],
    "fingerprint": "1ea5f24185748e62",
    "published_at": "2026-12-24T01:03:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "How used to and would divide childhood memories on a reminiscence programme"
   },
   "how-vaccines-digital-records-health-apps": {
@@ -142796,15 +142760,12 @@
   },
   "hydrazone-reduction-of-acetophenone-toward-ethylbenzene-under-strong-base": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/hydrazone-reduction-of-acetophenone-toward-ethylbenzene-under-strong-base/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T03:59:18Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/hydrazone-reduction-of-acetophenone-toward-ethylbenzene-under-strong-base/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/hydrazone-reduction-of-acetophenone-toward-ethylbenzene-under-strong-base/"
-   ],
+   "errors": [],
    "fingerprint": "6a69af97fa732691",
    "published_at": "2026-12-24T01:04:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Hydrazone reduction of acetophenone toward ethylbenzene under strong base"
   },
   "hydroboration-oxidation-of-1-octene-with-borane-tetrahydrofuran-and-alkaline-peroxide": {
@@ -149199,15 +149160,12 @@
   },
   "ionospheric-scintillation-index-forecasting-from-total-electron-content-gradient-maps": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/ionospheric-scintillation-index-forecasting-from-total-electron-content-gradient-maps/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T03:59:18Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/ionospheric-scintillation-index-forecasting-from-total-electron-content-gradient-maps/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/ionospheric-scintillation-index-forecasting-from-total-electron-content-gradient-maps/"
-   ],
+   "errors": [],
    "fingerprint": "9390ee8a9d2b09ab",
    "published_at": "2026-12-24T00:57:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Ionospheric scintillation index forecasting from total electron content gradient maps"
   },
   "ionospheric-scintillation-indices-over-equatorial-radar-stations-at-dusk": {
@@ -149570,15 +149528,12 @@
   },
   "iron-molybdate-oxidation-of-methanol-toward-formaldehyde-in-tubular-reactors": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/iron-molybdate-oxidation-of-methanol-toward-formaldehyde-in-tubular-reactors/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T03:59:18Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/iron-molybdate-oxidation-of-methanol-toward-formaldehyde-in-tubular-reactors/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/iron-molybdate-oxidation-of-methanol-toward-formaldehyde-in-tubular-reactors/"
-   ],
+   "errors": [],
    "fingerprint": "1acdf96d18522354",
    "published_at": "2026-12-24T01:09:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Iron molybdate oxidation of methanol toward formaldehyde in tubular reactors"
   },
   "iron-oxide-coated-sand-capturing-arsenic-from-shallow-village-wells": {
@@ -168248,15 +168203,12 @@
   },
   "magnetopause-reconnection-rate-dependence-on-magnetosheath-plasma-beta-asymmetry": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/magnetopause-reconnection-rate-dependence-on-magnetosheath-plasma-beta-asymmetry/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T03:59:18Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/magnetopause-reconnection-rate-dependence-on-magnetosheath-plasma-beta-asymmetry/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/magnetopause-reconnection-rate-dependence-on-magnetosheath-plasma-beta-asymmetry/"
-   ],
+   "errors": [],
    "fingerprint": "491b71415f6137c7",
    "published_at": "2026-12-24T00:56:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Magnetopause reconnection rate dependence on magnetosheath plasma beta asymmetry"
   },
   "magnetopause-reconnection-rates-during-northward-interplanetary-magnetic-conditions": {
@@ -198081,15 +198033,12 @@
   },
   "painting-the-fence-red-in-resultative-clauses-on-a-home-repair-show": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/painting-the-fence-red-in-resultative-clauses-on-a-home-repair-show/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T03:59:18Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/painting-the-fence-red-in-resultative-clauses-on-a-home-repair-show/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/painting-the-fence-red-in-resultative-clauses-on-a-home-repair-show/"
-   ],
+   "errors": [],
    "fingerprint": "d39d1cef788d147c",
    "published_at": "2026-12-24T01:04:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Painting the fence red in resultative clauses on a home repair show"
   },
   "pair-programming-rotation-policies-and-knowledge-spread-in-distributed-product-squads": {
@@ -199474,15 +199423,12 @@
   },
   "parathyroid-calcium-sensing-controlling-hormone-release-minute-by-minute": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/parathyroid-calcium-sensing-controlling-hormone-release-minute-by-minute/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T03:59:18Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/parathyroid-calcium-sensing-controlling-hormone-release-minute-by-minute/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/parathyroid-calcium-sensing-controlling-hormone-release-minute-by-minute/"
-   ],
+   "errors": [],
    "fingerprint": "96f57472e3cceb03",
    "published_at": "2026-12-24T00:59:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Parathyroid calcium sensing controlling hormone release minute by minute"
   },
   "paraxylene-simulated-moving-bed-adsorption-desorbent-purity-and-recovery": {
@@ -203319,15 +203265,12 @@
   },
   "perkin-condensation-between-anisaldehyde-and-acetic-anhydride-toward-methoxycinnamic-acid": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/perkin-condensation-between-anisaldehyde-and-acetic-anhydride-toward-methoxycinnamic-acid/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T03:59:18Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/perkin-condensation-between-anisaldehyde-and-acetic-anhydride-toward-methoxycinnamic-acid/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/perkin-condensation-between-anisaldehyde-and-acetic-anhydride-toward-methoxycinnamic-acid/"
-   ],
+   "errors": [],
    "fingerprint": "fcf0ca0bf895cbaf",
    "published_at": "2026-12-24T01:07:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Perkin condensation between anisaldehyde and acetic anhydride toward methoxycinnamic acid"
   },
   "perkinsus-marinus-oyster-dermo-disease": {
@@ -208760,15 +208703,12 @@
   },
   "plasma-torch-electrode-erosion-rate-in-thermal-spray-coating-processes-with-argon-hydrogen-mixtures": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/plasma-torch-electrode-erosion-rate-in-thermal-spray-coating-processes-with-argon-hydrogen-mixtures/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T03:59:18Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/plasma-torch-electrode-erosion-rate-in-thermal-spray-coating-processes-with-argon-hydrogen-mixtures/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/plasma-torch-electrode-erosion-rate-in-thermal-spray-coating-processes-with-argon-hydrogen-mixtures/"
-   ],
+   "errors": [],
    "fingerprint": "e1eadeb956f561eb",
    "published_at": "2026-12-24T00:59:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Plasma torch electrode erosion rate in thermal spray coating processes with argon hydrogen mixtures"
   },
   "plasma-turbulence-transport-barriers": {
@@ -238560,15 +238500,12 @@
   },
   "sarcomere-crossbridge-cycling-shortening-muscle-strands-during-contraction": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/sarcomere-crossbridge-cycling-shortening-muscle-strands-during-contraction/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T03:59:18Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/sarcomere-crossbridge-cycling-shortening-muscle-strands-during-contraction/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/sarcomere-crossbridge-cycling-shortening-muscle-strands-during-contraction/"
-   ],
+   "errors": [],
    "fingerprint": "5b781d6b4af2f665",
    "published_at": "2026-12-24T00:56:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sarcomere crossbridge cycling shortening muscle strands during contraction"
   },
   "sarcopenia-muscle-mass-ageing-function-decline": {
@@ -246285,15 +246222,12 @@
   },
   "sertoli-barrier-guarding-developing-sperm-cohorts-inside-tubules": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/sertoli-barrier-guarding-developing-sperm-cohorts-inside-tubules/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T03:59:18Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/sertoli-barrier-guarding-developing-sperm-cohorts-inside-tubules/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/sertoli-barrier-guarding-developing-sperm-cohorts-inside-tubules/"
-   ],
+   "errors": [],
    "fingerprint": "5aac628d70d55fbb",
    "published_at": "2026-12-24T00:57:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sertoli barrier guarding developing sperm cohorts inside tubules"
   },
   "serval-tall-grass-hearing-leaps-and-wetland-rodent-hunting": {
@@ -268224,15 +268158,12 @@
   },
   "take-a-walk-and-have-a-look-in-light-verb-advice-from-a-village-doctor": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/take-a-walk-and-have-a-look-in-light-verb-advice-from-a-village-doctor/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T03:59:18Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/take-a-walk-and-have-a-look-in-light-verb-advice-from-a-village-doctor/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/take-a-walk-and-have-a-look-in-light-verb-advice-from-a-village-doctor/"
-   ],
+   "errors": [],
    "fingerprint": "92e26560d6c8051c",
    "published_at": "2026-12-24T01:06:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Take a walk and have a look in light verb advice from a village doctor"
   },
   "take-that-interaction-and-spite-design-direct-attacks-in-otherwise-peaceful-games": {
@@ -291771,15 +291702,12 @@
   },
   "watching-him-cross-and-hearing-her-sing-in-witness-statements-after-a-fair": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/watching-him-cross-and-hearing-her-sing-in-witness-statements-after-a-fair/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T03:59:18Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/watching-him-cross-and-hearing-her-sing-in-witness-statements-after-a-fair/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/watching-him-cross-and-hearing-her-sing-in-witness-statements-after-a-fair/"
-   ],
+   "errors": [],
    "fingerprint": "bf571cada028eb19",
    "published_at": "2026-12-24T01:08:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Watching him cross and hearing her sing in witness statements after a fair"
   },
   "watchmaker-argument-design-paley-precursors": {
@@ -295114,15 +295042,12 @@
   },
   "why-ferry-crews-reach-for-going-to-when-clouds-gather-over-the-harbour": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/why-ferry-crews-reach-for-going-to-when-clouds-gather-over-the-harbour/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T03:59:18Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/why-ferry-crews-reach-for-going-to-when-clouds-gather-over-the-harbour/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/why-ferry-crews-reach-for-going-to-when-clouds-gather-over-the-harbour/"
-   ],
+   "errors": [],
    "fingerprint": "163bc782e080bf20",
    "published_at": "2026-12-24T01:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Why ferry crews reach for going to when clouds gather over the harbour"
   },
   "why-ice-floats-water-density-anomaly": {
