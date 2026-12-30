@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-30 06:20:20 -03",
+  "gerado_em": "2026-12-30 06:35:27 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 26531,
+    "catalogo_total": 26536,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,19 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 20047
+    "restantes": 20027
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 20047",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 20027",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "peer-feedback-english-writing-training-reviewers-usable-comments",
-      "title": "Peer Feedback in English Writing Classes: Training Reviewers to Give Usable Comments",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/peer-feedback-english-writing-training-reviewers-usable-comments/",
+      "slug": "treaties-nijmegen-1678-france-dutch-republic-spanish-netherlands-settlement",
+      "title": "The Treaties of Nijmegen 1678: France, the Dutch Republic and the Spanish Netherlands",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/treaties-nijmegen-1678-france-dutch-republic-spanish-netherlands-settlement/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -38,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "transplant-coordinators-english-organ-offer-waiting-list-calls",
-      "title": "English for Transplant Coordinators: Organ Offers, Waiting Lists and Midnight Calls",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/transplant-coordinators-english-organ-offer-waiting-list-calls/",
+      "slug": "treaty-campo-formio-1797-france-austria-venice-partition-italy",
+      "title": "The Treaty of Campo Formio 1797: France, Austria and the Partition of Venice",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/treaty-campo-formio-1797-france-austria-venice-partition-italy/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -53,10 +53,10 @@
       "erros": []
     },
     {
-      "slug": "spinal-cord-rehabilitation-english-bladder-bowel-wheelchair-transfers",
-      "title": "English for Spinal Cord Rehabilitation: Bladder, Bowel, Skin and Wheelchair Transfers",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/spinal-cord-rehabilitation-english-bladder-bowel-wheelchair-transfers/",
+      "slug": "peace-amiens-1802-britain-france-colonial-restitution-naval-truce",
+      "title": "The Peace of Amiens 1802: Britain, France, Colonial Restitution and Naval Truce",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/peace-amiens-1802-britain-france-colonial-restitution-naval-truce/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -68,40 +68,10 @@
       "erros": []
     },
     {
-      "slug": "sepsis-recognition-english-ward-nurses-escalation-antibiotics",
-      "title": "English for Sepsis Recognition: Ward Nurses, Escalation Calls and Antibiotic Timing",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/sepsis-recognition-english-ward-nurses-escalation-antibiotics/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "neonatal-unit-english-parents-incubator-feeding-updates",
-      "title": "English in the Neonatal Unit: Parents, Incubators, Feeding Plans and Daily Updates",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/neonatal-unit-english-parents-incubator-feeding-updates/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "drinfeld-modules-and-shtuka-cohomology-over-curves-in-characteristic-p",
-      "title": "Drinfeld modules and shtuka cohomology over curves in characteristic p",
+      "slug": "kudla-program-and-arithmetic-theta-series-on-orthogonal-groups",
+      "title": "Kudla program and arithmetic theta series on orthogonal groups",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/drinfeld-modules-and-shtuka-cohomology-over-curves-in-characteristic-p/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/kudla-program-and-arithmetic-theta-series-on-orthogonal-groups/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -113,85 +83,10 @@
       "erros": []
     },
     {
-      "slug": "hospice-nurses-english-comfort-goals-family-meetings",
-      "title": "English for Hospice Nurses: Comfort Goals, Family Meetings and Gentle Prognosis Talk",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/hospice-nurses-english-comfort-goals-family-meetings/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "fertility-clinic-english-ivf-cycle-embryo-transfer-instructions",
-      "title": "English in the Fertility Clinic: IVF Cycles, Embryo Transfer and Honest Chances",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/fertility-clinic-english-ivf-cycle-embryo-transfer-instructions/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "endoscopy-nurses-english-sedation-consent-bowel-preparation",
-      "title": "English for Endoscopy Nurses: Sedation, Consent and Bowel Preparation Instructions",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/endoscopy-nurses-english-sedation-consent-bowel-preparation/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "lubin-tate-groups-and-local-class-theory-via-formal-modules",
-      "title": "Lubin Tate groups and local class theory via formal modules",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/lubin-tate-groups-and-local-class-theory-via-formal-modules/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "coleman-power-series-and-explicit-reciprocity-laws-over-local-rings",
-      "title": "Coleman power series and explicit reciprocity laws over local rings",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/coleman-power-series-and-explicit-reciprocity-laws-over-local-rings/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "swap-thrashing-detection-in-virtual-desktops-for-remote-examination-sessions",
-      "title": "Swap thrashing detection in virtual desktops for remote examination sessions",
+      "slug": "kernel-scheduler-latency-for-audio-mixing-software-on-rehearsal-room-computers",
+      "title": "Kernel scheduler latency for audio mixing software on rehearsal room computers",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/swap-thrashing-detection-in-virtual-desktops-for-remote-examination-sessions/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/kernel-scheduler-latency-for-audio-mixing-software-on-rehearsal-room-computers/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -203,10 +98,70 @@
       "erros": []
     },
     {
-      "slug": "perrin-riou-regulators-and-big-exponential-maps-in-iwasawa-modules",
-      "title": "Perrin Riou regulators and big exponential maps in Iwasawa modules",
+      "slug": "telecurso-distance-education-television-classrooms-adult-learners-brazil-1978-2000",
+      "title": "Telecurso Distance Education: Television Classrooms and Adult Learners in Brazil, 1978-2000",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/telecurso-distance-education-television-classrooms-adult-learners-brazil-1978-2000/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "cursinhos-vestibular-preparation-private-courses-student-mobility-brazil-1950-2000",
+      "title": "Cursinhos and Vestibular Preparation: Private Courses and Student Mobility in Brazil, 1950-2000",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/cursinhos-vestibular-preparation-private-courses-student-mobility-brazil-1950-2000/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "pasquin-lampoons-satirical-sheets-political-scandal-brazil-1820-1900",
+      "title": "Pasquin Lampoons, Satirical Sheets and Political Scandal in Brazil, 1820-1900",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/pasquin-lampoons-satirical-sheets-political-scandal-brazil-1820-1900/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "folhetim-serial-novels-newspapers-readers-brazil-1840-1910",
+      "title": "Folhetim Serial Novels, Newspaper Readers and Urban Imagination in Brazil, 1840-1910",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/folhetim-serial-novels-newspapers-readers-brazil-1840-1910/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "theta-correspondence-and-howe-duality-for-dual-pairs",
+      "title": "Theta correspondence and Howe duality for dual pairs",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/perrin-riou-regulators-and-big-exponential-maps-in-iwasawa-modules/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/theta-correspondence-and-howe-duality-for-dual-pairs/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -218,10 +173,85 @@
       "erros": []
     },
     {
-      "slug": "greenberg-selmer-groups-and-p-adic-l-functions-over-towers",
-      "title": "Greenberg Selmer groups and p adic L functions over towers",
+      "slug": "almanacs-brazilian-print-calendars-astrology-household-advice-1800-1950",
+      "title": "Almanacs in Brazilian Print: Calendars, Astrology and Household Advice, 1800-1950",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/almanacs-brazilian-print-calendars-astrology-household-advice-1800-1950/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "carimbo-dance-amazonian-coastal-communities-drums-festivals-brazil-1900-1980",
+      "title": "Carimbo Dance in Amazonian Coastal Communities: Drums, Festivals and Migration, 1900-1980",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/carimbo-dance-amazonian-coastal-communities-drums-festivals-brazil-1900-1980/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "jongo-circles-afro-brazilian-drums-ancestral-memory-southeast-brazil-1800-1970",
+      "title": "Jongo Circles, Afro-Brazilian Drums and Ancestral Memory in Southeast Brazil, 1800-1970",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/jongo-circles-afro-brazilian-drums-ancestral-memory-southeast-brazil-1800-1970/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "repente-cantadores-northeastern-brazil-improvised-verses-fairs-1900-1980",
+      "title": "Repente Cantadores in Northeastern Brazil: Improvised Verses, Fairs and Radio, 1900-1980",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/repente-cantadores-northeastern-brazil-improvised-verses-fairs-1900-1980/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "congada-festivals-afro-brazilian-catholic-brotherhoods-crowned-kings-brazil-1700-1950",
+      "title": "Congada Festivals, Afro-Brazilian Catholic Brotherhoods and Crowned Kings in Brazil, 1700-1950",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/congada-festivals-afro-brazilian-catholic-brotherhoods-crowned-kings-brazil-1700-1950/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "relative-trace-formulas-and-period-integrals-over-reductive-groups",
+      "title": "Relative trace formulas and period integrals over reductive groups",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/greenberg-selmer-groups-and-p-adic-l-functions-over-towers/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/relative-trace-formulas-and-period-integrals-over-reductive-groups/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -233,10 +263,10 @@
       "erros": []
     },
     {
-      "slug": "mazur-control-theorem-and-selmer-corank-growth-in-towers",
-      "title": "Mazur control theorem and Selmer corank growth in towers",
+      "slug": "yun-springer-theory-and-global-gan-gross-prasad-conjectures",
+      "title": "Yun Springer theory and global Gan Gross Prasad conjectures",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/mazur-control-theorem-and-selmer-corank-growth-in-towers/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/yun-springer-theory-and-global-gan-gross-prasad-conjectures/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -248,10 +278,25 @@
       "erros": []
     },
     {
-      "slug": "speech-diarisation-errors-in-council-meeting-transcripts-with-overlapping-speakers",
-      "title": "Speech diarisation errors in council meeting transcripts with overlapping speakers",
+      "slug": "hitchin-system-geometry-and-support-theorems-over-unitary-groups",
+      "title": "Hitchin system geometry and support theorems over unitary groups",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/hitchin-system-geometry-and-support-theorems-over-unitary-groups/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "tabu-search-neighbourhoods-for-nurse-roster-repair-after-sickness-absences",
+      "title": "Tabu search neighbourhoods for nurse roster repair after sickness absences",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/speech-diarisation-errors-in-council-meeting-transcripts-with-overlapping-speakers/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/tabu-search-neighbourhoods-for-nurse-roster-repair-after-sickness-absences/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -263,25 +308,10 @@
       "erros": []
     },
     {
-      "slug": "bovespa-stock-exchange-trading-floor-brazil-1968-2008",
-      "title": "Bovespa Stock Exchange: Trading Floors, Privatisation Shares and Electronic Markets in Brazil, 1968-2008",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/bovespa-stock-exchange-trading-floor-brazil-1968-2008/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "kolyvagin-euler-systems-and-rank-bounds-for-elliptic-curves",
-      "title": "Kolyvagin Euler systems and rank bounds for elliptic curves",
+      "slug": "arthur-trace-formula-and-endoscopic-transfer-of-orbital-integrals",
+      "title": "Arthur trace formula and endoscopic transfer of orbital integrals",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/kolyvagin-euler-systems-and-rank-bounds-for-elliptic-curves/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/arthur-trace-formula-and-endoscopic-transfer-of-orbital-integrals/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -293,10 +323,40 @@
       "erros": []
     },
     {
-      "slug": "voronoi-diagram-updates-for-ambulance-station-placement-as-suburbs-grow",
-      "title": "Voronoi diagram updates for ambulance station placement as suburbs grow",
+      "slug": "matsushima-formula-and-betti-numbers-of-locally-symmetric-spaces",
+      "title": "Matsushima formula and Betti numbers of locally symmetric spaces",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/matsushima-formula-and-betti-numbers-of-locally-symmetric-spaces/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "calegari-geraghty-vanishing-and-torsion-homology-of-arithmetic-groups",
+      "title": "Calegari Geraghty vanishing and torsion homology of arithmetic groups",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/calegari-geraghty-vanishing-and-torsion-homology-of-arithmetic-groups/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "container-image-layer-caching-for-continuous-integration-runners-in-teaching-labs",
+      "title": "Container image layer caching for continuous integration runners in teaching labs",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/voronoi-diagram-updates-for-ambulance-station-placement-as-suburbs-grow/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/container-image-layer-caching-for-continuous-integration-runners-in-teaching-labs/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,25 +368,10 @@
       "erros": []
     },
     {
-      "slug": "anvisa-sanitary-surveillance-medicines-food-brazil-1999-2015",
-      "title": "ANVISA and Sanitary Surveillance: Medicines, Food and Health Regulation in Brazil, 1999-2015",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/anvisa-sanitary-surveillance-medicines-food-brazil-1999-2015/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "gross-zagier-formula-and-heights-of-heegner-points",
-      "title": "Gross Zagier formula and heights of Heegner points",
+      "slug": "taylor-wiles-patching-and-modularity-lifting-theorems-for-galois-representations",
+      "title": "Taylor Wiles patching and modularity lifting theorems for Galois representations",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/gross-zagier-formula-and-heights-of-heegner-points/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/taylor-wiles-patching-and-modularity-lifting-theorems-for-galois-representations/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,55 +383,10 @@
       "erros": []
     },
     {
-      "slug": "treaty-saint-germain-1919-austria-habsburg-succession-borders",
-      "title": "The Treaty of Saint-Germain 1919: Austria, Habsburg Succession and New Borders",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/treaty-saint-germain-1919-austria-habsburg-succession-borders/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "treaty-jassy-1792-russia-ottoman-dniester-frontier-moldavia",
-      "title": "The Treaty of Jassy 1792: Russia, the Ottoman Empire and the Dniester Frontier",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/treaty-jassy-1792-russia-ottoman-dniester-frontier-moldavia/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "borcherds-products-and-heegner-divisors-on-orthogonal-modular-varieties",
-      "title": "Borcherds products and Heegner divisors on orthogonal modular varieties",
+      "slug": "breuil-mezard-cycles-and-serre-weight-conjectures-in-mod-p-cases",
+      "title": "Breuil Mezard cycles and Serre weight conjectures in mod p cases",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/borcherds-products-and-heegner-divisors-on-orthogonal-modular-varieties/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "treaty-karlowitz-1699-ottoman-habsburg-hungary-border-settlement",
-      "title": "The Treaty of Karlowitz 1699: Ottoman Retreat, Habsburg Hungary and Border Settlement",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/treaty-karlowitz-1699-ottoman-habsburg-hungary-border-settlement/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/breuil-mezard-cycles-and-serre-weight-conjectures-in-mod-p-cases/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

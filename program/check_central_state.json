@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 26531,
+  "catalog_total": 26536,
   "checked_total": 24472,
-  "failed": 17976,
-  "passed": 6496,
-  "remaining_never_checked": 2059,
-  "updated_at": "2026-12-30T09:20:20Z"
+  "failed": 17951,
+  "passed": 6521,
+  "remaining_never_checked": 2064,
+  "updated_at": "2026-12-30T09:35:27Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -12079,15 +12079,12 @@
   },
   "almanacs-brazilian-print-calendars-astrology-household-advice-1800-1950": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/almanacs-brazilian-print-calendars-astrology-household-advice-1800-1950/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T09:35:27Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/almanacs-brazilian-print-calendars-astrology-household-advice-1800-1950/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/almanacs-brazilian-print-calendars-astrology-household-advice-1800-1950/"
-   ],
+   "errors": [],
    "fingerprint": "1118fa16a468592b",
    "published_at": "2026-12-23T20:34:53Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Almanacs in Brazilian Print: Calendars, Astrology and Household Advice, 1800-1950"
   },
   "almeida-sargento-milicias-leonardo-rio-streets": {
@@ -21651,15 +21648,12 @@
   },
   "arthur-trace-formula-and-endoscopic-transfer-of-orbital-integrals": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/arthur-trace-formula-and-endoscopic-transfer-of-orbital-integrals/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T09:35:27Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/arthur-trace-formula-and-endoscopic-transfer-of-orbital-integrals/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/arthur-trace-formula-and-endoscopic-transfer-of-orbital-integrals/"
-   ],
+   "errors": [],
    "fingerprint": "55286c5e52dc0fa5",
    "published_at": "2026-12-23T20:31:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Arthur trace formula and endoscopic transfer of orbital integrals"
   },
   "article-acquisition-o-a-um-uma-portuguese-children": {
@@ -42968,15 +42962,12 @@
   },
   "breuil-mezard-cycles-and-serre-weight-conjectures-in-mod-p-cases": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/breuil-mezard-cycles-and-serre-weight-conjectures-in-mod-p-cases/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T09:35:27Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/breuil-mezard-cycles-and-serre-weight-conjectures-in-mod-p-cases/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/breuil-mezard-cycles-and-serre-weight-conjectures-in-mod-p-cases/"
-   ],
+   "errors": [],
    "fingerprint": "3bc282e9f631beca",
    "published_at": "2026-12-23T20:27:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Breuil Mezard cycles and Serre weight conjectures in mod p cases"
   },
   "brewer-dobson-circulation-stratospheric-transport-ozone": {
@@ -47706,15 +47697,12 @@
   },
   "calegari-geraghty-vanishing-and-torsion-homology-of-arithmetic-groups": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/calegari-geraghty-vanishing-and-torsion-homology-of-arithmetic-groups/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T09:35:27Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/calegari-geraghty-vanishing-and-torsion-homology-of-arithmetic-groups/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/calegari-geraghty-vanishing-and-torsion-homology-of-arithmetic-groups/"
-   ],
+   "errors": [],
    "fingerprint": "0d2f456a30d46424",
    "published_at": "2026-12-23T20:29:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Calegari Geraghty vanishing and torsion homology of arithmetic groups"
   },
   "calendar-decline-alternative-proposal-portuguese-work": {
@@ -51217,15 +51205,12 @@
   },
   "carimbo-dance-amazonian-coastal-communities-drums-festivals-brazil-1900-1980": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/carimbo-dance-amazonian-coastal-communities-drums-festivals-brazil-1900-1980/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T09:35:27Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/carimbo-dance-amazonian-coastal-communities-drums-festivals-brazil-1900-1980/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/carimbo-dance-amazonian-coastal-communities-drums-festivals-brazil-1900-1980/"
-   ],
+   "errors": [],
    "fingerprint": "ce4ff0e7f8b04804",
    "published_at": "2026-12-23T20:34:43Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Carimbo Dance in Amazonian Coastal Communities: Drums, Festivals and Migration, 1900-1980"
   },
   "carimbo-lyric-river-work-para-dance": {
@@ -71347,15 +71332,12 @@
   },
   "congada-festivals-afro-brazilian-catholic-brotherhoods-crowned-kings-brazil-1700-1950": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/congada-festivals-afro-brazilian-catholic-brotherhoods-crowned-kings-brazil-1700-1950/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T09:35:27Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/congada-festivals-afro-brazilian-catholic-brotherhoods-crowned-kings-brazil-1700-1950/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/congada-festivals-afro-brazilian-catholic-brotherhoods-crowned-kings-brazil-1700-1950/"
-   ],
+   "errors": [],
    "fingerprint": "fa6ea15b76e97242",
    "published_at": "2026-12-23T20:34:15Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Congada Festivals, Afro-Brazilian Catholic Brotherhoods and Crowned Kings in Brazil, 1700-1950"
   },
   "congestion-pricing-city-centres": {
@@ -72375,15 +72357,12 @@
   },
   "container-image-layer-caching-for-continuous-integration-runners-in-teaching-labs": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/container-image-layer-caching-for-continuous-integration-runners-in-teaching-labs/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T09:35:27Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/container-image-layer-caching-for-continuous-integration-runners-in-teaching-labs/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/container-image-layer-caching-for-continuous-integration-runners-in-teaching-labs/"
-   ],
+   "errors": [],
    "fingerprint": "8db690914218202c",
    "published_at": "2026-12-23T20:29:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Container image layer caching for continuous integration runners in teaching labs"
   },
   "containerisation-namespaces-cgroups-isolation": {
@@ -79378,15 +79357,12 @@
   },
   "cursinhos-vestibular-preparation-private-courses-student-mobility-brazil-1950-2000": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/cursinhos-vestibular-preparation-private-courses-student-mobility-brazil-1950-2000/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T09:35:27Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/cursinhos-vestibular-preparation-private-courses-student-mobility-brazil-1950-2000/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/cursinhos-vestibular-preparation-private-courses-student-mobility-brazil-1950-2000/"
-   ],
+   "errors": [],
    "fingerprint": "91a18fa327ef00aa",
    "published_at": "2026-12-23T20:35:33Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cursinhos and Vestibular Preparation: Private Courses and Student Mobility in Brazil, 1950-2000"
   },
   "curtain-fabric-width-pleats-window-drop": {
@@ -115367,15 +115343,12 @@
   },
   "folhetim-serial-novels-newspapers-readers-brazil-1840-1910": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/folhetim-serial-novels-newspapers-readers-brazil-1840-1910/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T09:35:27Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/folhetim-serial-novels-newspapers-readers-brazil-1840-1910/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/folhetim-serial-novels-newspapers-readers-brazil-1840-1910/"
-   ],
+   "errors": [],
    "fingerprint": "03178cfbcdef8b8c",
    "published_at": "2026-12-23T20:35:04Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Folhetim Serial Novels, Newspaper Readers and Urban Imagination in Brazil, 1840-1910"
   },
   "folia-de-reis-house-visits-song-blessing-brazil-1900-1970": {
@@ -138035,15 +138008,12 @@
   },
   "hitchin-system-geometry-and-support-theorems-over-unitary-groups": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/hitchin-system-geometry-and-support-theorems-over-unitary-groups/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T09:35:27Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/hitchin-system-geometry-and-support-theorems-over-unitary-groups/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/hitchin-system-geometry-and-support-theorems-over-unitary-groups/"
-   ],
+   "errors": [],
    "fingerprint": "346db9b8eea50969",
    "published_at": "2026-12-23T20:32:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Hitchin system geometry and support theorems over unitary groups"
   },
   "hitstop-freeze-frames-impact-feel-timing-readability-action-games": {
@@ -151236,15 +151206,12 @@
   },
   "jongo-circles-afro-brazilian-drums-ancestral-memory-southeast-brazil-1800-1970": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/jongo-circles-afro-brazilian-drums-ancestral-memory-southeast-brazil-1800-1970/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T09:35:27Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/jongo-circles-afro-brazilian-drums-ancestral-memory-southeast-brazil-1800-1970/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/jongo-circles-afro-brazilian-drums-ancestral-memory-southeast-brazil-1800-1970/"
-   ],
+   "errors": [],
    "fingerprint": "3c519da416acde8b",
    "published_at": "2026-12-23T20:34:34Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Jongo Circles, Afro-Brazilian Drums and Ancestral Memory in Southeast Brazil, 1800-1970"
   },
   "jordan-block-chains-and-generalized-eigenspaces-for-defective-matrices": {
@@ -153576,15 +153543,12 @@
   },
   "kernel-scheduler-latency-for-audio-mixing-software-on-rehearsal-room-computers": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/kernel-scheduler-latency-for-audio-mixing-software-on-rehearsal-room-computers/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T09:35:27Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/kernel-scheduler-latency-for-audio-mixing-software-on-rehearsal-room-computers/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/kernel-scheduler-latency-for-audio-mixing-software-on-rehearsal-room-computers/"
-   ],
+   "errors": [],
    "fingerprint": "6a29645f2b802988",
    "published_at": "2026-12-23T20:36:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Kernel scheduler latency for audio mixing software on rehearsal room computers"
   },
   "kerosene-clear-water-jug-winter-kitchen-stove-storage": {
@@ -155823,15 +155787,12 @@
   },
   "kudla-program-and-arithmetic-theta-series-on-orthogonal-groups": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/kudla-program-and-arithmetic-theta-series-on-orthogonal-groups/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T09:35:27Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/kudla-program-and-arithmetic-theta-series-on-orthogonal-groups/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/kudla-program-and-arithmetic-theta-series-on-orthogonal-groups/"
-   ],
+   "errors": [],
    "fingerprint": "b94904245a5f1be8",
    "published_at": "2026-12-23T20:36:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Kudla program and arithmetic theta series on orthogonal groups"
   },
   "kuhn-and-paradigms-beside-geology-students-arguing-over-layered-cliffs": {
@@ -172326,15 +172287,12 @@
   },
   "matsushima-formula-and-betti-numbers-of-locally-symmetric-spaces": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/matsushima-formula-and-betti-numbers-of-locally-symmetric-spaces/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T09:35:27Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/matsushima-formula-and-betti-numbers-of-locally-symmetric-spaces/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/matsushima-formula-and-betti-numbers-of-locally-symmetric-spaces/"
-   ],
+   "errors": [],
    "fingerprint": "c12eed775253945b",
    "published_at": "2026-12-23T20:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Matsushima formula and Betti numbers of locally symmetric spaces"
   },
   "matsutake-pine-forest-mushroom-trade": {
@@ -199796,15 +199754,12 @@
   },
   "pasquin-lampoons-satirical-sheets-political-scandal-brazil-1820-1900": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/pasquin-lampoons-satirical-sheets-political-scandal-brazil-1820-1900/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T09:35:27Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/pasquin-lampoons-satirical-sheets-political-scandal-brazil-1820-1900/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/pasquin-lampoons-satirical-sheets-political-scandal-brazil-1820-1900/"
-   ],
+   "errors": [],
    "fingerprint": "be78a1ff16865de8",
    "published_at": "2026-12-23T20:35:14Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Pasquin Lampoons, Satirical Sheets and Political Scandal in Brazil, 1820-1900"
   },
   "passar-pano-puxar-saco-idioms": {
@@ -200890,15 +200845,12 @@
   },
   "peace-amiens-1802-britain-france-colonial-restitution-naval-truce": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/peace-amiens-1802-britain-france-colonial-restitution-naval-truce/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T09:35:27Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/peace-amiens-1802-britain-france-colonial-restitution-naval-truce/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/peace-amiens-1802-britain-france-colonial-restitution-naval-truce/"
-   ],
+   "errors": [],
    "fingerprint": "dc012dedbed08971",
    "published_at": "2026-12-23T20:36:05Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Peace of Amiens 1802: Britain, France, Colonial Restitution and Naval Truce"
   },
   "peace-augsburg-1555-cuius-regio-confessional-territories-empire": {
@@ -226028,15 +225980,12 @@
   },
   "relative-trace-formulas-and-period-integrals-over-reductive-groups": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/relative-trace-formulas-and-period-integrals-over-reductive-groups/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T09:35:27Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/relative-trace-formulas-and-period-integrals-over-reductive-groups/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/relative-trace-formulas-and-period-integrals-over-reductive-groups/"
-   ],
+   "errors": [],
    "fingerprint": "aacb5145dab46046",
    "published_at": "2026-12-23T20:34:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Relative trace formulas and period integrals over reductive groups"
   },
   "relativistic-doppler-ion-beams": {
@@ -227252,15 +227201,12 @@
   },
   "repente-cantadores-northeastern-brazil-improvised-verses-fairs-1900-1980": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/repente-cantadores-northeastern-brazil-improvised-verses-fairs-1900-1980/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T09:35:27Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/repente-cantadores-northeastern-brazil-improvised-verses-fairs-1900-1980/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/repente-cantadores-northeastern-brazil-improvised-verses-fairs-1900-1980/"
-   ],
+   "errors": [],
    "fingerprint": "a059ab1cda38ab2e",
    "published_at": "2026-12-23T20:34:24Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Repente Cantadores in Northeastern Brazil: Improvised Verses, Fairs and Radio, 1900-1980"
   },
   "repentista-verse-duellists-viola-challenges-northeastern-brazil-1880-1970": {
@@ -266936,15 +266882,12 @@
   },
   "tabu-search-neighbourhoods-for-nurse-roster-repair-after-sickness-absences": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/tabu-search-neighbourhoods-for-nurse-roster-repair-after-sickness-absences/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T09:35:27Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/tabu-search-neighbourhoods-for-nurse-roster-repair-after-sickness-absences/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/tabu-search-neighbourhoods-for-nurse-roster-repair-after-sickness-absences/"
-   ],
+   "errors": [],
    "fingerprint": "35ee5b2b38661bd7",
    "published_at": "2026-12-23T20:32:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Tabu search neighbourhoods for nurse roster repair after sickness absences"
   },
   "tachypleus-tridentatus-blue-blood-harvest-and-mudflat-spawning-in-asia": {
@@ -268282,15 +268225,12 @@
   },
   "taylor-wiles-patching-and-modularity-lifting-theorems-for-galois-representations": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/taylor-wiles-patching-and-modularity-lifting-theorems-for-galois-representations/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T09:35:27Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/taylor-wiles-patching-and-modularity-lifting-theorems-for-galois-representations/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/taylor-wiles-patching-and-modularity-lifting-theorems-for-galois-representations/"
-   ],
+   "errors": [],
    "fingerprint": "aa8a7c3ae3cb2b18",
    "published_at": "2026-12-23T20:28:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Taylor Wiles patching and modularity lifting theorems for Galois representations"
   },
   "tayo-gathering-stories-to-heal-a-drought-stricken-land": {
@@ -269130,15 +269070,12 @@
   },
   "telecurso-distance-education-television-classrooms-adult-learners-brazil-1978-2000": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/telecurso-distance-education-television-classrooms-adult-learners-brazil-1978-2000/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T09:35:27Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/telecurso-distance-education-television-classrooms-adult-learners-brazil-1978-2000/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/telecurso-distance-education-television-classrooms-adult-learners-brazil-1978-2000/"
-   ],
+   "errors": [],
    "fingerprint": "124ca212a7467288",
    "published_at": "2026-12-23T20:35:43Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Telecurso Distance Education: Television Classrooms and Adult Learners in Brazil, 1978-2000"
   },
   "telegraph-cable-stations-shore-ends-and-operators-on-remote-islands": {
@@ -273589,15 +273526,12 @@
   },
   "theta-correspondence-and-howe-duality-for-dual-pairs": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/theta-correspondence-and-howe-duality-for-dual-pairs/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T09:35:27Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/theta-correspondence-and-howe-duality-for-dual-pairs/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/theta-correspondence-and-howe-duality-for-dual-pairs/"
-   ],
+   "errors": [],
    "fingerprint": "de34cb02588a2826",
    "published_at": "2026-12-23T20:35:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Theta correspondence and Howe duality for dual pairs"
   },
   "thick-concepts-williams-vayrynen-shapelessness-evaluative-language": {
@@ -278897,15 +278831,12 @@
   },
   "treaties-nijmegen-1678-france-dutch-republic-spanish-netherlands-settlement": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/treaties-nijmegen-1678-france-dutch-republic-spanish-netherlands-settlement/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T09:35:27Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/treaties-nijmegen-1678-france-dutch-republic-spanish-netherlands-settlement/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/treaties-nijmegen-1678-france-dutch-republic-spanish-netherlands-settlement/"
-   ],
+   "errors": [],
    "fingerprint": "e919704c77a6b986",
    "published_at": "2026-12-23T20:36:40Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Treaties of Nijmegen 1678: France, the Dutch Republic and the Spanish Netherlands"
   },
   "treating-a-nosebleed-by-leaning-forward-and-pinching-the-soft-nose": {
@@ -278946,15 +278877,12 @@
   },
   "treaty-campo-formio-1797-france-austria-venice-partition-italy": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/treaty-campo-formio-1797-france-austria-venice-partition-italy/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T09:35:27Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/treaty-campo-formio-1797-france-austria-venice-partition-italy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/treaty-campo-formio-1797-france-austria-venice-partition-italy/"
-   ],
+   "errors": [],
    "fingerprint": "c1db8bcc6e8b078b",
    "published_at": "2026-12-23T20:36:16Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Treaty of Campo Formio 1797: France, Austria and the Partition of Venice"
   },
   "treaty-jassy-1792-russia-ottoman-dniester-frontier-moldavia": {
@@ -297731,15 +297659,12 @@
   },
   "yun-springer-theory-and-global-gan-gross-prasad-conjectures": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/yun-springer-theory-and-global-gan-gross-prasad-conjectures/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T09:35:27Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/yun-springer-theory-and-global-gan-gross-prasad-conjectures/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/yun-springer-theory-and-global-gan-gross-prasad-conjectures/"
-   ],
+   "errors": [],
    "fingerprint": "2d9fa6ab47779c9d",
    "published_at": "2026-12-23T20:33:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Yun Springer theory and global Gan Gross Prasad conjectures"
   },
   "z-pinch-neck-instability-saturation-in-pulsed-power-wire-arrays": {
