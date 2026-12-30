@@ -86,12 +86,13 @@
         "delegado": "volume_flip.py/volumes.json"
       },
       {
-        "active": "dragonfly-biology",
-        "next": "dragonfly-biology-2",
+        "active": "dragonfly-biology-2",
+        "next": "dragonfly-biology-3",
         "volumes": [
           "dragonfly-biology",
           "dragonfly-biology-2",
-          "dragonfly-biology-3"
+          "dragonfly-biology-3",
+          "dragonfly-biology-4"
         ],
         "delegado": "volume_flip.py/volumes.json"
       },
@@ -159,67 +160,76 @@
     "Resolvedor dgfly": [
       {
         "active": "dragonfly-resolver",
-        "next": "dragonfly-resolver-2",
+        "next": "dragonfly-resolver-data-0002",
         "volumes": [
-          "dragonfly-resolver"
+          "dragonfly-resolver",
+          "dragonfly-resolver-data-0002",
+          "dragonfly-resolver-data-0003"
         ],
         "delegado": "sync-data proprio"
       },
       {
         "active": "dgfly-consulta-01",
-        "next": "dgfly-consulta-2",
+        "next": "dgfly-consulta-02",
         "volumes": [
-          "dgfly-consulta-01"
-        ]
-      },
-      {
-        "active": "dgfly-consulta-02",
-        "next": "dgfly-consulta-3",
-        "volumes": [
+          "dgfly-consulta-01",
           "dgfly-consulta-02"
         ]
       },
       {
-        "active": "dgfly-consulta-03",
-        "next": "dgfly-consulta-4",
+        "active": "dgfly-consulta-02",
+        "next": "dgfly-consulta-03",
         "volumes": [
+          "dgfly-consulta-02",
           "dgfly-consulta-03"
         ]
       },
       {
-        "active": "dgfly-consulta-04",
-        "next": "dgfly-consulta-5",
+        "active": "dgfly-consulta-03",
+        "next": "dgfly-consulta-04",
         "volumes": [
+          "dgfly-consulta-03",
           "dgfly-consulta-04"
         ]
       },
       {
-        "active": "dgfly-consulta-05",
-        "next": "dgfly-consulta-6",
+        "active": "dgfly-consulta-04",
+        "next": "dgfly-consulta-05",
         "volumes": [
+          "dgfly-consulta-04",
           "dgfly-consulta-05"
         ]
       },
       {
-        "active": "dgfly-consulta-06",
-        "next": "dgfly-consulta-7",
+        "active": "dgfly-consulta-05",
+        "next": "dgfly-consulta-06",
         "volumes": [
+          "dgfly-consulta-05",
           "dgfly-consulta-06"
         ]
       },
       {
-        "active": "dgfly-consulta-07",
-        "next": "dgfly-consulta-8",
+        "active": "dgfly-consulta-06",
+        "next": "dgfly-consulta-07",
         "volumes": [
+          "dgfly-consulta-06",
           "dgfly-consulta-07"
         ]
       },
       {
+        "active": "dgfly-consulta-07",
+        "next": "dgfly-consulta-08",
+        "volumes": [
+          "dgfly-consulta-07",
+          "dgfly-consulta-08"
+        ]
+      },
+      {
         "active": "dgfly-consulta-08",
-        "next": "dgfly-consulta-9",
+        "next": "dgfly-consulta-09",
         "volumes": [
           "dgfly-consulta-08",
-          "dgfly-consulta-10"
+          "dgfly-consulta-09"
         ]
       },
       {
@@ -234,7 +244,8 @@
         "active": "dgfly-consulta-10",
         "next": "dgfly-consulta-11",
         "volumes": [
-          "dgfly-consulta-10"
+          "dgfly-consulta-10",
+          "dgfly-consulta-11"
         ]
       }
     ],

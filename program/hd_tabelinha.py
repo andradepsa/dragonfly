@@ -99,7 +99,6 @@ OWNER = "andradepsa"
 LIMIT_BYTES = 1_000_000_000  # 1 GB, limite de volume Dragonfly
 REPOS = [
     ("Central (ativo)", "dragonfly-2"),
-    ("Central (virado, nao apagar)", "dragonfly"),
     ("Mathematics", "dragonfly-mathematics"),
     ("Portuguese", "dragonfly-portuguese"),
     ("English", "dragonfly-english"),
@@ -107,13 +106,14 @@ REPOS = [
     ("Physics", "dragonfly-physics"),
     ("History", "dragonfly-history"),
     ("Geography", "dragonfly-geography"),
-    ("Biology", "dragonfly-biology"),
+    ("Biology", "dragonfly-biology-2"),
     ("Philosophy", "dragonfly-philosophy"),
     ("Sociology", "dragonfly-sociology"),
     ("Literature", "dragonfly-literature"),
     ("General Knowledge", "dragonfly-general-knowledge"),
     ("Computer Science", "dragonfly-computer-science"),
     ("Game", "dragonfly-game"),
+    ("Resolvedor", "dragonfly-resolver"),
 ]
 API = "https://api.github.com"
 
@@ -179,8 +179,8 @@ def table(rows):
             f"| 1 GB | {r['pct']:.2f}% | {r['free_mb']:.1f} MB | {r['status']} |"
         )
     total_mb = sum(r["size_mb"] for r in rows)
-    lines.append(f"| **Total central+14** | **{total_mb:.1f} MB** | **15 GB** "
-                 f"| **{total_mb / 150:.2f}%** | | |")
+    lines.append(f"| **Total central+14+resolvedor** | **{total_mb:.1f} MB** | **16 GB** "
+                 f"| **{total_mb / 160:.2f}%** | | |")
     return "\n".join(lines)
 
 
@@ -192,8 +192,9 @@ def self_test():
     rows, errors = collect(None, fetch=lambda repo, token: fake[repo])
     assert not errors and len(rows) == 16, (rows, errors)
     assert rows[0]["pct"] == 0.0 and rows[1]["pct"] == 51.2 and rows[0]["status"] == "OK", rows[0]
-    assert rows[-1]["pct"] == 102.4 and "ESTOURADO" in rows[-1]["status"], rows[-1]
-    assert "Total central+14" in table(rows)
+    game=[r for r in rows if r["repo"].endswith("dragonfly-game")][0]
+    assert game["pct"] == 102.4 and "ESTOURADO" in game["status"], game
+    assert "Total central+14+resolvedor" in table(rows)
     print("self-test OK: 16 repos, % e estados conferidos")
     return 0
 
