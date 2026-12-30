@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-30 02:29:55 -03",
+  "gerado_em": "2026-12-30 02:43:53 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 26431,
+    "catalogo_total": 26434,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,19 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 20222
+    "restantes": 20200
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 20222",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 20200",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "adaptive-optics-correction-residual-in-ground-telescopes-under-jet-stream-turbulence-layers",
-      "title": "Adaptive optics correction residual in ground telescopes under jet stream turbulence layers",
+      "slug": "cat-qubit-bit-error-suppression-in-driven-superconducting-resonators-with-engineered-dissipation",
+      "title": "Cat qubit bit error suppression in driven superconducting resonators with engineered dissipation",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/adaptive-optics-correction-residual-in-ground-telescopes-under-jet-stream-turbulence-layers/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/cat-qubit-bit-error-suppression-in-driven-superconducting-resonators-with-engineered-dissipation/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -38,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "aspergillus-conidiophore-heads-releasing-airborne-spore-chains",
-      "title": "Aspergillus conidiophore heads releasing airborne spore chains",
+      "slug": "radiolarian-silica-skeletons-sinking-carbon-toward-ocean-depths",
+      "title": "Radiolarian silica skeletons sinking carbon toward ocean depths",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/aspergillus-conidiophore-heads-releasing-airborne-spore-chains/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/radiolarian-silica-skeletons-sinking-carbon-toward-ocean-depths/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -53,10 +53,10 @@
       "erros": []
     },
     {
-      "slug": "photonic-lantern-mode-conversion-loss-in-multimode-astronomy-spectrograph-feeds",
-      "title": "Photonic lantern mode conversion loss in multimode astronomy spectrograph feeds",
+      "slug": "transmon-qubit-charge-dispersion-suppression-in-tantalum-capacitor-pads-with-surface-treatment",
+      "title": "Transmon qubit charge dispersion suppression in tantalum capacitor pads with surface treatment",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/photonic-lantern-mode-conversion-loss-in-multimode-astronomy-spectrograph-feeds/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/transmon-qubit-charge-dispersion-suppression-in-tantalum-capacitor-pads-with-surface-treatment/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -68,10 +68,10 @@
       "erros": []
     },
     {
-      "slug": "pilobolus-sporangium-cannon-aiming-toward-brightest-light-gaps",
-      "title": "Pilobolus sporangium cannon aiming toward brightest light gaps",
+      "slug": "siphonophore-zooid-colonies-dividing-labour-among-specialised-polyps",
+      "title": "Siphonophore zooid colonies dividing labour among specialised polyps",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/pilobolus-sporangium-cannon-aiming-toward-brightest-light-gaps/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/siphonophore-zooid-colonies-dividing-labour-among-specialised-polyps/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -83,10 +83,25 @@
       "erros": []
     },
     {
-      "slug": "raman-gain-saturation-in-silicon-waveguides-under-two-photon-absorption-heating",
-      "title": "Raman gain saturation in silicon waveguides under two photon absorption heating",
+      "slug": "box-jelly-rhopalia-lens-eyes-guiding-swims-around-roots",
+      "title": "Box jelly rhopalia lens eyes guiding swims around roots",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/box-jelly-rhopalia-lens-eyes-guiding-swims-around-roots/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "excitonic-pairing-gap-scale-in-titanium-diselenide-crystals-under-copper-intercalation",
+      "title": "Excitonic pairing gap scale in titanium diselenide crystals under copper intercalation",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/raman-gain-saturation-in-silicon-waveguides-under-two-photon-absorption-heating/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/excitonic-pairing-gap-scale-in-titanium-diselenide-crystals-under-copper-intercalation/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -98,10 +113,25 @@
       "erros": []
     },
     {
-      "slug": "optical-trap-spring-constant-calibration-in-viscoelastic-media-using-power-spectral-analysis",
-      "title": "Optical trap spring constant calibration in viscoelastic media using power spectral analysis",
+      "slug": "turritopsis-medusa-reverting-toward-polyp-stage-after-injury",
+      "title": "Turritopsis medusa reverting toward polyp stage after injury",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/turritopsis-medusa-reverting-toward-polyp-stage-after-injury/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "phonon-angular-momentum-splitting-in-chiral-tellurium-crystals-under-circular-raman-excitation",
+      "title": "Phonon angular momentum splitting in chiral tellurium crystals under circular Raman excitation",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/optical-trap-spring-constant-calibration-in-viscoelastic-media-using-power-spectral-analysis/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/phonon-angular-momentum-splitting-in-chiral-tellurium-crystals-under-circular-raman-excitation/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -113,10 +143,10 @@
       "erros": []
     },
     {
-      "slug": "cycad-coralloid-roots-harbouring-nitrogen-sharing-cyanobacteria",
-      "title": "Cycad coralloid roots harbouring nitrogen sharing cyanobacteria",
+      "slug": "wood-frog-glucose-loading-tissues-ahead-of-winter-ice",
+      "title": "Wood frog glucose loading tissues ahead of winter ice",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/cycad-coralloid-roots-harbouring-nitrogen-sharing-cyanobacteria/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/wood-frog-glucose-loading-tissues-ahead-of-winter-ice/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -128,10 +158,10 @@
       "erros": []
     },
     {
-      "slug": "hyperspectral-imaging-resolution-in-coded-aperture-cameras-with-compressed-sensing-reconstruction",
-      "title": "Hyperspectral imaging resolution in coded aperture cameras with compressed sensing reconstruction",
+      "slug": "charge-order-wavevector-selection-in-nickelate-layers-under-compressive-epitaxial-strain",
+      "title": "Charge order wavevector selection in nickelate layers under compressive epitaxial strain",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/hyperspectral-imaging-resolution-in-coded-aperture-cameras-with-compressed-sensing-reconstruction/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/charge-order-wavevector-selection-in-nickelate-layers-under-compressive-epitaxial-strain/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -143,10 +173,40 @@
       "erros": []
     },
     {
-      "slug": "laser-linewidth-rebroadening-in-external-cavity-diodes-under-acoustic-vibration-isolation",
-      "title": "Laser linewidth rebroadening in external cavity diodes under acoustic vibration isolation",
+      "slug": "scaly-foot-snail-iron-armour-around-hydrothermal-vents",
+      "title": "Scaly foot snail iron armour around hydrothermal vents",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/scaly-foot-snail-iron-armour-around-hydrothermal-vents/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "barreleye-transparent-dome-housing-tubular-upward-eyes",
+      "title": "Barreleye transparent dome housing tubular upward eyes",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/barreleye-transparent-dome-housing-tubular-upward-eyes/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "quantum-spin-hall-edge-conductance-in-tungsten-ditelluride-monolayers-at-charge-neutrality",
+      "title": "Quantum spin Hall edge conductance in tungsten ditelluride monolayers at charge neutrality",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/laser-linewidth-rebroadening-in-external-cavity-diodes-under-acoustic-vibration-isolation/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/quantum-spin-hall-edge-conductance-in-tungsten-ditelluride-monolayers-at-charge-neutrality/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -158,10 +218,10 @@
       "erros": []
     },
     {
-      "slug": "bristlecone-pine-sectorial-growth-sustaining-ancient-crowns",
-      "title": "Bristlecone pine sectorial growth sustaining ancient crowns",
+      "slug": "myctophid-lantern-organs-matching-downwelling-ocean-light",
+      "title": "Myctophid lantern organs matching downwelling ocean light",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/bristlecone-pine-sectorial-growth-sustaining-ancient-crowns/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/myctophid-lantern-organs-matching-downwelling-ocean-light/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -173,40 +233,10 @@
       "erros": []
     },
     {
-      "slug": "jewel-wasp-stings-steering-cockroach-hosts-toward-burrows",
-      "title": "Jewel wasp stings steering cockroach hosts toward burrows",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/jewel-wasp-stings-steering-cockroach-hosts-toward-burrows/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "scorpion-pectine-combs-sampling-substrate-chemicals-during-walking",
-      "title": "Scorpion pectine combs sampling substrate chemicals during walking",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/scorpion-pectine-combs-sampling-substrate-chemicals-during-walking/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "atom-array-vacancy-repair-yield-in-rubidium-tweezer-traps-with-reservoir-reloading",
-      "title": "Atom array vacancy repair yield in rubidium tweezer traps with reservoir reloading",
+      "slug": "magnon-decay-linewidth-in-chromium-triiodide-monolayers-under-gate-controlled-doping",
+      "title": "Magnon decay linewidth in chromium triiodide monolayers under gate controlled doping",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/atom-array-vacancy-repair-yield-in-rubidium-tweezer-traps-with-reservoir-reloading/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/magnon-decay-linewidth-in-chromium-triiodide-monolayers-under-gate-controlled-doping/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -218,10 +248,10 @@
       "erros": []
     },
     {
-      "slug": "harvestman-scent-glands-and-leg-loss-under-predator-grasp",
-      "title": "Harvestman scent glands and leg loss under predator grasp",
+      "slug": "arachnocampa-glowworm-snares-glowing-inside-cave-ceilings",
+      "title": "Arachnocampa glowworm snares glowing inside cave ceilings",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/harvestman-scent-glands-and-leg-loss-under-predator-grasp/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/arachnocampa-glowworm-snares-glowing-inside-cave-ceilings/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -233,10 +263,10 @@
       "erros": []
     },
     {
-      "slug": "quantum-sensor-bandwidth-in-nitrogen-vacancy-ensembles-under-dressed-state-control",
-      "title": "Quantum sensor bandwidth in nitrogen vacancy ensembles under dressed state control",
+      "slug": "orbital-selective-mott-crossover-in-strained-ruthenium-oxide-layers-on-titanate-substrates",
+      "title": "Orbital selective Mott crossover in strained ruthenium oxide layers on titanate substrates",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/quantum-sensor-bandwidth-in-nitrogen-vacancy-ensembles-under-dressed-state-control/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/orbital-selective-mott-crossover-in-strained-ruthenium-oxide-layers-on-titanate-substrates/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -248,10 +278,10 @@
       "erros": []
     },
     {
-      "slug": "bolas-spider-pheromone-lure-attracting-male-moth-prey",
-      "title": "Bolas spider pheromone lure attracting male moth prey",
+      "slug": "star-nosed-mole-eimer-organs-mapping-touch-at-speed",
+      "title": "Star nosed mole Eimer organs mapping touch at speed",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/bolas-spider-pheromone-lure-attracting-male-moth-prey/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/star-nosed-mole-eimer-organs-mapping-touch-at-speed/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -263,10 +293,10 @@
       "erros": []
     },
     {
-      "slug": "webspinner-silk-glands-inside-foreleg-segments-weaving-galleries",
-      "title": "Webspinner silk glands inside foreleg segments weaving galleries",
+      "slug": "mudskipper-skin-breathing-and-raised-eyes-on-tidal-mud",
+      "title": "Mudskipper skin breathing and raised eyes on tidal mud",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/webspinner-silk-glands-inside-foreleg-segments-weaving-galleries/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/mudskipper-skin-breathing-and-raised-eyes-on-tidal-mud/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -278,10 +308,10 @@
       "erros": []
     },
     {
-      "slug": "photon-blockade-strength-in-coupled-microring-resonators-with-thermo-optic-tuning",
-      "title": "Photon blockade strength in coupled microring resonators with thermo optic tuning",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/photon-blockade-strength-in-coupled-microring-resonators-with-thermo-optic-tuning/",
+      "slug": "brussels-sugar-convention-1902-bounties-international-commission",
+      "title": "Sweetening Free Trade by Treaty: The Brussels Sugar Convention of 1902",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/brussels-sugar-convention-1902-bounties-international-commission/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -293,10 +323,10 @@
       "erros": []
     },
     {
-      "slug": "silicon-spin-qubit-valley-splitting-in-germanium-heterostructure-quantum-wells",
-      "title": "Silicon spin qubit valley splitting in germanium heterostructure quantum wells",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/silicon-spin-qubit-valley-splitting-in-germanium-heterostructure-quantum-wells/",
+      "slug": "phylloxera-convention-berne-1881-vineyard-plant-protection",
+      "title": "A Louse Crosses Borders: The Berne Phylloxera Convention and Plant Protection",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/phylloxera-convention-berne-1881-vineyard-plant-protection/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,10 +338,10 @@
       "erros": []
     },
     {
-      "slug": "vorticella-stalk-contraction-coiling-within-milliseconds-under-touch",
-      "title": "Vorticella stalk contraction coiling within milliseconds under touch",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/vorticella-stalk-contraction-coiling-within-milliseconds-under-touch/",
+      "slug": "bering-sea-fur-seal-arbitration-paris-1893-conservation",
+      "title": "Seals, Sovereignty and Science: The Bering Sea Fur Seal Arbitration, 1893",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/bering-sea-fur-seal-arbitration-paris-1893-conservation/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,10 +353,10 @@
       "erros": []
     },
     {
-      "slug": "diamond-spin-echo-coherence-in-isotopically-enriched-carbon-hosts-under-dynamical-decoupling",
-      "title": "Diamond spin echo coherence in isotopically enriched carbon hosts under dynamical decoupling",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/diamond-spin-echo-coherence-in-isotopically-enriched-carbon-hosts-under-dynamical-decoupling/",
+      "slug": "north-sea-fisheries-convention-1882-hague-policing-trawlers",
+      "title": "Policing Trawlers Beyond the Shore: The North Sea Fisheries Convention, 1882",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/north-sea-fisheries-convention-1882-hague-policing-trawlers/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,10 +368,10 @@
       "erros": []
     },
     {
-      "slug": "stentor-cortical-stripes-regenerating-pattern-after-cell-cutting",
-      "title": "Stentor cortical stripes regenerating pattern after cell cutting",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/stentor-cortical-stripes-regenerating-pattern-after-cell-cutting/",
+      "slug": "clayton-bulwer-treaty-1850-central-america-canal-rivalry",
+      "title": "Neither Empire Alone: The Clayton-Bulwer Treaty and Canal Rivalry, 1850-1901",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/clayton-bulwer-treaty-1850-central-america-canal-rivalry/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,40 +383,10 @@
       "erros": []
     },
     {
-      "slug": "paramecium-trichocyst-discharge-repelling-attacking-predators-nearby",
-      "title": "Paramecium trichocyst discharge repelling attacking predators nearby",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/paramecium-trichocyst-discharge-repelling-attacking-predators-nearby/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "gottesman-kitaev-preskill-state-preparation-success-in-trapped-ion-motional-modes",
-      "title": "Gottesman Kitaev Preskill state preparation success in trapped ion motional modes",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/gottesman-kitaev-preskill-state-preparation-success-in-trapped-ion-motional-modes/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "foraminifera-chambered-tests-housing-algal-symbionts-inside",
-      "title": "Foraminifera chambered tests housing algal symbionts inside",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/foraminifera-chambered-tests-housing-algal-symbionts-inside/",
+      "slug": "oregon-treaty-1846-forty-ninth-parallel-pacific-northwest",
+      "title": "Fifty-Four Forty or Fight, Then Compromise: The Oregon Treaty of 1846",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/oregon-treaty-1846-forty-ninth-parallel-pacific-northwest/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
