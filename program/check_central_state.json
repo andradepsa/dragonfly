@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 26366,
+  "catalog_total": 26373,
   "checked_total": 24472,
-  "failed": 18401,
-  "passed": 6071,
-  "remaining_never_checked": 1894,
-  "updated_at": "2026-12-30T03:15:25Z"
+  "failed": 18376,
+  "passed": 6096,
+  "remaining_never_checked": 1901,
+  "updated_at": "2026-12-30T03:28:31Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -707,15 +707,12 @@
   },
   "a-city-going-blind-ward-by-ward-behind-quarantine-walls": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/a-city-going-blind-ward-by-ward-behind-quarantine-walls/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T03:28:31Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/a-city-going-blind-ward-by-ward-behind-quarantine-walls/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/a-city-going-blind-ward-by-ward-behind-quarantine-walls/"
-   ],
+   "errors": [],
    "fingerprint": "e1af9af7580eb920",
    "published_at": "2026-12-24T01:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A city going blind ward by ward behind quarantine walls"
   },
   "a-city-struck-by-white-blindness-in-a-novel-by-jose-saramago": {
@@ -6240,15 +6237,12 @@
   },
   "acrylic-pressure-sensitive-adhesive-tack-from-butyl-acrylate-copolymers": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/acrylic-pressure-sensitive-adhesive-tack-from-butyl-acrylate-copolymers/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T03:28:31Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/acrylic-pressure-sensitive-adhesive-tack-from-butyl-acrylate-copolymers/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/acrylic-pressure-sensitive-adhesive-tack-from-butyl-acrylate-copolymers/"
-   ],
+   "errors": [],
    "fingerprint": "233dc2fc0a710907",
    "published_at": "2026-12-24T01:26:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Acrylic pressure sensitive adhesive tack from butyl acrylate copolymers"
   },
   "act-up-aids-activism-treatment-access-1987-1996": {
@@ -22022,15 +22016,12 @@
   },
   "as-if-the-sea-were-glass-in-similes-used-by-harbour-weather-presenters": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/as-if-the-sea-were-glass-in-similes-used-by-harbour-weather-presenters/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T03:28:31Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/as-if-the-sea-were-glass-in-similes-used-by-harbour-weather-presenters/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/as-if-the-sea-were-glass-in-similes-used-by-harbour-weather-presenters/"
-   ],
+   "errors": [],
    "fingerprint": "220cc8985758ed16",
    "published_at": "2026-12-24T01:26:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "As if the sea were glass in similes used by harbour weather presenters"
   },
   "as-ordens-and-the-formal-welcome-that-places-help-on-standby": {
@@ -40756,15 +40747,12 @@
   },
   "borosilicate-glass-melting-and-boron-volatilisation-in-oxy-fuel-furnaces": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/borosilicate-glass-melting-and-boron-volatilisation-in-oxy-fuel-furnaces/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T03:28:31Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/borosilicate-glass-melting-and-boron-volatilisation-in-oxy-fuel-furnaces/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/borosilicate-glass-melting-and-boron-volatilisation-in-oxy-fuel-furnaces/"
-   ],
+   "errors": [],
    "fingerprint": "bc7696b1ef73b02c",
    "published_at": "2026-12-24T01:33:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Borosilicate glass melting and boron volatilisation in oxy fuel furnaces"
   },
   "borosilicate-soda-lime-glass-thermal-shock-chemistry-review": {
@@ -46303,15 +46291,12 @@
   },
   "butyl-rubber-vulcanisation-with-sulfur-accelerators-in-inner-tube-compounds": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/butyl-rubber-vulcanisation-with-sulfur-accelerators-in-inner-tube-compounds/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T03:28:31Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/butyl-rubber-vulcanisation-with-sulfur-accelerators-in-inner-tube-compounds/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/butyl-rubber-vulcanisation-with-sulfur-accelerators-in-inner-tube-compounds/"
-   ],
+   "errors": [],
    "fingerprint": "1d364b23a7f5933d",
    "published_at": "2026-12-24T01:24:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Butyl rubber vulcanisation with sulfur accelerators in inner tube compounds"
   },
   "buy-max-bulk-purchase-geometric-series-idle-clicker-design": {
@@ -54388,15 +54373,12 @@
   },
   "cellulose-nanocrystal-reinforcement-inside-polylactic-acid-composite-sheets": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/cellulose-nanocrystal-reinforcement-inside-polylactic-acid-composite-sheets/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T03:28:31Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/cellulose-nanocrystal-reinforcement-inside-polylactic-acid-composite-sheets/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/cellulose-nanocrystal-reinforcement-inside-polylactic-acid-composite-sheets/"
-   ],
+   "errors": [],
    "fingerprint": "ab0df84c15436ccb",
    "published_at": "2026-12-24T01:27:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cellulose nanocrystal reinforcement inside polylactic acid composite sheets"
   },
   "cellulose-nanocrystal-sulphuric-acid-hydrolysis-surface-charge": {
@@ -61957,15 +61939,12 @@
   },
   "clara-writing-notebooks-that-outlast-a-military-coup": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/clara-writing-notebooks-that-outlast-a-military-coup/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T03:28:31Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/clara-writing-notebooks-that-outlast-a-military-coup/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/clara-writing-notebooks-that-outlast-a-military-coup/"
-   ],
+   "errors": [],
    "fingerprint": "944a6bd89d52c24b",
    "published_at": "2026-12-24T01:35:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Clara writing notebooks that outlast a military coup"
   },
   "clarice-cidade-sitiada-lucrecia-horses-city": {
@@ -86273,15 +86252,12 @@
   },
   "despite-the-rain-and-in-spite-of-delays-in-grant-applications-for-a-village-hall": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/despite-the-rain-and-in-spite-of-delays-in-grant-applications-for-a-village-hall/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T03:28:31Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/despite-the-rain-and-in-spite-of-delays-in-grant-applications-for-a-village-hall/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/despite-the-rain-and-in-spite-of-delays-in-grant-applications-for-a-village-hall/"
-   ],
+   "errors": [],
    "fingerprint": "d537978f69bb72ce",
    "published_at": "2026-12-24T01:24:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Despite the rain and in spite of delays in grant applications for a village hall"
   },
   "dess-martin-periodinane-oxidation-of-secondary-alcohol-toward-ketone-product": {
@@ -104668,15 +104644,12 @@
   },
   "esperanza-counting-windows-she-will-one-day-own-on-mango-street": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/esperanza-counting-windows-she-will-one-day-own-on-mango-street/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T03:28:31Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/esperanza-counting-windows-she-will-one-day-own-on-mango-street/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/esperanza-counting-windows-she-will-one-day-own-on-mango-street/"
-   ],
+   "errors": [],
    "fingerprint": "a6c8dfdc6ede6da9",
    "published_at": "2026-12-24T01:31:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Esperanza counting windows she will one day own on Mango Street"
   },
   "esperanza-rising-roses-dust-migration": {
@@ -129062,15 +129035,12 @@
   },
   "graphene-oxide-reduction-with-ascorbic-acid-toward-conductive-ink-pastes": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/graphene-oxide-reduction-with-ascorbic-acid-toward-conductive-ink-pastes/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T03:28:31Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/graphene-oxide-reduction-with-ascorbic-acid-toward-conductive-ink-pastes/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/graphene-oxide-reduction-with-ascorbic-acid-toward-conductive-ink-pastes/"
-   ],
+   "errors": [],
    "fingerprint": "657814b883ad5120",
    "published_at": "2026-12-24T01:32:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Graphene oxide reduction with ascorbic acid toward conductive ink pastes"
   },
   "graphene-transistor-electronic-properties": {
@@ -134119,15 +134089,12 @@
   },
   "hans-castorp-staying-seven-years-above-a-sanatorium-valley": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/hans-castorp-staying-seven-years-above-a-sanatorium-valley/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T03:28:31Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/hans-castorp-staying-seven-years-above-a-sanatorium-valley/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/hans-castorp-staying-seven-years-above-a-sanatorium-valley/"
-   ],
+   "errors": [],
    "fingerprint": "bfe80ada01d02577",
    "published_at": "2026-12-24T01:33:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Hans Castorp staying seven years above a sanatorium valley"
   },
   "hanseatic-herring-barrels-stacked-in-bergen-wharf-warehouses": {
@@ -143261,15 +143228,12 @@
   },
   "hydrothermal-synthesis-of-hydroxyapatite-powder-toward-bone-graft-granules": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/hydrothermal-synthesis-of-hydroxyapatite-powder-toward-bone-graft-granules/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T03:28:31Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/hydrothermal-synthesis-of-hydroxyapatite-powder-toward-bone-graft-granules/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/hydrothermal-synthesis-of-hydroxyapatite-powder-toward-bone-graft-granules/"
-   ],
+   "errors": [],
    "fingerprint": "a85c1e71c90afaa5",
    "published_at": "2026-12-24T01:29:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Hydrothermal synthesis of hydroxyapatite powder toward bone graft granules"
   },
   "hydrothermal-vent-chemosynthesis-tube-worm-symbiosis": {
@@ -145199,15 +145163,12 @@
   },
   "in-case-the-river-rises-in-precaution-clauses-on-a-camping-checklist": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/in-case-the-river-rises-in-precaution-clauses-on-a-camping-checklist/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T03:28:31Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/in-case-the-river-rises-in-precaution-clauses-on-a-camping-checklist/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/in-case-the-river-rises-in-precaution-clauses-on-a-camping-checklist/"
-   ],
+   "errors": [],
    "fingerprint": "0ff2f4090edac08f",
    "published_at": "2026-12-24T01:25:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "In case the river rises in precaution clauses on a camping checklist"
   },
   "in-case-versus-if-precaution-conditional-english-grammar": {
@@ -163178,15 +163139,12 @@
   },
   "lime-calcination-in-rotary-kilns-toward-reactive-quicklime-quality": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/lime-calcination-in-rotary-kilns-toward-reactive-quicklime-quality/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T03:28:31Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/lime-calcination-in-rotary-kilns-toward-reactive-quicklime-quality/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/lime-calcination-in-rotary-kilns-toward-reactive-quicklime-quality/"
-   ],
+   "errors": [],
    "fingerprint": "65516a1ef70d4b58",
    "published_at": "2026-12-24T01:34:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Lime calcination in rotary kilns toward reactive quicklime quality"
   },
   "lime-kiln-ring-formation-from-alkali-sulphate-condensation-in-refractory-zones": {
@@ -168025,15 +167983,12 @@
   },
   "magnesium-hydroxide-precipitation-from-seawater-bitterns-toward-refractory-magnesia": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/magnesium-hydroxide-precipitation-from-seawater-bitterns-toward-refractory-magnesia/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T03:28:31Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/magnesium-hydroxide-precipitation-from-seawater-bitterns-toward-refractory-magnesia/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/magnesium-hydroxide-precipitation-from-seawater-bitterns-toward-refractory-magnesia/"
-   ],
+   "errors": [],
    "fingerprint": "355c35869735e69b",
    "published_at": "2026-12-24T01:35:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Magnesium hydroxide precipitation from seawater bitterns toward refractory magnesia"
   },
   "magnesium-loaded-biochar-phosphate-recovery-mg-p-inventory-ph-window-regeneration": {
@@ -173269,15 +173224,12 @@
   },
   "maya-memorizing-poems-behind-the-counter-in-stamps": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/maya-memorizing-poems-behind-the-counter-in-stamps/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T03:28:31Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/maya-memorizing-poems-behind-the-counter-in-stamps/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/maya-memorizing-poems-behind-the-counter-in-stamps/"
-   ],
+   "errors": [],
    "fingerprint": "789d2dd3c23647c6",
    "published_at": "2026-12-24T01:32:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Maya memorizing poems behind the counter in Stamps"
   },
   "maya-stela-quarries-and-limestone-dust-at-copan-workshop-yards": {
@@ -174676,15 +174628,12 @@
   },
   "melamine-resin-tableware-moulding-compound-cure-under-heated-press-cycles": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/melamine-resin-tableware-moulding-compound-cure-under-heated-press-cycles/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T03:28:31Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/melamine-resin-tableware-moulding-compound-cure-under-heated-press-cycles/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/melamine-resin-tableware-moulding-compound-cure-under-heated-press-cycles/"
-   ],
+   "errors": [],
    "fingerprint": "4c49b0a5ecf62a63",
    "published_at": "2026-12-24T01:28:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Melamine resin tableware moulding compound cure under heated press cycles"
   },
   "melamine-tableware-migration-hot-soup-chemistry-review": {
@@ -193487,15 +193436,12 @@
   },
   "on-monday-in-june-and-at-dawn-in-diary-entries-by-a-lighthouse-keeper": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/on-monday-in-june-and-at-dawn-in-diary-entries-by-a-lighthouse-keeper/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T03:28:31Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/on-monday-in-june-and-at-dawn-in-diary-entries-by-a-lighthouse-keeper/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/on-monday-in-june-and-at-dawn-in-diary-entries-by-a-lighthouse-keeper/"
-   ],
+   "errors": [],
    "fingerprint": "c29ef2e07e9fdb2f",
    "published_at": "2026-12-24T01:23:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "On Monday in June and at dawn in diary entries by a lighthouse keeper"
   },
   "onde-and-aonde-in-directions-to-a-rural-chapel-at-a-road-junction": {
@@ -203654,15 +203600,12 @@
   },
   "perovskite-solar-absorber-crystallisation-from-lead-iodide-precursor-inks": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/perovskite-solar-absorber-crystallisation-from-lead-iodide-precursor-inks/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T03:28:31Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/perovskite-solar-absorber-crystallisation-from-lead-iodide-precursor-inks/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/perovskite-solar-absorber-crystallisation-from-lead-iodide-precursor-inks/"
-   ],
+   "errors": [],
    "fingerprint": "635b8dfcd4e51a3a",
    "published_at": "2026-12-24T01:31:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Perovskite solar absorber crystallisation from lead iodide precursor inks"
   },
   "perovskite-solar-cell-efficiency-stability": {
@@ -211730,15 +211673,12 @@
   },
   "polyvinyl-chloride-heat-stabilisation-with-calcium-zinc-stearate-packages": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/polyvinyl-chloride-heat-stabilisation-with-calcium-zinc-stearate-packages/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T03:28:31Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/polyvinyl-chloride-heat-stabilisation-with-calcium-zinc-stearate-packages/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/polyvinyl-chloride-heat-stabilisation-with-calcium-zinc-stearate-packages/"
-   ],
+   "errors": [],
    "fingerprint": "19c39881fd938e18",
    "published_at": "2026-12-24T01:25:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Polyvinyl chloride heat stabilisation with calcium zinc stearate packages"
   },
   "pombaline-expulsion-jesuits-missions-brazil-1750-1777": {
@@ -217782,15 +217722,12 @@
   },
   "provided-that-the-hall-stays-dry-in-conditions-written-into-rental-agreements": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/provided-that-the-hall-stays-dry-in-conditions-written-into-rental-agreements/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T03:28:31Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/provided-that-the-hall-stays-dry-in-conditions-written-into-rental-agreements/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/provided-that-the-hall-stays-dry-in-conditions-written-into-rental-agreements/"
-   ],
+   "errors": [],
    "fingerprint": "a069e442adb56df9",
    "published_at": "2026-12-24T01:27:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Provided that the hall stays dry in conditions written into rental agreements"
   },
   "providing-drinking-and-bathing-water-for-garden-birds-safely": {
@@ -254688,15 +254625,12 @@
   },
   "sol-gel-silica-coating-transparency-on-solar-cover-glass-panes": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/sol-gel-silica-coating-transparency-on-solar-cover-glass-panes/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T03:28:31Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/sol-gel-silica-coating-transparency-on-solar-cover-glass-panes/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/sol-gel-silica-coating-transparency-on-solar-cover-glass-panes/"
-   ],
+   "errors": [],
    "fingerprint": "ffda4c286ddcf850",
    "published_at": "2026-12-24T01:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sol gel silica coating transparency on solar cover glass panes"
   },
   "solar-array-battery-eclipse-power-rationing-space-station-management-game-design": {
@@ -271328,15 +271262,12 @@
   },
   "tereza-arriving-with-a-suitcase-at-the-door-of-tomas": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/tereza-arriving-with-a-suitcase-at-the-door-of-tomas/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T03:28:31Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/tereza-arriving-with-a-suitcase-at-the-door-of-tomas/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/tereza-arriving-with-a-suitcase-at-the-door-of-tomas/"
-   ],
+   "errors": [],
    "fingerprint": "36e7afc6801ed994",
    "published_at": "2026-12-24T01:34:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Tereza arriving with a suitcase at the door of Tomas"
   },
   "teria-feito-and-counterfactual-worlds-built-after-se-clauses": {
@@ -294332,15 +294263,12 @@
   },
   "what-i-need-is-a-quieter-room-in-pseudo-clefts-from-tenants-seeking-transfers": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/what-i-need-is-a-quieter-room-in-pseudo-clefts-from-tenants-seeking-transfers/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T03:28:31Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/what-i-need-is-a-quieter-room-in-pseudo-clefts-from-tenants-seeking-transfers/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/what-i-need-is-a-quieter-room-in-pseudo-clefts-from-tenants-seeking-transfers/"
-   ],
+   "errors": [],
    "fingerprint": "48f6b5f85ca7555b",
    "published_at": "2026-12-24T01:28:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "What I need is a quieter room in pseudo clefts from tenants seeking transfers"
   },
   "what-makes-negative-claims-true-totality-facts-and-grounding-claims-about-what-is-missing": {
@@ -294551,15 +294479,12 @@
   },
   "whether-or-if-after-ask-in-reported-questions-at-a-border-interview-desk": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/whether-or-if-after-ask-in-reported-questions-at-a-border-interview-desk/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T03:28:31Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/whether-or-if-after-ask-in-reported-questions-at-a-border-interview-desk/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/whether-or-if-after-ask-in-reported-questions-at-a-border-interview-desk/"
-   ],
+   "errors": [],
    "fingerprint": "56c98b365c0aa741",
    "published_at": "2026-12-24T01:29:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Whether or if after ask in reported questions at a border interview desk"
   },
   "whey-protein-hydrolysis-bitterness-peptide-release-control": {
