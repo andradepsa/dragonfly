@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 26547,
+  "catalog_total": 26550,
   "checked_total": 24472,
-  "failed": 17876,
-  "passed": 6596,
-  "remaining_never_checked": 2075,
-  "updated_at": "2026-12-30T10:19:49Z"
+  "failed": 17851,
+  "passed": 6621,
+  "remaining_never_checked": 2078,
+  "updated_at": "2026-12-30T10:32:34Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -15233,15 +15233,12 @@
   },
   "andean-cinchona-quinine-factories-java-plantations-1630-1890": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/andean-cinchona-quinine-factories-java-plantations-1630-1890/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T10:32:34Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/andean-cinchona-quinine-factories-java-plantations-1630-1890/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/andean-cinchona-quinine-factories-java-plantations-1630-1890/"
-   ],
+   "errors": [],
    "fingerprint": "6577a6bfb6ae06b8",
    "published_at": "2026-12-23T19:51:06Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bark, Fever and Empire: Andean Cinchona, Quinine Factories and Java Plantations, 1630-1890"
   },
   "andean-condor-thermal-soaring-carrion-and-lead-poisoning": {
@@ -19319,15 +19316,12 @@
   },
   "approximate-quantile-sketches-for-bus-journey-times-stored-by-transport-authorities": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/approximate-quantile-sketches-for-bus-journey-times-stored-by-transport-authorities/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T10:32:34Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/approximate-quantile-sketches-for-bus-journey-times-stored-by-transport-authorities/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/approximate-quantile-sketches-for-bus-journey-times-stored-by-transport-authorities/"
-   ],
+   "errors": [],
    "fingerprint": "956782e6a5455cb1",
    "published_at": "2026-12-23T19:48:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Approximate quantile sketches for bus journey times stored by transport authorities"
   },
   "approximation-algorithms-ratio-guarantees": {
@@ -22671,15 +22665,12 @@
   },
   "assam-tea-plantations-migrant-labour-contracts-1839-1900": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/assam-tea-plantations-migrant-labour-contracts-1839-1900/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T10:32:34Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/assam-tea-plantations-migrant-labour-contracts-1839-1900/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/assam-tea-plantations-migrant-labour-contracts-1839-1900/"
-   ],
+   "errors": [],
    "fingerprint": "3d34496f7a7cbcfc",
    "published_at": "2026-12-23T19:51:33Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Garden Lines and Coolie Contracts: Assam Tea Plantations and Migrant Labour, 1839-1900"
   },
   "assassin-bug-corpse-backpacks-masking-scent-from-spiders": {
@@ -33259,15 +33250,12 @@
   },
   "bengal-indigo-planters-peasant-contracts-revolt-1770-1860": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/bengal-indigo-planters-peasant-contracts-revolt-1770-1860/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T10:32:34Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/bengal-indigo-planters-peasant-contracts-revolt-1770-1860/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/bengal-indigo-planters-peasant-contracts-revolt-1770-1860/"
-   ],
+   "errors": [],
    "fingerprint": "7db254b270a264b5",
    "published_at": "2026-12-23T19:49:30Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Blue Dye and Debt: Bengal Indigo Planters, Peasant Contracts and Revolt, 1770-1860"
   },
   "bengal-tiger-prey-density-and-mangrove-swimming": {
@@ -35154,15 +35142,12 @@
   },
   "billboard-copywriters-english-six-word-headlines-roadside-reading-brand-recall": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/billboard-copywriters-english-six-word-headlines-roadside-reading-brand-recall/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T10:32:34Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/billboard-copywriters-english-six-word-headlines-roadside-reading-brand-recall/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/billboard-copywriters-english-six-word-headlines-roadside-reading-brand-recall/"
-   ],
+   "errors": [],
    "fingerprint": "2bcf420691a63029",
    "published_at": "2026-12-23T19:46:14Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Billboard Copywriters in English: Six-Word Headlines, Roadside Reading and Brand Recall"
   },
   "billboards-inside-worlds-ingame-advertising-brand-play": {
@@ -42007,15 +41992,12 @@
   },
   "brand-consultants-english-naming-workshops-tone-of-voice-identity-guidelines": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/brand-consultants-english-naming-workshops-tone-of-voice-identity-guidelines/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T10:32:34Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/brand-consultants-english-naming-workshops-tone-of-voice-identity-guidelines/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/brand-consultants-english-naming-workshops-tone-of-voice-identity-guidelines/"
-   ],
+   "errors": [],
    "fingerprint": "719f5e162154f688",
    "published_at": "2026-12-23T19:47:34Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Brand Consultants in English: Naming Workshops, Tone of Voice and Identity Guidelines"
   },
   "brand-slogan-wordplay-english-puns-memory-trademark-risk": {
@@ -55256,15 +55238,12 @@
   },
   "ceylon-pearl-fisheries-oyster-banks-divers-revenue-1800-1900": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/ceylon-pearl-fisheries-oyster-banks-divers-revenue-1800-1900/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T10:32:34Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/ceylon-pearl-fisheries-oyster-banks-divers-revenue-1800-1900/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/ceylon-pearl-fisheries-oyster-banks-divers-revenue-1800-1900/"
-   ],
+   "errors": [],
    "fingerprint": "f9aa376ee93e5e1c",
    "published_at": "2026-12-23T19:53:54Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Divers over the Paars: Ceylon Pearl Fisheries, Oyster Banks and Colonial Revenue, 1800-1900"
   },
   "cftr-chloride-channel-gating-airway-surface-liquid": {
@@ -73776,15 +73755,12 @@
   },
   "coopers-tanoeiros-barrels-casks-brazilian-ports-1800-1960": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/coopers-tanoeiros-barrels-casks-brazilian-ports-1800-1960/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T10:32:34Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/coopers-tanoeiros-barrels-casks-brazilian-ports-1800-1960/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/coopers-tanoeiros-barrels-casks-brazilian-ports-1800-1960/"
-   ],
+   "errors": [],
    "fingerprint": "2811423cf6986ed1",
    "published_at": "2026-12-23T19:55:50Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Hoops, Staves and Salt Air: Coopers, Tanoeiros and Barrels in Brazilian Ports, 1800-1960"
   },
   "coordinate-geometry-gradients-intercepts-distance-midpoints-lines": {
@@ -77543,15 +77519,12 @@
   },
   "crisis-communicators-english-holding-statements-rumour-control-stakeholder-updates": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/crisis-communicators-english-holding-statements-rumour-control-stakeholder-updates/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T10:32:34Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/crisis-communicators-english-holding-statements-rumour-control-stakeholder-updates/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/crisis-communicators-english-holding-statements-rumour-control-stakeholder-updates/"
-   ],
+   "errors": [],
    "fingerprint": "6962a0f04250149e",
    "published_at": "2026-12-23T19:46:44Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Crisis Communicators in English: Holding Statements, Rumour Control and Stakeholder Updates"
   },
   "crisis-helpline-opening-script-portuguese": {
@@ -87762,15 +87735,12 @@
   },
   "digital-forensics-examiners-english-custody-hashes-expert-reports": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/digital-forensics-examiners-english-custody-hashes-expert-reports/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T10:32:34Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/digital-forensics-examiners-english-custody-hashes-expert-reports/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/digital-forensics-examiners-english-custody-hashes-expert-reports/"
-   ],
+   "errors": [],
    "fingerprint": "2342245e391d2016",
    "published_at": "2026-12-23T19:47:55Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Digital Forensics Examiners in English: Chain of Custody, Image Hashes and Expert Reports"
   },
   "digital-harassment-women-public-voice-cost": {
@@ -90971,15 +90941,12 @@
   },
   "doorstep-canvassers-english-voter-conversations-leaflet-drops-turnout-reminders": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/doorstep-canvassers-english-voter-conversations-leaflet-drops-turnout-reminders/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T10:32:34Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/doorstep-canvassers-english-voter-conversations-leaflet-drops-turnout-reminders/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/doorstep-canvassers-english-voter-conversations-leaflet-drops-turnout-reminders/"
-   ],
+   "errors": [],
    "fingerprint": "749ccb0aa9c12865",
    "published_at": "2026-12-23T19:47:14Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Doorstep Canvassers in English: Voter Conversations, Leaflet Drops and Turnout Reminders"
   },
   "doorstop-wedge-holding-classroom-door-closer": {
@@ -131568,15 +131535,12 @@
   },
   "gutta-percha-collectors-singapore-submarine-cables-1843-1900": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/gutta-percha-collectors-singapore-submarine-cables-1843-1900/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T10:32:34Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/gutta-percha-collectors-singapore-submarine-cables-1843-1900/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/gutta-percha-collectors-singapore-submarine-cables-1843-1900/"
-   ],
+   "errors": [],
    "fingerprint": "c89c13774b579b5d",
    "published_at": "2026-12-23T19:52:28Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Insulating the Oceans: Gutta-Percha Collectors, Singapore Traders and Submarine Cables, 1843-1900"
   },
   "gutter-clearing-quotations-english-downpipes-access": {
@@ -157437,15 +157401,12 @@
   },
   "lapidaries-gem-cutters-minas-gerais-brazil-1800-1970": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/lapidaries-gem-cutters-minas-gerais-brazil-1800-1970/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T10:32:34Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/lapidaries-gem-cutters-minas-gerais-brazil-1800-1970/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/lapidaries-gem-cutters-minas-gerais-brazil-1800-1970/"
-   ],
+   "errors": [],
    "fingerprint": "d2f72fe089c2d061",
    "published_at": "2026-12-23T19:54:53Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cutting Light from Stone: Lapidaries and Gem Cutters in Minas Gerais, Brazil, 1800-1970"
   },
   "lapita-voyagers-pottery-pacific-settlement-1500-bce": {
@@ -163964,15 +163925,12 @@
   },
   "lobbyists-english-policy-briefings-parliamentary-meetings-transparency-registers": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/lobbyists-english-policy-briefings-parliamentary-meetings-transparency-registers/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T10:32:34Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/lobbyists-english-policy-briefings-parliamentary-meetings-transparency-registers/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/lobbyists-english-policy-briefings-parliamentary-meetings-transparency-registers/"
-   ],
+   "errors": [],
    "fingerprint": "29d9ec21e4483a2c",
    "published_at": "2026-12-23T19:47:04Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Lobbyists in English: Policy Briefings, Parliamentary Meetings and Transparency Registers"
   },
   "lobster-diving-jangada-fishers-ceara-export-trade-1955-2000": {
@@ -173003,15 +172961,12 @@
   },
   "media-trainers-english-bridging-techniques-hostile-interviews-message-discipline": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/media-trainers-english-bridging-techniques-hostile-interviews-message-discipline/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T10:32:34Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/media-trainers-english-bridging-techniques-hostile-interviews-message-discipline/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/media-trainers-english-bridging-techniques-hostile-interviews-message-discipline/"
-   ],
+   "errors": [],
    "fingerprint": "fceca4fbe3001f34",
    "published_at": "2026-12-23T19:46:35Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Media Trainers in English: Bridging Techniques, Hostile Interviews and Message Discipline"
   },
   "median-of-three-killer-permutations-introsort-depth-cap-comparisons": {
@@ -190664,15 +190619,12 @@
   },
   "oaxaca-cochineal-repartimiento-credit-dye-markets-1750-1821": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/oaxaca-cochineal-repartimiento-credit-dye-markets-1750-1821/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T10:32:34Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/oaxaca-cochineal-repartimiento-credit-dye-markets-1750-1821/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/oaxaca-cochineal-repartimiento-credit-dye-markets-1750-1821/"
-   ],
+   "errors": [],
    "fingerprint": "85d106b2c34edb26",
    "published_at": "2026-12-23T19:50:06Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Scarlet Insects on Nopal: Oaxaca Cochineal, Repartimiento Credit and Global Dye Markets, 1750-1821"
   },
   "obesity-adipose-endocrine-leptin-resistance": {
@@ -196636,15 +196588,12 @@
   },
   "pacific-sandalwood-rushes-fiji-hawaii-canton-1804-1850": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/pacific-sandalwood-rushes-fiji-hawaii-canton-1804-1850/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T10:32:34Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/pacific-sandalwood-rushes-fiji-hawaii-canton-1804-1850/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/pacific-sandalwood-rushes-fiji-hawaii-canton-1804-1850/"
-   ],
+   "errors": [],
    "fingerprint": "e3c6554336034ee0",
    "published_at": "2026-12-23T19:53:25Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Fragrant Heartwood for Canton: Pacific Sandalwood Rushes in Fiji and Hawaii, 1804-1850"
   },
   "packet-pacing-smoothing-for-remote-music-lessons-over-home-broadband": {
@@ -201584,15 +201533,12 @@
   },
   "penetration-testers-english-scope-rules-severity-retest": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/penetration-testers-english-scope-rules-severity-retest/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T10:32:34Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/penetration-testers-english-scope-rules-severity-retest/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/penetration-testers-english-scope-rules-severity-retest/"
-   ],
+   "errors": [],
    "fingerprint": "03b6486a00c9e857",
    "published_at": "2026-12-23T19:47:45Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Penetration Testers in English: Scope Rules, Finding Severity and Retest Evidence"
   },
   "penguin-flipper-hydrofoil-underwater-flight": {
@@ -203066,15 +203012,12 @@
   },
   "peruvian-guano-exports-state-credit-fertilizer-1840-1879": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/peruvian-guano-exports-state-credit-fertilizer-1840-1879/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T10:32:34Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/peruvian-guano-exports-state-credit-fertilizer-1840-1879/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/peruvian-guano-exports-state-credit-fertilizer-1840-1879/"
-   ],
+   "errors": [],
    "fingerprint": "8d3e95b776216724",
    "published_at": "2026-12-23T19:50:35Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bird Islands and State Credit: Peruvian Guano Exports and Fertilizer Markets, 1840-1879"
   },
   "pesin-theory-and-lyapunov-exponents-along-nonuniformly-hyperbolic-trajectories": {
@@ -204238,15 +204181,12 @@
   },
   "phishing-resistant-recovery-codes-for-community-bank-customers-without-smartphones": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/phishing-resistant-recovery-codes-for-community-bank-customers-without-smartphones/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T10:32:34Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/phishing-resistant-recovery-codes-for-community-bank-customers-without-smartphones/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/phishing-resistant-recovery-codes-for-community-bank-customers-without-smartphones/"
-   ],
+   "errors": [],
    "fingerprint": "0b25c05acf3b30d7",
    "published_at": "2026-12-23T19:51:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Phishing resistant recovery codes for community bank customers without smartphones"
   },
   "phishing-social-engineering-security-education-review": {
@@ -213862,15 +213802,12 @@
   },
   "press-release-writers-english-news-hooks-quotations-embargo-times-journalists": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/press-release-writers-english-news-hooks-quotations-embargo-times-journalists/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T10:32:34Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/press-release-writers-english-news-hooks-quotations-embargo-times-journalists/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/press-release-writers-english-news-hooks-quotations-embargo-times-journalists/"
-   ],
+   "errors": [],
    "fingerprint": "0e7dd32a87544f10",
    "published_at": "2026-12-23T19:46:25Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Press Release Writers in English: News Hooks, Quotations, Embargo Times and Journalists"
   },
   "pressing-cider-apples-in-a-screw-press-during-autumn-harvest": {
@@ -266936,15 +266873,12 @@
   },
   "taiwan-camphor-forests-treaty-ports-monopoly-1850-1895": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/taiwan-camphor-forests-treaty-ports-monopoly-1850-1895/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T10:32:34Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/taiwan-camphor-forests-treaty-ports-monopoly-1850-1895/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/taiwan-camphor-forests-treaty-ports-monopoly-1850-1895/"
-   ],
+   "errors": [],
    "fingerprint": "b6da24575c09138e",
    "published_at": "2026-12-23T19:52:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Camphor Forests and Treaty Ports: Taiwan, Qing Monopoly and British Pressure, 1850-1895"
   },
   "taiwan-strait-median-line-erosion": {
@@ -269402,15 +269336,12 @@
   },
   "temporal-table-versioning-for-land-parcel-boundaries-revised-after-surveys": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/temporal-table-versioning-for-land-parcel-boundaries-revised-after-surveys/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T10:32:34Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/temporal-table-versioning-for-land-parcel-boundaries-revised-after-surveys/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/temporal-table-versioning-for-land-parcel-boundaries-revised-after-surveys/"
-   ],
+   "errors": [],
    "fingerprint": "0fed645f72e3b831",
    "published_at": "2026-12-23T19:55:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Temporal table versioning for land parcel boundaries revised after surveys"
   },
   "temporary-protection-unequal-welcome-displaced-people": {
@@ -291600,15 +291531,12 @@
   },
   "webinar-presenters-english-slide-pacing-chat-questions-follow-up-emails": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/webinar-presenters-english-slide-pacing-chat-questions-follow-up-emails/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T10:32:34Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/webinar-presenters-english-slide-pacing-chat-questions-follow-up-emails/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/webinar-presenters-english-slide-pacing-chat-questions-follow-up-emails/"
-   ],
+   "errors": [],
    "fingerprint": "ee9bb923e4f38413",
    "published_at": "2026-12-23T19:46:05Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Webinar Presenters in English: Slide Pacing, Chat Questions and Follow-Up Emails"
   },
   "webrtc-congestion-control-behaviour-on-congested-hotel-conference-wi-fi": {
@@ -297516,15 +297444,12 @@
   },
   "zanzibar-ivory-caravans-omani-merchants-elephants-1820-1890": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/zanzibar-ivory-caravans-omani-merchants-elephants-1820-1890/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T10:32:34Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/zanzibar-ivory-caravans-omani-merchants-elephants-1820-1890/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/zanzibar-ivory-caravans-omani-merchants-elephants-1820-1890/"
-   ],
+   "errors": [],
    "fingerprint": "62ca9e9ab70406ef",
    "published_at": "2026-12-23T19:52:57Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Caravans to the Coast: Zanzibar Ivory, Omani Merchants and Elephant Frontiers, 1820-1890"
   },
   "zap70-lat-signalosome-calcium-nfat-t-cell-receptor-amplification": {
