@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-30 17:21:28 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-30 17:39:08 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 26881
+- catalogo_total: 26888
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-30 17:21:28 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 19872
+- restantes: 19854
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 19872
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 19854
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS small-rapadura-mills-sweetener-trade-brazilian-agreste-1850-1970
-- titulo: Small Rapadura Mills and the Sweetener Trade in the Brazilian Agreste, 1850-1970
+### PASS mattress-makers-colchoeiros-sleep-households-brazil-1880-1970
+- titulo: Mattress Makers and the Material of Sleep: Fibre, Ticking and Households in Brazil, 1880-1970
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/small-rapadura-mills-sweetener-trade-brazilian-agreste-1850-1970/
+- url: https://andradepsa.github.io/dragonfly-history/articles/mattress-makers-colchoeiros-sleep-households-brazil-1880-1970/
 - erro: nenhum
 
-### PASS qajar-qanat-shares-and-garden-tax-registers-near-kashan
-- titulo: Qajar qanat shares and garden tax registers near Kashan
+### PASS locksmiths-key-cutters-doors-security-brazil-1880-1960
+- titulo: Locksmiths and Key Cutters: Doors, Padlocks and Everyday Security in Brazil, 1880-1960
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/qajar-qanat-shares-and-garden-tax-registers-near-kashan/
+- url: https://andradepsa.github.io/dragonfly-history/articles/locksmiths-key-cutters-doors-security-brazil-1880-1960/
 - erro: nenhum
 
-### PASS monjolo-water-hammers-cornmeal-rural-minas-gerais-1750-1950
-- titulo: Monjolo Water Hammers and Cornmeal Production in Rural Minas Gerais, 1750-1950
+### PASS well-diggers-cistern-builders-water-brazil-1850-1960
+- titulo: Well Diggers and Cistern Builders: Groundwater, Buckets and Household Thirst in Brazil, 1850-1960
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/monjolo-water-hammers-cornmeal-rural-minas-gerais-1750-1950/
+- url: https://andradepsa.github.io/dragonfly-history/articles/well-diggers-cistern-builders-water-brazil-1850-1960/
 - erro: nenhum
 
-### PASS minas-cheese-ripening-rooms-dairy-trade-mantiqueira-1800-1960
-- titulo: Minas Cheese Ripening Rooms and Dairy Trade in the Mantiqueira Highlands, 1800-1960
+### PASS clay-roof-tilers-rooftops-rain-brazilian-towns-1850-1960
+- titulo: Clay Roof Tilers above Brazilian Towns: Rain, Timber and Rooftop Labour, 1850-1960
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/minas-cheese-ripening-rooms-dairy-trade-mantiqueira-1800-1960/
+- url: https://andradepsa.github.io/dragonfly-history/articles/clay-roof-tilers-rooftops-rain-brazilian-towns-1850-1960/
 - erro: nenhum
 
-### PASS unesco-world-heritage-convention-1972-sites-outstanding-value
-- titulo: The UNESCO World Heritage Convention of 1972: Sites of Outstanding Universal Value
+### PASS the-international-maritime-organization-and-ballast-water-rules-for-shipping
+- titulo: The International Maritime Organization and Ballast Water Rules for Shipping
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/unesco-world-heritage-convention-1972-sites-outstanding-value/
+- url: https://andradepsa.github.io/dragonfly-history/articles/the-international-maritime-organization-and-ballast-water-rules-for-shipping/
 - erro: nenhum
 
-### PASS genocide-convention-1948-prevention-punishment-lemkin
-- titulo: The Genocide Convention of 1948: Prevention, Punishment and the Work of Lemkin
+### PASS intelsat-and-the-commercialisation-of-satellite-communications-1964-2001
+- titulo: INTELSAT and the Commercialisation of Satellite Communications, 1964-2001
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/genocide-convention-1948-prevention-punishment-lemkin/
+- url: https://andradepsa.github.io/dragonfly-history/articles/intelsat-and-the-commercialisation-of-satellite-communications-1964-2001/
 - erro: nenhum
 
-### PASS cedaw-1979-women-discrimination-equality-reservations
-- titulo: CEDAW of 1979: Discrimination against Women, Equality and Reservations
+### PASS the-world-meteorological-organization-global-observing-system-after-1963
+- titulo: The World Meteorological Organization Global Observing System after 1963
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/cedaw-1979-women-discrimination-equality-reservations/
+- url: https://andradepsa.github.io/dragonfly-history/articles/the-world-meteorological-organization-global-observing-system-after-1963/
 - erro: nenhum
 
-### PASS convention-rights-child-1989-best-interests-participation
-- titulo: The Convention on the Rights of the Child of 1989: Best Interests and Participation
+### PASS the-international-civil-aviation-organization-and-aircraft-accident-investigation-standards
+- titulo: The International Civil Aviation Organization and Aircraft Accident Investigation Standards
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/convention-rights-child-1989-best-interests-participation/
+- url: https://andradepsa.github.io/dragonfly-history/articles/the-international-civil-aviation-organization-and-aircraft-accident-investigation-standards/
 - erro: nenhum
 
-### PASS vienna-convention-1969-law-of-treaties-interpretation-invalidity
-- titulo: The Vienna Convention of 1969: Interpretation and Invalidity in the Law of Treaties
+### PASS the-international-seabed-authority-and-mining-rules-beyond-national-jurisdiction
+- titulo: The International Seabed Authority and Mining Rules beyond National Jurisdiction
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/vienna-convention-1969-law-of-treaties-interpretation-invalidity/
+- url: https://andradepsa.github.io/dragonfly-history/articles/the-international-seabed-authority-and-mining-rules-beyond-national-jurisdiction/
 - erro: nenhum
 
-### PASS ai-support-chatbots-english-disclosure-handover-human-agents
-- titulo: AI Support Chatbots in English: Disclosure, Limits and Handover to Human Agents
+### PASS the-global-fund-after-2002-financing-aids-tuberculosis-and-malaria-programmes
+- titulo: The Global Fund after 2002: Financing AIDS, Tuberculosis and Malaria Programmes
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/the-global-fund-after-2002-financing-aids-tuberculosis-and-malaria-programmes/
+- erro: nenhum
+
+### PASS the-patent-cooperation-treaty-of-1970-one-filing-route-for-many-jurisdictions
+- titulo: The Patent Cooperation Treaty of 1970: One Filing Route for Many Jurisdictions
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/the-patent-cooperation-treaty-of-1970-one-filing-route-for-many-jurisdictions/
+- erro: nenhum
+
+### PASS the-international-energy-agency-after-1974-oil-stocks-and-crisis-coordination
+- titulo: The International Energy Agency after 1974: Oil Stocks and Crisis Coordination
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/the-international-energy-agency-after-1974-oil-stocks-and-crisis-coordination/
+- erro: nenhum
+
+### PASS crusader-sugar-mills-and-irrigation-shares-in-the-jordan-valley-at-tiberias
+- titulo: Crusader sugar mills and irrigation shares in the Jordan valley at Tiberias
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/crusader-sugar-mills-and-irrigation-shares-in-the-jordan-valley-at-tiberias/
+- erro: nenhum
+
+### PASS anchor-scripts-moderation-meetings-consistent-english-essay-marking
+- titulo: Anchor Scripts and Moderation Meetings for Consistent English Essay Marking
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/ai-support-chatbots-english-disclosure-handover-human-agents/
+- url: https://andradepsa.github.io/dragonfly-english/articles/anchor-scripts-moderation-meetings-consistent-english-essay-marking/
 - erro: nenhum
 
-### PASS call-centre-quality-coaching-english-listening-scores-change
-- titulo: Call Centre Quality Coaching in English: Call Listening, Scores and Behaviour Change
+### PASS four-three-two-task-repetition-spoken-fluency-english-lessons
+- titulo: The 4/3/2 Task Repetition Technique and Spoken Fluency in English Lessons
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/call-centre-quality-coaching-english-listening-scores-change/
+- url: https://andradepsa.github.io/dragonfly-english/articles/four-three-two-task-repetition-spoken-fluency-english-lessons/
 - erro: nenhum
 
-### PASS ryukyu-tribute-missions-and-lacquer-workshops-at-shuri-castle-town
-- titulo: Ryukyu tribute missions and lacquer workshops at Shuri castle town
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/ryukyu-tribute-missions-and-lacquer-workshops-at-shuri-castle-town/
-- erro: nenhum
-
-### PASS immediate-delayed-correction-english-speaking-activities
-- titulo: Immediate or Delayed Correction during English Speaking Activities
+### PASS archive-reading-room-english-request-slips-handling-copies
+- titulo: Archive Reading Rooms in English: Request Slips, Handling and Copy Limits
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/immediate-delayed-correction-english-speaking-activities/
+- url: https://andradepsa.github.io/dragonfly-english/articles/archive-reading-room-english-request-slips-handling-copies/
 - erro: nenhum
 
-### PASS writing-plausible-distractors-multiple-choice-english-vocabulary-tests
-- titulo: Writing Plausible Distractors for Multiple-Choice English Vocabulary Tests
+### PASS avalanche-forecasts-english-backcountry-ski-guides-slab-aspect-turnaround
+- titulo: Avalanche Forecasts in English for Backcountry Ski Guides: Slab Layers, Aspect Choices and Turnaround Points
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/writing-plausible-distractors-multiple-choice-english-vocabulary-tests/
+- url: https://andradepsa.github.io/dragonfly-english/articles/avalanche-forecasts-english-backcountry-ski-guides-slab-aspect-turnaround/
 - erro: nenhum
 
-### PASS reverse-outlining-paragraph-unity-english-academic-essays
-- titulo: Reverse Outlining for Paragraph Unity in English Academic Essays
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/reverse-outlining-paragraph-unity-english-academic-essays/
-- erro: nenhum
-
-### PASS habsburg-mining-ordinances-and-silver-smelters-at-potosi-refineries
-- titulo: Habsburg mining ordinances and silver smelters at Potosi refineries
+### PASS wagadu-gold-field-tribute-and-soninke-merchant-quarters-at-koumbi-saleh
+- titulo: Wagadu gold field tribute and Soninke merchant quarters at Koumbi Saleh
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/habsburg-mining-ordinances-and-silver-smelters-at-potosi-refineries/
+- url: https://andradepsa.github.io/dragonfly-history/articles/wagadu-gold-field-tribute-and-soninke-merchant-quarters-at-koumbi-saleh/
 - erro: nenhum
 
-### PASS paris-convention-1883-industrial-property-patents-trademarks
-- titulo: The Paris Convention of 1883: Industrial Property, Patents and Trademarks
+### PASS the-carajas-railway-and-iron-ore-exports-from-para-to-maranhao
+- titulo: The Carajas Railway and Iron Ore Exports from Para to Maranhao
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/paris-convention-1883-industrial-property-patents-trademarks/
+- url: https://andradepsa.github.io/dragonfly-history/articles/the-carajas-railway-and-iron-ore-exports-from-para-to-maranhao/
 - erro: nenhum
 
-### PASS rotterdam-convention-1998-prior-informed-consent-chemicals-trade
-- titulo: The Rotterdam Convention of 1998: Prior Informed Consent in Chemicals Trade
+### PASS goiania-as-a-planned-capital-avenues-drainage-and-the-new-state-seat
+- titulo: Goiania as a Planned Capital: Avenues, Drainage and the New State Seat
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/rotterdam-convention-1998-prior-informed-consent-chemicals-trade/
+- url: https://andradepsa.github.io/dragonfly-history/articles/goiania-as-a-planned-capital-avenues-drainage-and-the-new-state-seat/
 - erro: nenhum
 
-### PASS stockholm-convention-2001-persistent-organic-pollutants-elimination
-- titulo: The Stockholm Convention of 2001: Eliminating Persistent Organic Pollutants
+### PASS the-lacerda-elevator-in-salvador-vertical-transport-between-two-city-levels
+- titulo: The Lacerda Elevator in Salvador: Vertical Transport between Two City Levels
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/stockholm-convention-2001-persistent-organic-pollutants-elimination/
+- url: https://andradepsa.github.io/dragonfly-history/articles/the-lacerda-elevator-in-salvador-vertical-transport-between-two-city-levels/
 - erro: nenhum
 
-### PASS minamata-convention-2013-mercury-emissions-artisanal-mining
-- titulo: The Minamata Convention of 2013: Mercury Emissions and Artisanal Mining
+### PASS mucuripe-port-in-fortaleza-breakwaters-fishing-rafts-and-urban-waterfronts
+- titulo: Mucuripe Port in Fortaleza: Breakwaters, Fishing Rafts and Urban Waterfronts
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/minamata-convention-2013-mercury-emissions-artisanal-mining/
+- url: https://andradepsa.github.io/dragonfly-history/articles/mucuripe-port-in-fortaleza-breakwaters-fishing-rafts-and-urban-waterfronts/
 - erro: nenhum
 
-### PASS biodiversity-convention-1992-rio-genetic-resources-benefit-sharing
-- titulo: The Convention on Biological Diversity of 1992: Genetic Resources and Benefit Sharing
+### PASS tlaxcala-market-judges-and-cotton-mantle-taxes
+- titulo: Tlaxcala market judges and cotton mantle taxes
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/biodiversity-convention-1992-rio-genetic-resources-benefit-sharing/
+- url: https://andradepsa.github.io/dragonfly-history/articles/tlaxcala-market-judges-and-cotton-mantle-taxes/
 - erro: nenhum
 
-### PASS saddlers-harness-makers-horses-roads-brazil-1850-1960
-- titulo: Saddlers and Harness Makers: Leather, Horses and Road Travel in Brazil, 1850-1960
+### PASS grain-terminals-at-paranagua-port-and-the-export-corridors-of-parana
+- titulo: Grain Terminals at Paranagua Port and the Export Corridors of Parana
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/saddlers-harness-makers-horses-roads-brazil-1850-1960/
+- url: https://andradepsa.github.io/dragonfly-history/articles/grain-terminals-at-paranagua-port-and-the-export-corridors-of-parana/
 - erro: nenhum
 
-### PASS tavern-keepers-botequins-neighbourhood-sociability-brazil-1850-1950
-- titulo: Tavern Keepers and Neighbourhood Sociability: Counters, Credit and Conversation in Brazil, 1850-1950
+### PASS br-364-from-cuiaba-to-porto-velho-paving-migration-and-rondonia-frontiers
+- titulo: BR-364 from Cuiaba to Porto Velho: Paving, Migration and Rondonia Frontiers
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/tavern-keepers-botequins-neighbourhood-sociability-brazil-1850-1950/
-- erro: nenhum
-
-### PASS boarding-house-keepers-pensoes-lodgers-brazil-1880-1960
-- titulo: Boarding House Keepers and Their Lodgers: Meals, Rooms and Respectability in Brazil, 1880-1960
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/boarding-house-keepers-pensoes-lodgers-brazil-1880-1960/
-- erro: nenhum
-
-### PASS candle-makers-wax-light-devotion-brazil-1800-1950
-- titulo: Candle Makers and Wax Light: Devotion, Darkness and Domestic Evenings in Brazil, 1800-1950
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/candle-makers-wax-light-devotion-brazil-1800-1950/
+- url: https://andradepsa.github.io/dragonfly-history/articles/br-364-from-cuiaba-to-porto-velho-paving-migration-and-rondonia-frontiers/
 - erro: nenhum
