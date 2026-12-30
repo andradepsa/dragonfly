@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-29 21:46:54 -03",
+  "gerado_em": "2026-12-29 22:58:36 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 26299,
+    "catalogo_total": 26330,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,49 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 20365
+    "restantes": 20371
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 20365",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 20371",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "sir-john-rising-from-the-ground-to-claim-a-prince-kill-at-shrewsbury",
-      "title": "Sir John rising from the ground to claim a prince kill at Shrewsbury",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/sir-john-rising-from-the-ground-to-claim-a-prince-kill-at-shrewsbury/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "anne-elliot-reading-a-hurried-letter-in-a-bath-concert-room",
-      "title": "Anne Elliot reading a hurried letter in a Bath concert room",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/anne-elliot-reading-a-hurried-letter-in-a-bath-concert-room/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "braiding-long-hair-into-a-single-plait-before-swimming",
-      "title": "Braiding long hair into a single plait before swimming",
+      "slug": "replacing-worn-shoelaces-with-elastic-no-tie-laces",
+      "title": "Replacing worn shoelaces with elastic no tie laces",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/braiding-long-hair-into-a-single-plait-before-swimming/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/replacing-worn-shoelaces-with-elastic-no-tie-laces/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -68,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "cleaning-a-fish-tank-filter-sponge-in-removed-tank-water",
-      "title": "Cleaning a fish tank filter sponge in removed tank water",
+      "slug": "rolling-sushi-rice-inside-nori-sheets-on-a-bamboo-mat",
+      "title": "Rolling sushi rice inside nori sheets on a bamboo mat",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/cleaning-a-fish-tank-filter-sponge-in-removed-tank-water/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/rolling-sushi-rice-inside-nori-sheets-on-a-bamboo-mat/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -83,10 +53,10 @@
       "erros": []
     },
     {
-      "slug": "collecting-warm-eggs-from-a-hen-coop-each-morning",
-      "title": "Collecting warm eggs from a hen coop each morning",
+      "slug": "rotating-a-heavy-mattress-with-help-at-each-corner",
+      "title": "Rotating a heavy mattress with help at each corner",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/collecting-warm-eggs-from-a-hen-coop-each-morning/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/rotating-a-heavy-mattress-with-help-at-each-corner/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -98,10 +68,10 @@
       "erros": []
     },
     {
-      "slug": "cracking-a-mature-coconut-with-the-back-of-a-cleaver",
-      "title": "Cracking a mature coconut with the back of a cleaver",
+      "slug": "salting-aubergine-slices-before-frying-them-in-olive-oil",
+      "title": "Salting aubergine slices before frying them in olive oil",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/cracking-a-mature-coconut-with-the-back-of-a-cleaver/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/salting-aubergine-slices-before-frying-them-in-olive-oil/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -113,10 +83,10 @@
       "erros": []
     },
     {
-      "slug": "culturing-milk-kefir-grains-on-a-shaded-kitchen-counter",
-      "title": "Culturing milk kefir grains on a shaded kitchen counter",
+      "slug": "saving-runner-bean-seeds-from-dried-pods-for-spring",
+      "title": "Saving runner bean seeds from dried pods for spring",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/culturing-milk-kefir-grains-on-a-shaded-kitchen-counter/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/saving-runner-bean-seeds-from-dried-pods-for-spring/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -128,10 +98,10 @@
       "erros": []
     },
     {
-      "slug": "drying-apple-rings-threaded-on-string-near-the-stove",
-      "title": "Drying apple rings threaded on string near the stove",
+      "slug": "sharpening-dressmaking-scissors-by-cutting-fine-sandpaper-sheets",
+      "title": "Sharpening dressmaking scissors by cutting fine sandpaper sheets",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/drying-apple-rings-threaded-on-string-near-the-stove/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/sharpening-dressmaking-scissors-by-cutting-fine-sandpaper-sheets/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -143,10 +113,10 @@
       "erros": []
     },
     {
-      "slug": "drying-wet-walking-boots-stuffed-with-crumpled-newspaper",
-      "title": "Drying wet walking boots stuffed with crumpled newspaper",
+      "slug": "soaking-dried-chickpeas-overnight-before-simmering-a-curry",
+      "title": "Soaking dried chickpeas overnight before simmering a curry",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/drying-wet-walking-boots-stuffed-with-crumpled-newspaper/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/soaking-dried-chickpeas-overnight-before-simmering-a-curry/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -158,10 +128,10 @@
       "erros": []
     },
     {
-      "slug": "dusting-ceiling-fan-blades-inside-an-old-pillowcase",
-      "title": "Dusting ceiling fan blades inside an old pillowcase",
+      "slug": "sorting-glass-bottles-by-colour-into-recycling-crates",
+      "title": "Sorting glass bottles by colour into recycling crates",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/dusting-ceiling-fan-blades-inside-an-old-pillowcase/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/sorting-glass-bottles-by-colour-into-recycling-crates/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -173,10 +143,10 @@
       "erros": []
     },
     {
-      "slug": "fastening-cloth-nappies-with-safety-pins-and-waterproof-covers",
-      "title": "Fastening cloth nappies with safety pins and waterproof covers",
+      "slug": "sowing-broad-beans-in-pots-under-a-cold-greenhouse-bench",
+      "title": "Sowing broad beans in pots under a cold greenhouse bench",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/fastening-cloth-nappies-with-safety-pins-and-waterproof-covers/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/sowing-broad-beans-in-pots-under-a-cold-greenhouse-bench/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -188,10 +158,10 @@
       "erros": []
     },
     {
-      "slug": "freezing-vegetable-stock-in-muffin-trays-for-portioned-cubes",
-      "title": "Freezing vegetable stock in muffin trays for portioned cubes",
+      "slug": "straining-whey-from-fresh-paneer-through-muslin-cloth",
+      "title": "Straining whey from fresh paneer through muslin cloth",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/freezing-vegetable-stock-in-muffin-trays-for-portioned-cubes/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/straining-whey-from-fresh-paneer-through-muslin-cloth/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -203,10 +173,10 @@
       "erros": []
     },
     {
-      "slug": "grating-whole-nutmeg-over-warm-milk-before-bedtime",
-      "title": "Grating whole nutmeg over warm milk before bedtime",
+      "slug": "testing-a-smoke-alarm-monthly-with-a-broom-handle",
+      "title": "Testing a smoke alarm monthly with a broom handle",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/grating-whole-nutmeg-over-warm-milk-before-bedtime/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/testing-a-smoke-alarm-monthly-with-a-broom-handle/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -218,10 +188,10 @@
       "erros": []
     },
     {
-      "slug": "grooming-a-horse-hoof-with-a-pick-before-riding",
-      "title": "Grooming a horse hoof with a pick before riding",
+      "slug": "threading-a-needle-using-a-wire-needle-threader-tool",
+      "title": "Threading a needle using a wire needle threader tool",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/grooming-a-horse-hoof-with-a-pick-before-riding/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/threading-a-needle-using-a-wire-needle-threader-tool/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -233,10 +203,10 @@
       "erros": []
     },
     {
-      "slug": "labelling-charging-cables-with-coloured-tape-flags-at-both-ends",
-      "title": "Labelling charging cables with coloured tape flags at both ends",
+      "slug": "toasting-sesame-seeds-in-a-dry-pan-until-fragrant",
+      "title": "Toasting sesame seeds in a dry pan until fragrant",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/labelling-charging-cables-with-coloured-tape-flags-at-both-ends/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/toasting-sesame-seeds-in-a-dry-pan-until-fragrant/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -248,10 +218,10 @@
       "erros": []
     },
     {
-      "slug": "labelling-freezer-drawers-by-month-with-masking-tape",
-      "title": "Labelling freezer drawers by month with masking tape",
+      "slug": "trimming-a-cat-claws-with-guillotine-style-clippers",
+      "title": "Trimming a cat claws with guillotine style clippers",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/labelling-freezer-drawers-by-month-with-masking-tape/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/trimming-a-cat-claws-with-guillotine-style-clippers/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -263,10 +233,10 @@
       "erros": []
     },
     {
-      "slug": "lacing-hiking-boots-with-a-heel-lock-loop-for-descents",
-      "title": "Lacing hiking boots with a heel lock loop for descents",
+      "slug": "vacuuming-carpeted-stairs-slowly-with-a-crevice-tool",
+      "title": "Vacuuming carpeted stairs slowly with a crevice tool",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/lacing-hiking-boots-with-a-heel-lock-loop-for-descents/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/vacuuming-carpeted-stairs-slowly-with-a-crevice-tool/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -278,10 +248,10 @@
       "erros": []
     },
     {
-      "slug": "making-breadcrumbs-from-stale-loaf-ends-in-a-food-processor",
-      "title": "Making breadcrumbs from stale loaf ends in a food processor",
+      "slug": "watering-houseplants-from-below-in-a-sink-of-rainwater",
+      "title": "Watering houseplants from below in a sink of rainwater",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/making-breadcrumbs-from-stale-loaf-ends-in-a-food-processor/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/watering-houseplants-from-below-in-a-sink-of-rainwater/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -293,10 +263,10 @@
       "erros": []
     },
     {
-      "slug": "marking-carrot-rows-with-string-stretched-between-pegs",
-      "title": "Marking carrot rows with string stretched between pegs",
+      "slug": "waterproofing-canvas-shoes-with-beeswax-rubbed-into-seams",
+      "title": "Waterproofing canvas shoes with beeswax rubbed into seams",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/marking-carrot-rows-with-string-stretched-between-pegs/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/waterproofing-canvas-shoes-with-beeswax-rubbed-into-seams/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,10 +278,10 @@
       "erros": []
     },
     {
-      "slug": "melting-beeswax-with-almond-oil-for-homemade-lip-balm",
-      "title": "Melting beeswax with almond oil for homemade lip balm",
+      "slug": "winding-a-mantel-clock-with-its-brass-key-each-sunday",
+      "title": "Winding a mantel clock with its brass key each Sunday",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/melting-beeswax-with-almond-oil-for-homemade-lip-balm/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/winding-a-mantel-clock-with-its-brass-key-each-sunday/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,10 +293,10 @@
       "erros": []
     },
     {
-      "slug": "milking-a-dairy-goat-by-hand-into-a-steel-pail",
-      "title": "Milking a dairy goat by hand into a steel pail",
+      "slug": "wiping-morning-condensation-from-bedroom-window-panes",
+      "title": "Wiping morning condensation from bedroom window panes",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/milking-a-dairy-goat-by-hand-into-a-steel-pail/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/wiping-morning-condensation-from-bedroom-window-panes/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,10 +308,10 @@
       "erros": []
     },
     {
-      "slug": "organising-spice-jars-alphabetically-on-a-narrow-pantry-shelf",
-      "title": "Organising spice jars alphabetically on a narrow pantry shelf",
+      "slug": "writing-a-shopping-list-grouped-by-supermarket-aisle",
+      "title": "Writing a shopping list grouped by supermarket aisle",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/organising-spice-jars-alphabetically-on-a-narrow-pantry-shelf/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/writing-a-shopping-list-grouped-by-supermarket-aisle/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +323,10 @@
       "erros": []
     },
     {
-      "slug": "packing-a-school-bag-the-night-before-term-starts",
-      "title": "Packing a school bag the night before term starts",
+      "slug": "pinching-side-shoots-from-cordon-tomato-plants-weekly",
+      "title": "Pinching side shoots from cordon tomato plants weekly",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/packing-a-school-bag-the-night-before-term-starts/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/pinching-side-shoots-from-cordon-tomato-plants-weekly/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +338,10 @@
       "erros": []
     },
     {
-      "slug": "peeling-boiled-eggs-under-a-thin-stream-of-cold-water",
-      "title": "Peeling boiled eggs under a thin stream of cold water",
+      "slug": "sheltering-seedlings-under-cut-plastic-bottle-cloches",
+      "title": "Sheltering seedlings under cut plastic bottle cloches",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/peeling-boiled-eggs-under-a-thin-stream-of-cold-water/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/sheltering-seedlings-under-cut-plastic-bottle-cloches/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +353,40 @@
       "erros": []
     },
     {
-      "slug": "pressing-garden-flowers-between-heavy-book-pages-for-cards",
-      "title": "Pressing garden flowers between heavy book pages for cards",
+      "slug": "stacking-a-log-pile-in-a-shady-corner-for-beetles",
+      "title": "Stacking a log pile in a shady corner for beetles",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/pressing-garden-flowers-between-heavy-book-pages-for-cards/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/stacking-a-log-pile-in-a-shady-corner-for-beetles/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "stretching-tight-calves-against-a-wall-after-running",
+      "title": "Stretching tight calves against a wall after running",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/stretching-tight-calves-against-a-wall-after-running/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "turning-a-compost-heap-with-a-fork-every-month",
+      "title": "Turning a compost heap with a fork every month",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/turning-a-compost-heap-with-a-fork-every-month/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
