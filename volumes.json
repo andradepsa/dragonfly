@@ -119,11 +119,12 @@
       "volumes": [
         "dragonfly-biology",
         "dragonfly-biology-2",
-        "dragonfly-biology-3"
+        "dragonfly-biology-3",
+        "dragonfly-biology-4"
       ],
-      "active": "dragonfly-biology",
-      "next": "dragonfly-biology-2",
-      "after_next": "dragonfly-biology-3",
+      "active": "dragonfly-biology-2",
+      "next": "dragonfly-biology-3",
+      "after_next": "dragonfly-biology-4",
       "open_to": [
         4,
         5
