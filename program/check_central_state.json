@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 26753,
+  "catalog_total": 26778,
   "checked_total": 24472,
-  "failed": 17601,
-  "passed": 6871,
-  "remaining_never_checked": 2281,
-  "updated_at": "2026-12-30T16:51:39Z"
+  "failed": 17576,
+  "passed": 6896,
+  "remaining_never_checked": 2306,
+  "updated_at": "2026-12-30T17:38:05Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -16930,15 +16930,12 @@
   },
   "anti-entropy-repair-rounds-for-seed-bank-inventory-replicas-across-regions": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/anti-entropy-repair-rounds-for-seed-bank-inventory-replicas-across-regions/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T17:38:05Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/anti-entropy-repair-rounds-for-seed-bank-inventory-replicas-across-regions/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/anti-entropy-repair-rounds-for-seed-bank-inventory-replicas-across-regions/"
-   ],
+   "errors": [],
    "fingerprint": "4038db18a5870c10",
    "published_at": "2026-12-23T18:24:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Anti entropy repair rounds for seed bank inventory replicas across regions"
   },
   "anti-eviction-activists-doorstep-blockades-neighbours-becoming-defenders": {
@@ -22669,15 +22666,12 @@
   },
   "assembling-a-flatpack-bookcase-on-a-carpeted-floor": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/assembling-a-flatpack-bookcase-on-a-carpeted-floor/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T17:38:05Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/assembling-a-flatpack-bookcase-on-a-carpeted-floor/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/assembling-a-flatpack-bookcase-on-a-carpeted-floor/"
-   ],
+   "errors": [],
    "fingerprint": "80cb02fa54a40936",
    "published_at": "2026-12-23T18:24:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Assembling a flatpack bookcase on a carpeted floor"
   },
   "assembly-line-robot-operator-work-review": {
@@ -50450,15 +50444,12 @@
   },
   "carbon-dioxide-capture-by-aqueous-monoethanolamine-scrubbing-in-packed-absorption-towers": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/carbon-dioxide-capture-by-aqueous-monoethanolamine-scrubbing-in-packed-absorption-towers/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T17:38:05Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/carbon-dioxide-capture-by-aqueous-monoethanolamine-scrubbing-in-packed-absorption-towers/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/carbon-dioxide-capture-by-aqueous-monoethanolamine-scrubbing-in-packed-absorption-towers/"
-   ],
+   "errors": [],
    "fingerprint": "f9f6f5ba2442782e",
    "published_at": "2026-12-23T18:26:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Carbon dioxide capture by aqueous monoethanolamine scrubbing in packed absorption towers"
   },
   "carbon-dioxide-fertilisation-plant-growth-nutrient-limitation": {
@@ -70450,15 +70441,12 @@
   },
   "conclusion-sections-english-university-essays-synthesis-implications": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/conclusion-sections-english-university-essays-synthesis-implications/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T17:38:05Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/conclusion-sections-english-university-essays-synthesis-implications/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/conclusion-sections-english-university-essays-synthesis-implications/"
-   ],
+   "errors": [],
    "fingerprint": "cc181f57fc5da75b",
    "published_at": "2026-12-23T18:21:34Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Conclusion Sections in English University Essays: Synthesis and Implications"
   },
   "concordance-lines-discovery-portuguese-prepositions": {
@@ -88813,15 +88801,12 @@
   },
   "discussion-sections-claim-calibration-english-journal-articles": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/discussion-sections-claim-calibration-english-journal-articles/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T17:38:05Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/discussion-sections-claim-calibration-english-journal-articles/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/discussion-sections-claim-calibration-english-journal-articles/"
-   ],
+   "errors": [],
    "fingerprint": "151ecddfff9ec909",
    "published_at": "2026-12-23T18:20:03Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Claim Calibration in Discussion Sections of English Journal Articles"
   },
   "disease-history-smallpox-vaccination": {
@@ -97013,15 +96998,12 @@
   },
   "electroplating-copper-onto-steel-substrates-from-acidic-copper-sulfate-bath-solutions": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/electroplating-copper-onto-steel-substrates-from-acidic-copper-sulfate-bath-solutions/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T17:38:05Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/electroplating-copper-onto-steel-substrates-from-acidic-copper-sulfate-bath-solutions/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/electroplating-copper-onto-steel-substrates-from-acidic-copper-sulfate-bath-solutions/"
-   ],
+   "errors": [],
    "fingerprint": "ff75b8da400111ee",
    "published_at": "2026-12-23T18:22:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Electroplating copper onto steel substrates from acidic copper sulfate bath solutions"
   },
   "electroreception-ampullae-lorenzini-shark-prey": {
@@ -116653,15 +116635,12 @@
   },
   "forwarded-message-labels-rumour-checking-english-chats": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/forwarded-message-labels-rumour-checking-english-chats/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T17:38:05Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/forwarded-message-labels-rumour-checking-english-chats/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/forwarded-message-labels-rumour-checking-english-chats/"
-   ],
+   "errors": [],
    "fingerprint": "9daab07857de39d3",
    "published_at": "2026-12-23T18:23:37Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Forwarded-Message Labels and Rumour Checking in English Chats"
   },
   "fossa-madagascar-apex-predator-climbing-and-lemur-hunting": {
@@ -120379,15 +120358,12 @@
   },
   "galvanic-corrosion-between-zinc-coatings-and-exposed-steel-at-scratched-paint-defects": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/galvanic-corrosion-between-zinc-coatings-and-exposed-steel-at-scratched-paint-defects/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T17:38:05Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/galvanic-corrosion-between-zinc-coatings-and-exposed-steel-at-scratched-paint-defects/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/galvanic-corrosion-between-zinc-coatings-and-exposed-steel-at-scratched-paint-defects/"
-   ],
+   "errors": [],
    "fingerprint": "8587c0b7349a8bf8",
    "published_at": "2026-12-23T18:23:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Galvanic corrosion between zinc coatings and exposed steel at scratched paint defects"
   },
   "galvanic-couples-between-bronze-valves-and-steel-pipes-in-harbours": {
@@ -130275,15 +130251,12 @@
   },
   "group-project-reports-english-contribution-statements-fair-assessment": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/group-project-reports-english-contribution-statements-fair-assessment/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T17:38:05Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/group-project-reports-english-contribution-statements-fair-assessment/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/group-project-reports-english-contribution-statements-fair-assessment/"
-   ],
+   "errors": [],
    "fingerprint": "a88ecca354898843",
    "published_at": "2026-12-23T18:20:48Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Contribution Statements in English Group Project Reports for Fair Assessment"
   },
   "group-reservation-coordinators-english-rooming-lists-deposits-attrition-clauses": {
@@ -141966,15 +141939,12 @@
   },
   "hydrogen-oxygen-recombination-catalysts-inside-sealed-alkaline-battery-enclosures": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/hydrogen-oxygen-recombination-catalysts-inside-sealed-alkaline-battery-enclosures/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T17:38:05Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/hydrogen-oxygen-recombination-catalysts-inside-sealed-alkaline-battery-enclosures/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/hydrogen-oxygen-recombination-catalysts-inside-sealed-alkaline-battery-enclosures/"
-   ],
+   "errors": [],
    "fingerprint": "8eba8406927a455e",
    "published_at": "2026-12-23T18:25:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Hydrogen oxygen recombination catalysts inside sealed alkaline battery enclosures"
   },
   "hydrogen-peroxide-anthraquinone-working-solution-degradation-pathways": {
@@ -158290,15 +158260,12 @@
   },
   "lead-acid-battery-discharge-chemistry-and-sulfate-crystal-growth-on-electrode-plates": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/lead-acid-battery-discharge-chemistry-and-sulfate-crystal-growth-on-electrode-plates/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T17:38:05Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/lead-acid-battery-discharge-chemistry-and-sulfate-crystal-growth-on-electrode-plates/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/lead-acid-battery-discharge-chemistry-and-sulfate-crystal-growth-on-electrode-plates/"
-   ],
+   "errors": [],
    "fingerprint": "27b97055d5f14e62",
    "published_at": "2026-12-23T18:24:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Lead acid battery discharge chemistry and sulfate crystal growth on electrode plates"
   },
   "lead-acid-battery-sulphation-after-months-stored-discharged-in-a-shed": {
@@ -162284,15 +162251,12 @@
   },
   "link-previews-source-checking-english-social-feeds": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/link-previews-source-checking-english-social-feeds/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T17:38:05Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/link-previews-source-checking-english-social-feeds/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/link-previews-source-checking-english-social-feeds/"
-   ],
+   "errors": [],
    "fingerprint": "c7274db0419e6e70",
    "published_at": "2026-12-23T18:23:01Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Link Previews and Source Checking in English Social Feeds"
   },
   "linkage-recombination-genetic-mapping-distance": {
@@ -162782,15 +162746,12 @@
   },
   "literature-review-gap-statements-english-doctoral-proposals": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/literature-review-gap-statements-english-doctoral-proposals/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T17:38:05Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/literature-review-gap-statements-english-doctoral-proposals/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/literature-review-gap-statements-english-doctoral-proposals/"
-   ],
+   "errors": [],
    "fingerprint": "e704bf80ad83809c",
    "published_at": "2026-12-23T18:20:12Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Gap Statements in Literature Reviews for English Doctoral Proposals"
   },
   "literature-translation-essay-museums-assessment-and-feedback-26": {
@@ -171187,15 +171148,12 @@
   },
   "mass-spectrometry-fragmentation-patterns-of-aliphatic-alcohols-under-electron-ionisation": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/mass-spectrometry-fragmentation-patterns-of-aliphatic-alcohols-under-electron-ionisation/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T17:38:05Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/mass-spectrometry-fragmentation-patterns-of-aliphatic-alcohols-under-electron-ionisation/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/mass-spectrometry-fragmentation-patterns-of-aliphatic-alcohols-under-electron-ionisation/"
-   ],
+   "errors": [],
    "fingerprint": "c35cb7ce4aab9185",
    "published_at": "2026-12-23T18:20:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Mass spectrometry fragmentation patterns of aliphatic alcohols under electron ionisation"
   },
   "mass-spectrometry-ion-suppression-in-plasma-extracts": {
@@ -174197,15 +174155,12 @@
   },
   "mention-etiquette-notification-burden-english-team-channels": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/mention-etiquette-notification-burden-english-team-channels/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T17:38:05Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/mention-etiquette-notification-burden-english-team-channels/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/mention-etiquette-notification-burden-english-team-channels/"
-   ],
+   "errors": [],
    "fingerprint": "bb520f8c2eaef186",
    "published_at": "2026-12-23T18:22:42Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Mention Etiquette and Notification Burden in English Team Channels"
   },
   "menu-allergen-matrix-auditors-english-restaurant-chains-recipe-changes": {
@@ -195266,15 +195221,12 @@
   },
   "out-of-office-auto-replies-return-dates-english-work-email": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/out-of-office-auto-replies-return-dates-english-work-email/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T17:38:05Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/out-of-office-auto-replies-return-dates-english-work-email/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/out-of-office-auto-replies-return-dates-english-work-email/"
-   ],
+   "errors": [],
    "fingerprint": "e71986ea4573f855",
    "published_at": "2026-12-23T18:23:17Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Out-of-Office Auto-Replies and Return Dates in English Work Email"
   },
   "outbox-relay-ordering-for-pharmacy-prescription-dispensing-queues-in-hospital-wards": {
@@ -196567,15 +196519,12 @@
   },
   "painting-skirting-boards-without-marking-the-carpet": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/painting-skirting-boards-without-marking-the-carpet/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T17:38:05Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/painting-skirting-boards-without-marking-the-carpet/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/painting-skirting-boards-without-marking-the-carpet/"
-   ],
+   "errors": [],
    "fingerprint": "a00d1d1ba7a3ec9a",
    "published_at": "2026-12-23T18:25:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Painting skirting boards without marking the carpet"
   },
   "painting-tables-miniature-wargaming-model-shops-hobby-economy": {
@@ -209257,15 +209206,12 @@
   },
   "poll-wording-decision-closure-english-messaging-groups": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/poll-wording-decision-closure-english-messaging-groups/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T17:38:05Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/poll-wording-decision-closure-english-messaging-groups/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/poll-wording-decision-closure-english-messaging-groups/"
-   ],
+   "errors": [],
    "fingerprint": "c596fbf9c671324a",
    "published_at": "2026-12-23T18:22:52Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Poll Wording and Decision Closure in English Messaging Groups"
   },
   "poll-workers-counting-ballots-past-midnight-under-bright-hall-lights": {
@@ -219644,15 +219590,12 @@
   },
   "quote-reply-threading-context-recovery-english-chat-apps": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/quote-reply-threading-context-recovery-english-chat-apps/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T17:38:05Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/quote-reply-threading-context-recovery-english-chat-apps/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/quote-reply-threading-context-recovery-english-chat-apps/"
-   ],
+   "errors": [],
    "fingerprint": "6c6abb56c7beef49",
    "published_at": "2026-12-23T18:23:27Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Quote-Reply Threading and Context Recovery in English Chat Apps"
   },
   "quote-reporting-verb-stance-said-claimed-admitted-credibility-audit": {
@@ -226252,15 +226195,12 @@
   },
   "repairing-a-torn-window-flyscreen-with-spline-and-roller": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/repairing-a-torn-window-flyscreen-with-spline-and-roller/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T17:38:05Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/repairing-a-torn-window-flyscreen-with-spline-and-roller/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/repairing-a-torn-window-flyscreen-with-spline-and-roller/"
-   ],
+   "errors": [],
    "fingerprint": "ddb9959b74832926",
    "published_at": "2026-12-23T18:23:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Repairing a torn window flyscreen with spline and roller"
   },
   "repairing-a-washing-machine-or-replacing-it-and-the-callout-fee-that-decides": {
@@ -234632,15 +234572,12 @@
   },
   "sack-scoreboard-recovery-for-satellite-links-serving-island-clinics": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/sack-scoreboard-recovery-for-satellite-links-serving-island-clinics/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T17:38:05Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/sack-scoreboard-recovery-for-satellite-links-serving-island-clinics/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/sack-scoreboard-recovery-for-satellite-links-serving-island-clinics/"
-   ],
+   "errors": [],
    "fingerprint": "f30f68bc3a10a62b",
    "published_at": "2026-12-23T18:21:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "SACK scoreboard recovery for satellite links serving island clinics"
   },
   "sacred-fig-peepal-birds-temple-trees": {
@@ -241356,15 +241293,12 @@
   },
   "sealing-a-bath-edge-with-a-bead-of-silicone": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/sealing-a-bath-edge-with-a-bead-of-silicone/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T17:38:05Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/sealing-a-bath-edge-with-a-bead-of-silicone/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/sealing-a-bath-edge-with-a-bead-of-silicone/"
-   ],
+   "errors": [],
    "fingerprint": "460a1bdd8f649c51",
    "published_at": "2026-12-23T18:21:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sealing a bath edge with a bead of silicone"
   },
   "sealing-drafty-door-frames-using-rope-caulk-pressed-into-narrow-gaps": {
@@ -256647,15 +256581,12 @@
   },
   "spoiler-tags-content-warnings-english-online-communities": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/spoiler-tags-content-warnings-english-online-communities/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T17:38:05Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/spoiler-tags-content-warnings-english-online-communities/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/spoiler-tags-content-warnings-english-online-communities/"
-   ],
+   "errors": [],
    "fingerprint": "7d774fae13facad3",
    "published_at": "2026-12-23T18:22:33Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Spoiler Tags and Content Warnings in English Online Communities"
   },
   "spoiler-warnings-temporal-etiquette-portuguese-streaming-audiences": {
@@ -276373,15 +276304,12 @@
   },
   "traffic-light-reaction-indigo-carmine-glucose-alkali-oxygen-semiquinone": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/traffic-light-reaction-indigo-carmine-glucose-alkali-oxygen-semiquinone/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T17:38:05Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/traffic-light-reaction-indigo-carmine-glucose-alkali-oxygen-semiquinone/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/traffic-light-reaction-indigo-carmine-glucose-alkali-oxygen-semiquinone/"
-   ],
+   "errors": [],
    "fingerprint": "362e8d8d2ba2935c",
    "published_at": "2026-12-23T18:20:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Yellow, red, green: the traffic-light reaction of indigo carmine, alkaline glucose and air"
   },
   "traffic-noise-dawn-chorus-urban-songbirds-review": {
@@ -289408,15 +289336,12 @@
   },
   "washing-tall-windows-with-a-squeegee-and-extension-pole": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/washing-tall-windows-with-a-squeegee-and-extension-pole/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-30T17:38:05Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/washing-tall-windows-with-a-squeegee-and-extension-pole/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/washing-tall-windows-with-a-squeegee-and-extension-pole/"
-   ],
+   "errors": [],
    "fingerprint": "1de0d920bbb5634d",
    "published_at": "2026-12-23T18:26:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Washing tall windows with a squeegee and extension pole"
   },
   "washington-luis-highway-building-roads-brazil-1926-1930": {
