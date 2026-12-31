@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-30 22:38:28 -03",
+  "gerado_em": "2026-12-30 22:57:32 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 27027,
+    "catalogo_total": 24910,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,19 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 19668
+    "restantes": 17844
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 19668",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 17844",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "duet-stitch-videos-english-quoted-speech-alignment-reply-timing",
-      "title": "Duet and Stitch Videos in English: Quoted Speech, Visual Alignment and Reply Timing",
+      "slug": "library-makerspace-facilitators-english-tool-induction-material-limits-project-showcases",
+      "title": "Library Makerspace Facilitators in English: Tool Induction, Material Limits and Project Showcases",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/duet-stitch-videos-english-quoted-speech-alignment-reply-timing/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/library-makerspace-facilitators-english-tool-induction-material-limits-project-showcases/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -38,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "remote-desktop-support-sessions-english-consent-cursor-control-session-closing",
-      "title": "Remote Desktop Support Sessions in English: Consent, Cursor Control and Session Closing",
+      "slug": "business-analysts-english-requirements-workshops-user-stories-acceptance",
+      "title": "Business Analysts in English: Requirements Workshops, User Stories and Acceptance Sign-Off",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/remote-desktop-support-sessions-english-consent-cursor-control-session-closing/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/business-analysts-english-requirements-workshops-user-stories-acceptance/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -53,25 +53,10 @@
       "erros": []
     },
     {
-      "slug": "orchestra-librarians-english-part-markings-bowings-hire-set-returns",
-      "title": "Orchestra Librarians in English: Part Markings, Bowings and Hire-Set Returns",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/orchestra-librarians-english-part-markings-bowings-hire-set-returns/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "bombay-chawls-improvement-trust-mill-housing-girangaon-1898-1947",
-      "title": "Bombay Chawls and the Improvement Trust: Mill Housing in Girangaon, 1898-1947",
+      "slug": "imperial-forestry-india-burma-teak-forest-acts-1864-1927",
+      "title": "Teak, Reserves and Revenue: Imperial Forestry in India and Burma, 1864-1927",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/bombay-chawls-improvement-trust-mill-housing-girangaon-1898-1947/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/imperial-forestry-india-burma-teak-forest-acts-1864-1927/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -83,10 +68,10 @@
       "erros": []
     },
     {
-      "slug": "buenos-aires-conventillos-immigrant-tenements-rent-strikes-1880-1930",
-      "title": "Buenos Aires Conventillos: Immigrant Tenements, Rent Strikes and Reform, 1880-1930",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/buenos-aires-conventillos-immigrant-tenements-rent-strikes-1880-1930/",
+      "slug": "sundarbans-mangrove-creek-erosion-and-embankment-breaches-near-gosaba",
+      "title": "Sundarbans mangrove creek erosion and embankment breaches near Gosaba",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/sundarbans-mangrove-creek-erosion-and-embankment-breaches-near-gosaba/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -98,115 +83,10 @@
       "erros": []
     },
     {
-      "slug": "fundacao-casa-popular-social-housing-policy-brazil-1946-1964",
-      "title": "Fundacao Casa Popular: Early Social Housing Policy under Dutra and Vargas, 1946-1964",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/fundacao-casa-popular-social-housing-policy-brazil-1946-1964/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "letchworth-garden-city-howard-land-tenure-planning-1903-1939",
-      "title": "Letchworth Garden City: Howard, Land Tenure and Town-Country Planning, 1903-1939",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/letchworth-garden-city-howard-land-tenure-planning-1903-1939/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "memphis-separate-sewers-george-waring-yellow-fever-1878-1900",
-      "title": "Memphis Separate Sewers: George Waring, Yellow Fever and Drainage Reform, 1878-1900",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/memphis-separate-sewers-george-waring-yellow-fever-1878-1900/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "pedregulho-housing-complex-rio-reidy-portinho-1946-1958",
-      "title": "Pedregulho Housing Complex in Rio de Janeiro: Reidy, Portinho and Welfare Design, 1946-1958",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/pedregulho-housing-complex-rio-reidy-portinho-1946-1958/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "red-vienna-gemeindebau-karl-marx-hof-municipal-housing-1919-1934",
-      "title": "Red Vienna Gemeindebau: Karl-Marx-Hof and Municipal Housing, 1919-1934",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/red-vienna-gemeindebau-karl-marx-hof-municipal-housing-1919-1934/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "ver-o-peso-market-belem-river-trade-iron-sheds-1899-1960",
-      "title": "Ver-o-Peso Market in Belem: River Trade, Iron Sheds and Municipal Order, 1899-1960",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/ver-o-peso-market-belem-river-trade-iron-sheds-1899-1960/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "aswan-high-dam-nile-nubia-resettlement-1952-1971",
-      "title": "The River Held Back: Aswan High Dam, the Nile and Nubian Resettlement, 1952-1971",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/aswan-high-dam-nile-nubia-resettlement-1952-1971/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "lichen-soredia-co-dispersing-fungal-hyphae-with-photosynthetic-partner-cells",
-      "title": "Lichen soredia co dispersing fungal hyphae with photosynthetic partner cells",
+      "slug": "euglena-stigma-shading-photoreceptor-to-steer-swimming-toward-light",
+      "title": "Euglena stigma shading photoreceptor to steer swimming toward light",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/lichen-soredia-co-dispersing-fungal-hyphae-with-photosynthetic-partner-cells/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/euglena-stigma-shading-photoreceptor-to-steer-swimming-toward-light/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -218,10 +98,10 @@
       "erros": []
     },
     {
-      "slug": "sea-squirt-larval-tail-resorption-during-settlement-metamorphosis-on-harbour-piles",
-      "title": "Sea squirt larval tail resorption during settlement metamorphosis on harbour piles",
+      "slug": "ribbon-worm-proboscis-eversion-wrapping-prey-with-sticky-toxic-secretions",
+      "title": "Ribbon worm proboscis eversion wrapping prey with sticky toxic secretions",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/sea-squirt-larval-tail-resorption-during-settlement-metamorphosis-on-harbour-piles/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/ribbon-worm-proboscis-eversion-wrapping-prey-with-sticky-toxic-secretions/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -233,10 +113,10 @@
       "erros": []
     },
     {
-      "slug": "bicycle-workshop-mechanics-english-gear-diagnosis-repair-estimates-collection",
-      "title": "Bicycle Workshop Mechanics in English: Gear Diagnosis, Repair Estimates and Collection Checks",
+      "slug": "shared-family-tablet-profiles-english-guest-sessions-app-limits-sign-out-routines",
+      "title": "Shared Family Tablet Profiles in English: Guest Sessions, App Limits and Sign-Out Routines",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/bicycle-workshop-mechanics-english-gear-diagnosis-repair-estimates-collection/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/shared-family-tablet-profiles-english-guest-sessions-app-limits-sign-out-routines/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -248,10 +128,10 @@
       "erros": []
     },
     {
-      "slug": "home-router-placement-english-signal-dead-zones-channel-choice-cable-runs",
-      "title": "Home Router Placement in English: Signal Dead Zones, Channel Choice and Cable Runs",
+      "slug": "english-department-heads-curriculum-mapping-lesson-observations-moderation-meetings",
+      "title": "English Department Heads: Curriculum Mapping, Lesson Observations and Moderation Meetings",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/home-router-placement-english-signal-dead-zones-channel-choice-cable-runs/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/english-department-heads-curriculum-mapping-lesson-observations-moderation-meetings/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -263,40 +143,10 @@
       "erros": []
     },
     {
-      "slug": "community-radio-presenters-english-interview-cues-phone-in-rules-emergency-bulletins",
-      "title": "Community Radio Presenters in English: Interview Cues, Phone-In Rules and Emergency Bulletins",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/community-radio-presenters-english-interview-cues-phone-in-rules-emergency-bulletins/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "dyslexia-support-tutors-english-multisensory-spelling-overlays-assistive-technology",
-      "title": "Dyslexia Support Tutors in English: Multisensory Spelling, Overlays and Assistive Technology",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/dyslexia-support-tutors-english-multisensory-spelling-overlays-assistive-technology/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "simone-de-beauvoir-second-sex-motherhood-postwar-family-norms-1949-1975",
-      "title": "Motherhood under Question: Simone de Beauvoir, The Second Sex and Postwar Family Norms, 1949-1975",
+      "slug": "laudelina-campos-melo-domestic-workers-race-household-labour-brazil-1936-1988",
+      "title": "Domestic Workers Organise: Laudelina de Campos Melo, Race and Household Labour in Brazil, 1936-1988",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/simone-de-beauvoir-second-sex-motherhood-postwar-family-norms-1949-1975/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/laudelina-campos-melo-domestic-workers-race-household-labour-brazil-1936-1988/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,10 +158,10 @@
       "erros": []
     },
     {
-      "slug": "herero-war-german-south-west-africa-genocide-1904-1908",
-      "title": "Extermination Orders in the Desert: The Herero War and German South-West Africa, 1904-1908",
+      "slug": "battle-adwa-menelik-italy-ethiopian-sovereignty-1889-1896",
+      "title": "Adwa and the Limits of Empire: Menelik II, Italy and Ethiopian Sovereignty, 1889-1896",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/herero-war-german-south-west-africa-genocide-1904-1908/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/battle-adwa-menelik-italy-ethiopian-sovereignty-1889-1896/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,10 +173,10 @@
       "erros": []
     },
     {
-      "slug": "chaetognath-grasping-spines-snapping-shut-around-copepod-prey-in-plankton",
-      "title": "Chaetognath grasping spines snapping shut around copepod prey in plankton",
+      "slug": "peanut-worm-introvert-retraction-pulling-feeding-tentacles-into-sediment-burrows",
+      "title": "Peanut worm introvert retraction pulling feeding tentacles into sediment burrows",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/chaetognath-grasping-spines-snapping-shut-around-copepod-prey-in-plankton/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/peanut-worm-introvert-retraction-pulling-feeding-tentacles-into-sediment-burrows/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,10 +188,10 @@
       "erros": []
     },
     {
-      "slug": "tillandsia-trichome-scales-absorbing-fog-droplets-across-epiphyte-leaf-surfaces",
-      "title": "Tillandsia trichome scales absorbing fog droplets across epiphyte leaf surfaces",
+      "slug": "volvox-embryo-inversion-turning-a-hollow-sphere-inside-out",
+      "title": "Volvox embryo inversion turning a hollow sphere inside out",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/tillandsia-trichome-scales-absorbing-fog-droplets-across-epiphyte-leaf-surfaces/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/volvox-embryo-inversion-turning-a-hollow-sphere-inside-out/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +203,10 @@
       "erros": []
     },
     {
-      "slug": "curtain-wall-installers-english-mullions-gaskets-pressure-plates",
-      "title": "Curtain Wall Installers in English: Mullions, Gaskets and Pressure Plates",
+      "slug": "adult-literacy-tutors-english-community-classes-form-filling-workplace-notices",
+      "title": "Adult Literacy Tutors in English: Community Classes, Form Filling and Workplace Notices",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/curtain-wall-installers-english-mullions-gaskets-pressure-plates/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/adult-literacy-tutors-english-community-classes-form-filling-workplace-notices/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +218,10 @@
       "erros": []
     },
     {
-      "slug": "laptop-fan-noise-overheating-reports-english-vent-checks-thermal-paste-repair-decisions",
-      "title": "Laptop Fan Noise and Overheating Reports in English: Vent Checks, Thermal Paste and Repair Decisions",
+      "slug": "festival-stage-announcers-english-running-orders-weather-holds-lost-child-messages",
+      "title": "Festival Stage Announcers in English: Running Orders, Weather Holds and Lost-Child Messages",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/laptop-fan-noise-overheating-reports-english-vent-checks-thermal-paste-repair-decisions/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/festival-stage-announcers-english-running-orders-weather-holds-lost-child-messages/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +233,160 @@
       "erros": []
     },
     {
-      "slug": "catch-up-tuition-tutors-english-baseline-checks-session-logs-parent-updates",
-      "title": "Catch-Up Tuition Tutors in English: Baseline Checks, Session Logs and Parent Updates",
+      "slug": "stinkhorn-gleba-scent-drawing-flies-that-disperse-sticky-spores",
+      "title": "Stinkhorn gleba scent drawing insects that disperse sticky spores",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/stinkhorn-gleba-scent-drawing-flies-that-disperse-sticky-spores/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "motion-planning-roadmaps-for-library-book-retrieval-robots-between-narrow-stacks",
+      "title": "Motion planning roadmaps for library book retrieval robots between narrow stacks",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/motion-planning-roadmaps-for-library-book-retrieval-robots-between-narrow-stacks/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "online-english-tutors-teenagers-breakout-rooms-screen-annotation-homework-follow-up",
+      "title": "Online English Tutors for Teenagers: Breakout Rooms, Screen Annotation and Homework Follow-Up",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/catch-up-tuition-tutors-english-baseline-checks-session-logs-parent-updates/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/online-english-tutors-teenagers-breakout-rooms-screen-annotation-homework-follow-up/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "youth-theatre-directors-english-casting-notices-rehearsal-calls-parent-updates",
+      "title": "Youth Theatre Directors in English: Casting Notices, Rehearsal Calls and Parent Updates",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/youth-theatre-directors-english-casting-notices-rehearsal-calls-parent-updates/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "alaska-highway-wartime-road-canada-united-states-1942-1948",
+      "title": "The Alaska Highway: Wartime Road Building, Black Engineer Regiments and Northern Access, 1942-1948",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/alaska-highway-wartime-road-canada-united-states-1942-1948/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "buenos-aires-subte-line-a-anglo-argentine-tramways-1913-1930",
+      "title": "Buenos Aires Subte Line A: Anglo-Argentine Tramways and the First Southern Underground, 1913-1930",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/buenos-aires-subte-line-a-anglo-argentine-tramways-1913-1930/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "calcutta-botanic-garden-sibpur-plant-transfer-1787-1914",
+      "title": "The Calcutta Botanic Garden at Sibpur: Plant Transfer and Colonial Botany, 1787-1914",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/calcutta-botanic-garden-sibpur-plant-transfer-1787-1914/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "corcovado-rack-railway-rio-de-janeiro-electrification-1884-1910",
+      "title": "The Corcovado Rack Railway: Steam, Forest and Electrification above Rio de Janeiro, 1884-1910",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/corcovado-rack-railway-rio-de-janeiro-electrification-1884-1910/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "corinth-canal-isthmus-cut-french-concession-greece-1881-1893",
+      "title": "Cutting the Corinth Isthmus: French Concession, Greek Completion and a Narrow Canal, 1881-1893",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/corinth-canal-isthmus-cut-french-concession-greece-1881-1893/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "delag-zeppelin-commercial-airship-services-germany-1909-1914",
+      "title": "DELAG and the Zeppelin: Commercial Airship Services and Passenger Flight in Germany, 1909-1914",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/delag-zeppelin-commercial-airship-services-germany-1909-1914/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "gotthard-railway-tunnel-alpine-transit-switzerland-1872-1882",
+      "title": "The Gotthard Railway Tunnel: Alpine Transit, Migrant Labour and Swiss Statecraft, 1872-1882",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/gotthard-railway-tunnel-alpine-transit-switzerland-1872-1882/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

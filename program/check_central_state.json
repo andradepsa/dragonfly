@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 27027,
+  "catalog_total": 24910,
   "checked_total": 24472,
-  "failed": 17101,
-  "passed": 7371,
-  "remaining_never_checked": 2555,
-  "updated_at": "2026-12-31T01:38:28Z"
+  "failed": 17076,
+  "passed": 7396,
+  "remaining_never_checked": 438,
+  "updated_at": "2026-12-31T01:57:32Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -7510,15 +7510,12 @@
   },
   "adult-literacy-tutors-english-community-classes-form-filling-workplace-notices": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/adult-literacy-tutors-english-community-classes-form-filling-workplace-notices/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T01:57:32Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/adult-literacy-tutors-english-community-classes-form-filling-workplace-notices/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/adult-literacy-tutors-english-community-classes-form-filling-workplace-notices/"
-   ],
+   "errors": [],
    "fingerprint": "777e93647db3bb8f",
    "published_at": "2026-12-23T14:11:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Adult Literacy Tutors in English: Community Classes, Form Filling and Workplace Notices"
   },
   "adult-siblings-inheritance-disputes-accounting-parental-care": {
@@ -10285,15 +10282,12 @@
   },
   "alaska-highway-wartime-road-canada-united-states-1942-1948": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/alaska-highway-wartime-road-canada-united-states-1942-1948/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T01:57:32Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/alaska-highway-wartime-road-canada-united-states-1942-1948/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/alaska-highway-wartime-road-canada-united-states-1942-1948/"
-   ],
+   "errors": [],
    "fingerprint": "36d108733d732526",
    "published_at": "2026-12-23T14:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Alaska Highway: Wartime Road Building, Black Engineer Regiments and Northern Access, 1942-1948"
   },
   "alaska-native-village-relocation-erosion": {
@@ -30830,15 +30824,12 @@
   },
   "battle-adwa-menelik-italy-ethiopian-sovereignty-1889-1896": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/battle-adwa-menelik-italy-ethiopian-sovereignty-1889-1896/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T01:57:32Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/battle-adwa-menelik-italy-ethiopian-sovereignty-1889-1896/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/battle-adwa-menelik-italy-ethiopian-sovereignty-1889-1896/"
-   ],
+   "errors": [],
    "fingerprint": "ce2bb4a687dc0879",
    "published_at": "2026-12-23T14:12:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Adwa and the Limits of Empire: Menelik II, Italy and Ethiopian Sovereignty, 1889-1896"
   },
   "battle-mode-arena-elimination-kart-racing-design": {
@@ -44049,15 +44040,12 @@
   },
   "buenos-aires-subte-line-a-anglo-argentine-tramways-1913-1930": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/buenos-aires-subte-line-a-anglo-argentine-tramways-1913-1930/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T01:57:32Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/buenos-aires-subte-line-a-anglo-argentine-tramways-1913-1930/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/buenos-aires-subte-line-a-anglo-argentine-tramways-1913-1930/"
-   ],
+   "errors": [],
    "fingerprint": "39f7f431514f94b4",
    "published_at": "2026-12-23T14:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Buenos Aires Subte Line A: Anglo-Argentine Tramways and the First Southern Underground, 1913-1930"
   },
   "buff-nerf-farmar-and-gamer-verbs-conjugated-in-portuguese": {
@@ -45527,15 +45515,12 @@
   },
   "business-analysts-english-requirements-workshops-user-stories-acceptance": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/business-analysts-english-requirements-workshops-user-stories-acceptance/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T01:57:32Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/business-analysts-english-requirements-workshops-user-stories-acceptance/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/business-analysts-english-requirements-workshops-user-stories-acceptance/"
-   ],
+   "errors": [],
    "fingerprint": "0867cf3a9eb92683",
    "published_at": "2026-12-23T14:13:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Business Analysts in English: Requirements Workshops, User Stories and Acceptance Sign-Off"
   },
   "busker-hat-sign-english-song-requests-coins-pavement": {
@@ -47239,15 +47224,12 @@
   },
   "calcutta-botanic-garden-sibpur-plant-transfer-1787-1914": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/calcutta-botanic-garden-sibpur-plant-transfer-1787-1914/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T01:57:32Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/calcutta-botanic-garden-sibpur-plant-transfer-1787-1914/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/calcutta-botanic-garden-sibpur-plant-transfer-1787-1914/"
-   ],
+   "errors": [],
    "fingerprint": "1b714faa1f09ae9d",
    "published_at": "2026-12-23T14:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Calcutta Botanic Garden at Sibpur: Plant Transfer and Colonial Botany, 1787-1914"
   },
   "caldas-barbosa-viola-lereno-modinha": {
@@ -74116,15 +74098,12 @@
   },
   "corcovado-rack-railway-rio-de-janeiro-electrification-1884-1910": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/corcovado-rack-railway-rio-de-janeiro-electrification-1884-1910/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T01:57:32Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/corcovado-rack-railway-rio-de-janeiro-electrification-1884-1910/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/corcovado-rack-railway-rio-de-janeiro-electrification-1884-1910/"
-   ],
+   "errors": [],
    "fingerprint": "bef1fe5da6e593c2",
    "published_at": "2026-12-23T14:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Corcovado Rack Railway: Steam, Forest and Electrification above Rio de Janeiro, 1884-1910"
   },
   "corcovado-rainforest-and-tapir-wallows-near-puerto-jimenez": {
@@ -74342,15 +74321,12 @@
   },
   "corinth-canal-isthmus-cut-french-concession-greece-1881-1893": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/corinth-canal-isthmus-cut-french-concession-greece-1881-1893/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T01:57:32Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/corinth-canal-isthmus-cut-french-concession-greece-1881-1893/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/corinth-canal-isthmus-cut-french-concession-greece-1881-1893/"
-   ],
+   "errors": [],
    "fingerprint": "dfe613788a2e9c3a",
    "published_at": "2026-12-23T14:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cutting the Corinth Isthmus: French Concession, Greek Completion and a Narrow Canal, 1881-1893"
   },
   "cork-bark-boiling-expansion-and-plank-grading-after-the-harvest": {
@@ -83213,15 +83189,12 @@
   },
   "delag-zeppelin-commercial-airship-services-germany-1909-1914": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/delag-zeppelin-commercial-airship-services-germany-1909-1914/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T01:57:32Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/delag-zeppelin-commercial-airship-services-germany-1909-1914/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/delag-zeppelin-commercial-airship-services-germany-1909-1914/"
-   ],
+   "errors": [],
    "fingerprint": "f3041dd647ce2551",
    "published_at": "2026-12-23T14:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "DELAG and the Zeppelin: Commercial Airship Services and Passenger Flight in Germany, 1909-1914"
   },
   "delambre-mechain-metre-meridian-survey-dunkirk-barcelona-1792-1799": {
@@ -99582,15 +99555,12 @@
   },
   "english-department-heads-curriculum-mapping-lesson-observations-moderation-meetings": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/english-department-heads-curriculum-mapping-lesson-observations-moderation-meetings/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T01:57:32Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/english-department-heads-curriculum-mapping-lesson-observations-moderation-meetings/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/english-department-heads-curriculum-mapping-lesson-observations-moderation-meetings/"
-   ],
+   "errors": [],
    "fingerprint": "24e946f489795482",
    "published_at": "2026-12-23T14:12:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "English Department Heads: Curriculum Mapping, Lesson Observations and Moderation Meetings"
   },
   "english-depictive-secondary-predicates-orientation-stage-level": {
@@ -104475,15 +104445,12 @@
   },
   "euglena-stigma-shading-photoreceptor-to-steer-swimming-toward-light": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/euglena-stigma-shading-photoreceptor-to-steer-swimming-toward-light/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T01:57:32Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/euglena-stigma-shading-photoreceptor-to-steer-swimming-toward-light/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/euglena-stigma-shading-photoreceptor-to-steer-swimming-toward-light/"
-   ],
+   "errors": [],
    "fingerprint": "1ee053279304d5d2",
    "published_at": "2026-12-23T14:13:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Euglena stigma shading photoreceptor to steer swimming toward light"
   },
   "euler-characteristic-for-polyhedra-with-holes-and-triangulated-closed-surfaces": {
@@ -110665,15 +110632,12 @@
   },
   "festival-stage-announcers-english-running-orders-weather-holds-lost-child-messages": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/festival-stage-announcers-english-running-orders-weather-holds-lost-child-messages/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T01:57:32Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/festival-stage-announcers-english-running-orders-weather-holds-lost-child-messages/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/festival-stage-announcers-english-running-orders-weather-holds-lost-child-messages/"
-   ],
+   "errors": [],
    "fingerprint": "2cb9dfe2859cf461",
    "published_at": "2026-12-23T14:11:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Festival Stage Announcers in English: Running Orders, Weather Holds and Lost-Child Messages"
   },
   "festivals-rituals-community-belonging": {
@@ -126158,15 +126122,12 @@
   },
   "gotthard-railway-tunnel-alpine-transit-switzerland-1872-1882": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/gotthard-railway-tunnel-alpine-transit-switzerland-1872-1882/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T01:57:32Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/gotthard-railway-tunnel-alpine-transit-switzerland-1872-1882/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/gotthard-railway-tunnel-alpine-transit-switzerland-1872-1882/"
-   ],
+   "errors": [],
    "fingerprint": "8110a55c21f84f7d",
    "published_at": "2026-12-23T14:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Gotthard Railway Tunnel: Alpine Transit, Migrant Labour and Swiss Statecraft, 1872-1882"
   },
   "gouges-rights-woman-revolution-citizenship": {
@@ -143137,15 +143098,12 @@
   },
   "imperial-forestry-india-burma-teak-forest-acts-1864-1927": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/imperial-forestry-india-burma-teak-forest-acts-1864-1927/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T01:57:32Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/imperial-forestry-india-burma-teak-forest-acts-1864-1927/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/imperial-forestry-india-burma-teak-forest-acts-1864-1927/"
-   ],
+   "errors": [],
    "fingerprint": "e6a05647ac6f4c80",
    "published_at": "2026-12-23T14:13:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Teak, Reserves and Revenue: Imperial Forestry in India and Burma, 1864-1927"
   },
   "imperial-record-department-state-paper-india-1891-1947": {
@@ -156854,15 +156812,12 @@
   },
   "laudelina-campos-melo-domestic-workers-race-household-labour-brazil-1936-1988": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/laudelina-campos-melo-domestic-workers-race-household-labour-brazil-1936-1988/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T01:57:32Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/laudelina-campos-melo-domestic-workers-race-household-labour-brazil-1936-1988/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/laudelina-campos-melo-domestic-workers-race-household-labour-brazil-1936-1988/"
-   ],
+   "errors": [],
    "fingerprint": "7c6c1b7aaf60d178",
    "published_at": "2026-12-23T14:12:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Domestic Workers Organise: Laudelina de Campos Melo, Race and Household Labour in Brazil, 1936-1988"
   },
   "launching-a-rowing-eight-from-a-boathouse-trolley-and-the-crew-commands-that-prevent-damage": {
@@ -159970,15 +159925,12 @@
   },
   "library-makerspace-facilitators-english-tool-induction-material-limits-project-showcases": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/library-makerspace-facilitators-english-tool-induction-material-limits-project-showcases/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T01:57:32Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/library-makerspace-facilitators-english-tool-induction-material-limits-project-showcases/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/library-makerspace-facilitators-english-tool-induction-material-limits-project-showcases/"
-   ],
+   "errors": [],
    "fingerprint": "f554a1ad13465910",
    "published_at": "2026-12-23T14:13:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Library Makerspace Facilitators in English: Tool Induction, Material Limits and Project Showcases"
   },
   "library-mobile-van-routes-and-the-villages-visited-only-on-tuesdays": {
@@ -179449,15 +179401,12 @@
   },
   "motion-planning-roadmaps-for-library-book-retrieval-robots-between-narrow-stacks": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/motion-planning-roadmaps-for-library-book-retrieval-robots-between-narrow-stacks/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T01:57:32Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/motion-planning-roadmaps-for-library-book-retrieval-robots-between-narrow-stacks/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/motion-planning-roadmaps-for-library-book-retrieval-robots-between-narrow-stacks/"
-   ],
+   "errors": [],
    "fingerprint": "23d413e83695d882",
    "published_at": "2026-12-23T14:11:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Motion planning roadmaps for library book retrieval robots between narrow stacks"
   },
   "motion-preposition-chegar-em-review": {
@@ -191303,15 +191252,12 @@
   },
   "online-english-tutors-teenagers-breakout-rooms-screen-annotation-homework-follow-up": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/online-english-tutors-teenagers-breakout-rooms-screen-annotation-homework-follow-up/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T01:57:32Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/online-english-tutors-teenagers-breakout-rooms-screen-annotation-homework-follow-up/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/online-english-tutors-teenagers-breakout-rooms-screen-annotation-homework-follow-up/"
-   ],
+   "errors": [],
    "fingerprint": "dd83b7b473d51ee0",
    "published_at": "2026-12-23T14:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Online English Tutors for Teenagers: Breakout Rooms, Screen Annotation and Homework Follow-Up"
   },
   "online-forum-moderation-notices-in-guided-city-tours": {
@@ -199166,15 +199112,12 @@
   },
   "peanut-worm-introvert-retraction-pulling-feeding-tentacles-into-sediment-burrows": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/peanut-worm-introvert-retraction-pulling-feeding-tentacles-into-sediment-burrows/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T01:57:32Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/peanut-worm-introvert-retraction-pulling-feeding-tentacles-into-sediment-burrows/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/peanut-worm-introvert-retraction-pulling-feeding-tentacles-into-sediment-burrows/"
-   ],
+   "errors": [],
    "fingerprint": "730bed5f80d1674c",
    "published_at": "2026-12-23T14:12:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Peanut worm introvert retraction pulling feeding tentacles into sediment burrows"
   },
   "pearl-divers-descending-on-weighted-ropes-at-dawn": {
@@ -228204,15 +228147,12 @@
   },
   "ribbon-worm-proboscis-eversion-wrapping-prey-with-sticky-toxic-secretions": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/ribbon-worm-proboscis-eversion-wrapping-prey-with-sticky-toxic-secretions/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T01:57:32Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/ribbon-worm-proboscis-eversion-wrapping-prey-with-sticky-toxic-secretions/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/ribbon-worm-proboscis-eversion-wrapping-prey-with-sticky-toxic-secretions/"
-   ],
+   "errors": [],
    "fingerprint": "3c01089c807a05d3",
    "published_at": "2026-12-23T14:13:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Ribbon worm proboscis eversion wrapping prey with sticky toxic secretions"
   },
   "ribosome-collisions-rqc-ltn1-cat-tails": {
@@ -244495,15 +244435,12 @@
   },
   "shared-family-tablet-profiles-english-guest-sessions-app-limits-sign-out-routines": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/shared-family-tablet-profiles-english-guest-sessions-app-limits-sign-out-routines/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T01:57:32Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/shared-family-tablet-profiles-english-guest-sessions-app-limits-sign-out-routines/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/shared-family-tablet-profiles-english-guest-sessions-app-limits-sign-out-routines/"
-   ],
+   "errors": [],
    "fingerprint": "6312a8fe67050024",
    "published_at": "2026-12-23T14:12:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Shared Family Tablet Profiles in English: Guest Sessions, App Limits and Sign-Out Routines"
   },
   "shared-irrigation-canal-rotation-dry-valley-geography-review": {
@@ -258311,15 +258248,12 @@
   },
   "stinkhorn-gleba-scent-drawing-flies-that-disperse-sticky-spores": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/stinkhorn-gleba-scent-drawing-flies-that-disperse-sticky-spores/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T01:57:32Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/stinkhorn-gleba-scent-drawing-flies-that-disperse-sticky-spores/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/stinkhorn-gleba-scent-drawing-flies-that-disperse-sticky-spores/"
-   ],
+   "errors": [],
    "fingerprint": "c5fad9893adc0530",
    "published_at": "2026-12-23T14:11:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Stinkhorn gleba scent drawing insects that disperse sticky spores"
   },
   "stirling-engine-displacer-phase-angle-power": {
@@ -262140,15 +262074,12 @@
   },
   "sundarbans-mangrove-creek-erosion-and-embankment-breaches-near-gosaba": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/sundarbans-mangrove-creek-erosion-and-embankment-breaches-near-gosaba/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T01:57:32Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/sundarbans-mangrove-creek-erosion-and-embankment-breaches-near-gosaba/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/sundarbans-mangrove-creek-erosion-and-embankment-breaches-near-gosaba/"
-   ],
+   "errors": [],
    "fingerprint": "7843d4b1a4191876",
    "published_at": "2026-12-23T14:13:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sundarbans mangrove creek erosion and embankment breaches near Gosaba"
   },
   "sundarbans-mangrove-tiger": {
@@ -286530,15 +286461,12 @@
   },
   "volvox-embryo-inversion-turning-a-hollow-sphere-inside-out": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/volvox-embryo-inversion-turning-a-hollow-sphere-inside-out/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T01:57:32Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/volvox-embryo-inversion-turning-a-hollow-sphere-inside-out/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/volvox-embryo-inversion-turning-a-hollow-sphere-inside-out/"
-   ],
+   "errors": [],
    "fingerprint": "f5a52e979213f1c0",
    "published_at": "2026-12-23T14:12:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Volvox embryo inversion turning a hollow sphere inside out"
   },
   "vombatus-ursinus-cubic-faeces-intestinal-stiffness-burrow-mange-ecology": {
@@ -294997,15 +294925,12 @@
   },
   "youth-theatre-directors-english-casting-notices-rehearsal-calls-parent-updates": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/youth-theatre-directors-english-casting-notices-rehearsal-calls-parent-updates/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T01:57:32Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/youth-theatre-directors-english-casting-notices-rehearsal-calls-parent-updates/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/youth-theatre-directors-english-casting-notices-rehearsal-calls-parent-updates/"
-   ],
+   "errors": [],
    "fingerprint": "7d262d4a97629009",
    "published_at": "2026-12-23T14:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Youth Theatre Directors in English: Casting Notices, Rehearsal Calls and Parent Updates"
   },
   "youth-unemployment-doubling-only-factory-closure-sociology-review": {
