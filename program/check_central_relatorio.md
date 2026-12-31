@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-30 22:57:32 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-30 23:15:21 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 24910
+- catalogo_total: 27068
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-30 22:57:32 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 17844
+- restantes: 19659
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 17844
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 19659
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS library-makerspace-facilitators-english-tool-induction-material-limits-project-showcases
-- titulo: Library Makerspace Facilitators in English: Tool Induction, Material Limits and Project Showcases
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/library-makerspace-facilitators-english-tool-induction-material-limits-project-showcases/
-- erro: nenhum
-
-### PASS business-analysts-english-requirements-workshops-user-stories-acceptance
-- titulo: Business Analysts in English: Requirements Workshops, User Stories and Acceptance Sign-Off
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/business-analysts-english-requirements-workshops-user-stories-acceptance/
-- erro: nenhum
-
-### PASS imperial-forestry-india-burma-teak-forest-acts-1864-1927
-- titulo: Teak, Reserves and Revenue: Imperial Forestry in India and Burma, 1864-1927
+### PASS inpa-manaus-amazon-research-institute-brazil-1952-2000
+- titulo: INPA in Manaus: Amazon Research, Forest Fragments and Brazilian Science, 1952-2000
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/imperial-forestry-india-burma-teak-forest-acts-1864-1927/
+- url: https://andradepsa.github.io/dragonfly-history/articles/inpa-manaus-amazon-research-institute-brazil-1952-2000/
 - erro: nenhum
 
-### PASS sundarbans-mangrove-creek-erosion-and-embankment-breaches-near-gosaba
-- titulo: Sundarbans mangrove creek erosion and embankment breaches near Gosaba
+### PASS abolition-janissaries-mahmud-ii-ottoman-army-1808-1826
+- titulo: Cannon against the Corps: Mahmud II and the Abolition of the Janissaries, 1808-1826
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/abolition-janissaries-mahmud-ii-ottoman-army-1808-1826/
+- erro: nenhum
+
+### PASS loriciferan-corset-animals-enduring-anoxic-hypersaline-deep-basin-sediments
+- titulo: Loriciferan corset animals enduring anoxic hypersaline deep basin sediments
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/loriciferan-corset-animals-enduring-anoxic-hypersaline-deep-basin-sediments/
+- erro: nenhum
+
+### PASS magnetotactic-bacteria-aligning-magnetosome-chains-with-geomagnetic-field-lines
+- titulo: Magnetotactic bacteria aligning magnetosome chains with geomagnetic plot lines
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/magnetotactic-bacteria-aligning-magnetosome-chains-with-geomagnetic-field-lines/
+- erro: nenhum
+
+### PASS vision-support-teaching-assistants-english-large-print-tactile-diagrams-corridor-routes
+- titulo: Vision Support Teaching Assistants in English: Large Print, Tactile Diagrams and Corridor Routes
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/vision-support-teaching-assistants-english-large-print-tactile-diagrams-corridor-routes/
+- erro: nenhum
+
+### PASS bertha-lutz-federation-womens-vote-organised-feminism-brazil-1919-1936
+- titulo: A Federation for the Vote: Bertha Lutz and Organised Feminism in Brazil, 1919-1936
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/bertha-lutz-federation-womens-vote-organised-feminism-brazil-1919-1936/
+- erro: nenhum
+
+### PASS priapulid-introvert-scalids-scraping-detritus-inside-cold-mud-burrows
+- titulo: Priapulid introvert scalids scraping detritus inside cold mud burrows
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/priapulid-introvert-scalids-scraping-detritus-inside-cold-mud-burrows/
+- erro: nenhum
+
+### PASS hearing-support-teachers-english-radio-aids-caption-checks-acoustic-seating
+- titulo: Hearing Support Teachers in English: Radio Aids, Caption Checks and Acoustic Seating
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/hearing-support-teachers-english-radio-aids-caption-checks-acoustic-seating/
+- erro: nenhum
+
+### PASS biobank-technicians-english-consent-checks-freezer-alarms-sample-retrieval
+- titulo: Biobank Technicians in English: Consent Checks, Freezer Alarms and Sample Retrieval
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/biobank-technicians-english-consent-checks-freezer-alarms-sample-retrieval/
+- erro: nenhum
+
+### PASS scharnhorst-prussian-military-reform-conscription-1807-1814
+- titulo: Rebuilding a Broken Army: Scharnhorst, Prussian Reform and Conscription after Jena, 1807-1814
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/scharnhorst-prussian-military-reform-conscription-1807-1814/
+- erro: nenhum
+
+### PASS gastrotrich-adhesive-tubes-anchoring-microscopic-bodies-against-stream-flow-pulses
+- titulo: Gastrotrich adhesive tubes anchoring microscopic bodies against stream current pulses
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/gastrotrich-adhesive-tubes-anchoring-microscopic-bodies-against-stream-flow-pulses/
+- erro: nenhum
+
+### PASS mycobacterium-waxy-envelope-resisting-macrophage-killing-inside-phagosome-compartments
+- titulo: Mycobacterium waxy envelope resisting macrophage killing inside phagosome compartments
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/mycobacterium-waxy-envelope-resisting-macrophage-killing-inside-phagosome-compartments/
+- erro: nenhum
+
+### PASS time-use-hospital-wards-in-mumbai-through-friendship-networks
+- titulo: Time Use among Hospital Wards in Mumbai Through Friendship Networks: Arguments, Evidence and Implications
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/time-use-hospital-wards-in-mumbai-through-friendship-networks/
+- erro: nenhum
+
+### PASS teaching-assistants-autistic-pupils-english-transition-warnings-sensory-breaks-choice-boards
+- titulo: Teaching Assistants for Autistic Pupils in English: Transition Warnings, Sensory Breaks and Choice Boards
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/teaching-assistants-autistic-pupils-english-transition-warnings-sensory-breaks-choice-boards/
+- erro: nenhum
+
+### PASS kruger-national-park-game-reserve-conservation-1898-1961
+- titulo: Fences around the Lowveld: Kruger National Park, Game Protection and Land, 1898-1961
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/kruger-national-park-game-reserve-conservation-1898-1961/
+- erro: nenhum
+
+### PASS natto-fermentation-producing-sticky-polyglutamate-threads-around-cooked-soybeans
+- titulo: Natto fermentation producing sticky polyglutamate threads around cooked soybeans
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/natto-fermentation-producing-sticky-polyglutamate-threads-around-cooked-soybeans/
+- erro: nenhum
+
+### PASS cycliophoran-dwarf-males-fertilising-females-attached-to-lobster-mouthparts
+- titulo: Cycliophoran dwarf males fertilising females attached to lobster mouthparts
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/cycliophoran-dwarf-males-fertilising-females-attached-to-lobster-mouthparts/
+- erro: nenhum
+
+### PASS supply-teachers-english-cover-lessons-seating-plans-behaviour-handovers
+- titulo: Supply Teachers in English: Cover Lessons, Seating Plans and Behaviour Handovers
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/supply-teachers-english-cover-lessons-seating-plans-behaviour-handovers/
+- erro: nenhum
+
+### PASS amapa-arbitration-oyapock-brazil-france-boundary-1895-1900
+- titulo: Arbitrating the Oyapock: Amapá, Rio Branco and the Brazil-France Boundary Award, 1895-1900
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/amapa-arbitration-oyapock-brazil-france-boundary-1895-1900/
+- erro: nenhum
+
+### PASS orange-river-mouth-salt-marsh-and-coastal-pans-near-alexander-bay
+- titulo: Orange River mouth salt marsh and coastal pans near Alexander Bay
 - disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/sundarbans-mangrove-creek-erosion-and-embankment-breaches-near-gosaba/
+- url: https://andradepsa.github.io/dragonfly-geography/articles/orange-river-mouth-salt-marsh-and-coastal-pans-near-alexander-bay/
 - erro: nenhum
 
-### PASS euglena-stigma-shading-photoreceptor-to-steer-swimming-toward-light
-- titulo: Euglena stigma shading photoreceptor to steer swimming toward light
+### PASS entoproct-stalked-filter-feeders-bending-calyx-crowns-toward-food-currents
+- titulo: Entoproct stalked sieve grazers bending calyx crowns toward food currents
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/euglena-stigma-shading-photoreceptor-to-steer-swimming-toward-light/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/entoproct-stalked-filter-feeders-bending-calyx-crowns-toward-food-currents/
 - erro: nenhum
 
-### PASS ribbon-worm-proboscis-eversion-wrapping-prey-with-sticky-toxic-secretions
-- titulo: Ribbon worm proboscis eversion wrapping prey with sticky toxic secretions
+### PASS pangolin-keratin-scale-armour-rolling-defence-against-large-predators
+- titulo: Pangolin keratin scale armour rolling defence against large predators
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/ribbon-worm-proboscis-eversion-wrapping-prey-with-sticky-toxic-secretions/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/pangolin-keratin-scale-armour-rolling-defence-against-large-predators/
 - erro: nenhum
 
-### PASS shared-family-tablet-profiles-english-guest-sessions-app-limits-sign-out-routines
-- titulo: Shared Family Tablet Profiles in English: Guest Sessions, App Limits and Sign-Out Routines
+### PASS english-at-rural-produce-markets-grading-prices-crates-and-transport-negotiations
+- titulo: English at Rural Produce Markets: Grading, Prices, Crates and Transport Negotiations
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/shared-family-tablet-profiles-english-guest-sessions-app-limits-sign-out-routines/
+- url: https://andradepsa.github.io/dragonfly-english/articles/english-at-rural-produce-markets-grading-prices-crates-and-transport-negotiations/
 - erro: nenhum
 
-### PASS english-department-heads-curriculum-mapping-lesson-observations-moderation-meetings
-- titulo: English Department Heads: Curriculum Mapping, Lesson Observations and Moderation Meetings
+### PASS english-for-drip-irrigation-scheduling-soil-moisture-valves-and-water-turns-on-small-farms
+- titulo: English for Drip Irrigation Scheduling: Soil Moisture, Valves and Water Turns on Small Farms
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/english-department-heads-curriculum-mapping-lesson-observations-moderation-meetings/
+- url: https://andradepsa.github.io/dragonfly-english/articles/english-for-drip-irrigation-scheduling-soil-moisture-valves-and-water-turns-on-small-farms/
 - erro: nenhum
 
-### PASS laudelina-campos-melo-domestic-workers-race-household-labour-brazil-1936-1988
-- titulo: Domestic Workers Organise: Laudelina de Campos Melo, Race and Household Labour in Brazil, 1936-1988
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/laudelina-campos-melo-domestic-workers-race-household-labour-brazil-1936-1988/
-- erro: nenhum
-
-### PASS battle-adwa-menelik-italy-ethiopian-sovereignty-1889-1896
-- titulo: Adwa and the Limits of Empire: Menelik II, Italy and Ethiopian Sovereignty, 1889-1896
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/battle-adwa-menelik-italy-ethiopian-sovereignty-1889-1896/
-- erro: nenhum
-
-### PASS peanut-worm-introvert-retraction-pulling-feeding-tentacles-into-sediment-burrows
-- titulo: Peanut worm introvert retraction pulling feeding tentacles into sediment burrows
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/peanut-worm-introvert-retraction-pulling-feeding-tentacles-into-sediment-burrows/
-- erro: nenhum
-
-### PASS volvox-embryo-inversion-turning-a-hollow-sphere-inside-out
-- titulo: Volvox embryo inversion turning a hollow sphere inside out
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/volvox-embryo-inversion-turning-a-hollow-sphere-inside-out/
-- erro: nenhum
-
-### PASS adult-literacy-tutors-english-community-classes-form-filling-workplace-notices
-- titulo: Adult Literacy Tutors in English: Community Classes, Form Filling and Workplace Notices
+### PASS english-for-farm-credit-applications-cash-flow-collateral-repayment-and-risk-statements
+- titulo: English for Farm Credit Applications: Cash Flow, Collateral, Repayment and Risk Statements
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/adult-literacy-tutors-english-community-classes-form-filling-workplace-notices/
-- erro: nenhum
-
-### PASS festival-stage-announcers-english-running-orders-weather-holds-lost-child-messages
-- titulo: Festival Stage Announcers in English: Running Orders, Weather Holds and Lost-Child Messages
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/festival-stage-announcers-english-running-orders-weather-holds-lost-child-messages/
-- erro: nenhum
-
-### PASS stinkhorn-gleba-scent-drawing-flies-that-disperse-sticky-spores
-- titulo: Stinkhorn gleba scent drawing insects that disperse sticky spores
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/stinkhorn-gleba-scent-drawing-flies-that-disperse-sticky-spores/
-- erro: nenhum
-
-### PASS motion-planning-roadmaps-for-library-book-retrieval-robots-between-narrow-stacks
-- titulo: Motion planning roadmaps for library book retrieval robots between narrow stacks
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/motion-planning-roadmaps-for-library-book-retrieval-robots-between-narrow-stacks/
-- erro: nenhum
-
-### PASS online-english-tutors-teenagers-breakout-rooms-screen-annotation-homework-follow-up
-- titulo: Online English Tutors for Teenagers: Breakout Rooms, Screen Annotation and Homework Follow-Up
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/online-english-tutors-teenagers-breakout-rooms-screen-annotation-homework-follow-up/
-- erro: nenhum
-
-### PASS youth-theatre-directors-english-casting-notices-rehearsal-calls-parent-updates
-- titulo: Youth Theatre Directors in English: Casting Notices, Rehearsal Calls and Parent Updates
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/youth-theatre-directors-english-casting-notices-rehearsal-calls-parent-updates/
-- erro: nenhum
-
-### PASS alaska-highway-wartime-road-canada-united-states-1942-1948
-- titulo: The Alaska Highway: Wartime Road Building, Black Engineer Regiments and Northern Access, 1942-1948
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/alaska-highway-wartime-road-canada-united-states-1942-1948/
-- erro: nenhum
-
-### PASS buenos-aires-subte-line-a-anglo-argentine-tramways-1913-1930
-- titulo: Buenos Aires Subte Line A: Anglo-Argentine Tramways and the First Southern Underground, 1913-1930
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/buenos-aires-subte-line-a-anglo-argentine-tramways-1913-1930/
-- erro: nenhum
-
-### PASS calcutta-botanic-garden-sibpur-plant-transfer-1787-1914
-- titulo: The Calcutta Botanic Garden at Sibpur: Plant Transfer and Colonial Botany, 1787-1914
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/calcutta-botanic-garden-sibpur-plant-transfer-1787-1914/
-- erro: nenhum
-
-### PASS corcovado-rack-railway-rio-de-janeiro-electrification-1884-1910
-- titulo: The Corcovado Rack Railway: Steam, Forest and Electrification above Rio de Janeiro, 1884-1910
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/corcovado-rack-railway-rio-de-janeiro-electrification-1884-1910/
-- erro: nenhum
-
-### PASS corinth-canal-isthmus-cut-french-concession-greece-1881-1893
-- titulo: Cutting the Corinth Isthmus: French Concession, Greek Completion and a Narrow Canal, 1881-1893
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/corinth-canal-isthmus-cut-french-concession-greece-1881-1893/
-- erro: nenhum
-
-### PASS delag-zeppelin-commercial-airship-services-germany-1909-1914
-- titulo: DELAG and the Zeppelin: Commercial Airship Services and Passenger Flight in Germany, 1909-1914
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/delag-zeppelin-commercial-airship-services-germany-1909-1914/
-- erro: nenhum
-
-### PASS gotthard-railway-tunnel-alpine-transit-switzerland-1872-1882
-- titulo: The Gotthard Railway Tunnel: Alpine Transit, Migrant Labour and Swiss Statecraft, 1872-1882
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/gotthard-railway-tunnel-alpine-transit-switzerland-1872-1882/
+- url: https://andradepsa.github.io/dragonfly-english/articles/english-for-farm-credit-applications-cash-flow-collateral-repayment-and-risk-statements/
 - erro: nenhum

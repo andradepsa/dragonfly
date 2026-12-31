@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 24910,
+  "catalog_total": 27068,
   "checked_total": 24472,
-  "failed": 17076,
-  "passed": 7396,
-  "remaining_never_checked": 438,
-  "updated_at": "2026-12-31T01:57:32Z"
+  "failed": 17051,
+  "passed": 7421,
+  "remaining_never_checked": 2596,
+  "updated_at": "2026-12-31T02:15:21Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -4557,15 +4557,12 @@
   },
   "abolition-janissaries-mahmud-ii-ottoman-army-1808-1826": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/abolition-janissaries-mahmud-ii-ottoman-army-1808-1826/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T02:15:21Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/abolition-janissaries-mahmud-ii-ottoman-army-1808-1826/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/abolition-janissaries-mahmud-ii-ottoman-army-1808-1826/"
-   ],
+   "errors": [],
    "fingerprint": "9ced628a6cb014c3",
    "published_at": "2026-12-23T14:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cannon against the Corps: Mahmud II and the Abolition of the Janissaries, 1808-1826"
   },
   "aboriginal-songlines-country-law-australia": {
@@ -13010,15 +13007,12 @@
   },
   "amapa-arbitration-oyapock-brazil-france-boundary-1895-1900": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/amapa-arbitration-oyapock-brazil-france-boundary-1895-1900/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T02:15:21Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/amapa-arbitration-oyapock-brazil-france-boundary-1895-1900/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/amapa-arbitration-oyapock-brazil-france-boundary-1895-1900/"
-   ],
+   "errors": [],
    "fingerprint": "96508e43afe0c830",
    "published_at": "2026-12-23T14:06:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Arbitrating the Oyapock: Amapá, Rio Branco and the Brazil-France Boundary Award, 1895-1900"
   },
   "amapiano-log-drum-township-dance": {
@@ -33704,15 +33698,12 @@
   },
   "bertha-lutz-federation-womens-vote-organised-feminism-brazil-1919-1936": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/bertha-lutz-federation-womens-vote-organised-feminism-brazil-1919-1936/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T02:15:21Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/bertha-lutz-federation-womens-vote-organised-feminism-brazil-1919-1936/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/bertha-lutz-federation-womens-vote-organised-feminism-brazil-1919-1936/"
-   ],
+   "errors": [],
    "fingerprint": "1c3e205173727b62",
    "published_at": "2026-12-23T14:09:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A Federation for the Vote: Bertha Lutz and Organised Feminism in Brazil, 1919-1936"
   },
   "bertimbau-whole-word-masking-portuguese-morphology": {
@@ -35313,15 +35304,12 @@
   },
   "biobank-technicians-english-consent-checks-freezer-alarms-sample-retrieval": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/biobank-technicians-english-consent-checks-freezer-alarms-sample-retrieval/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T02:15:21Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/biobank-technicians-english-consent-checks-freezer-alarms-sample-retrieval/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/biobank-technicians-english-consent-checks-freezer-alarms-sample-retrieval/"
-   ],
+   "errors": [],
    "fingerprint": "4d5b240752dbac63",
    "published_at": "2026-12-23T14:08:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Biobank Technicians in English: Consent Checks, Freezer Alarms and Sample Retrieval"
   },
   "biochar-adsorption-of-lead-and-cadmium-from-stormwater-runoff": {
@@ -79321,15 +79309,12 @@
   },
   "cycliophoran-dwarf-males-fertilising-females-attached-to-lobster-mouthparts": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/cycliophoran-dwarf-males-fertilising-females-attached-to-lobster-mouthparts/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T02:15:21Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/cycliophoran-dwarf-males-fertilising-females-attached-to-lobster-mouthparts/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/cycliophoran-dwarf-males-fertilising-females-attached-to-lobster-mouthparts/"
-   ],
+   "errors": [],
    "fingerprint": "e1446f7dc1a2f42a",
    "published_at": "2026-12-23T14:07:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cycliophoran dwarf males fertilising females attached to lobster mouthparts"
   },
   "cycliophoran-symbion-lobster-mouthparts": {
@@ -99143,15 +99128,12 @@
   },
   "english-at-rural-produce-markets-grading-prices-crates-and-transport-negotiations": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/english-at-rural-produce-markets-grading-prices-crates-and-transport-negotiations/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T02:15:21Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/english-at-rural-produce-markets-grading-prices-crates-and-transport-negotiations/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/english-at-rural-produce-markets-grading-prices-crates-and-transport-negotiations/"
-   ],
+   "errors": [],
    "fingerprint": "63facbf7a2393a8e",
    "published_at": "2026-12-23T14:05:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "English at Rural Produce Markets: Grading, Prices, Crates and Transport Negotiations"
   },
   "english-auctioneer-chant-transcribed-online-bidders": {
@@ -99806,28 +99788,22 @@
   },
   "english-for-drip-irrigation-scheduling-soil-moisture-valves-and-water-turns-on-small-farms": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/english-for-drip-irrigation-scheduling-soil-moisture-valves-and-water-turns-on-small-farms/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T02:15:21Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/english-for-drip-irrigation-scheduling-soil-moisture-valves-and-water-turns-on-small-farms/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/english-for-drip-irrigation-scheduling-soil-moisture-valves-and-water-turns-on-small-farms/"
-   ],
+   "errors": [],
    "fingerprint": "8ce9380e9b5bdd56",
    "published_at": "2026-12-23T14:05:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "English for Drip Irrigation Scheduling: Soil Moisture, Valves and Water Turns on Small Farms"
   },
   "english-for-farm-credit-applications-cash-flow-collateral-repayment-and-risk-statements": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/english-for-farm-credit-applications-cash-flow-collateral-repayment-and-risk-statements/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T02:15:21Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/english-for-farm-credit-applications-cash-flow-collateral-repayment-and-risk-statements/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/english-for-farm-credit-applications-cash-flow-collateral-repayment-and-risk-statements/"
-   ],
+   "errors": [],
    "fingerprint": "cbc3c8cba469e307",
    "published_at": "2026-12-23T14:05:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "English for Farm Credit Applications: Cash Flow, Collateral, Repayment and Risk Statements"
   },
   "english-for-food-security-assessments-household-stocks-dietary-diversity-and-coping-questions": {
@@ -101684,15 +101660,12 @@
   },
   "entoproct-stalked-filter-feeders-bending-calyx-crowns-toward-food-currents": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/entoproct-stalked-filter-feeders-bending-calyx-crowns-toward-food-currents/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T02:15:21Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/entoproct-stalked-filter-feeders-bending-calyx-crowns-toward-food-currents/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/entoproct-stalked-filter-feeders-bending-calyx-crowns-toward-food-currents/"
-   ],
+   "errors": [],
    "fingerprint": "7931e63bbdd34e55",
    "published_at": "2026-12-23T14:06:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Entoproct stalked sieve grazers bending calyx crowns toward food currents"
   },
   "entrepreneurship-simulation-games-pricing-inventory-and-market-events": {
@@ -121022,15 +120995,12 @@
   },
   "gastrotrich-adhesive-tubes-anchoring-microscopic-bodies-against-stream-flow-pulses": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/gastrotrich-adhesive-tubes-anchoring-microscopic-bodies-against-stream-flow-pulses/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T02:15:21Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/gastrotrich-adhesive-tubes-anchoring-microscopic-bodies-against-stream-flow-pulses/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/gastrotrich-adhesive-tubes-anchoring-microscopic-bodies-against-stream-flow-pulses/"
-   ],
+   "errors": [],
    "fingerprint": "cdeb826a995bc095",
    "published_at": "2026-12-23T14:08:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Gastrotrich adhesive tubes anchoring microscopic bodies against stream current pulses"
   },
   "gastrotrich-interstitial-sand-grains-cilia": {
@@ -133794,15 +133764,12 @@
   },
   "hearing-support-teachers-english-radio-aids-caption-checks-acoustic-seating": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/hearing-support-teachers-english-radio-aids-caption-checks-acoustic-seating/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T02:15:21Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/hearing-support-teachers-english-radio-aids-caption-checks-acoustic-seating/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/hearing-support-teachers-english-radio-aids-caption-checks-acoustic-seating/"
-   ],
+   "errors": [],
    "fingerprint": "d94382cf91287c8d",
    "published_at": "2026-12-23T14:08:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Hearing Support Teachers in English: Radio Aids, Caption Checks and Acoustic Seating"
   },
   "hearse-drivers-cocheiros-funerals-mourning-brazil-1850-1950": {
@@ -145260,15 +145227,12 @@
   },
   "inpa-manaus-amazon-research-institute-brazil-1952-2000": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/inpa-manaus-amazon-research-institute-brazil-1952-2000/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T02:15:21Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/inpa-manaus-amazon-research-institute-brazil-1952-2000/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/inpa-manaus-amazon-research-institute-brazil-1952-2000/"
-   ],
+   "errors": [],
    "fingerprint": "8ceb348ef89ba379",
    "published_at": "2026-12-23T14:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "INPA in Manaus: Amazon Research, Forest Fragments and Brazilian Science, 1952-2000"
   },
   "inps-social-security-unification-benefit-administration-brazil-1966-1990": {
@@ -154307,15 +154271,12 @@
   },
   "kruger-national-park-game-reserve-conservation-1898-1961": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/kruger-national-park-game-reserve-conservation-1898-1961/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T02:15:21Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/kruger-national-park-game-reserve-conservation-1898-1961/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/kruger-national-park-game-reserve-conservation-1898-1961/"
-   ],
+   "errors": [],
    "fingerprint": "7345d6c60342bec1",
    "published_at": "2026-12-23T14:07:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Fences around the Lowveld: Kruger National Park, Game Protection and Land, 1898-1961"
   },
   "kruskal-spanning-tree-connecting-weather-stations-across-a-mountain-valley": {
@@ -163992,15 +163953,12 @@
   },
   "loriciferan-corset-animals-enduring-anoxic-hypersaline-deep-basin-sediments": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/loriciferan-corset-animals-enduring-anoxic-hypersaline-deep-basin-sediments/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T02:15:21Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/loriciferan-corset-animals-enduring-anoxic-hypersaline-deep-basin-sediments/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/loriciferan-corset-animals-enduring-anoxic-hypersaline-deep-basin-sediments/"
-   ],
+   "errors": [],
    "fingerprint": "6324582ade918abe",
    "published_at": "2026-12-23T14:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Loriciferan corset animals enduring anoxic hypersaline deep basin sediments"
   },
   "loriciferan-survival-without-oxygen-inside-deep-sediments": {
@@ -166108,15 +166066,12 @@
   },
   "magnetotactic-bacteria-aligning-magnetosome-chains-with-geomagnetic-field-lines": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/magnetotactic-bacteria-aligning-magnetosome-chains-with-geomagnetic-field-lines/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T02:15:21Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/magnetotactic-bacteria-aligning-magnetosome-chains-with-geomagnetic-field-lines/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/magnetotactic-bacteria-aligning-magnetosome-chains-with-geomagnetic-field-lines/"
-   ],
+   "errors": [],
    "fingerprint": "6bb0dae5eec481e1",
    "published_at": "2026-12-23T14:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Magnetotactic bacteria aligning magnetosome chains with geomagnetic plot lines"
   },
   "magnetotactic-bacteria-magnetosome-navigation": {
@@ -182018,15 +181973,12 @@
   },
   "mycobacterium-waxy-envelope-resisting-macrophage-killing-inside-phagosome-compartments": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/mycobacterium-waxy-envelope-resisting-macrophage-killing-inside-phagosome-compartments/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T02:15:21Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/mycobacterium-waxy-envelope-resisting-macrophage-killing-inside-phagosome-compartments/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/mycobacterium-waxy-envelope-resisting-macrophage-killing-inside-phagosome-compartments/"
-   ],
+   "errors": [],
    "fingerprint": "1dab98e716330910",
    "published_at": "2026-12-23T14:08:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Mycobacterium waxy envelope resisting macrophage killing inside phagosome compartments"
   },
   "mycorrhizal-common-network-plant-communication-debate": {
@@ -183320,15 +183272,12 @@
   },
   "natto-fermentation-producing-sticky-polyglutamate-threads-around-cooked-soybeans": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/natto-fermentation-producing-sticky-polyglutamate-threads-around-cooked-soybeans/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T02:15:21Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/natto-fermentation-producing-sticky-polyglutamate-threads-around-cooked-soybeans/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/natto-fermentation-producing-sticky-polyglutamate-threads-around-cooked-soybeans/"
-   ],
+   "errors": [],
    "fingerprint": "cb09beac15830737",
    "published_at": "2026-12-23T14:07:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Natto fermentation producing sticky polyglutamate threads around cooked soybeans"
   },
   "natural-capital-accounting-ecosystem-services-policy": {
@@ -192504,15 +192453,12 @@
   },
   "orange-river-mouth-salt-marsh-and-coastal-pans-near-alexander-bay": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/orange-river-mouth-salt-marsh-and-coastal-pans-near-alexander-bay/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T02:15:21Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/orange-river-mouth-salt-marsh-and-coastal-pans-near-alexander-bay/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/orange-river-mouth-salt-marsh-and-coastal-pans-near-alexander-bay/"
-   ],
+   "errors": [],
    "fingerprint": "7fdb25f336ffa24d",
    "published_at": "2026-12-23T14:06:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Orange River mouth salt marsh and coastal pans near Alexander Bay"
   },
   "orange-rust-pustules-erupting-beneath-shaded-plantation-leaves-in-rain": {
@@ -196074,15 +196020,12 @@
   },
   "pangolin-keratin-scale-armour-rolling-defence-against-large-predators": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/pangolin-keratin-scale-armour-rolling-defence-against-large-predators/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T02:15:21Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/pangolin-keratin-scale-armour-rolling-defence-against-large-predators/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/pangolin-keratin-scale-armour-rolling-defence-against-large-predators/"
-   ],
+   "errors": [],
    "fingerprint": "0241abbe70678f6e",
    "published_at": "2026-12-23T14:06:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Pangolin keratin scale armour rolling defence against large predators"
   },
   "pangolin-scales-ants-trafficking-and-protection": {
@@ -212376,15 +212319,12 @@
   },
   "priapulid-introvert-scalids-scraping-detritus-inside-cold-mud-burrows": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/priapulid-introvert-scalids-scraping-detritus-inside-cold-mud-burrows/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T02:15:21Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/priapulid-introvert-scalids-scraping-detritus-inside-cold-mud-burrows/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/priapulid-introvert-scalids-scraping-detritus-inside-cold-mud-burrows/"
-   ],
+   "errors": [],
    "fingerprint": "6966622d7c297d92",
    "published_at": "2026-12-23T14:09:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Priapulid introvert scalids scraping detritus inside cold mud burrows"
   },
   "priapulid-worms-cambrian-burrowing-predators": {
@@ -236474,15 +236414,12 @@
   },
   "scharnhorst-prussian-military-reform-conscription-1807-1814": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/scharnhorst-prussian-military-reform-conscription-1807-1814/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T02:15:21Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/scharnhorst-prussian-military-reform-conscription-1807-1814/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/scharnhorst-prussian-military-reform-conscription-1807-1814/"
-   ],
+   "errors": [],
    "fingerprint": "d5f218783ad26159",
    "published_at": "2026-12-23T14:08:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Rebuilding a Broken Army: Scharnhorst, Prussian Reform and Conscription after Jena, 1807-1814"
   },
   "schauder-holder-regularity-under-elliptic-equations-with-smooth-data": {
@@ -262894,15 +262831,12 @@
   },
   "supply-teachers-english-cover-lessons-seating-plans-behaviour-handovers": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/supply-teachers-english-cover-lessons-seating-plans-behaviour-handovers/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T02:15:21Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/supply-teachers-english-cover-lessons-seating-plans-behaviour-handovers/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/supply-teachers-english-cover-lessons-seating-plans-behaviour-handovers/"
-   ],
+   "errors": [],
    "fingerprint": "176d712f6c49f66f",
    "published_at": "2026-12-23T14:06:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Supply Teachers in English: Cover Lessons, Seating Plans and Behaviour Handovers"
   },
   "support-chat-macros-english-troubleshooting-empathy-closing-tickets": {
@@ -266348,15 +266282,12 @@
   },
   "teaching-assistants-autistic-pupils-english-transition-warnings-sensory-breaks-choice-boards": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/teaching-assistants-autistic-pupils-english-transition-warnings-sensory-breaks-choice-boards/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T02:15:21Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/teaching-assistants-autistic-pupils-english-transition-warnings-sensory-breaks-choice-boards/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/teaching-assistants-autistic-pupils-english-transition-warnings-sensory-breaks-choice-boards/"
-   ],
+   "errors": [],
    "fingerprint": "4f0b719c361d8ca9",
    "published_at": "2026-12-23T14:07:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Teaching Assistants for Autistic Pupils in English: Transition Warnings, Sensory Breaks and Choice Boards"
   },
   "teaching-assistants-care-work-low-status-inclusive-classrooms": {
@@ -272611,15 +272542,12 @@
   },
   "time-use-hospital-wards-in-mumbai-through-friendship-networks": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/time-use-hospital-wards-in-mumbai-through-friendship-networks/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T02:15:21Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/time-use-hospital-wards-in-mumbai-through-friendship-networks/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/time-use-hospital-wards-in-mumbai-through-friendship-networks/"
-   ],
+   "errors": [],
    "fingerprint": "6fd4935e19e4edf4",
    "published_at": "2026-12-23T14:08:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Time Use among Hospital Wards in Mumbai Through Friendship Networks: Arguments, Evidence and Implications"
   },
   "time-winged-chariot-hurrying-near-in-a-seduction-argument-by-andrew-marvell": {
@@ -285403,15 +285331,12 @@
   },
   "vision-support-teaching-assistants-english-large-print-tactile-diagrams-corridor-routes": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/vision-support-teaching-assistants-english-large-print-tactile-diagrams-corridor-routes/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T02:15:21Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/vision-support-teaching-assistants-english-large-print-tactile-diagrams-corridor-routes/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/vision-support-teaching-assistants-english-large-print-tactile-diagrams-corridor-routes/"
-   ],
+   "errors": [],
    "fingerprint": "6a0ce50b891ca79a",
    "published_at": "2026-12-23T14:09:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Vision Support Teaching Assistants in English: Large Print, Tactile Diagrams and Corridor Routes"
   },
   "visiting-the-grave-of-someone-you-never-liked": {
