@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 27121,
+  "catalog_total": 27125,
   "checked_total": 24472,
-  "failed": 16876,
-  "passed": 7596,
-  "remaining_never_checked": 2649,
-  "updated_at": "2026-12-31T04:27:50Z"
+  "failed": 16851,
+  "passed": 7621,
+  "remaining_never_checked": 2653,
+  "updated_at": "2026-12-31T04:40:36Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -4112,15 +4112,12 @@
   },
   "a2-conjecture-and-bellman-functions-for-dyadic-martingale-transforms": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/a2-conjecture-and-bellman-functions-for-dyadic-martingale-transforms/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T04:40:36Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/a2-conjecture-and-bellman-functions-for-dyadic-martingale-transforms/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/a2-conjecture-and-bellman-functions-for-dyadic-martingale-transforms/"
-   ],
+   "errors": [],
    "fingerprint": "3f960a8a51c45955",
    "published_at": "2026-12-23T13:20:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A2 conjecture and Bellman functions for dyadic martingale transforms"
   },
   "aardvark-termites-burrows-savanna-and-nocturnal-life": {
@@ -6057,15 +6054,12 @@
   },
   "acoustic-streaming-velocity-around-an-oscillating-microbubble-near-a-wall": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/acoustic-streaming-velocity-around-an-oscillating-microbubble-near-a-wall/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T04:40:36Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/acoustic-streaming-velocity-around-an-oscillating-microbubble-near-a-wall/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/acoustic-streaming-velocity-around-an-oscillating-microbubble-near-a-wall/"
-   ],
+   "errors": [],
    "fingerprint": "64340a906eb767c1",
    "published_at": "2026-12-23T13:21:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Acoustic streaming velocity around an oscillating microbubble near a wall"
   },
   "acousto-optic-bragg-modulation-and-radio-drive-power-scaling": {
@@ -9339,15 +9333,12 @@
   },
   "ai-meeting-summaries-english-action-items-accuracy-checks": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/ai-meeting-summaries-english-action-items-accuracy-checks/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T04:40:36Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/ai-meeting-summaries-english-action-items-accuracy-checks/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/ai-meeting-summaries-english-action-items-accuracy-checks/"
-   ],
+   "errors": [],
    "fingerprint": "4a600d83f90d5421",
    "published_at": "2026-12-23T13:24:44Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Checking AI Meeting Summaries in English: Action Items, Decisions and Accuracy for Busy Teams"
   },
   "ai-prompt-politeness-imperatives-portuguese-users": {
@@ -43761,15 +43752,12 @@
   },
   "bubble-plume-entrainment-rate-in-a-deep-water-gas-release-column": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/bubble-plume-entrainment-rate-in-a-deep-water-gas-release-column/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T04:40:36Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/bubble-plume-entrainment-rate-in-a-deep-water-gas-release-column/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/bubble-plume-entrainment-rate-in-a-deep-water-gas-release-column/"
-   ],
+   "errors": [],
    "fingerprint": "1855880701918b34",
    "published_at": "2026-12-23T13:19:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bubble plume entrainment rate in a deep water gas release column"
   },
   "buber-meets-the-other-beside-a-shepherd-calling-ewes-by-name-across-a-valley": {
@@ -52571,15 +52559,12 @@
   },
   "cathodic-protection-surveys-english-pipeline-potential-readings": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/cathodic-protection-surveys-english-pipeline-potential-readings/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T04:40:36Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/cathodic-protection-surveys-english-pipeline-potential-readings/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/cathodic-protection-surveys-english-pipeline-potential-readings/"
-   ],
+   "errors": [],
    "fingerprint": "e0e09421e19aa73f",
    "published_at": "2026-12-23T13:19:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cathodic Protection Surveys in English: Pipeline Potential Readings"
   },
   "cationic-fabric-softener-towel-absorbency-review": {
@@ -53130,15 +53115,12 @@
   },
   "cavitation-bubble-collapse-jet-speed-near-a-rigid-boundary-wall": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/cavitation-bubble-collapse-jet-speed-near-a-rigid-boundary-wall/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T04:40:36Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/cavitation-bubble-collapse-jet-speed-near-a-rigid-boundary-wall/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/cavitation-bubble-collapse-jet-speed-near-a-rigid-boundary-wall/"
-   ],
+   "errors": [],
    "fingerprint": "9528067e8c83a484",
    "published_at": "2026-12-23T13:20:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cavitation bubble collapse jet speed near a rigid boundary wall"
   },
   "cavitation-bubbles-rayleigh-collapse": {
@@ -156125,15 +156107,12 @@
   },
   "laser-speckle-contrast-imaging-blood-perfusion-in-burned-skin-grafts": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/laser-speckle-contrast-imaging-blood-perfusion-in-burned-skin-grafts/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T04:40:36Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/laser-speckle-contrast-imaging-blood-perfusion-in-burned-skin-grafts/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/laser-speckle-contrast-imaging-blood-perfusion-in-burned-skin-grafts/"
-   ],
+   "errors": [],
    "fingerprint": "daf733138f6b200a",
    "published_at": "2026-12-23T13:24:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Laser speckle contrast imaging blood perfusion in burned skin grafts"
   },
   "laser-wake-electron-acceleration-in-density-tailored-plasma-channels": {
@@ -162445,15 +162424,12 @@
   },
   "local-semicircle-laws-and-eigenvector-delocalisation-in-wigner-matrices": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/local-semicircle-laws-and-eigenvector-delocalisation-in-wigner-matrices/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T04:40:36Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/local-semicircle-laws-and-eigenvector-delocalisation-in-wigner-matrices/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/local-semicircle-laws-and-eigenvector-delocalisation-in-wigner-matrices/"
-   ],
+   "errors": [],
    "fingerprint": "f14a41c4d07a921f",
    "published_at": "2026-12-23T13:23:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Local semicircle laws and eigenvector delocalisation in Wigner matrices"
   },
   "localisation-and-narrative-adaptation-jokes-rewritten-names-changed-and-censorship": {
@@ -177664,15 +177640,12 @@
   },
   "mondragon-worker-cooperatives-basque-country-1943-1980": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/mondragon-worker-cooperatives-basque-country-1943-1980/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T04:40:36Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/mondragon-worker-cooperatives-basque-country-1943-1980/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/mondragon-worker-cooperatives-basque-country-1943-1980/"
-   ],
+   "errors": [],
    "fingerprint": "1c3f59ac290fdc09",
    "published_at": "2026-12-23T13:23:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Owners on the Shop Floor: Mondragon Worker Cooperatives in the Basque Country, 1943-1980"
   },
   "money-ontology-collective-acceptance-value": {
@@ -186691,15 +186664,12 @@
   },
   "nodal-sets-and-yau-conjecture-bounds-for-laplace-eigenfunctions": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/nodal-sets-and-yau-conjecture-bounds-for-laplace-eigenfunctions/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T04:40:36Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/nodal-sets-and-yau-conjecture-bounds-for-laplace-eigenfunctions/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/nodal-sets-and-yau-conjecture-bounds-for-laplace-eigenfunctions/"
-   ],
+   "errors": [],
    "fingerprint": "47cf51a293aa68d7",
    "published_at": "2026-12-23T13:25:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Nodal sets and Yau conjecture bounds for Laplace eigenfunctions"
   },
   "node-kayles-path-grundy-period-thirty-four-winning-moves-census": {
@@ -191519,15 +191489,12 @@
   },
   "operator-valued-free-probability-and-semicircular-systems": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/operator-valued-free-probability-and-semicircular-systems/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T04:40:36Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/operator-valued-free-probability-and-semicircular-systems/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/operator-valued-free-probability-and-semicircular-systems/"
-   ],
+   "errors": [],
    "fingerprint": "09a7c8e720df14d1",
    "published_at": "2026-12-23T13:24:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Operator valued free probability and semicircular systems"
   },
   "ophelia-handing-out-herbs-while-singing-in-a-danish-court": {
@@ -191735,15 +191702,12 @@
   },
   "optical-frequency-comb-tooth-linewidth-transfer-from-a-reference-cavity": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/optical-frequency-comb-tooth-linewidth-transfer-from-a-reference-cavity/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T04:40:36Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/optical-frequency-comb-tooth-linewidth-transfer-from-a-reference-cavity/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/optical-frequency-comb-tooth-linewidth-transfer-from-a-reference-cavity/"
-   ],
+   "errors": [],
    "fingerprint": "5b05b10d2b0e166f",
    "published_at": "2026-12-23T13:28:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Optical frequency comb tooth linewidth transfer from a reference cavity"
   },
   "optical-lattice-atomic-clocks": {
@@ -196938,15 +196902,12 @@
   },
   "parisi-formula-and-ground-state-energy-in-sherrington-kirkpatrick-models": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/parisi-formula-and-ground-state-energy-in-sherrington-kirkpatrick-models/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T04:40:36Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/parisi-formula-and-ground-state-energy-in-sherrington-kirkpatrick-models/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/parisi-formula-and-ground-state-energy-in-sherrington-kirkpatrick-models/"
-   ],
+   "errors": [],
    "fingerprint": "4086bf3c7412e347",
    "published_at": "2026-12-23T13:27:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Parisi formula and ground state energy in Sherrington Kirkpatrick models"
   },
   "parity-violation-in-cobalt-60-beta-emission-at-low-temperature": {
@@ -216772,15 +216733,12 @@
   },
   "quantum-ergodicity-and-arithmetic-chaos-for-hecke-eigenfunctions": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/quantum-ergodicity-and-arithmetic-chaos-for-hecke-eigenfunctions/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T04:40:36Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/quantum-ergodicity-and-arithmetic-chaos-for-hecke-eigenfunctions/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/quantum-ergodicity-and-arithmetic-chaos-for-hecke-eigenfunctions/"
-   ],
+   "errors": [],
    "fingerprint": "b2d4345612dd5101",
    "published_at": "2026-12-23T13:26:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Quantum ergodicity and arithmetic chaos for Hecke eigenfunctions"
   },
   "quantum-error-correction-surface-codes": {
@@ -219636,15 +219594,12 @@
   },
   "raman-scattering-thermometry-of-silicon-nanowires-under-laser-heating": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/raman-scattering-thermometry-of-silicon-nanowires-under-laser-heating/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T04:40:36Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/raman-scattering-thermometry-of-silicon-nanowires-under-laser-heating/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/raman-scattering-thermometry-of-silicon-nanowires-under-laser-heating/"
-   ],
+   "errors": [],
    "fingerprint": "0bf8fb82caa0779e",
    "published_at": "2026-12-23T13:25:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Raman scattering thermometry of silicon nanowires under laser heating"
   },
   "raman-sideband-cooling-limits-for-levitated-silica-microspheres": {
@@ -232158,15 +232113,12 @@
   },
   "runtime-attestation-for-ballot-scanner-firmware-before-polling-station-opening": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/runtime-attestation-for-ballot-scanner-firmware-before-polling-station-opening/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T04:40:36Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/runtime-attestation-for-ballot-scanner-firmware-before-polling-station-opening/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/runtime-attestation-for-ballot-scanner-firmware-before-polling-station-opening/"
-   ],
+   "errors": [],
    "fingerprint": "2cf1dacfcc52e918",
    "published_at": "2026-12-23T13:22:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Runtime attestation for ballot scanner embedded code before polling station opening"
   },
   "runway-orientation-wind-rose-crosswind-usability-airport-geography": {
@@ -240136,15 +240088,12 @@
   },
   "second-harmonic-generation-phase-matching-in-lithium-niobate-waveguides": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/second-harmonic-generation-phase-matching-in-lithium-niobate-waveguides/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T04:40:36Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/second-harmonic-generation-phase-matching-in-lithium-niobate-waveguides/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/second-harmonic-generation-phase-matching-in-lithium-niobate-waveguides/"
-   ],
+   "errors": [],
    "fingerprint": "bf2b354546fe2f38",
    "published_at": "2026-12-23T13:27:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Second harmonic generation phase matching in lithium niobate waveguides"
   },
   "second-home-owners-village-resentment-houses-dark-winter": {
@@ -242104,15 +242053,12 @@
   },
   "sentence-combining-english-grammar-writing-middle-school": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/sentence-combining-english-grammar-writing-middle-school/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T04:40:36Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/sentence-combining-english-grammar-writing-middle-school/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/sentence-combining-english-grammar-writing-middle-school/"
-   ],
+   "errors": [],
    "fingerprint": "c1d1205f3bbf6d13",
    "published_at": "2026-12-23T13:27:17Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sentence Combining in English: Grammar Through Writing in Middle School"
   },
   "sentence-combining-subordination-writing-instruction-portuguese-classrooms": {
@@ -262514,15 +262460,12 @@
   },
   "surface-enhanced-raman-hot-spot-reproducibility-on-gold-nanostar-substrates": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/surface-enhanced-raman-hot-spot-reproducibility-on-gold-nanostar-substrates/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T04:40:36Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/surface-enhanced-raman-hot-spot-reproducibility-on-gold-nanostar-substrates/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/surface-enhanced-raman-hot-spot-reproducibility-on-gold-nanostar-substrates/"
-   ],
+   "errors": [],
    "fingerprint": "5cb44303266ea277",
    "published_at": "2026-12-23T13:26:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Surface enhanced Raman hot spot reproducibility on gold nanostar substrates"
   },
   "surface-enhanced-raman-scattering-on-gold-nanoparticle-pesticide-sensors": {
@@ -264988,15 +264931,12 @@
   },
   "tasmanian-kelp-forests-and-canopy-loss-near-maria-island": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/tasmanian-kelp-forests-and-canopy-loss-near-maria-island/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T04:40:36Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/tasmanian-kelp-forests-and-canopy-loss-near-maria-island/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/tasmanian-kelp-forests-and-canopy-loss-near-maria-island/"
-   ],
+   "errors": [],
    "fingerprint": "259980b1e2fcd24b",
    "published_at": "2026-12-23T13:24:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Tasmanian kelp forests and canopy loss near Maria Island"
   },
   "tasmanian-tall-eucalypt-fire": {
@@ -270341,15 +270281,12 @@
   },
   "thermoacoustic-onset-temperature-ratio-in-a-standing-wave-prime-mover": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/thermoacoustic-onset-temperature-ratio-in-a-standing-wave-prime-mover/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T04:40:36Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/thermoacoustic-onset-temperature-ratio-in-a-standing-wave-prime-mover/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/thermoacoustic-onset-temperature-ratio-in-a-standing-wave-prime-mover/"
-   ],
+   "errors": [],
    "fingerprint": "cb2e59ba0e3ba1e7",
    "published_at": "2026-12-23T13:23:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Thermoacoustic onset temperature ratio in a standing wave prime mover"
   },
   "thermoacoustic-refrigeration-stacks-with-stacked-screen-regenerators": {
@@ -270367,15 +270304,12 @@
   },
   "thermochromic-leuco-dye-microcapsules-crystal-violet-lactone-colour-changing-mug": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/thermochromic-leuco-dye-microcapsules-crystal-violet-lactone-colour-changing-mug/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T04:40:36Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/thermochromic-leuco-dye-microcapsules-crystal-violet-lactone-colour-changing-mug/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/thermochromic-leuco-dye-microcapsules-crystal-violet-lactone-colour-changing-mug/"
-   ],
+   "errors": [],
    "fingerprint": "8159f3c95793a576",
    "published_at": "2026-12-23T13:25:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Colour-changing mugs and labels: crystal violet lactone leuco-dye microcapsules, developer chemistry and solvent melting"
   },
   "thermocline-layer-shadow-zone-convergence-path-depth-choice-submarine-game-design": {
@@ -276292,15 +276226,12 @@
   },
   "triboluminescence-crushed-sugar-fracture-charge-separation-nitrogen-discharge": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/triboluminescence-crushed-sugar-fracture-charge-separation-nitrogen-discharge/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T04:40:36Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/triboluminescence-crushed-sugar-fracture-charge-separation-nitrogen-discharge/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/triboluminescence-crushed-sugar-fracture-charge-separation-nitrogen-discharge/"
-   ],
+   "errors": [],
    "fingerprint": "67a70553b09b46af",
    "published_at": "2026-12-23T13:25:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Triboluminescence of crushed sugar and peeling tape: fracture charge separation and nitrogen discharge"
   },
   "tribunal-de-contas-uniao-audit-public-accounts-brazil-1893-1946": {
@@ -279154,15 +279085,12 @@
   },
   "ultrasonic-attenuation-in-trabecular-bone-samples-across-diagnostic-bands": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/ultrasonic-attenuation-in-trabecular-bone-samples-across-diagnostic-bands/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T04:40:36Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/ultrasonic-attenuation-in-trabecular-bone-samples-across-diagnostic-bands/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/ultrasonic-attenuation-in-trabecular-bone-samples-across-diagnostic-bands/"
-   ],
+   "errors": [],
    "fingerprint": "407319dc10e423bd",
    "published_at": "2026-12-23T13:22:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Ultrasonic attenuation in trabecular bone samples across diagnostic bands"
   },
   "ultrasound-doppler-blood-velocity-and-vessel-angle-correction": {
@@ -284993,15 +284921,12 @@
   },
   "vitaphone-sound-cinema-transition-warner-1926-1932": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/vitaphone-sound-cinema-transition-warner-1926-1932/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T04:40:36Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/vitaphone-sound-cinema-transition-warner-1926-1932/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/vitaphone-sound-cinema-transition-warner-1926-1932/"
-   ],
+   "errors": [],
    "fingerprint": "e9b685ecc6a9decb",
    "published_at": "2026-12-23T13:21:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Voices on Disc: Vitaphone, Warner Bros. and the Transition to Sound Cinema, 1926-1932"
   },
   "viterbi-decoding-state-count-observation-noise-beam-width-accuracy": {

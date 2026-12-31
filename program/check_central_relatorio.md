@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-31 01:27:50 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-31 01:40:36 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 27121
+- catalogo_total: 27125
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-31 01:27:50 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 19537
+- restantes: 19516
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 19537
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 19516
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS lovasz-theta-number-and-shannon-capacity-of-pentagon-graphs
-- titulo: Lovasz theta number and Shannon capacity of pentagon graphs
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/lovasz-theta-number-and-shannon-capacity-of-pentagon-graphs/
-- erro: nenhum
-
-### PASS plasma-sheath-potential-drop-near-a-biased-electrode-in-argon-discharge
-- titulo: Plasma sheath potential drop near a biased electrode in argon discharge
+### PASS optical-frequency-comb-tooth-linewidth-transfer-from-a-reference-cavity
+- titulo: Optical frequency comb tooth linewidth transfer from a reference cavity
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/plasma-sheath-potential-drop-near-a-biased-electrode-in-argon-discharge/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/optical-frequency-comb-tooth-linewidth-transfer-from-a-reference-cavity/
 - erro: nenhum
 
-### PASS sokoto-caliphate-jihad-state-building-west-africa-1804-1837
-- titulo: Jihad, Scholarship and State Building in the Sokoto Caliphate, 1804-1837
+### PASS sentence-combining-english-grammar-writing-middle-school
+- titulo: Sentence Combining in English: Grammar Through Writing in Middle School
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/sentence-combining-english-grammar-writing-middle-school/
+- erro: nenhum
+
+### PASS parisi-formula-and-ground-state-energy-in-sherrington-kirkpatrick-models
+- titulo: Parisi formula and ground state energy in Sherrington Kirkpatrick models
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/parisi-formula-and-ground-state-energy-in-sherrington-kirkpatrick-models/
+- erro: nenhum
+
+### PASS second-harmonic-generation-phase-matching-in-lithium-niobate-waveguides
+- titulo: Second harmonic generation phase matching in lithium niobate waveguides
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/second-harmonic-generation-phase-matching-in-lithium-niobate-waveguides/
+- erro: nenhum
+
+### PASS quantum-ergodicity-and-arithmetic-chaos-for-hecke-eigenfunctions
+- titulo: Quantum ergodicity and arithmetic chaos for Hecke eigenfunctions
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/quantum-ergodicity-and-arithmetic-chaos-for-hecke-eigenfunctions/
+- erro: nenhum
+
+### PASS surface-enhanced-raman-hot-spot-reproducibility-on-gold-nanostar-substrates
+- titulo: Surface enhanced Raman hot spot reproducibility on gold nanostar substrates
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/surface-enhanced-raman-hot-spot-reproducibility-on-gold-nanostar-substrates/
+- erro: nenhum
+
+### PASS nodal-sets-and-yau-conjecture-bounds-for-laplace-eigenfunctions
+- titulo: Nodal sets and Yau conjecture bounds for Laplace eigenfunctions
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/nodal-sets-and-yau-conjecture-bounds-for-laplace-eigenfunctions/
+- erro: nenhum
+
+### PASS thermochromic-leuco-dye-microcapsules-crystal-violet-lactone-colour-changing-mug
+- titulo: Colour-changing mugs and labels: crystal violet lactone leuco-dye microcapsules, developer chemistry and solvent melting
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/thermochromic-leuco-dye-microcapsules-crystal-violet-lactone-colour-changing-mug/
+- erro: nenhum
+
+### PASS triboluminescence-crushed-sugar-fracture-charge-separation-nitrogen-discharge
+- titulo: Triboluminescence of crushed sugar and peeling tape: fracture charge separation and nitrogen discharge
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/triboluminescence-crushed-sugar-fracture-charge-separation-nitrogen-discharge/
+- erro: nenhum
+
+### PASS raman-scattering-thermometry-of-silicon-nanowires-under-laser-heating
+- titulo: Raman scattering thermometry of silicon nanowires under laser heating
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/raman-scattering-thermometry-of-silicon-nanowires-under-laser-heating/
+- erro: nenhum
+
+### PASS ai-meeting-summaries-english-action-items-accuracy-checks
+- titulo: Checking AI Meeting Summaries in English: Action Items, Decisions and Accuracy for Busy Teams
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/ai-meeting-summaries-english-action-items-accuracy-checks/
+- erro: nenhum
+
+### PASS operator-valued-free-probability-and-semicircular-systems
+- titulo: Operator valued free probability and semicircular systems
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/operator-valued-free-probability-and-semicircular-systems/
+- erro: nenhum
+
+### PASS laser-speckle-contrast-imaging-blood-perfusion-in-burned-skin-grafts
+- titulo: Laser speckle contrast imaging blood perfusion in burned skin grafts
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/laser-speckle-contrast-imaging-blood-perfusion-in-burned-skin-grafts/
+- erro: nenhum
+
+### PASS tasmanian-kelp-forests-and-canopy-loss-near-maria-island
+- titulo: Tasmanian kelp forests and canopy loss near Maria Island
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/tasmanian-kelp-forests-and-canopy-loss-near-maria-island/
+- erro: nenhum
+
+### PASS local-semicircle-laws-and-eigenvector-delocalisation-in-wigner-matrices
+- titulo: Local semicircle laws and eigenvector delocalisation in Wigner matrices
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/local-semicircle-laws-and-eigenvector-delocalisation-in-wigner-matrices/
+- erro: nenhum
+
+### PASS thermoacoustic-onset-temperature-ratio-in-a-standing-wave-prime-mover
+- titulo: Thermoacoustic onset temperature ratio in a standing wave prime mover
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/thermoacoustic-onset-temperature-ratio-in-a-standing-wave-prime-mover/
+- erro: nenhum
+
+### PASS mondragon-worker-cooperatives-basque-country-1943-1980
+- titulo: Owners on the Shop Floor: Mondragon Worker Cooperatives in the Basque Country, 1943-1980
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/sokoto-caliphate-jihad-state-building-west-africa-1804-1837/
+- url: https://andradepsa.github.io/dragonfly-history/articles/mondragon-worker-cooperatives-basque-country-1943-1980/
 - erro: nenhum
 
-### PASS goemans-williamson-rounding-and-convex-bounds-for-max-cut
-- titulo: Goemans Williamson rounding and convex bounds for max cut
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/goemans-williamson-rounding-and-convex-bounds-for-max-cut/
-- erro: nenhum
-
-### PASS interstellar-dust-polarization-angle-dispersion-in-molecular-cloud-envelopes
-- titulo: Interstellar dust polarization angle dispersion in molecular cloud envelopes
+### PASS ultrasonic-attenuation-in-trabecular-bone-samples-across-diagnostic-bands
+- titulo: Ultrasonic attenuation in trabecular bone samples across diagnostic bands
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/interstellar-dust-polarization-angle-dispersion-in-molecular-cloud-envelopes/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/ultrasonic-attenuation-in-trabecular-bone-samples-across-diagnostic-bands/
 - erro: nenhum
 
-### PASS barvinok-algorithm-and-lattice-point-counting-in-low-dimension
-- titulo: Barvinok algorithm and lattice point counting in low dimension
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/barvinok-algorithm-and-lattice-point-counting-in-low-dimension/
-- erro: nenhum
-
-### PASS globular-cluster-mass-segregation-timescale-from-two-body-relaxation
-- titulo: Globular cluster mass segregation timescale from two body relaxation
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/globular-cluster-mass-segregation-timescale-from-two-body-relaxation/
-- erro: nenhum
-
-### PASS ehrhart-series-and-h-star-vectors-of-lattice-polytopes
-- titulo: Ehrhart series and h star vectors of lattice polytopes
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/ehrhart-series-and-h-star-vectors-of-lattice-polytopes/
-- erro: nenhum
-
-### PASS red-giant-branch-bump-luminosity-as-a-helium-core-mass-indicator
-- titulo: Red giant branch bump luminosity as a helium core mass indicator
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/red-giant-branch-bump-luminosity-as-a-helium-core-mass-indicator/
-- erro: nenhum
-
-### PASS columnar-compression-dictionaries-for-smart-meter-readings-stored-by-housing-associations
-- titulo: Columnar compression dictionaries for smart meter readings stored by housing associations
+### PASS runtime-attestation-for-ballot-scanner-firmware-before-polling-station-opening
+- titulo: Runtime attestation for ballot scanner embedded code before polling station opening
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/columnar-compression-dictionaries-for-smart-meter-readings-stored-by-housing-associations/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/runtime-attestation-for-ballot-scanner-firmware-before-polling-station-opening/
 - erro: nenhum
 
-### PASS hodge-theory-in-combinatorics-and-kazhdan-lusztig-polynomials
-- titulo: Hodge theory in combinatorics and Kazhdan Lusztig polynomials
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/hodge-theory-in-combinatorics-and-kazhdan-lusztig-polynomials/
-- erro: nenhum
-
-### PASS white-dwarf-asteroseismology-mode-trapping-in-hydrogen-envelope-layers
-- titulo: White dwarf asteroseismology mode trapping in hydrogen envelope layers
+### PASS acoustic-streaming-velocity-around-an-oscillating-microbubble-near-a-wall
+- titulo: Acoustic streaming velocity around an oscillating microbubble near a wall
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/white-dwarf-asteroseismology-mode-trapping-in-hydrogen-envelope-layers/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/acoustic-streaming-velocity-around-an-oscillating-microbubble-near-a-wall/
 - erro: nenhum
 
-### PASS lorentzian-polynomials-and-log-concavity-for-matroid-basis-sets
-- titulo: Lorentzian polynomials and log concavity for matroid basis sets
+### PASS vitaphone-sound-cinema-transition-warner-1926-1932
+- titulo: Voices on Disc: Vitaphone, Warner Bros. and the Transition to Sound Cinema, 1926-1932
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/vitaphone-sound-cinema-transition-warner-1926-1932/
+- erro: nenhum
+
+### PASS a2-conjecture-and-bellman-functions-for-dyadic-martingale-transforms
+- titulo: A2 conjecture and Bellman functions for dyadic martingale transforms
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/lorentzian-polynomials-and-log-concavity-for-matroid-basis-sets/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/a2-conjecture-and-bellman-functions-for-dyadic-martingale-transforms/
 - erro: nenhum
 
-### PASS radial-velocity-jitter-from-granulation-noise-in-sun-like-host-stars
-- titulo: Radial velocity jitter from granulation noise in Sun like host stars
+### PASS cavitation-bubble-collapse-jet-speed-near-a-rigid-boundary-wall
+- titulo: Cavitation bubble collapse jet speed near a rigid boundary wall
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/radial-velocity-jitter-from-granulation-noise-in-sun-like-host-stars/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/cavitation-bubble-collapse-jet-speed-near-a-rigid-boundary-wall/
 - erro: nenhum
 
-### PASS honest-causal-forests-and-treatment-heterogeneity-estimation
-- titulo: Honest causal forests and treatment heterogeneity estimation
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/honest-causal-forests-and-treatment-heterogeneity-estimation/
+### PASS cathodic-protection-surveys-english-pipeline-potential-readings
+- titulo: Cathodic Protection Surveys in English: Pipeline Potential Readings
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/cathodic-protection-surveys-english-pipeline-potential-readings/
 - erro: nenhum
 
-### PASS kilonova-colour-evolution-from-lanthanide-opacity-in-merger-ejecta
-- titulo: Kilonova colour evolution from lanthanide opacity in merger ejecta
+### PASS bubble-plume-entrainment-rate-in-a-deep-water-gas-release-column
+- titulo: Bubble plume entrainment rate in a deep water gas release column
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/kilonova-colour-evolution-from-lanthanide-opacity-in-merger-ejecta/
-- erro: nenhum
-
-### PASS markov-bases-and-toric-models-in-algebraic-statistics
-- titulo: Markov bases and toric models in algebraic statistics
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/markov-bases-and-toric-models-in-algebraic-statistics/
-- erro: nenhum
-
-### PASS neutron-imaging-hydrogen-distribution-in-fuel-cell-membrane-assemblies
-- titulo: Neutron imaging hydrogen distribution in fuel cell membrane assemblies
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/neutron-imaging-hydrogen-distribution-in-fuel-cell-membrane-assemblies/
-- erro: nenhum
-
-### PASS tensor-rank-uniqueness-and-kruskal-decomposition-bounds
-- titulo: Tensor rank uniqueness and Kruskal decomposition bounds
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/tensor-rank-uniqueness-and-kruskal-decomposition-bounds/
-- erro: nenhum
-
-### PASS sparse-plus-low-rank-decomposition-and-robust-principal-component-recovery
-- titulo: Sparse plus low rank decomposition and robust principal component recovery
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/sparse-plus-low-rank-decomposition-and-robust-principal-component-recovery/
-- erro: nenhum
-
-### PASS x-ray-phase-contrast-imaging-edge-enhancement-in-breast-tissue-phantoms
-- titulo: X ray phase contrast imaging edge enhancement in breast tissue phantoms
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/x-ray-phase-contrast-imaging-edge-enhancement-in-breast-tissue-phantoms/
-- erro: nenhum
-
-### PASS phase-retrieval-and-convex-relaxation-with-random-masks
-- titulo: Phase retrieval and convex relaxation with random masks
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/phase-retrieval-and-convex-relaxation-with-random-masks/
-- erro: nenhum
-
-### PASS terahertz-time-domain-spectroscopy-water-vapour-absorption-line-strengths
-- titulo: Terahertz time domain spectroscopy water vapour absorption line strengths
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/terahertz-time-domain-spectroscopy-water-vapour-absorption-line-strengths/
-- erro: nenhum
-
-### PASS simulated-annealing-restarts-for-exam-timetable-repair-after-room-closures
-- titulo: Simulated annealing restarts for exam timetable repair after room closures
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/simulated-annealing-restarts-for-exam-timetable-repair-after-room-closures/
-- erro: nenhum
-
-### PASS calderon-inverse-conductivity-problem-and-uniqueness-from-boundary-data
-- titulo: Calderon inverse conductivity problem and uniqueness from boundary data
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/calderon-inverse-conductivity-problem-and-uniqueness-from-boundary-data/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/bubble-plume-entrainment-rate-in-a-deep-water-gas-release-column/
 - erro: nenhum
