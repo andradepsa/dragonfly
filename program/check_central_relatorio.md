@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-31 04:16:22 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-31 04:31:46 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 27184
+- catalogo_total: 27188
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-31 04:16:22 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 19375
+- restantes: 19354
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 19375
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 19354
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS kernel-ridge-regression-and-bandwidth-selection-under-reproducing-norm-penalties
-- titulo: Kernel ridge regression and bandwidth selection under reproducing norm penalties
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/kernel-ridge-regression-and-bandwidth-selection-under-reproducing-norm-penalties/
-- erro: nenhum
-
-### PASS canal-boat-dwellers-mooring-along-a-towpath-through-winter
-- titulo: Canal boat dwellers mooring along a towpath through winter
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/canal-boat-dwellers-mooring-along-a-towpath-through-winter/
-- erro: nenhum
-
-### PASS the-idiot-and-a-portrait-gazed-at-in-a-petersburg-drawing-room-in-dostoevsky
-- titulo: The Idiot and a portrait gazed at in a Petersburg drawing room in Dostoevsky
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/the-idiot-and-a-portrait-gazed-at-in-a-petersburg-drawing-room-in-dostoevsky/
-- erro: nenhum
-
-### PASS curing-bacon-at-home-with-salt-sugar-and-nitrite
-- titulo: Curing bacon at home with salt sugar and nitrite
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/curing-bacon-at-home-with-salt-sugar-and-nitrite/
-- erro: nenhum
-
-### PASS venetian-lazarettos-plague-boards-public-health-1575-1631
-- titulo: Venetian Lazarettos, Plague Boards and Urban Public Health during the Epidemics of 1575 and 1630
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/venetian-lazarettos-plague-boards-public-health-1575-1631/
-- erro: nenhum
-
-### PASS prussian-canton-system-recruitment-villages-1733-1786
-- titulo: Prussian Canton System, Village Recruitment and Military Obligation from Frederick William I to Frederick II
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/prussian-canton-system-recruitment-villages-1733-1786/
-- erro: nenhum
-
-### PASS vauban-fortresses-pre-carre-french-frontier-1667-1707
-- titulo: Vauban Fortresses and the Pré Carré: Engineering the French Frontier under Louis XIV
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/vauban-fortresses-pre-carre-french-frontier-1667-1707/
-- erro: nenhum
-
-### PASS principal-component-extraction-and-power-iteration-gaps-in-covariance-spectra
-- titulo: Principal component extraction and power iteration gaps in covariance spectra
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/principal-component-extraction-and-power-iteration-gaps-in-covariance-spectra/
-- erro: nenhum
-
-### PASS ozonation-of-textile-dye-wastewater-and-aromatic-ring-cleavage-product-formation
-- titulo: Ozonation of textile dye wastewater and aromatic ring cleavage product formation
+### PASS cellulose-acetate-membrane-casting-from-acetone-dopes-for-reverse-osmosis-desalination
+- titulo: Cellulose acetate membrane casting from acetone dopes for reverse osmosis desalination
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/ozonation-of-textile-dye-wastewater-and-aromatic-ring-cleavage-product-formation/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/cellulose-acetate-membrane-casting-from-acetone-dopes-for-reverse-osmosis-desalination/
 - erro: nenhum
 
-### PASS the-brothers-karamazov-and-a-monastery-cell-visited-by-grieving-sons-in-dostoevsky
-- titulo: The Brothers Karamazov and a monastery cell visited by grieving sons in Dostoevsky
+### PASS boundary-integral-layer-potentials-and-jump-relations-across-smooth-curves
+- titulo: Boundary integral layer potentials and jump relations across smooth curves
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/boundary-integral-layer-potentials-and-jump-relations-across-smooth-curves/
+- erro: nenhum
+
+### PASS for-whom-the-bell-tolls-and-a-bridge-wired-above-a-gorge-in-hemingway
+- titulo: For Whom the Bell Tolls and a bridge wired above a gorge in Hemingway
 - disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/the-brothers-karamazov-and-a-monastery-cell-visited-by-grieving-sons-in-dostoevsky/
+- url: https://andradepsa.github.io/dragonfly-literature/articles/for-whom-the-bell-tolls-and-a-bridge-wired-above-a-gorge-in-hemingway/
 - erro: nenhum
 
-### PASS peace-augsburg-1555-cuius-regio-confessional-territories-empire
-- titulo: Peace of Augsburg 1555 and Cuius Regio: Confessional Territories inside the Holy Roman Empire
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/peace-augsburg-1555-cuius-regio-confessional-territories-empire/
+### PASS homomorphic-tallying-for-union-branch-elections-counted-on-borrowed-laptops
+- titulo: Homomorphic tallying for union branch elections counted on borrowed laptops
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/homomorphic-tallying-for-union-branch-elections-counted-on-borrowed-laptops/
 - erro: nenhum
 
-### PASS peace-westphalia-1648-imperial-constitution-confessional-parity
-- titulo: Peace of Westphalia 1648 and Imperial Constitution: Confessional Parity after Thirty Years War
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/peace-westphalia-1648-imperial-constitution-confessional-parity/
-- erro: nenhum
-
-### PASS matrix-completion-nuclear-norm-relaxation-and-incoherence-assumptions-for-sampling
-- titulo: Matrix completion nuclear norm relaxation and incoherence assumptions for sampling
+### PASS spectral-element-quadrature-lumping-and-diagonal-mass-matrices-on-tensor-grids
+- titulo: Spectral element quadrature lumping and diagonal mass matrices on tensor grids
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/matrix-completion-nuclear-norm-relaxation-and-incoherence-assumptions-for-sampling/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/spectral-element-quadrature-lumping-and-diagonal-mass-matrices-on-tensor-grids/
 - erro: nenhum
 
-### PASS coagulation-of-kaolin-suspensions-with-aluminium-sulfate-under-controlled-alkalinity-conditions
-- titulo: Coagulation of kaolin suspensions with aluminium sulfate under controlled alkalinity conditions
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/coagulation-of-kaolin-suspensions-with-aluminium-sulfate-under-controlled-alkalinity-conditions/
-- erro: nenhum
-
-### PASS basis-pursuit-denoising-and-stability-under-measurement-noise-levels
-- titulo: Basis pursuit denoising and stability under measurement noise levels
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/basis-pursuit-denoising-and-stability-under-measurement-noise-levels/
-- erro: nenhum
-
-### PASS ion-exchange-removal-of-calcium-hardness-by-sulfonated-polystyrene-resin-beads
-- titulo: Ion exchange removal of calcium hardness by sulfonated polystyrene resin beads
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/ion-exchange-removal-of-calcium-hardness-by-sulfonated-polystyrene-resin-beads/
-- erro: nenhum
-
-### PASS the-bluest-eye-and-marigold-seeds-that-refuse-to-grow-in-morrison
-- titulo: The Bluest Eye and marigold seeds that refuse to grow in Morrison
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/the-bluest-eye-and-marigold-seeds-that-refuse-to-grow-in-morrison/
-- erro: nenhum
-
-### PASS laying-turf-rolls-and-watering-seams-through-dry-weather
-- titulo: Laying turf rolls and watering seams through dry weather
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/laying-turf-rolls-and-watering-seams-through-dry-weather/
-- erro: nenhum
-
-### PASS butantan-snake-antivenom-vital-brazil-serum-1899-1945
-- titulo: Butantan Snake Antivenom and Vital Brazil Serum Science, 1899-1945
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/butantan-snake-antivenom-vital-brazil-serum-1899-1945/
-- erro: nenhum
-
-### PASS wavelet-threshold-shrinkage-and-sparse-representation-of-piecewise-smooth-signals
-- titulo: Wavelet threshold shrinkage and sparse representation of piecewise smooth signals
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/wavelet-threshold-shrinkage-and-sparse-representation-of-piecewise-smooth-signals/
-- erro: nenhum
-
-### PASS antitese-and-the-opposed-pair-that-sharpens-a-proverb
-- titulo: Antitese and the opposed pair that sharpens a proverb
+### PASS metafora-conceitual-and-time-spent-like-money-in-a-market
+- titulo: Metafora conceitual and time spent like money in a market
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/antitese-and-the-opposed-pair-that-sharpens-a-proverb/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/metafora-conceitual-and-time-spent-like-money-in-a-market/
 - erro: nenhum
 
-### PASS activated-carbon-adsorption-of-phenol-from-wastewater-under-varied-ph-and-temperature
-- titulo: Activated carbon adsorption of phenol from wastewater under varied pH and temperature
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/activated-carbon-adsorption-of-phenol-from-wastewater-under-varied-ph-and-temperature/
+### PASS tirinha-and-the-comic-strip-that-lands-its-joke-in-three-panels
+- titulo: Tirinha and the comic strip that lands its joke in three panels
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/tirinha-and-the-comic-strip-that-lands-its-joke-in-three-panels/
 - erro: nenhum
 
-### PASS altai-glacier-retreat-and-moraine-dam-lakes-above-the-akkem-valley
-- titulo: Altai glacier retreat and moraine dam lakes above the Akkem valley
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/altai-glacier-retreat-and-moraine-dam-lakes-above-the-akkem-valley/
+### PASS amateur-astronomers-sharing-telescopes-at-a-dark-sky-park
+- titulo: Amateur astronomers sharing telescopes at a dark sky park
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/amateur-astronomers-sharing-telescopes-at-a-dark-sky-park/
 - erro: nenhum
 
-### PASS light-in-august-and-a-house-burning-behind-joanna-burden-in-faulkner
-- titulo: Light in August and a house burning behind Joanna Burden in Faulkner
+### PASS the-sun-also-rises-and-bullring-rituals-watched-through-wine-and-wounds-in-hemingway
+- titulo: The Sun Also Rises and bullring rituals watched through wine and wounds in Hemingway
 - disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/light-in-august-and-a-house-burning-behind-joanna-burden-in-faulkner/
+- url: https://andradepsa.github.io/dragonfly-literature/articles/the-sun-also-rises-and-bullring-rituals-watched-through-wine-and-wounds-in-hemingway/
 - erro: nenhum
 
-### PASS fast-multipole-translations-and-hierarchical-box-interactions-in-potential-sums
-- titulo: Fast multipole translations and hierarchical box interactions in potential sums
+### PASS infusing-garlic-in-oil-with-acid-safety-precautions
+- titulo: Infusing garlic in oil with acid safety precautions
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/infusing-garlic-in-oil-with-acid-safety-precautions/
+- erro: nenhum
+
+### PASS discontinuous-galerkin-jump-penalties-and-upwind-traces-on-element-edges
+- titulo: Discontinuous Galerkin jump penalties and upwind traces on element edges
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/fast-multipole-translations-and-hierarchical-box-interactions-in-potential-sums/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/discontinuous-galerkin-jump-penalties-and-upwind-traces-on-element-edges/
+- erro: nenhum
+
+### PASS vulcanization-of-natural-rubber-with-sulfur-accelerators-and-zinc-oxide-activators
+- titulo: Vulcanization of natural rubber with sulfur accelerators and zinc oxide activators
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/vulcanization-of-natural-rubber-with-sulfur-accelerators-and-zinc-oxide-activators/
+- erro: nenhum
+
+### PASS east-of-eden-and-timshel-spoken-over-a-dying-father-in-steinbeck
+- titulo: East of Eden and timshel spoken over a dying father in Steinbeck
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/east-of-eden-and-timshel-spoken-over-a-dying-father-in-steinbeck/
+- erro: nenhum
+
+### PASS mixed-methods-saddle-point-structure-and-inf-sup-stability-conditions
+- titulo: Mixed methods saddle point structure and inf sup stability conditions
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/mixed-methods-saddle-point-structure-and-inf-sup-stability-conditions/
+- erro: nenhum
+
+### PASS emulsion-polymerization-of-methyl-methacrylate-stabilized-by-sodium-dodecyl-sulfate-surfactant
+- titulo: Emulsion polymerization of methyl methacrylate stabilized by sodium dodecyl sulfate surfactant
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/emulsion-polymerization-of-methyl-methacrylate-stabilized-by-sodium-dodecyl-sulfate-surfactant/
+- erro: nenhum
+
+### PASS the-rainbow-and-cathedral-arches-measuring-brangwen-generations-in-lawrence
+- titulo: The Rainbow and cathedral arches measuring Brangwen generations in Lawrence
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/the-rainbow-and-cathedral-arches-measuring-brangwen-generations-in-lawrence/
+- erro: nenhum
+
+### PASS bluetooth-pairing-english-headphones-speakers-failed-connections
+- titulo: Bluetooth Pairing in English: Headphones, Speakers and Failed Connections
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/bluetooth-pairing-english-headphones-speakers-failed-connections/
+- erro: nenhum
+
+### PASS esim-activation-english-qr-codes-carrier-switching-travel-data
+- titulo: eSIM Activation in English: QR Codes, Carrier Switching and Travel Data
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/esim-activation-english-qr-codes-carrier-switching-travel-data/
+- erro: nenhum
+
+### PASS hat-basis-assembly-and-element-matrices-on-triangular-meshes
+- titulo: Hat basis assembly and element matrices on triangular meshes
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/hat-basis-assembly-and-element-matrices-on-triangular-meshes/
+- erro: nenhum
+
+### PASS eufemismo-and-the-softened-word-at-a-hospital-door
+- titulo: Eufemismo and the softened word at a hospital door
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/eufemismo-and-the-softened-word-at-a-hospital-door/
+- erro: nenhum
+
+### PASS manchete-and-the-headline-shouting-from-the-newsstand-at-dawn
+- titulo: Manchete and the headline shouting from the newsstand at dawn
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/manchete-and-the-headline-shouting-from-the-newsstand-at-dawn/
+- erro: nenhum
+
+### PASS ring-opening-polymerization-of-lactide-with-tin-octoate-toward-polylactic-acid-chains
+- titulo: Ring opening polymerization of lactide with tin octoate toward polylactic acid chains
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/ring-opening-polymerization-of-lactide-with-tin-octoate-toward-polylactic-acid-chains/
+- erro: nenhum
+
+### PASS women-in-love-and-wrestling-beside-a-library-hearth-in-lawrence
+- titulo: Women in Love and wrestling beside a library hearth in Lawrence
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/women-in-love-and-wrestling-beside-a-library-hearth-in-lawrence/
+- erro: nenhum
+
+### PASS edging-lawn-borders-with-a-half-moon-iron-tool
+- titulo: Edging lawn borders with a half moon iron tool
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/edging-lawn-borders-with-a-half-moon-iron-tool/
+- erro: nenhum
+
+### PASS lecture-signposting-english-first-however-finally-listening-notes
+- titulo: Lecture Signposting in English: First, However and Finally as Listening Cues for Student Notes
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/lecture-signposting-english-first-however-finally-listening-notes/
 - erro: nenhum

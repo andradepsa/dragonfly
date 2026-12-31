@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 27184,
+  "catalog_total": 27188,
   "checked_total": 24472,
-  "failed": 16651,
-  "passed": 7821,
-  "remaining_never_checked": 2712,
-  "updated_at": "2026-12-31T07:16:22Z"
+  "failed": 16626,
+  "passed": 7846,
+  "remaining_never_checked": 2716,
+  "updated_at": "2026-12-31T07:31:46Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -13020,15 +13020,12 @@
   },
   "amateur-astronomers-sharing-telescopes-at-a-dark-sky-park": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/amateur-astronomers-sharing-telescopes-at-a-dark-sky-park/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T07:31:46Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/amateur-astronomers-sharing-telescopes-at-a-dark-sky-park/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/amateur-astronomers-sharing-telescopes-at-a-dark-sky-park/"
-   ],
+   "errors": [],
    "fingerprint": "6d83184e1e688823",
    "published_at": "2026-12-23T12:39:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Amateur astronomers sharing telescopes at a dark sky park"
   },
   "amateur-astronomy-clubs-history-general-knowledge": {
@@ -37914,15 +37911,12 @@
   },
   "bluetooth-pairing-english-headphones-speakers-failed-connections": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/bluetooth-pairing-english-headphones-speakers-failed-connections/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T07:31:46Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/bluetooth-pairing-english-headphones-speakers-failed-connections/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/bluetooth-pairing-english-headphones-speakers-failed-connections/"
-   ],
+   "errors": [],
    "fingerprint": "70f916d01a46e0d2",
    "published_at": "2026-12-23T12:36:21Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bluetooth Pairing in English: Headphones, Speakers and Failed Connections"
   },
   "blyde-river-canyon-potholes-and-grassland-rims-near-graskop": {
@@ -40664,15 +40658,12 @@
   },
   "boundary-integral-layer-potentials-and-jump-relations-across-smooth-curves": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/boundary-integral-layer-potentials-and-jump-relations-across-smooth-curves/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T07:31:46Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/boundary-integral-layer-potentials-and-jump-relations-across-smooth-curves/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/boundary-integral-layer-potentials-and-jump-relations-across-smooth-curves/"
-   ],
+   "errors": [],
    "fingerprint": "c6b8b441825549d5",
    "published_at": "2026-12-23T12:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Boundary integral layer potentials and jump relations across smooth curves"
   },
   "boundary-layer-transition-aircraft-wings": {
@@ -53501,15 +53492,12 @@
   },
   "cellulose-acetate-membrane-casting-from-acetone-dopes-for-reverse-osmosis-desalination": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/cellulose-acetate-membrane-casting-from-acetone-dopes-for-reverse-osmosis-desalination/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T07:31:46Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/cellulose-acetate-membrane-casting-from-acetone-dopes-for-reverse-osmosis-desalination/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/cellulose-acetate-membrane-casting-from-acetone-dopes-for-reverse-osmosis-desalination/"
-   ],
+   "errors": [],
    "fingerprint": "338f5cd1697964bf",
    "published_at": "2026-12-23T12:41:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cellulose acetate membrane casting from acetone dopes for reverse osmosis desalination"
   },
   "cellulose-hydrolysis-with-concentrated-acid-toward-glucose-sugar-solution": {
@@ -87907,15 +87895,12 @@
   },
   "discontinuous-galerkin-jump-penalties-and-upwind-traces-on-element-edges": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/discontinuous-galerkin-jump-penalties-and-upwind-traces-on-element-edges/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T07:31:46Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/discontinuous-galerkin-jump-penalties-and-upwind-traces-on-element-edges/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/discontinuous-galerkin-jump-penalties-and-upwind-traces-on-element-edges/"
-   ],
+   "errors": [],
    "fingerprint": "e3ffb7e141b67c4b",
    "published_at": "2026-12-23T12:38:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Discontinuous Galerkin jump penalties and upwind traces on element edges"
   },
   "discord-moderators-handling-raids-english-warnings-slowmode-member-safety": {
@@ -93661,15 +93646,12 @@
   },
   "east-of-eden-and-timshel-spoken-over-a-dying-father-in-steinbeck": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/east-of-eden-and-timshel-spoken-over-a-dying-father-in-steinbeck/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T07:31:46Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/east-of-eden-and-timshel-spoken-over-a-dying-father-in-steinbeck/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/east-of-eden-and-timshel-spoken-over-a-dying-father-in-steinbeck/"
-   ],
+   "errors": [],
    "fingerprint": "6d3972445ca2f5dd",
    "published_at": "2026-12-23T12:38:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "East of Eden and timshel spoken over a dying father in Steinbeck"
   },
   "east-sun-west-moon-bear-bride-search": {
@@ -94323,15 +94305,12 @@
   },
   "edging-lawn-borders-with-a-half-moon-iron-tool": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/edging-lawn-borders-with-a-half-moon-iron-tool/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T07:31:46Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/edging-lawn-borders-with-a-half-moon-iron-tool/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/edging-lawn-borders-with-a-half-moon-iron-tool/"
-   ],
+   "errors": [],
    "fingerprint": "e94472e74bad4eab",
    "published_at": "2026-12-23T12:36:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Edging lawn borders with a half moon iron tool"
   },
   "edible-food-thrown-away-waste-philosophy-review": {
@@ -97972,15 +97951,12 @@
   },
   "emulsion-polymerization-of-methyl-methacrylate-stabilized-by-sodium-dodecyl-sulfate-surfactant": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/emulsion-polymerization-of-methyl-methacrylate-stabilized-by-sodium-dodecyl-sulfate-surfactant/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T07:31:46Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/emulsion-polymerization-of-methyl-methacrylate-stabilized-by-sodium-dodecyl-sulfate-surfactant/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/emulsion-polymerization-of-methyl-methacrylate-stabilized-by-sodium-dodecyl-sulfate-surfactant/"
-   ],
+   "errors": [],
    "fingerprint": "527b1f6f6903012d",
    "published_at": "2026-12-23T12:37:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Emulsion polymerization of methyl methacrylate stabilized by sodium dodecyl sulfate surfactant"
   },
   "enabler-payoff-synergy-density-deckbuilding-card-battler-design": {
@@ -102910,15 +102886,12 @@
   },
   "esim-activation-english-qr-codes-carrier-switching-travel-data": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/esim-activation-english-qr-codes-carrier-switching-travel-data/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T07:31:46Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/esim-activation-english-qr-codes-carrier-switching-travel-data/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/esim-activation-english-qr-codes-carrier-switching-travel-data/"
-   ],
+   "errors": [],
    "fingerprint": "911864ab9f99fab9",
    "published_at": "2026-12-23T12:36:08Z",
-   "status": "fail",
+   "status": "pass",
    "title": "eSIM Activation in English: QR Codes, Carrier Switching and Travel Data"
   },
   "esker-bead-spacing-ridge-continuity-sediment-backfilling-conduit-retreat-geography": {
@@ -103977,15 +103950,12 @@
   },
   "eufemismo-and-the-softened-word-at-a-hospital-door": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/eufemismo-and-the-softened-word-at-a-hospital-door/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T07:31:46Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/eufemismo-and-the-softened-word-at-a-hospital-door/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/eufemismo-and-the-softened-word-at-a-hospital-door/"
-   ],
+   "errors": [],
    "fingerprint": "f0b4f7a7661d20b6",
    "published_at": "2026-12-23T12:36:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Eufemismo and the softened word at a hospital door"
   },
   "eugene-onegin-and-the-duel-that-turns-boredom-into-a-fatal-courtesy": {
@@ -114743,15 +114713,12 @@
   },
   "for-whom-the-bell-tolls-and-a-bridge-wired-above-a-gorge-in-hemingway": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/for-whom-the-bell-tolls-and-a-bridge-wired-above-a-gorge-in-hemingway/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T07:31:46Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/for-whom-the-bell-tolls-and-a-bridge-wired-above-a-gorge-in-hemingway/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/for-whom-the-bell-tolls-and-a-bridge-wired-above-a-gorge-in-hemingway/"
-   ],
+   "errors": [],
    "fingerprint": "d04ffc69ad025c11",
    "published_at": "2026-12-23T12:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "For Whom the Bell Tolls and a bridge wired above a gorge in Hemingway"
   },
   "fora-de-and-the-dog-waiting-beyond-a-school-gate": {
@@ -132768,15 +132735,12 @@
   },
   "hat-basis-assembly-and-element-matrices-on-triangular-meshes": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/hat-basis-assembly-and-element-matrices-on-triangular-meshes/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T07:31:46Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/hat-basis-assembly-and-element-matrices-on-triangular-meshes/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/hat-basis-assembly-and-element-matrices-on-triangular-meshes/"
-   ],
+   "errors": [],
    "fingerprint": "cdc65cb19db3f484",
    "published_at": "2026-12-23T12:36:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Hat basis assembly and element matrices on triangular meshes"
   },
   "hat-makers-milliners-fashion-workshops-brazilian-cities-1880-1950": {
@@ -137309,15 +137273,12 @@
   },
   "homomorphic-tallying-for-union-branch-elections-counted-on-borrowed-laptops": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/homomorphic-tallying-for-union-branch-elections-counted-on-borrowed-laptops/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T07:31:46Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/homomorphic-tallying-for-union-branch-elections-counted-on-borrowed-laptops/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/homomorphic-tallying-for-union-branch-elections-counted-on-borrowed-laptops/"
-   ],
+   "errors": [],
    "fingerprint": "45ac489c2c4b1c6f",
    "published_at": "2026-12-23T12:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Homomorphic tallying for union branch elections counted on borrowed laptops"
   },
   "homomorphic-tallying-of-votes-in-a-residents-association-ballot": {
@@ -144433,15 +144394,12 @@
   },
   "infusing-garlic-in-oil-with-acid-safety-precautions": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/infusing-garlic-in-oil-with-acid-safety-precautions/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T07:31:46Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/infusing-garlic-in-oil-with-acid-safety-precautions/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/infusing-garlic-in-oil-with-acid-safety-precautions/"
-   ],
+   "errors": [],
    "fingerprint": "c5e81676ba62296b",
    "published_at": "2026-12-23T12:39:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Infusing garlic in oil with acid safety precautions"
   },
   "ingarden-literary-work-strata-concretization": {
@@ -157609,15 +157567,12 @@
   },
   "lecture-signposting-english-first-however-finally-listening-notes": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/lecture-signposting-english-first-however-finally-listening-notes/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T07:31:46Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/lecture-signposting-english-first-however-finally-listening-notes/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/lecture-signposting-english-first-however-finally-listening-notes/"
-   ],
+   "errors": [],
    "fingerprint": "df80f16db1c43d03",
    "published_at": "2026-12-23T12:35:56Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Lecture Signposting in English: First, However and Finally as Listening Cues for Student Notes"
   },
   "led-photon-emission-semiconductor-junction-physics-review": {
@@ -166690,15 +166645,12 @@
   },
   "manchete-and-the-headline-shouting-from-the-newsstand-at-dawn": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/manchete-and-the-headline-shouting-from-the-newsstand-at-dawn/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T07:31:46Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/manchete-and-the-headline-shouting-from-the-newsstand-at-dawn/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/manchete-and-the-headline-shouting-from-the-newsstand-at-dawn/"
-   ],
+   "errors": [],
    "fingerprint": "8bf00d302912fc87",
    "published_at": "2026-12-23T12:36:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Manchete and the headline shouting from the newsstand at dawn"
   },
   "mandar-fazer-deixar-sair-and-causative-verbs-with-bare-verbs": {
@@ -173137,15 +173089,12 @@
   },
   "metafora-conceitual-and-time-spent-like-money-in-a-market": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/metafora-conceitual-and-time-spent-like-money-in-a-market/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T07:31:46Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/metafora-conceitual-and-time-spent-like-money-in-a-market/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/metafora-conceitual-and-time-spent-like-money-in-a-market/"
-   ],
+   "errors": [],
    "fingerprint": "9ccbf21c13a5bc53",
    "published_at": "2026-12-23T12:39:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Metafora conceitual and time spent like money in a market"
   },
   "metal-bridge-expansion-joints": {
@@ -176229,15 +176178,12 @@
   },
   "mixed-methods-saddle-point-structure-and-inf-sup-stability-conditions": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/mixed-methods-saddle-point-structure-and-inf-sup-stability-conditions/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T07:31:46Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/mixed-methods-saddle-point-structure-and-inf-sup-stability-conditions/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/mixed-methods-saddle-point-structure-and-inf-sup-stability-conditions/"
-   ],
+   "errors": [],
    "fingerprint": "730bdf15c1efa275",
    "published_at": "2026-12-23T12:37:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Mixed methods saddle point structure and inf sup stability conditions"
   },
   "mixed-use-zoning-ground-floor-retail-demand-spillover-city-builder-design": {
@@ -227833,15 +227779,12 @@
   },
   "ring-opening-polymerization-of-lactide-with-tin-octoate-toward-polylactic-acid-chains": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/ring-opening-polymerization-of-lactide-with-tin-octoate-toward-polylactic-acid-chains/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T07:31:46Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/ring-opening-polymerization-of-lactide-with-tin-octoate-toward-polylactic-acid-chains/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/ring-opening-polymerization-of-lactide-with-tin-octoate-toward-polylactic-acid-chains/"
-   ],
+   "errors": [],
    "fingerprint": "7b97efa7037fa615",
    "published_at": "2026-12-23T12:36:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Ring opening polymerization of lactide with tin octoate toward polylactic acid chains"
   },
   "ring-queues-without-locks-between-a-hydrophone-recorder-and-its-storage-thread": {
@@ -253140,15 +253083,12 @@
   },
   "spectral-element-quadrature-lumping-and-diagonal-mass-matrices-on-tensor-grids": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/spectral-element-quadrature-lumping-and-diagonal-mass-matrices-on-tensor-grids/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T07:31:46Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/spectral-element-quadrature-lumping-and-diagonal-mass-matrices-on-tensor-grids/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/spectral-element-quadrature-lumping-and-diagonal-mass-matrices-on-tensor-grids/"
-   ],
+   "errors": [],
    "fingerprint": "f41fc116433d84b0",
    "published_at": "2026-12-23T12:39:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Spectral element quadrature lumping and diagonal mass matrices on tensor grids"
   },
   "spectrochemical-series-ligand-strength": {
@@ -268819,15 +268759,12 @@
   },
   "the-rainbow-and-cathedral-arches-measuring-brangwen-generations-in-lawrence": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/the-rainbow-and-cathedral-arches-measuring-brangwen-generations-in-lawrence/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T07:31:46Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/the-rainbow-and-cathedral-arches-measuring-brangwen-generations-in-lawrence/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/the-rainbow-and-cathedral-arches-measuring-brangwen-generations-in-lawrence/"
-   ],
+   "errors": [],
    "fingerprint": "136c490397eb2a4e",
    "published_at": "2026-12-23T12:37:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Rainbow and cathedral arches measuring Brangwen generations in Lawrence"
   },
   "the-red-room-and-the-attic-in-jane-eyre-and-rooms-that-punish-and-hide": {
@@ -269109,15 +269046,12 @@
   },
   "the-sun-also-rises-and-bullring-rituals-watched-through-wine-and-wounds-in-hemingway": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/the-sun-also-rises-and-bullring-rituals-watched-through-wine-and-wounds-in-hemingway/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T07:31:46Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/the-sun-also-rises-and-bullring-rituals-watched-through-wine-and-wounds-in-hemingway/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/the-sun-also-rises-and-bullring-rituals-watched-through-wine-and-wounds-in-hemingway/"
-   ],
+   "errors": [],
    "fingerprint": "8aba48d1cd1e87af",
    "published_at": "2026-12-23T12:39:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Sun Also Rises and bullring rituals watched through wine and wounds in Hemingway"
   },
   "the-talos-principle-jammers-connectors-and-cubes-inside-simulated-ruins": {
@@ -271797,15 +271731,12 @@
   },
   "tirinha-and-the-comic-strip-that-lands-its-joke-in-three-panels": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/tirinha-and-the-comic-strip-that-lands-its-joke-in-three-panels/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T07:31:46Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/tirinha-and-the-comic-strip-that-lands-its-joke-in-three-panels/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/tirinha-and-the-comic-strip-that-lands-its-joke-in-three-panels/"
-   ],
+   "errors": [],
    "fingerprint": "5886b1e223886d72",
    "published_at": "2026-12-23T12:39:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Tirinha and the comic strip that lands its joke in three panels"
   },
   "tissue-engineering-scaffold-vascularisation-challenge": {
@@ -285603,15 +285534,12 @@
   },
   "vulcanization-of-natural-rubber-with-sulfur-accelerators-and-zinc-oxide-activators": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/vulcanization-of-natural-rubber-with-sulfur-accelerators-and-zinc-oxide-activators/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T07:31:46Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/vulcanization-of-natural-rubber-with-sulfur-accelerators-and-zinc-oxide-activators/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/vulcanization-of-natural-rubber-with-sulfur-accelerators-and-zinc-oxide-activators/"
-   ],
+   "errors": [],
    "fingerprint": "534039ada93bdaa7",
    "published_at": "2026-12-23T12:38:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Vulcanization of natural rubber with sulfur accelerators and zinc oxide activators"
   },
   "vulcanolepas-osheai-stalked-filter-feeding-on-kermadec-vent-chimneys": {
@@ -291659,15 +291587,12 @@
   },
   "women-in-love-and-wrestling-beside-a-library-hearth-in-lawrence": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/women-in-love-and-wrestling-beside-a-library-hearth-in-lawrence/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T07:31:46Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/women-in-love-and-wrestling-beside-a-library-hearth-in-lawrence/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/women-in-love-and-wrestling-beside-a-library-hearth-in-lawrence/"
-   ],
+   "errors": [],
    "fingerprint": "b1ebf66a9df545be",
    "published_at": "2026-12-23T12:36:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Women in Love and wrestling beside a library hearth in Lawrence"
   },
   "women-in-physics-contributions-barriers": {
