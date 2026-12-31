@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 27306,
+  "catalog_total": 27353,
   "checked_total": 27257,
-  "failed": 25821,
-  "passed": 1436,
-  "remaining_never_checked": 49,
-  "updated_at": "2026-12-31T15:15:58Z"
+  "failed": 25796,
+  "passed": 1461,
+  "remaining_never_checked": 96,
+  "updated_at": "2026-12-31T17:49:15Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -4837,15 +4837,12 @@
   },
   "abelian-sandpile-cycle-line-avalanche-census-subcritical-sink": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/abelian-sandpile-cycle-line-avalanche-census-subcritical-sink/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T17:49:15Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/abelian-sandpile-cycle-line-avalanche-census-subcritical-sink/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/abelian-sandpile-cycle-line-avalanche-census-subcritical-sink/"
-   ],
+   "errors": [],
    "fingerprint": "29ee10e101a07c4c",
    "published_at": "2026-12-26T22:40:27Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Abelian sandpile avalanches on cycles and lines: exact census, subcritical stabilisation, and sink losses"
   },
   "abhanga-marathi-devotional-metre-tukaram": {
@@ -5442,15 +5439,12 @@
   },
   "acabou-de-chegar-acabou-por-ficar-acabar-aspect-portuguese": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/acabou-de-chegar-acabou-por-ficar-acabar-aspect-portuguese/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T17:49:15Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/acabou-de-chegar-acabou-por-ficar-acabar-aspect-portuguese/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/acabou-de-chegar-acabou-por-ficar-acabar-aspect-portuguese/"
-   ],
+   "errors": [],
    "fingerprint": "ece11f87685499ad",
    "published_at": "2026-12-26T22:26:24Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Acabou de chegar, acabou por ficar: acabar and aspect in Portuguese"
   },
   "acacia-ants-patrolling-thorns-and-pruning-rival-plants": {
@@ -6600,15 +6594,12 @@
   },
   "acomys-cahirinus-spiny-mouse-scarless-skin-ear-regeneration-blastema": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/acomys-cahirinus-spiny-mouse-scarless-skin-ear-regeneration-blastema/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T17:49:15Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/acomys-cahirinus-spiny-mouse-scarless-skin-ear-regeneration-blastema/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/acomys-cahirinus-spiny-mouse-scarless-skin-ear-regeneration-blastema/"
-   ],
+   "errors": [],
    "fingerprint": "2039acb72f8de6cf",
    "published_at": "2026-12-26T22:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A mammal that rebuilds skin: scarless regeneration in the spiny mouse Acomys"
   },
   "acontece-que-and-the-broken-axle-behind-the-late-arrival": {
@@ -13090,15 +13081,12 @@
   },
   "alkyd-resin-oxidative-curing-drier-metal-oxygen-uptake-film-ledger": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/alkyd-resin-oxidative-curing-drier-metal-oxygen-uptake-film-ledger/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T17:49:15Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/alkyd-resin-oxidative-curing-drier-metal-oxygen-uptake-film-ledger/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/alkyd-resin-oxidative-curing-drier-metal-oxygen-uptake-film-ledger/"
-   ],
+   "errors": [],
    "fingerprint": "1f37396c09a9f3c4",
    "published_at": "2026-12-26T22:29:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Alkyd resin oxidative curing: drier metals, oxygen uptake, iodine value and film thickness ledger"
   },
   "alkylation-of-isobutane-with-butene-over-sulfuric-acid-in-alkylation-units": {
@@ -42642,15 +42630,12 @@
   },
   "blood-donor-session-appointment-deferral-gift-eligibility-sociology": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/blood-donor-session-appointment-deferral-gift-eligibility-sociology/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T17:49:15Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/blood-donor-session-appointment-deferral-gift-eligibility-sociology/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/blood-donor-session-appointment-deferral-gift-eligibility-sociology/"
-   ],
+   "errors": [],
    "fingerprint": "43a78239ea58f2c0",
    "published_at": "2026-12-26T22:26:02Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Appointment and the Finger Prick: Gift, Deferral and Eligibility at the Blood Donor Session"
   },
   "blood-donors-gift-narratives-anonymous-solidarity-with-unknown-recipients": {
@@ -65690,15 +65675,12 @@
   },
   "child-contact-centre-supervised-handover-parenting-trust-sociology": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/child-contact-centre-supervised-handover-parenting-trust-sociology/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T17:49:15Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/child-contact-centre-supervised-handover-parenting-trust-sociology/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/child-contact-centre-supervised-handover-parenting-trust-sociology/"
-   ],
+   "errors": [],
    "fingerprint": "353a9e7ef35e4879",
    "published_at": "2026-12-26T22:29:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Supervised Handover: Trust, Observation and Parenting at the Child Contact Centre"
   },
   "child-counting-stones-number-sense-origins": {
@@ -80861,15 +80843,12 @@
   },
   "conspiracy-suspicion-warranted-distrust-secrecy-evidence-philosophy": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/conspiracy-suspicion-warranted-distrust-secrecy-evidence-philosophy/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T17:49:15Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/conspiracy-suspicion-warranted-distrust-secrecy-evidence-philosophy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/conspiracy-suspicion-warranted-distrust-secrecy-evidence-philosophy/"
-   ],
+   "errors": [],
    "fingerprint": "1a9ddd5ecc8b8daa",
    "published_at": "2026-12-26T22:29:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Warranted suspicion: conspiracy claims, institutional secrecy and the discipline of doubt"
   },
   "conspiracy-theories-warrant-trust-and-institutions": {
@@ -84662,15 +84641,12 @@
   },
   "corre-corre-vai-e-vem-reduplicative-event-nouns-portuguese": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/corre-corre-vai-e-vem-reduplicative-event-nouns-portuguese/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T17:49:15Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/corre-corre-vai-e-vem-reduplicative-event-nouns-portuguese/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/corre-corre-vai-e-vem-reduplicative-event-nouns-portuguese/"
-   ],
+   "errors": [],
    "fingerprint": "b0407bee02db7dcd",
    "published_at": "2026-12-26T22:36:47Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Corre-corre and vai-e-vem: reduplicative event nouns in Portuguese"
   },
   "correct-answer-wrong-method-marking-understanding": {
@@ -96501,15 +96477,12 @@
   },
   "desde-que-since-when-provided-that-temporal-conditional-portuguese": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/desde-que-since-when-provided-that-temporal-conditional-portuguese/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T17:49:15Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/desde-que-since-when-provided-that-temporal-conditional-portuguese/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/desde-que-since-when-provided-that-temporal-conditional-portuguese/"
-   ],
+   "errors": [],
    "fingerprint": "d1705dc68b81e262",
    "published_at": "2026-12-26T22:36:47Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Desde que: since when and provided that in Portuguese"
   },
   "desdemona-singing-of-a-willow-tree-on-the-night-before-murder": {
@@ -118565,15 +118538,12 @@
   },
   "ethics-listening-silence-uptake-voice-answerability-philosophy": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/ethics-listening-silence-uptake-voice-answerability-philosophy/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T17:49:15Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/ethics-listening-silence-uptake-voice-answerability-philosophy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/ethics-listening-silence-uptake-voice-answerability-philosophy/"
-   ],
+   "errors": [],
    "fingerprint": "1b746a974494c173",
    "published_at": "2026-12-26T22:29:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Answerable attention: the ethics of listening, silence and uptake"
   },
   "ethics-of-artificial-intelligence-moral-status-responsibility-bias-alignment-governance": {
@@ -135546,15 +135516,12 @@
   },
   "frobenius-number-three-generators-genus-symmetry-census-eighty": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/frobenius-number-three-generators-genus-symmetry-census-eighty/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T17:49:15Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/frobenius-number-three-generators-genus-symmetry-census-eighty/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/frobenius-number-three-generators-genus-symmetry-census-eighty/"
-   ],
+   "errors": [],
    "fingerprint": "dc158f2db8def50d",
    "published_at": "2026-12-26T22:26:51Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Three coin denominations: Frobenius numbers, genus and symmetry in an exact census to eighty"
   },
   "frog-amphibian-decline-disease-habitat-and-conservation": {
@@ -172995,15 +172962,12 @@
   },
   "ivf-frozen-embryo-storage-consent-renewal-kinship-sociology": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/ivf-frozen-embryo-storage-consent-renewal-kinship-sociology/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T17:49:15Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/ivf-frozen-embryo-storage-consent-renewal-kinship-sociology/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/ivf-frozen-embryo-storage-consent-renewal-kinship-sociology/"
-   ],
+   "errors": [],
    "fingerprint": "b10e653655b11028",
    "published_at": "2026-12-26T22:29:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Keeping the Future Frozen: Embryo Storage, Consent Renewal and Deferred Kinship After IVF"
   },
   "ivlev-electivity-index-diet-availability-jacobs-correction-preference": {
@@ -184448,15 +184412,12 @@
   },
   "lazy-ehrenfest-urn-total-variation-cutoff-half-n-log-n-census": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/lazy-ehrenfest-urn-total-variation-cutoff-half-n-log-n-census/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T17:49:15Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/lazy-ehrenfest-urn-total-variation-cutoff-half-n-log-n-census/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/lazy-ehrenfest-urn-total-variation-cutoff-half-n-log-n-census/"
-   ],
+   "errors": [],
    "fingerprint": "5ab14fe1c824ec89",
    "published_at": "2026-12-26T22:40:27Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Lazy Ehrenfest urn: exact total variation mixing and the half N log N cutoff"
   },
   "lc3-lipidation-atg-conjugation-autophagosome-formation": {
@@ -212587,15 +212548,12 @@
   },
   "mott-scattering-spin-suppression-electron-energy-angle": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/mott-scattering-spin-suppression-electron-energy-angle/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T17:49:15Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/mott-scattering-spin-suppression-electron-energy-angle/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/mott-scattering-spin-suppression-electron-energy-angle/"
-   ],
+   "errors": [],
    "fingerprint": "dc498eee86badc0d",
    "published_at": "2026-12-26T22:35:51Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Mott scattering spin suppression: electron energy and angle thresholds for design"
   },
   "mott-transition-hysteresis-in-vanadium-dioxide-microbridges-under-pulsed-bias": {
@@ -220645,15 +220603,12 @@
   },
   "night-market-stallholders-pitch-allocation-lighting-regulars-sociology": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/night-market-stallholders-pitch-allocation-lighting-regulars-sociology/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T17:49:15Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/night-market-stallholders-pitch-allocation-lighting-regulars-sociology/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/night-market-stallholders-pitch-allocation-lighting-regulars-sociology/"
-   ],
+   "errors": [],
    "fingerprint": "3aeb75223af74697",
    "published_at": "2026-12-26T22:26:02Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Lights After Dark: Pitch Allocation, Stallholder Craft and Regulars at the Night Market"
   },
   "night-market-vendors-lending-stall-space-to-newcomers-after-rain": {
@@ -244201,15 +244156,12 @@
   },
   "pisano-periods-fibonacci-modulo-ten-thousand-ratio-records-entry-points": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/pisano-periods-fibonacci-modulo-ten-thousand-ratio-records-entry-points/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T17:49:15Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/pisano-periods-fibonacci-modulo-ten-thousand-ratio-records-entry-points/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/pisano-periods-fibonacci-modulo-ten-thousand-ratio-records-entry-points/"
-   ],
+   "errors": [],
    "fingerprint": "93be7ee9fe45d222",
    "published_at": "2026-12-26T22:26:51Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Pisano periods to ten thousand: ratio records, prime lifting and entry points"
   },
   "pisaster-ochre-star-keystone-predator-shores": {
@@ -251203,15 +251155,12 @@
   },
   "poynting-robertson-drag-dust-grain-inspiral-times": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/poynting-robertson-drag-dust-grain-inspiral-times/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T17:49:15Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/poynting-robertson-drag-dust-grain-inspiral-times/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/poynting-robertson-drag-dust-grain-inspiral-times/"
-   ],
+   "errors": [],
    "fingerprint": "429f693e18f277bc",
    "published_at": "2026-12-26T22:35:51Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Poynting-Robertson drag and dust grain inspiral times: size, density and starting distance"
   },
   "poynting-vector-radiation-pressure": {
@@ -264444,15 +264393,12 @@
   },
   "reed-thatching-coat-thickness-pitch-runoff-ridge-wear-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/reed-thatching-coat-thickness-pitch-runoff-ridge-wear-game-design/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T17:49:15Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/reed-thatching-coat-thickness-pitch-runoff-ridge-wear-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/reed-thatching-coat-thickness-pitch-runoff-ridge-wear-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "0d94948793e548b6",
    "published_at": "2026-12-26T22:29:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A Roof That Sheds by Angle: Coat Thickness, Pitch, Runoff and Ridge Wear in a Reed Thatching Game"
   },
   "reedbed-wastewater-polishing-wetlands-and-nutrient-removal": {
@@ -266867,15 +266813,12 @@
   },
   "repair-maintenance-stewardship-replacement-right-to-repair-philosophy": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/repair-maintenance-stewardship-replacement-right-to-repair-philosophy/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T17:49:15Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/repair-maintenance-stewardship-replacement-right-to-repair-philosophy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/repair-maintenance-stewardship-replacement-right-to-repair-philosophy/"
-   ],
+   "errors": [],
    "fingerprint": "e3e2464b84639543",
    "published_at": "2026-12-26T22:29:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Mending as stewardship: repair, replacement and the ethics of maintenance"
   },
   "repair-returns-policy-toy-store-management-game-design": {
@@ -286498,15 +286441,12 @@
   },
   "self-avoiding-walks-square-lattice-enumeration-twenty-two-steps-contacts-turns": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/self-avoiding-walks-square-lattice-enumeration-twenty-two-steps-contacts-turns/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T17:49:15Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/self-avoiding-walks-square-lattice-enumeration-twenty-two-steps-contacts-turns/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/self-avoiding-walks-square-lattice-enumeration-twenty-two-steps-contacts-turns/"
-   ],
+   "errors": [],
    "fingerprint": "cbfc573f51380c97",
    "published_at": "2026-12-26T22:26:51Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Self-avoiding walks on the square lattice: exact enumeration to twenty-two steps with contacts and turns"
   },
   "self-boundaries-skin-microbiome-identity": {
@@ -289183,15 +289123,12 @@
   },
   "shamir-secret-sharing-threshold-share-loss-reconstruction-availability": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/shamir-secret-sharing-threshold-share-loss-reconstruction-availability/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T17:49:15Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/shamir-secret-sharing-threshold-share-loss-reconstruction-availability/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/shamir-secret-sharing-threshold-share-loss-reconstruction-availability/"
-   ],
+   "errors": [],
    "fingerprint": "7d065e924477c398",
    "published_at": "2026-12-26T22:42:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Availability is the hidden threshold: share loss in Shamir secret sharing"
   },
   "shampoo-surfactant-micelle-growth-and-viscosity-salt-response": {
@@ -291712,15 +291649,12 @@
   },
   "siege-vienna-1683-kara-mustafa-sobieski-kahlenberg-relief": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/siege-vienna-1683-kara-mustafa-sobieski-kahlenberg-relief/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T17:49:15Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/siege-vienna-1683-kara-mustafa-sobieski-kahlenberg-relief/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/siege-vienna-1683-kara-mustafa-sobieski-kahlenberg-relief/"
-   ],
+   "errors": [],
    "fingerprint": "138dd2ad36966d0f",
    "published_at": "2026-12-26T22:26:43Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Siege of Vienna in 1683: Kara Mustafa, Sobieski and Relief from the Kahlenberg"
   },
   "siege-warfare-design-breach-points-supply-lines-defender-advantage": {
@@ -298996,15 +298930,12 @@
   },
   "soroban-one-four-bead-rod-digit-capacity-complement-census": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/soroban-one-four-bead-rod-digit-capacity-complement-census/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T17:49:15Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/soroban-one-four-bead-rod-digit-capacity-complement-census/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/soroban-one-four-bead-rod-digit-capacity-complement-census/"
-   ],
+   "errors": [],
    "fingerprint": "6966eb4c5307f8d4",
    "published_at": "2026-12-26T22:29:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Five beads per digit: the soroban rod, capacity and complement census"
   },
   "sorocabana-railway-coffee-cotton-interior-brazil-1907-1971": {
@@ -320264,15 +320195,12 @@
   },
   "thermophoresis-aerosol-drift-velocity-deposition-regimes": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/thermophoresis-aerosol-drift-velocity-deposition-regimes/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T17:49:15Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/thermophoresis-aerosol-drift-velocity-deposition-regimes/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/thermophoresis-aerosol-drift-velocity-deposition-regimes/"
-   ],
+   "errors": [],
    "fingerprint": "6882b4d93c423d32",
    "published_at": "2026-12-26T22:35:51Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Thermophoresis of aerosol particles: drift velocity, deposition flux and diffusion crossover"
   },
   "thermophotovoltaic-spectral-efficiency-emitter-temperature-bandgap-photon-recycling": {
@@ -337217,15 +337145,12 @@
   },
   "viterbi-decoding-state-count-observation-noise-beam-width-accuracy": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/viterbi-decoding-state-count-observation-noise-beam-width-accuracy/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T17:49:15Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/viterbi-decoding-state-count-observation-noise-beam-width-accuracy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/viterbi-decoding-state-count-observation-noise-beam-width-accuracy/"
-   ],
+   "errors": [],
    "fingerprint": "8b5f231ee6047496",
    "published_at": "2026-12-26T22:31:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "More states can decode better: Viterbi accuracy, observation noise and beam width in hidden Markov models"
   },
   "vitrine-labels-collecting-custody-museum-innocence-pamuk": {
