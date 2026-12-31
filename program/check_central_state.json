@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 26999,
+  "catalog_total": 27013,
   "checked_total": 24472,
-  "failed": 17151,
-  "passed": 7321,
-  "remaining_never_checked": 2527,
-  "updated_at": "2026-12-31T00:39:25Z"
+  "failed": 17126,
+  "passed": 7346,
+  "remaining_never_checked": 2541,
+  "updated_at": "2026-12-31T01:20:44Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -5998,15 +5998,12 @@
   },
   "acorn-worm-proboscis-burrowing-through-mud-while-gill-slits-strain-particles": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/acorn-worm-proboscis-burrowing-through-mud-while-gill-slits-strain-particles/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T01:20:44Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/acorn-worm-proboscis-burrowing-through-mud-while-gill-slits-strain-particles/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/acorn-worm-proboscis-burrowing-through-mud-while-gill-slits-strain-particles/"
-   ],
+   "errors": [],
    "fingerprint": "634c0c792863808d",
    "published_at": "2026-12-23T14:17:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Acorn worm proboscis burrowing through mud while gill slits strain particles"
   },
   "acoustic-barrier-highway-residents": {
@@ -19418,15 +19415,12 @@
   },
   "aquafaba-chickpea-liquid-foam-saponins-proteins-egg-white-substitute": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/aquafaba-chickpea-liquid-foam-saponins-proteins-egg-white-substitute/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T01:20:44Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/aquafaba-chickpea-liquid-foam-saponins-proteins-egg-white-substitute/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/aquafaba-chickpea-liquid-foam-saponins-proteins-egg-white-substitute/"
-   ],
+   "errors": [],
    "fingerprint": "2ff6ea823a875b82",
    "published_at": "2026-12-23T14:16:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Aquafaba Chemistry: How Chickpea Liquid Foams with Saponins, Proteins and Polysaccharides"
   },
   "aquaponics-fish-feed-conversion-ratios-and-plant-nitrate-uptake": {
@@ -25238,15 +25232,12 @@
   },
   "autocomplete-suggestions-english-search-query-completion-bias-correction": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/autocomplete-suggestions-english-search-query-completion-bias-correction/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T01:20:44Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/autocomplete-suggestions-english-search-query-completion-bias-correction/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/autocomplete-suggestions-english-search-query-completion-bias-correction/"
-   ],
+   "errors": [],
    "fingerprint": "ea63b631555e5e68",
    "published_at": "2026-12-23T14:15:54Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Autocomplete Suggestions in English Search: Query Completion, Bias and Self-Correction"
   },
   "autocorrect-esta-esta-accent-suggestions": {
@@ -41308,15 +41299,12 @@
   },
   "brachiopod-pedicle-anchoring-shells-while-lophophore-crowns-filter-suspended-food": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/brachiopod-pedicle-anchoring-shells-while-lophophore-crowns-filter-suspended-food/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T01:20:44Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/brachiopod-pedicle-anchoring-shells-while-lophophore-crowns-filter-suspended-food/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/brachiopod-pedicle-anchoring-shells-while-lophophore-crowns-filter-suspended-food/"
-   ],
+   "errors": [],
    "fingerprint": "0e802288293ca7d3",
    "published_at": "2026-12-23T14:19:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Brachiopod pedicle anchoring shells while lophophore crowns sieve suspended food"
   },
   "brachycephalic-dog-breeding-animal-suffering": {
@@ -58871,15 +58859,12 @@
   },
   "chladni-plate-sand-nodal-lines-vibrating-plate-eigenmodes": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/chladni-plate-sand-nodal-lines-vibrating-plate-eigenmodes/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T01:20:44Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/chladni-plate-sand-nodal-lines-vibrating-plate-eigenmodes/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/chladni-plate-sand-nodal-lines-vibrating-plate-eigenmodes/"
-   ],
+   "errors": [],
    "fingerprint": "3b3dd63176385683",
    "published_at": "2026-12-23T14:17:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sand that draws a sound: Chladni nodal lines, vibrating-plate eigenmodes and the limits of a beautiful pattern"
   },
   "chlamydia-elementary-bodies-entering-host-cells-within-vacuoles": {
@@ -94318,15 +94303,12 @@
   },
   "ebook-annotations-english-highlight-sharing-margin-notes-reading-circles": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/ebook-annotations-english-highlight-sharing-margin-notes-reading-circles/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T01:20:44Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/ebook-annotations-english-highlight-sharing-margin-notes-reading-circles/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/ebook-annotations-english-highlight-sharing-margin-notes-reading-circles/"
-   ],
+   "errors": [],
    "fingerprint": "8e7f9f2648d30f42",
    "published_at": "2026-12-23T14:16:32Z",
-   "status": "fail",
+   "status": "pass",
    "title": "E-Book Annotations in English: Highlight Sharing, Margin Notes and Reading Circles"
   },
   "ebpf-kernel-extensions-verifier-safety-observability-security": {
@@ -107906,15 +107888,12 @@
   },
   "fan-wiki-edit-summaries-english-canon-disputes-spoilers-revision-etiquette": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/fan-wiki-edit-summaries-english-canon-disputes-spoilers-revision-etiquette/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T01:20:44Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/fan-wiki-edit-summaries-english-canon-disputes-spoilers-revision-etiquette/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/fan-wiki-edit-summaries-english-canon-disputes-spoilers-revision-etiquette/"
-   ],
+   "errors": [],
    "fingerprint": "5945c297045517b8",
    "published_at": "2026-12-23T14:16:56Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Fan Wiki Edit Summaries in English: Canon Disputes, Spoilers and Revision Etiquette"
   },
   "fandom-communities-identity-belonging-media": {
@@ -119734,15 +119713,12 @@
   },
   "gallery-invigilators-english-visitor-boundaries-alarm-responses-incident-logs": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/gallery-invigilators-english-visitor-boundaries-alarm-responses-incident-logs/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T01:20:44Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/gallery-invigilators-english-visitor-boundaries-alarm-responses-incident-logs/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/gallery-invigilators-english-visitor-boundaries-alarm-responses-incident-logs/"
-   ],
+   "errors": [],
    "fingerprint": "cf98315723443ab8",
    "published_at": "2026-12-23T14:16:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Gallery Invigilators in English: Visitor Boundaries, Alarm Responses and Incident Logs"
   },
   "gallery-picture-hanging-heights-eye-level-lines-and-frame-gaps": {
@@ -123977,15 +123953,12 @@
   },
   "ginkgo-motile-sperm-swimming-through-ovule-fluid-toward-archegonia": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/ginkgo-motile-sperm-swimming-through-ovule-fluid-toward-archegonia/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T01:20:44Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/ginkgo-motile-sperm-swimming-through-ovule-fluid-toward-archegonia/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/ginkgo-motile-sperm-swimming-through-ovule-fluid-toward-archegonia/"
-   ],
+   "errors": [],
    "fingerprint": "d3f1684dd189e535",
    "published_at": "2026-12-23T14:18:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Ginkgo motile sperm swimming through ovule liquid toward archegonia"
   },
   "ginkgo-tree-living-fossil-urban-tolerance": {
@@ -126787,15 +126760,12 @@
   },
   "grammar-fuzzing-for-railway-signalling-data-files-exchanged-between-contractors": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/grammar-fuzzing-for-railway-signalling-data-files-exchanged-between-contractors/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T01:20:44Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/grammar-fuzzing-for-railway-signalling-data-files-exchanged-between-contractors/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/grammar-fuzzing-for-railway-signalling-data-files-exchanged-between-contractors/"
-   ],
+   "errors": [],
    "fingerprint": "d6d8447118e4f82c",
    "published_at": "2026-12-23T14:18:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Grammar fuzzing for railway signalling data records exchanged between contractors"
   },
   "grammar-games-and-sentence-building-word-cards-transformations-and-error-hunts": {
@@ -133328,15 +133298,12 @@
   },
   "hashtag-chains-english-posts-topic-stacking-search-paths-fatigue": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/hashtag-chains-english-posts-topic-stacking-search-paths-fatigue/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T01:20:44Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/hashtag-chains-english-posts-topic-stacking-search-paths-fatigue/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/hashtag-chains-english-posts-topic-stacking-search-paths-fatigue/"
-   ],
+   "errors": [],
    "fingerprint": "99dadcddfaa68bdb",
    "published_at": "2026-12-23T14:15:31Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Hashtag Chains in English Posts: Topic Stacking, Search Paths and Reader Fatigue"
   },
   "hashtag-noun-phrase-compression": {
@@ -138628,15 +138595,12 @@
   },
   "horsetail-spore-elaters-flexing-hygroscopically-to-scatter-spores-in-dry-air": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/horsetail-spore-elaters-flexing-hygroscopically-to-scatter-spores-in-dry-air/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T01:20:44Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/horsetail-spore-elaters-flexing-hygroscopically-to-scatter-spores-in-dry-air/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/horsetail-spore-elaters-flexing-hygroscopically-to-scatter-spores-in-dry-air/"
-   ],
+   "errors": [],
    "fingerprint": "c18d6e0d8f35f0b0",
    "published_at": "2026-12-23T14:17:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Horsetail spore elaters bending hygroscopically to scatter spores in dry air"
   },
   "horticultural-show-bench-judging-vegetable-standards-sociology": {
@@ -155555,15 +155519,12 @@
   },
   "lancelet-oral-cirri-screening-sand-grains-during-burrowed-filter-feeding": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/lancelet-oral-cirri-screening-sand-grains-during-burrowed-filter-feeding/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T01:20:44Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/lancelet-oral-cirri-screening-sand-grains-during-burrowed-filter-feeding/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/lancelet-oral-cirri-screening-sand-grains-during-burrowed-filter-feeding/"
-   ],
+   "errors": [],
    "fingerprint": "6b0e6585dcd7c4d4",
    "published_at": "2026-12-23T14:16:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Lancelet oral cirri screening sand grains during burrowed sieve feeding"
   },
   "lanczos-tridiagonal-projections-and-ritz-value-convergence-patterns": {
@@ -156018,15 +155979,12 @@
   },
   "language-exchange-tandem-chats-english-correction-offers-reciprocity-topic-drift": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/language-exchange-tandem-chats-english-correction-offers-reciprocity-topic-drift/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T01:20:44Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/language-exchange-tandem-chats-english-correction-offers-reciprocity-topic-drift/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/language-exchange-tandem-chats-english-correction-offers-reciprocity-topic-drift/"
-   ],
+   "errors": [],
    "fingerprint": "0b9e0a8687c1022d",
    "published_at": "2026-12-23T14:17:09Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Language-Exchange Tandem Chats in English: Correction Offers, Reciprocity and Topic Drift"
   },
   "language-geography-minority-territories": {
@@ -159328,15 +159286,12 @@
   },
   "leticia-incident-colombia-peru-amazon-mediation-1932-1934": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/leticia-incident-colombia-peru-amazon-mediation-1932-1934/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T01:20:44Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/leticia-incident-colombia-peru-amazon-mediation-1932-1934/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/leticia-incident-colombia-peru-amazon-mediation-1932-1934/"
-   ],
+   "errors": [],
    "fingerprint": "80d648468f612f94",
    "published_at": "2026-12-23T14:16:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A Port Seized on the Amazon: Leticia, Colombia, Peru and League Mediation, 1932-1934"
   },
   "letter-salutation-variants-in-trade-fair-demonstrations": {
@@ -179391,15 +179346,12 @@
   },
   "moss-peristome-teeth-metering-spore-release-during-drying-wind-gusts": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/moss-peristome-teeth-metering-spore-release-during-drying-wind-gusts/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T01:20:44Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/moss-peristome-teeth-metering-spore-release-during-drying-wind-gusts/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/moss-peristome-teeth-metering-spore-release-during-drying-wind-gusts/"
-   ],
+   "errors": [],
    "fingerprint": "2a728d98ebe362fe",
    "published_at": "2026-12-23T14:16:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Moss peristome teeth metering spore release during drying wind gusts"
   },
   "moss-protonema-threads-colonising-bare-damp-soil-surfaces": {
@@ -199068,15 +199020,12 @@
   },
   "paywall-prompts-english-news-apps-metering-trials-refusal-routes": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/paywall-prompts-english-news-apps-metering-trials-refusal-routes/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T01:20:44Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/paywall-prompts-english-news-apps-metering-trials-refusal-routes/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/paywall-prompts-english-news-apps-metering-trials-refusal-routes/"
-   ],
+   "errors": [],
    "fingerprint": "b91511c13ae020ba",
    "published_at": "2026-12-23T14:15:42Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Paywall Prompts in English News Apps: Metering, Trial Offers and Refusal Routes"
   },
   "pbr-theorem-psi-ontic-quantum-states": {
@@ -202980,15 +202929,12 @@
   },
   "phoronid-tube-worms-extending-lophophore-crowns-into-tidal-feeding-currents": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/phoronid-tube-worms-extending-lophophore-crowns-into-tidal-feeding-currents/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T01:20:44Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/phoronid-tube-worms-extending-lophophore-crowns-into-tidal-feeding-currents/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/phoronid-tube-worms-extending-lophophore-crowns-into-tidal-feeding-currents/"
-   ],
+   "errors": [],
    "fingerprint": "afb3cea0d774f425",
    "published_at": "2026-12-23T14:18:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Phoronid tube worms extending lophophore crowns into tidal feeding currents"
   },
   "phosphate-binding-to-aluminium-hydroxides-in-constructed-wetland-sediments": {
@@ -207093,15 +207039,12 @@
   },
   "playlist-descriptions-english-sequencing-mood-transitions-listener-invitations": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/playlist-descriptions-english-sequencing-mood-transitions-listener-invitations/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T01:20:44Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/playlist-descriptions-english-sequencing-mood-transitions-listener-invitations/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/playlist-descriptions-english-sequencing-mood-transitions-listener-invitations/"
-   ],
+   "errors": [],
    "fingerprint": "fb453703eec374fe",
    "published_at": "2026-12-23T14:16:43Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Playlist Descriptions in English: Sequencing, Mood Transitions and Listener Invitations"
   },
   "playlist-repetition-recommendation-loop-taste-narrowing-audit-sociology": {
@@ -207544,15 +207487,12 @@
   },
   "podcast-show-notes-english-timestamps-chapter-labels-link-trails": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/podcast-show-notes-english-timestamps-chapter-labels-link-trails/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T01:20:44Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/podcast-show-notes-english-timestamps-chapter-labels-link-trails/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/podcast-show-notes-english-timestamps-chapter-labels-link-trails/"
-   ],
+   "errors": [],
    "fingerprint": "97229cf7072de69a",
    "published_at": "2026-12-23T14:16:18Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Podcast Show Notes in English: Timestamps, Chapter Labels and Link Trails"
   },
   "podcasts-english-listening-learning": {
@@ -221050,15 +220990,12 @@
   },
   "reaction-stickers-english-chats-stance-timing-playful-ambiguity": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/reaction-stickers-english-chats-stance-timing-playful-ambiguity/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T01:20:44Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/reaction-stickers-english-chats-stance-timing-playful-ambiguity/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/reaction-stickers-english-chats-stance-timing-playful-ambiguity/"
-   ],
+   "errors": [],
    "fingerprint": "a2a8934a899efa75",
    "published_at": "2026-12-23T14:16:06Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Reaction Stickers in English Chats: Stance, Timing and Playful Ambiguity"
   },
   "reactionary-delay-propagation-recovery-airport-airline-management-game-design": {
@@ -228754,15 +228691,12 @@
   },
   "rif-war-abd-el-krim-spain-france-morocco-1921-1926": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/rif-war-abd-el-krim-spain-france-morocco-1921-1926/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T01:20:44Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/rif-war-abd-el-krim-spain-france-morocco-1921-1926/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/rif-war-abd-el-krim-spain-france-morocco-1921-1926/"
-   ],
+   "errors": [],
    "fingerprint": "2e382e165353f2cc",
    "published_at": "2026-12-23T14:18:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Rifles in the Rif: Abd el-Krim, Spain, France and Colonial War in Morocco, 1921-1926"
   },
   "riftia-pachyptila-gutless-symbiosis-and-red-plumes-at-pacific-vents": {
@@ -234013,15 +233947,12 @@
   },
   "sahel-drought-desertification-famine-relief-1968-1985": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/sahel-drought-desertification-famine-relief-1968-1985/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T01:20:44Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/sahel-drought-desertification-famine-relief-1968-1985/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/sahel-drought-desertification-famine-relief-1968-1985/"
-   ],
+   "errors": [],
    "fingerprint": "69653d2ebbdab46e",
    "published_at": "2026-12-23T14:17:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "When the Rains Failed: Sahel Drought, Desertification Claims and Famine Relief, 1968-1985"
   },
   "sahel-farmer-managed-natural-regeneration-dryland-restoration": {
@@ -252138,15 +252069,12 @@
   },
   "solid-state-drive-health-warnings-english-smart-values-cloning-choices-replacement-timing": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/solid-state-drive-health-warnings-english-smart-values-cloning-choices-replacement-timing/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T01:20:44Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/solid-state-drive-health-warnings-english-smart-values-cloning-choices-replacement-timing/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/solid-state-drive-health-warnings-english-smart-values-cloning-choices-replacement-timing/"
-   ],
+   "errors": [],
    "fingerprint": "8d02213c16e0601d",
    "published_at": "2026-12-23T14:18:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Solid-State Drive Health Warnings in English: SMART Values, Cloning Choices and Replacement Timing"
   },
   "solid-state-lithium-battery-interface-resistance-at-garnet-electrolytes": {
@@ -255680,15 +255608,12 @@
   },
   "spoon-worm-sex-determination-triggered-by-contact-with-female-proboscis": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/spoon-worm-sex-determination-triggered-by-contact-with-female-proboscis/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T01:20:44Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/spoon-worm-sex-determination-triggered-by-contact-with-female-proboscis/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/spoon-worm-sex-determination-triggered-by-contact-with-female-proboscis/"
-   ],
+   "errors": [],
    "fingerprint": "7a78d93a3a6bd601",
    "published_at": "2026-12-23T14:19:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Spoon worm sex determination triggered by contact with female proboscis"
   },
   "sports-betting-advertising-gambling-harm": {
