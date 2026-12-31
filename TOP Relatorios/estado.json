@@ -1,35 +1,64 @@
 {
  "3": "88246407742ecaf9",
  "contadores": {
-  "codigos": 38238,
-  "papers": 27302
+  "codigos": 38243,
+  "papers": 27307
  },
  "erros": {
+  "24e5e3381caedbbb": {
+   "primeiro": "2026-12-31",
+   "regra": "falha-relatada",
+   "top": 6,
+   "ultimo_relatorio": "2026-12-31"
+  },
   "2e6de29ceeb598ef": {
    "primeiro": "2026-12-30",
    "regra": "programas-com-indice",
    "top": 35,
    "ultimo_relatorio": "2026-12-30"
   },
+  "72c8f46f34c2fbd7": {
+   "primeiro": "2026-12-31",
+   "regra": "publicacao-sem-falha-repetida",
+   "top": 1,
+   "ultimo_relatorio": "2026-12-31"
+  },
+  "f0ba2371ff35556a": {
+   "primeiro": "2026-12-31",
+   "regra": "nenhuma-vermelha-escondida",
+   "top": 28,
+   "ultimo_relatorio": "2026-12-31"
+  },
   "f229673c2070f180": {
    "primeiro": "2026-12-29",
    "regra": "indice-completo",
    "top": 35,
    "ultimo_relatorio": "2026-12-31"
+  },
+  "f7117b7500cc7676": {
+   "primeiro": "2026-12-31",
+   "regra": "publica-14",
+   "top": 12,
+   "ultimo_relatorio": "2026-12-31"
   }
  },
- "impressao": "f760111a276a3b10a5d74298c6623c687ba04be7ec892cb68d063bc29fae7537",
- "impressao_anterior": "90e2943e8bbd1aa4a4c23896c5ec7a661d93117705d394e27ae68550b395e961",
- "quarentena": {},
+ "impressao": "f1aea479dee4082636abf939cb57c93953089eac792fb85501750b50433e3e3a",
+ "impressao_anterior": "f760111a276a3b10a5d74298c6623c687ba04be7ec892cb68d063bc29fae7537",
+ "quarentena": {
+  "086de24b32fb934a": {
+   "regra": "postagem-chegando",
+   "top": 10
+  }
+ },
  "resumo": {
   "1": [
-   true,
+   false,
    true,
    true
   ],
   "10": [
    true,
-   true,
+   null,
    true
   ],
   "11": [
@@ -38,7 +67,7 @@
    true
   ],
   "12": [
-   true,
+   false,
    true,
    true
   ],
@@ -125,7 +154,7 @@
   "28": [
    true,
    true,
-   true
+   false
   ],
   "29": [
    true,
@@ -179,7 +208,7 @@
   ],
   "6": [
    true,
-   true,
+   false,
    true
   ],
   "7": [
