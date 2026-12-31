@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-31 00:41:06 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-31 00:58:00 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 27101
+- catalogo_total: 27114
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-31 00:41:06 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 19592
+- restantes: 19580
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 19592
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 19580
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS piraja-da-silva-schistosomiasis-bahia-rivers-snails-1908-1950
-- titulo: Worms in the Water: Piraja da Silva, Schistosomiasis and Bahia Rivers, 1908-1950
+### PASS jefferson-books-library-of-congress-washington-1815-1897
+- titulo: Jefferson Books and the Library of Congress in Washington, 1815-1897
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/piraja-da-silva-schistosomiasis-bahia-rivers-snails-1908-1950/
+- url: https://andradepsa.github.io/dragonfly-history/articles/jefferson-books-library-of-congress-washington-1815-1897/
 - erro: nenhum
 
-### PASS dvoretzky-theorem-and-spherical-sections-of-convex-bodies
-- titulo: Dvoretzky theorem and spherical sections of convex bodies
+### PASS la-condamine-peru-geodesic-mission-equator-1735-1744
+- titulo: La Condamine in Peru: The Geodesic Mission to the Equator, 1735-1744
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/la-condamine-peru-geodesic-mission-equator-1735-1744/
+- erro: nenhum
+
+### PASS maury-wind-current-charts-ocean-routes-1847-1861
+- titulo: Matthew Fontaine Maury and the Wind and Current Charts: Data, Routes and Ocean Science, 1847-1861
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/maury-wind-current-charts-ocean-routes-1847-1861/
+- erro: nenhum
+
+### PASS museu-paulista-ipiranga-independence-memory-1890-1922
+- titulo: Museu Paulista at Ipiranga and Independence Memory, 1890-1922
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/museu-paulista-ipiranga-independence-memory-1890-1922/
+- erro: nenhum
+
+### PASS opening-vatican-apostolic-archive-scholars-1881-1925
+- titulo: Opening the Vatican Apostolic Archive to Scholars, 1881-1925
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/opening-vatican-apostolic-archive-scholars-1881-1925/
+- erro: nenhum
+
+### PASS ortelius-theatrum-orbis-terrarum-atlas-1570
+- titulo: Ortelius and the Theatrum Orbis Terrarum of 1570: The Atlas as a Book of Maps
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/ortelius-theatrum-orbis-terrarum-atlas-1570/
+- erro: nenhum
+
+### PASS portuguese-reading-cabinet-recife-immigrant-reading-1850-1930
+- titulo: Portuguese Reading Cabinet and Immigrant Reading in Recife, 1850-1930
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/portuguese-reading-cabinet-recife-immigrant-reading-1850-1930/
+- erro: nenhum
+
+### PASS rennell-bengal-survey-hindoostan-map-1764-1793
+- titulo: James Rennell and the Survey of Bengal: Rivers, Routes and the Map of Hindoostan, 1764-1793
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/rennell-bengal-survey-hindoostan-map-1764-1793/
+- erro: nenhum
+
+### PASS rumyantsev-museum-library-lenin-library-moscow-1862-1945
+- titulo: Rumyantsev Museum Library to Lenin Library in Moscow, 1862-1945
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/rumyantsev-museum-library-lenin-library-moscow-1862-1945/
+- erro: nenhum
+
+### PASS lillian-wald-henry-street-visiting-nurses-new-york-1893-1933
+- titulo: Nurses on Henry Street: Lillian Wald and Visiting Care in New York, 1893-1933
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/lillian-wald-henry-street-visiting-nurses-new-york-1893-1933/
+- erro: nenhum
+
+### PASS western-ghats-shola-grasslands-and-stream-headwaters-near-munnar
+- titulo: Western Ghats shola grasslands and stream headwaters near Munnar
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/western-ghats-shola-grasslands-and-stream-headwaters-near-munnar/
+- erro: nenhum
+
+### PASS apprentice-artificers-schools-federal-technical-training-brazil-1909-1942
+- titulo: Schools of Apprentice Artificers and Federal Technical Training in Brazil, 1909-1942
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/apprentice-artificers-schools-federal-technical-training-brazil-1909-1942/
+- erro: nenhum
+
+### PASS berlin-1810-humboldtian-research-university-seminar-bildung
+- titulo: Berlin 1810 and the Humboldtian Research University: Seminar, Laboratory and Bildung
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/berlin-1810-humboldtian-research-university-seminar-bildung/
+- erro: nenhum
+
+### PASS forty-hours-angicos-adult-literacy-popular-culture-brazil-1963
+- titulo: Forty Hours in Angicos: Adult Literacy and Popular Culture in Brazil, 1963
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/forty-hours-angicos-adult-literacy-popular-culture-brazil-1963/
+- erro: nenhum
+
+### PASS founding-usp-1934-philosophy-science-letters-brazil
+- titulo: Founding USP in 1934: Philosophy, Science and Letters in Brazil
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/founding-usp-1934-philosophy-science-letters-brazil/
+- erro: nenhum
+
+### PASS morrill-land-grant-act-1862-public-university-united-states
+- titulo: The Morrill Land-Grant Act of 1862 and the Public University in the United States
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/morrill-land-grant-act-1862-public-university-united-states/
+- erro: nenhum
+
+### PASS payment-by-results-school-inspection-revised-code-england-1862-1897
+- titulo: Payment by Results: School Inspection and the Revised Code in England, 1862-1897
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/payment-by-results-school-inspection-revised-code-england-1862-1897/
+- erro: nenhum
+
+### PASS rugby-school-thomas-arnold-boarding-chapel-prefects-1828-1842
+- titulo: Rugby School under Thomas Arnold: Boarding, Chapel and Prefects, 1828-1842
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/rugby-school-thomas-arnold-boarding-chapel-prefects-1828-1842/
+- erro: nenhum
+
+### PASS noise-sensitivity-and-fourier-spectra-of-boolean-voting-rules
+- titulo: Noise sensitivity and Fourier spectra of Boolean voting rules
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/dvoretzky-theorem-and-spherical-sections-of-convex-bodies/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/noise-sensitivity-and-fourier-spectra-of-boolean-voting-rules/
 - erro: nenhum
 
-### PASS wedding-venue-coordinators-english-ceremony-cues-supplier-access-rain-plans
-- titulo: Wedding Venue Coordinators in English: Ceremony Cues, Supplier Access and Rain Plans
+### PASS conference-registration-desks-english-badge-printing-speaker-arrivals-session-changes
+- titulo: Conference Registration Desks in English: Badge Printing, Speaker Arrivals and Session Changes
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/wedding-venue-coordinators-english-ceremony-cues-supplier-access-rain-plans/
+- url: https://andradepsa.github.io/dragonfly-english/articles/conference-registration-desks-english-badge-printing-speaker-arrivals-session-changes/
 - erro: nenhum
 
-### PASS cryogenic-heat-load-from-multilayer-insulation-blanket-seams-in-vacuum-vessels
-- titulo: Cryogenic heat load from multilayer insulation blanket seams in vacuum vessels
+### PASS hadron-calorimeter-energy-resolution-for-pions-in-test-beam-runs
+- titulo: Hadron calorimeter energy resolution for pions in test beam runs
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/cryogenic-heat-load-from-multilayer-insulation-blanket-seams-in-vacuum-vessels/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/hadron-calorimeter-energy-resolution-for-pions-in-test-beam-runs/
 - erro: nenhum
 
-### PASS anna-nery-nursing-school-rio-professional-training-1923-1949
-- titulo: A School for Nurses: Anna Nery, Professional Training and Hospital Wards, 1923-1949
+### PASS behring-diphtheria-antitoxin-serum-production-horses-1890-1901
+- titulo: Serum from Horses: Behring, Diphtheria Antitoxin and Laboratory Production, 1890-1901
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/anna-nery-nursing-school-rio-professional-training-1923-1949/
+- url: https://andradepsa.github.io/dragonfly-history/articles/behring-diphtheria-antitoxin-serum-production-horses-1890-1901/
 - erro: nenhum
 
-### PASS gaussian-isoperimetry-and-borell-sudakov-tsirelson-inequalities
-- titulo: Gaussian isoperimetry and Borell Sudakov Tsirelson inequalities
+### PASS chagos-archipelago-depopulation-diego-garcia-mauritius-decolonization-justice
+- titulo: The Chagos Archipelago Depopulation: Diego Garcia, Mauritius and Decolonization Justice
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/chagos-archipelago-depopulation-diego-garcia-mauritius-decolonization-justice/
+- erro: nenhum
+
+### PASS nauru-phosphate-mining-trusteeship-independence-1968-environmental-damage
+- titulo: Nauru Phosphate Mining and Trusteeship: Independence in 1968 and Environmental Damage
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/nauru-phosphate-mining-trusteeship-independence-1968-environmental-damage/
+- erro: nenhum
+
+### PASS kahn-kalai-spread-lemma-and-thresholds-for-random-subgraphs
+- titulo: Kahn Kalai spread lemma and thresholds for random subgraphs
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/gaussian-isoperimetry-and-borell-sudakov-tsirelson-inequalities/
-- erro: nenhum
-
-### PASS superconducting-magnet-quench-propagation-velocity-in-niobium-titanium-coils
-- titulo: Superconducting magnet quench propagation velocity in niobium titanium coils
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/superconducting-magnet-quench-propagation-velocity-in-niobium-titanium-coils/
-- erro: nenhum
-
-### PASS edwin-chadwick-sanitary-report-boards-health-1832-1854
-- titulo: Filth and Fever: Edwin Chadwick, the Sanitary Report and Boards of Health, 1832-1854
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/edwin-chadwick-sanitary-report-boards-health-1832-1854/
-- erro: nenhum
-
-### PASS hypercontractivity-and-bonami-beckner-bounds-on-the-boolean-cube
-- titulo: Hypercontractivity and Bonami Beckner bounds on the Boolean cube
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/hypercontractivity-and-bonami-beckner-bounds-on-the-boolean-cube/
-- erro: nenhum
-
-### PASS day-centre-english-older-adults-activities-transport-lunch
-- titulo: Day Centre English for Older Adults: Activities, Transport and Lunch Choices
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/day-centre-english-older-adults-activities-transport-lunch/
-- erro: nenhum
-
-### PASS detached-youth-work-english-street-outreach-trust-safeguarding
-- titulo: Detached Youth Work in English: Street Outreach, Trust and Safeguarding Conversations
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/detached-youth-work-english-street-outreach-trust-safeguarding/
-- erro: nenhum
-
-### PASS harm-reduction-outreach-english-needle-exchange-referrals
-- titulo: Harm Reduction Outreach in English: Needle Exchange, Safer Use and Referral Offers
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/harm-reduction-outreach-english-needle-exchange-referrals/
-- erro: nenhum
-
-### PASS home-care-workers-english-personal-care-meals-visit-notes
-- titulo: English for Home Care Workers: Personal Care, Meal Support and Visit Notes
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/home-care-workers-english-personal-care-meals-visit-notes/
-- erro: nenhum
-
-### PASS legal-aid-intake-interviews-english-eligibility-urgency-confidentiality
-- titulo: Legal Aid Intake Interviews in English: Eligibility, Urgency and Confidential Advice
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/legal-aid-intake-interviews-english-eligibility-urgency-confidentiality/
-- erro: nenhum
-
-### PASS sexual-health-clinic-reception-english-confidential-testing-results
-- titulo: Sexual Health Clinic Reception in English: Confidential Check-In, Testing and Results
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/sexual-health-clinic-reception-english-confidential-testing-results/
-- erro: nenhum
-
-### PASS telephone-interpreting-community-clinics-english-turns-privacy
-- titulo: Telephone Interpreting in Community Clinics: English Turn Management, Privacy and Accuracy
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/telephone-interpreting-community-clinics-english-turns-privacy/
-- erro: nenhum
-
-### PASS voter-registration-help-desks-libraries-english-forms-deadlines
-- titulo: Voter Registration Help Desks in Libraries: English Forms, Deadlines and Proof of Address
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/voter-registration-help-desks-libraries-english-forms-deadlines/
-- erro: nenhum
-
-### PASS writing-to-the-ombudsman-english-timelines-evidence-remedies
-- titulo: Writing to the Ombudsman in English: Timelines, Evidence Bundles and Remedy Requests
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/writing-to-the-ombudsman-english-timelines-evidence-remedies/
-- erro: nenhum
-
-### PASS hotel-bell-attendants-english-luggage-tags-lift-queues-room-orientation
-- titulo: Hotel Bell Attendants in English: Luggage Tags, Lift Queues and Room Orientation
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/hotel-bell-attendants-english-luggage-tags-lift-queues-room-orientation/
-- erro: nenhum
-
-### PASS silicon-strip-tracker-radiation-damage-leakage-current-after-neutron-exposure
-- titulo: Silicon strip tracker radiation damage leakage current after neutron exposure
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/silicon-strip-tracker-radiation-damage-leakage-current-after-neutron-exposure/
-- erro: nenhum
-
-### PASS arquivo-publico-mineiro-provincial-paper-minas-1895-1970
-- titulo: Arquivo Publico Mineiro and Provincial Paper in Minas Gerais, 1895-1970
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/arquivo-publico-mineiro-provincial-paper-minas-1895-1970/
-- erro: nenhum
-
-### PASS carnegie-public-library-buildings-britain-america-1883-1929
-- titulo: Carnegie Public Library Buildings in Britain and America, 1883-1929
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/carnegie-public-library-buildings-britain-america-1883-1929/
-- erro: nenhum
-
-### PASS cassini-carte-de-france-triangulation-state-mapping-1669-1793
-- titulo: The Carte de Cassini: Triangulation, Field Surveyors and the Mapping of France, 1669-1793
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/cassini-carte-de-france-triangulation-state-mapping-1669-1793/
-- erro: nenhum
-
-### PASS florence-flood-1966-rescue-books-archives
-- titulo: Florence Flood of 1966 and the Rescue of Books and Archives
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/florence-flood-1966-rescue-books-archives/
-- erro: nenhum
-
-### PASS imperial-record-department-state-paper-india-1891-1947
-- titulo: Imperial Record Department and State Paper in India, 1891-1947
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/imperial-record-department-state-paper-india-1891-1947/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/kahn-kalai-spread-lemma-and-thresholds-for-random-subgraphs/
 - erro: nenhum
