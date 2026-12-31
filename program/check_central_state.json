@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 27275,
+  "catalog_total": 27282,
   "checked_total": 27257,
-  "failed": 25971,
-  "passed": 1286,
-  "remaining_never_checked": 18,
-  "updated_at": "2026-12-31T13:05:19Z"
+  "failed": 25946,
+  "passed": 1311,
+  "remaining_never_checked": 25,
+  "updated_at": "2026-12-31T13:39:18Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -12930,15 +12930,12 @@
   },
   "aliquot-sequences-classification-starts-five-thousand-cap-trillion": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/aliquot-sequences-classification-starts-five-thousand-cap-trillion/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T13:39:18Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/aliquot-sequences-classification-starts-five-thousand-cap-trillion/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/aliquot-sequences-classification-starts-five-thousand-cap-trillion/"
-   ],
+   "errors": [],
    "fingerprint": "ccbb9a2ef2c39aa1",
    "published_at": "2026-12-27T00:10:21Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Aliquot sequences from 2 to 5000: termination, cycles and escape beyond one trillion"
   },
   "alkali-activated-fly-ash-geopolymer-silicon-aluminium-sodium-activator-ledger": {
@@ -34999,15 +34996,12 @@
   },
   "bayeux-tapestry-embroidery-odo-hastings-narrative-conservation-1070s": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/bayeux-tapestry-embroidery-odo-hastings-narrative-conservation-1070s/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T13:39:18Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/bayeux-tapestry-embroidery-odo-hastings-narrative-conservation-1070s/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/bayeux-tapestry-embroidery-odo-hastings-narrative-conservation-1070s/"
-   ],
+   "errors": [],
    "fingerprint": "6a98eabdf610c474",
    "published_at": "2026-12-27T00:13:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Stitching a conquest: embroidery, patronage and contested memory in the Bayeux Tapestry"
   },
   "bayeux-tapestry-stitched-the-norman-conquest-of-england-in-coloured-wool": {
@@ -44375,15 +44369,12 @@
   },
   "bombyx-mori-silk-gland-fibroin-sericin-spinning-endoreplication-assembly": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/bombyx-mori-silk-gland-fibroin-sericin-spinning-endoreplication-assembly/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T13:39:18Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/bombyx-mori-silk-gland-fibroin-sericin-spinning-endoreplication-assembly/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/bombyx-mori-silk-gland-fibroin-sericin-spinning-endoreplication-assembly/"
-   ],
+   "errors": [],
    "fingerprint": "fd61849e0d2da857",
    "published_at": "2026-12-27T00:14:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bombyx mori silk gland fibroin and sericin spinning through endoreplication and molecular assembly"
   },
   "bond-duration-convexity-yield-shift-sensitivity": {
@@ -53274,15 +53265,12 @@
   },
   "calcite-aragonite-vaterite-polymorph-solubility-supersaturation-scaling-window": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/calcite-aragonite-vaterite-polymorph-solubility-supersaturation-scaling-window/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T13:39:18Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/calcite-aragonite-vaterite-polymorph-solubility-supersaturation-scaling-window/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/calcite-aragonite-vaterite-polymorph-solubility-supersaturation-scaling-window/"
-   ],
+   "errors": [],
    "fingerprint": "17e987a354bcea68",
    "published_at": "2026-12-27T00:08:56Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Calcite, aragonite and vaterite solubility: polymorph supersaturation windows and carbonate scaling thresholds"
   },
   "calcium-alginate-beads-encapsulating-probiotic-cells-for-yoghurt-drinks": {
@@ -90912,15 +90900,12 @@
   },
   "danio-rerio-heart-regeneration-cardiomyocyte-dedifferentiation-epicardial-signalling": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/danio-rerio-heart-regeneration-cardiomyocyte-dedifferentiation-epicardial-signalling/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T13:39:18Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/danio-rerio-heart-regeneration-cardiomyocyte-dedifferentiation-epicardial-signalling/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/danio-rerio-heart-regeneration-cardiomyocyte-dedifferentiation-epicardial-signalling/"
-   ],
+   "errors": [],
    "fingerprint": "a1056a4abc91ef32",
    "published_at": "2026-12-27T00:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Danio rerio heart regeneration through cardiomyocyte dedifferentiation and epicardial signalling"
   },
   "danish-tranquebar-east-india-trade-1620-1800": {
@@ -112715,15 +112700,12 @@
   },
   "english-absolute-constructions-overt-subject-adjunct-relation": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/english-absolute-constructions-overt-subject-adjunct-relation/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T13:39:18Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/english-absolute-constructions-overt-subject-adjunct-relation/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/english-absolute-constructions-overt-subject-adjunct-relation/"
-   ],
+   "errors": [],
    "fingerprint": "99dc139eff499e09",
    "published_at": "2026-12-27T00:08:50Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Weather permitting and hands trembling: overt subjects and adjunct relations in English absolute constructions"
   },
   "english-academic-blog-posts-public-scholarship-genre-conventions": {
@@ -113450,15 +113432,12 @@
   },
   "english-depictive-secondary-predicates-orientation-stage-level": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/english-depictive-secondary-predicates-orientation-stage-level/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T13:39:18Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/english-depictive-secondary-predicates-orientation-stage-level/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/english-depictive-secondary-predicates-orientation-stage-level/"
-   ],
+   "errors": [],
    "fingerprint": "a1016483f78fdf8f",
    "published_at": "2026-12-27T00:08:50Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Eating meat raw and arriving exhausted: orientation and stage level meaning in English depictive predicates"
   },
   "english-dinner-conversation-host-grandmother-orchard-preserves": {
@@ -113883,15 +113862,12 @@
   },
   "english-free-relatives-fused-what-whoever-matching-category": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/english-free-relatives-fused-what-whoever-matching-category/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T13:39:18Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/english-free-relatives-fused-what-whoever-matching-category/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/english-free-relatives-fused-what-whoever-matching-category/"
-   ],
+   "errors": [],
    "fingerprint": "44a18307d1326cb7",
    "published_at": "2026-12-27T00:13:37Z",
-   "status": "fail",
+   "status": "pass",
    "title": "What she cooked and whoever called: fused relatives, matching effects, and category in English free relatives"
   },
   "english-get-passive-adversity-informal-spoken-narratives": {
@@ -115476,15 +115452,12 @@
   },
   "english-vp-ellipsis-antecedent-voice-mismatch-recovery": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/english-vp-ellipsis-antecedent-voice-mismatch-recovery/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T13:39:18Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/english-vp-ellipsis-antecedent-voice-mismatch-recovery/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/english-vp-ellipsis-antecedent-voice-mismatch-recovery/"
-   ],
+   "errors": [],
    "fingerprint": "acef5ad3ef39089c",
    "published_at": "2026-12-27T00:13:37Z",
-   "status": "fail",
+   "status": "pass",
    "title": "She read the report, and he did too: verb phrase ellipsis, antecedents, and voice mismatch in English"
   },
   "english-warehouse-safety-briefings-forklifts-lifting-hazard-reports": {
@@ -125718,15 +125691,12 @@
   },
   "fermi-golden-rule-transition-rate-density-states-matrix-element": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/fermi-golden-rule-transition-rate-density-states-matrix-element/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T13:39:18Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/fermi-golden-rule-transition-rate-density-states-matrix-element/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/fermi-golden-rule-transition-rate-density-states-matrix-element/"
-   ],
+   "errors": [],
    "fingerprint": "1284a2f82dda9bb5",
    "published_at": "2026-12-27T00:07:16Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Fermi golden rule transition rate: matrix element, density of states and validity window"
   },
   "fermi-surface-reconstruction-in-cuprate-superconductors-under-high-magnetic-pressure": {
@@ -125926,15 +125896,12 @@
   },
   "ferrioxalate-actinometry-quantum-yield-photon-flux-iron-phenanthroline-ledger": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/ferrioxalate-actinometry-quantum-yield-photon-flux-iron-phenanthroline-ledger/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T13:39:18Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/ferrioxalate-actinometry-quantum-yield-photon-flux-iron-phenanthroline-ledger/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/ferrioxalate-actinometry-quantum-yield-photon-flux-iron-phenanthroline-ledger/"
-   ],
+   "errors": [],
    "fingerprint": "7c082dfcc6a88486",
    "published_at": "2026-12-27T00:08:56Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Potassium ferrioxalate actinometry: quantum yield, photon flux and iron-phenanthroline readout ledger"
   },
   "ferris-wheel-cabin-height-through-one-slow-turn-above-the-fairground": {
@@ -128647,15 +128614,12 @@
   },
   "fishbone-lot-depth-road-spacing-cleared-fraction-audit-geography": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/fishbone-lot-depth-road-spacing-cleared-fraction-audit-geography/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T13:39:18Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/fishbone-lot-depth-road-spacing-cleared-fraction-audit-geography/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/fishbone-lot-depth-road-spacing-cleared-fraction-audit-geography/"
-   ],
+   "errors": [],
    "fingerprint": "425d5c86ca590762",
    "published_at": "2026-12-27T00:14:08Z",
-   "status": "fail",
+   "status": "pass",
    "title": "How Deep Is the Fishbone? Lot Depth, Road Spacing and the Cleared Fraction"
   },
   "fisher-forest-hunting-porcupine-predation-snow-country": {
@@ -133154,15 +133118,12 @@
   },
   "forth-bridge-cantilever-steel-wind-pressure-tay-aftermath-1883-1890": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/forth-bridge-cantilever-steel-wind-pressure-tay-aftermath-1883-1890/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T13:39:18Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/forth-bridge-cantilever-steel-wind-pressure-tay-aftermath-1883-1890/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/forth-bridge-cantilever-steel-wind-pressure-tay-aftermath-1883-1890/"
-   ],
+   "errors": [],
    "fingerprint": "16d1bd3fce775d71",
    "published_at": "2026-12-27T00:07:21Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cantilevers after catastrophe: steel, wind pressure and trust in the Forth Bridge, 1883-1890"
   },
   "fortnite-building-walls-and-ramps-during-shrinking-storm-gunfights": {
@@ -151552,15 +151513,12 @@
   },
   "hagia-sophia-dome-pendentives-liturgy-conversion-museum-537-2020": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/hagia-sophia-dome-pendentives-liturgy-conversion-museum-537-2020/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T13:39:18Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/hagia-sophia-dome-pendentives-liturgy-conversion-museum-537-2020/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/hagia-sophia-dome-pendentives-liturgy-conversion-museum-537-2020/"
-   ],
+   "errors": [],
    "fingerprint": "a874b04fa4e5d9cf",
    "published_at": "2026-12-27T00:14:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A dome kept standing: structure, liturgy and contested sovereignty in Hagia Sophia"
   },
   "hagia-sophia-dome-raised-over-constantinople-under-justinian-in-537": {
@@ -165129,15 +165087,12 @@
   },
   "iceland-althing-summer-travel-days-hay-season-attendance-cost-audit-history": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/iceland-althing-summer-travel-days-hay-season-attendance-cost-audit-history/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T13:39:18Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/iceland-althing-summer-travel-days-hay-season-attendance-cost-audit-history/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/iceland-althing-summer-travel-days-hay-season-attendance-cost-audit-history/"
-   ],
+   "errors": [],
    "fingerprint": "ab2a4832c90b8b20",
    "published_at": "2026-12-27T00:13:05Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Counting the Road to the Law Rock: Travel Days, Hay Season and Attendance at the Icelandic Althing"
   },
   "iceland-althing-thingman-booth-space-speaking-right-audit-history": {
@@ -175619,15 +175574,12 @@
   },
   "jump-consistent-hash-bucket-growth-key-movement-imbalance-memory": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/jump-consistent-hash-bucket-growth-key-movement-imbalance-memory/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T13:39:18Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/jump-consistent-hash-bucket-growth-key-movement-imbalance-memory/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/jump-consistent-hash-bucket-growth-key-movement-imbalance-memory/"
-   ],
+   "errors": [],
    "fingerprint": "18a74caec18f7e3f",
    "published_at": "2026-12-27T00:13:58Z",
-   "status": "fail",
+   "status": "pass",
    "title": "What does memoryless hashing cost? Bucket growth, key movement and load imbalance in jump consistent hash"
   },
   "jump-fuel-range-route-planning-space-trading-design": {
@@ -199010,15 +198962,12 @@
   },
   "marchantia-polymorpha-gemmae-sex-chromosomes-land-plant-evolution": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/marchantia-polymorpha-gemmae-sex-chromosomes-land-plant-evolution/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T13:39:18Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/marchantia-polymorpha-gemmae-sex-chromosomes-land-plant-evolution/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/marchantia-polymorpha-gemmae-sex-chromosomes-land-plant-evolution/"
-   ],
+   "errors": [],
    "fingerprint": "421d46e1e34f21cb",
    "published_at": "2026-12-27T00:09:43Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Gemmae, Sex Chromosomes and the Making of a Land Plant Model in Marchantia polymorpha"
   },
   "marchenko-equation-and-soliton-solutions-of-korteweg-de-vries-equation": {
@@ -234625,15 +234574,12 @@
   },
   "parchment-liming-stretching-frame-humidity-cockling-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/parchment-liming-stretching-frame-humidity-cockling-game-design/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T13:39:18Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/parchment-liming-stretching-frame-humidity-cockling-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/parchment-liming-stretching-frame-humidity-cockling-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "fe8e5df9241ef37f",
    "published_at": "2026-12-27T00:12:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Skin under tension: liming, stretching and humidity in parchment-making game design"
   },
   "parchment-worm-bioluminescent-mucus-tubes-sediment": {
@@ -248867,15 +248813,12 @@
   },
   "pontcysyllte-aqueduct-cast-iron-trough-dee-valley-1795-1805": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/pontcysyllte-aqueduct-cast-iron-trough-dee-valley-1795-1805/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T13:39:18Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/pontcysyllte-aqueduct-cast-iron-trough-dee-valley-1795-1805/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/pontcysyllte-aqueduct-cast-iron-trough-dee-valley-1795-1805/"
-   ],
+   "errors": [],
    "fingerprint": "0aae371cc2c10d0d",
    "published_at": "2026-12-27T00:07:21Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A river in an iron trough: Pontcysyllte Aqueduct and the Dee valley crossing, 1795-1805"
   },
   "ponto-polysemy-network-senses": {
@@ -289742,15 +289685,12 @@
   },
   "shared-driveway-dropped-kerb-parking-negotiation-neighbouring-sociology": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/shared-driveway-dropped-kerb-parking-negotiation-neighbouring-sociology/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T13:39:18Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/shared-driveway-dropped-kerb-parking-negotiation-neighbouring-sociology/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/shared-driveway-dropped-kerb-parking-negotiation-neighbouring-sociology/"
-   ],
+   "errors": [],
    "fingerprint": "43ded1b6bd9b6a47",
    "published_at": "2026-12-27T00:08:16Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Two cars, one strip of concrete: shared driveways, dropped kerbs and the negotiation of neighbouring"
   },
   "shared-electricity-bill-flatmates-unequal-days-home": {
@@ -291635,15 +291575,12 @@
   },
   "shortened-bank-link-redirect-chain-domain-lookalike-preview-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/shortened-bank-link-redirect-chain-domain-lookalike-preview-audit/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T13:39:18Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/shortened-bank-link-redirect-chain-domain-lookalike-preview-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/shortened-bank-link-redirect-chain-domain-lookalike-preview-audit/"
-   ],
+   "errors": [],
    "fingerprint": "67cfdb25b824dbe9",
    "published_at": "2026-12-27T00:09:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Shortened Bank Link: Redirect Chains, Lookalike Domains and a Preview Audit"
   },
   "shortened-messenger-rna-ends-reshape-activated-t-cell-programmes": {
@@ -295907,15 +295844,12 @@
   },
   "smeaton-eddystone-lighthouse-dovetailed-granite-hydraulic-lime-1756-1759": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/smeaton-eddystone-lighthouse-dovetailed-granite-hydraulic-lime-1756-1759/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T13:39:18Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/smeaton-eddystone-lighthouse-dovetailed-granite-hydraulic-lime-1756-1759/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/smeaton-eddystone-lighthouse-dovetailed-granite-hydraulic-lime-1756-1759/"
-   ],
+   "errors": [],
    "fingerprint": "f9c244423165dfda",
    "published_at": "2026-12-27T00:07:21Z",
-   "status": "fail",
+   "status": "pass",
    "title": "An oak tree in granite: Smeaton, dovetailed stone and hydraulic lime at Eddystone, 1756-1759"
   },
   "smith-normal-form-and-invariant-factors-of-finitely-generated-abelian-groups": {
@@ -327146,15 +327080,12 @@
   },
   "trebuchet-counterweight-sling-release-pin-range-efficiency-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/trebuchet-counterweight-sling-release-pin-range-efficiency-game-design/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T13:39:18Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/trebuchet-counterweight-sling-release-pin-range-efficiency-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/trebuchet-counterweight-sling-release-pin-range-efficiency-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "263ea6a23e04dfed",
    "published_at": "2026-12-27T00:12:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The falling weight decides: counterweight, sling and release pin in trebuchet game design"
   },
   "tree-chemical-signals-insect-attack-neighbours-review": {
@@ -331200,15 +331131,12 @@
   },
   "uncaptioned-lesson-video-deaf-classmate-caption-cost-sharing-game-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/uncaptioned-lesson-video-deaf-classmate-caption-cost-sharing-game-audit/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T13:39:18Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/uncaptioned-lesson-video-deaf-classmate-caption-cost-sharing-game-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/uncaptioned-lesson-video-deaf-classmate-caption-cost-sharing-game-audit/"
-   ],
+   "errors": [],
    "fingerprint": "24285c3057848916",
    "published_at": "2026-12-27T00:14:35Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Uncaptioned Lesson: Caption Correction, Free Riding and the Cost Sharing Game Audit"
   },
   "uncle-vanya-and-the-estate-accounts-that-expose-a-wasted-life-in-chekhov": {
@@ -340742,15 +340670,12 @@
   },
   "water-hardness-scale-grains-per-gallon-milligrams-litre-classification-conversion": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/water-hardness-scale-grains-per-gallon-milligrams-litre-classification-conversion/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T13:39:18Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/water-hardness-scale-grains-per-gallon-milligrams-litre-classification-conversion/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/water-hardness-scale-grains-per-gallon-milligrams-litre-classification-conversion/"
-   ],
+   "errors": [],
    "fingerprint": "063ebf4a1a531a65",
    "published_at": "2026-12-27T00:08:20Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Hard or soft water: grains per gallon, milligrams per litre and the competing hardness scales"
   },
   "water-heater-thermostat-tap-temperature-scald-prevention-bathing": {
