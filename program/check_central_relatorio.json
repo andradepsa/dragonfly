@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-31 01:40:36 -03",
+  "gerado_em": "2026-12-31 02:03:12 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 27125,
+    "catalogo_total": 27132,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,19 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 19516
+    "restantes": 19498
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 19516",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 19498",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "optical-frequency-comb-tooth-linewidth-transfer-from-a-reference-cavity",
-      "title": "Optical frequency comb tooth linewidth transfer from a reference cavity",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/optical-frequency-comb-tooth-linewidth-transfer-from-a-reference-cavity/",
+      "slug": "botany-bay-convicts-dispossession-settler-colonisation-1788-1868",
+      "title": "Convicts and Dispossession: Botany Bay and British Settler Colonisation, 1788-1868",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/botany-bay-convicts-dispossession-settler-colonisation-1788-1868/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -38,25 +38,10 @@
       "erros": []
     },
     {
-      "slug": "sentence-combining-english-grammar-writing-middle-school",
-      "title": "Sentence Combining in English: Grammar Through Writing in Middle School",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/sentence-combining-english-grammar-writing-middle-school/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "parisi-formula-and-ground-state-energy-in-sherrington-kirkpatrick-models",
-      "title": "Parisi formula and ground state energy in Sherrington Kirkpatrick models",
+      "slug": "carleson-pointwise-convergence-and-maximal-partial-sum-operators",
+      "title": "Carleson pointwise convergence and maximal partial sum operators",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/parisi-formula-and-ground-state-energy-in-sherrington-kirkpatrick-models/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/carleson-pointwise-convergence-and-maximal-partial-sum-operators/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -68,10 +53,10 @@
       "erros": []
     },
     {
-      "slug": "second-harmonic-generation-phase-matching-in-lithium-niobate-waveguides",
-      "title": "Second harmonic generation phase matching in lithium niobate waveguides",
+      "slug": "sand-ripple-wavelength-selection-under-oscillatory-water-motion-in-a-wave-tank",
+      "title": "Sand ripple wavelength selection under oscillatory water motion in a wave tank",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/second-harmonic-generation-phase-matching-in-lithium-niobate-waveguides/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/sand-ripple-wavelength-selection-under-oscillatory-water-motion-in-a-wave-tank/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -83,10 +68,25 @@
       "erros": []
     },
     {
-      "slug": "quantum-ergodicity-and-arithmetic-chaos-for-hecke-eigenfunctions",
-      "title": "Quantum ergodicity and arithmetic chaos for Hecke eigenfunctions",
+      "slug": "abd-al-qadir-algeria-french-conquest-resistance-1832-1847",
+      "title": "Resistance in Algeria: Abd al-Qadir, French Conquest and State Building, 1832-1847",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/abd-al-qadir-algeria-french-conquest-resistance-1832-1847/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "stochastic-block-models-and-kesten-stigum-threshold-for-communities",
+      "title": "Stochastic block models and Kesten Stigum threshold for communities",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/quantum-ergodicity-and-arithmetic-chaos-for-hecke-eigenfunctions/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/stochastic-block-models-and-kesten-stigum-threshold-for-communities/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -98,10 +98,10 @@
       "erros": []
     },
     {
-      "slug": "surface-enhanced-raman-hot-spot-reproducibility-on-gold-nanostar-substrates",
-      "title": "Surface enhanced Raman hot spot reproducibility on gold nanostar substrates",
+      "slug": "granular-avalanche-repose-angle-dependence-on-grain-shape-and-humidity",
+      "title": "Granular avalanche repose angle dependence on grain shape and humidity",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/surface-enhanced-raman-hot-spot-reproducibility-on-gold-nanostar-substrates/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/granular-avalanche-repose-angle-dependence-on-grain-shape-and-humidity/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -113,10 +113,10 @@
       "erros": []
     },
     {
-      "slug": "nodal-sets-and-yau-conjecture-bounds-for-laplace-eigenfunctions",
-      "title": "Nodal sets and Yau conjecture bounds for Laplace eigenfunctions",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/nodal-sets-and-yau-conjecture-bounds-for-laplace-eigenfunctions/",
+      "slug": "lawrence-textile-strike-bread-roses-1912",
+      "title": "Bread and Roses at Lawrence: Immigrant Textile Workers and the Strike of 1912",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/lawrence-textile-strike-bread-roses-1912/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -128,10 +128,10 @@
       "erros": []
     },
     {
-      "slug": "thermochromic-leuco-dye-microcapsules-crystal-violet-lactone-colour-changing-mug",
-      "title": "Colour-changing mugs and labels: crystal violet lactone leuco-dye microcapsules, developer chemistry and solvent melting",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/thermochromic-leuco-dye-microcapsules-crystal-violet-lactone-colour-changing-mug/",
+      "slug": "slavery-cape-dutch-british-rule-southern-africa-1652-1834",
+      "title": "Slavery at the Cape: Dutch and British Rule in Southern Africa, 1652-1834",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/slavery-cape-dutch-british-rule-southern-africa-1652-1834/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -143,85 +143,10 @@
       "erros": []
     },
     {
-      "slug": "triboluminescence-crushed-sugar-fracture-charge-separation-nitrogen-discharge",
-      "title": "Triboluminescence of crushed sugar and peeling tape: fracture charge separation and nitrogen discharge",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/triboluminescence-crushed-sugar-fracture-charge-separation-nitrogen-discharge/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "raman-scattering-thermometry-of-silicon-nanowires-under-laser-heating",
-      "title": "Raman scattering thermometry of silicon nanowires under laser heating",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/raman-scattering-thermometry-of-silicon-nanowires-under-laser-heating/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "ai-meeting-summaries-english-action-items-accuracy-checks",
-      "title": "Checking AI Meeting Summaries in English: Action Items, Decisions and Accuracy for Busy Teams",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/ai-meeting-summaries-english-action-items-accuracy-checks/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "operator-valued-free-probability-and-semicircular-systems",
-      "title": "Operator valued free probability and semicircular systems",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/operator-valued-free-probability-and-semicircular-systems/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "laser-speckle-contrast-imaging-blood-perfusion-in-burned-skin-grafts",
-      "title": "Laser speckle contrast imaging blood perfusion in burned skin grafts",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/laser-speckle-contrast-imaging-blood-perfusion-in-burned-skin-grafts/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "tasmanian-kelp-forests-and-canopy-loss-near-maria-island",
-      "title": "Tasmanian kelp forests and canopy loss near Maria Island",
+      "slug": "atlas-cedar-forest-snowpack-and-spring-flow-near-ifrane",
+      "title": "Atlas cedar forest snowpack and spring flow near Ifrane",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/tasmanian-kelp-forests-and-canopy-loss-near-maria-island/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/atlas-cedar-forest-snowpack-and-spring-flow-near-ifrane/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -233,40 +158,10 @@
       "erros": []
     },
     {
-      "slug": "local-semicircle-laws-and-eigenvector-delocalisation-in-wigner-matrices",
-      "title": "Local semicircle laws and eigenvector delocalisation in Wigner matrices",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/local-semicircle-laws-and-eigenvector-delocalisation-in-wigner-matrices/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "thermoacoustic-onset-temperature-ratio-in-a-standing-wave-prime-mover",
-      "title": "Thermoacoustic onset temperature ratio in a standing wave prime mover",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/thermoacoustic-onset-temperature-ratio-in-a-standing-wave-prime-mover/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "mondragon-worker-cooperatives-basque-country-1943-1980",
-      "title": "Owners on the Shop Floor: Mondragon Worker Cooperatives in the Basque Country, 1943-1980",
+      "slug": "landless-workers-movement-encampments-brazil-1984-1999",
+      "title": "Tents beside the Highway: Landless Encampments and Agrarian Reform, 1984-1999",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/mondragon-worker-cooperatives-basque-country-1943-1980/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/landless-workers-movement-encampments-brazil-1984-1999/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -278,70 +173,10 @@
       "erros": []
     },
     {
-      "slug": "ultrasonic-attenuation-in-trabecular-bone-samples-across-diagnostic-bands",
-      "title": "Ultrasonic attenuation in trabecular bone samples across diagnostic bands",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/ultrasonic-attenuation-in-trabecular-bone-samples-across-diagnostic-bands/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "runtime-attestation-for-ballot-scanner-firmware-before-polling-station-opening",
-      "title": "Runtime attestation for ballot scanner embedded code before polling station opening",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/runtime-attestation-for-ballot-scanner-firmware-before-polling-station-opening/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "acoustic-streaming-velocity-around-an-oscillating-microbubble-near-a-wall",
-      "title": "Acoustic streaming velocity around an oscillating microbubble near a wall",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/acoustic-streaming-velocity-around-an-oscillating-microbubble-near-a-wall/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "vitaphone-sound-cinema-transition-warner-1926-1932",
-      "title": "Voices on Disc: Vitaphone, Warner Bros. and the Transition to Sound Cinema, 1926-1932",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/vitaphone-sound-cinema-transition-warner-1926-1932/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "a2-conjecture-and-bellman-functions-for-dyadic-martingale-transforms",
-      "title": "A2 conjecture and Bellman functions for dyadic martingale transforms",
+      "slug": "decoupling-bounds-and-vinogradov-mean-value-estimates-for-curves",
+      "title": "Decoupling bounds and Vinogradov mean value estimates for curves",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/a2-conjecture-and-bellman-functions-for-dyadic-martingale-transforms/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/decoupling-bounds-and-vinogradov-mean-value-estimates-for-curves/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +188,10 @@
       "erros": []
     },
     {
-      "slug": "cavitation-bubble-collapse-jet-speed-near-a-rigid-boundary-wall",
-      "title": "Cavitation bubble collapse jet speed near a rigid boundary wall",
+      "slug": "capillary-rise-hysteresis-in-a-vertical-glass-tube-with-contact-angle-pinning",
+      "title": "Capillary rise hysteresis in a vertical glass tube with contact angle pinning",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/cavitation-bubble-collapse-jet-speed-near-a-rigid-boundary-wall/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/capillary-rise-hysteresis-in-a-vertical-glass-tube-with-contact-angle-pinning/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +203,85 @@
       "erros": []
     },
     {
-      "slug": "cathodic-protection-surveys-english-pipeline-potential-readings",
-      "title": "Cathodic Protection Surveys in English: Pipeline Potential Readings",
+      "slug": "constituent-assembly-popular-amendments-brazil-1987-1988",
+      "title": "Writing Rights in Public: Constituent Assembly Amendments, 1987-1988",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/constituent-assembly-popular-amendments-brazil-1987-1988/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "collor-impeachment-street-protests-brazil-1992",
+      "title": "Painted Faces in the Streets: Collor Impeachment and Protest, 1992",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/collor-impeachment-street-protests-brazil-1992/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "plano-real-stabilisation-inflation-brazil-1994-1999",
+      "title": "Plano Real and the End of Hyperinflation: Money, Prices and Votes, 1994-1999",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/plano-real-stabilisation-inflation-brazil-1994-1999/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "getulio-vargas-suicide-letter-crisis-brazil-1954",
+      "title": "The Letter Read after Death: Getulio Vargas and the Crisis of 1954",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/getulio-vargas-suicide-letter-crisis-brazil-1954/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "bochner-riesz-means-and-local-smoothing-estimates-for-wave-equations",
+      "title": "Bochner Riesz means and local smoothing estimates for wave equations",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/bochner-riesz-means-and-local-smoothing-estimates-for-wave-equations/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "coroner-officers-english-inquest-openings-bereaved-families-post-mortem",
+      "title": "Coroner Officers in English: Inquest Openings, Bereaved Families and Post-Mortem Reports",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/cathodic-protection-surveys-english-pipeline-potential-readings/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/coroner-officers-english-inquest-openings-bereaved-families-post-mortem/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +293,100 @@
       "erros": []
     },
     {
-      "slug": "bubble-plume-entrainment-rate-in-a-deep-water-gas-release-column",
-      "title": "Bubble plume entrainment rate in a deep water gas release column",
+      "slug": "droplet-coalescence-bridge-growth-between-approaching-viscous-spheres",
+      "title": "Droplet coalescence bridge growth between approaching viscous spheres",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/bubble-plume-entrainment-rate-in-a-deep-water-gas-release-column/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/droplet-coalescence-bridge-growth-between-approaching-viscous-spheres/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "triangle-shirtwaist-fire-factory-laws-new-york-1911-1914",
+      "title": "Locked Doors in New York: The Triangle Shirtwaist Fire and Factory Law, 1911-1914",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/triangle-shirtwaist-fire-factory-laws-new-york-1911-1914/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "tupac-amaru-ii-andean-rebellion-bourbon-taxes-1780-1783",
+      "title": "Rebellion in the Andes: Tupac Amaru II, Bourbon Taxes and Indigenous Resistance, 1780-1783",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/tupac-amaru-ii-andean-rebellion-bourbon-taxes-1780-1783/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "texture-streaming-budgets-for-heritage-site-walkthroughs-on-classroom-chromebooks",
+      "title": "Texture streaming budgets for heritage site walkthroughs on classroom chromebooks",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/texture-streaming-budgets-for-heritage-site-walkthroughs-on-classroom-chromebooks/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "janio-quadros-resignation-parliamentarism-crisis-brazil-1961-1963",
+      "title": "A President Resigns by Letter: Janio Quadros and Parliamentarism, 1961-1963",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/janio-quadros-resignation-parliamentarism-crisis-brazil-1961-1963/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "institutional-act-five-ai5-repression-brazil-1968-1978",
+      "title": "Institutional Act Five: Decree, Congress Closed and Repression, 1968-1978",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/institutional-act-five-ai5-repression-brazil-1968-1978/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "tomas-stein-restriction-and-extension-estimates-on-the-paraboloid",
+      "title": "Tomas Stein restriction and extension estimates on the paraboloid",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/tomas-stein-restriction-and-extension-estimates-on-the-paraboloid/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

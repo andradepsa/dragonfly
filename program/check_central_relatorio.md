@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-31 01:40:36 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-31 02:03:12 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 27125
+- catalogo_total: 27132
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-31 01:40:36 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 19516
+- restantes: 19498
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 19516
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 19498
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS optical-frequency-comb-tooth-linewidth-transfer-from-a-reference-cavity
-- titulo: Optical frequency comb tooth linewidth transfer from a reference cavity
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/optical-frequency-comb-tooth-linewidth-transfer-from-a-reference-cavity/
+### PASS botany-bay-convicts-dispossession-settler-colonisation-1788-1868
+- titulo: Convicts and Dispossession: Botany Bay and British Settler Colonisation, 1788-1868
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/botany-bay-convicts-dispossession-settler-colonisation-1788-1868/
 - erro: nenhum
 
-### PASS sentence-combining-english-grammar-writing-middle-school
-- titulo: Sentence Combining in English: Grammar Through Writing in Middle School
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/sentence-combining-english-grammar-writing-middle-school/
-- erro: nenhum
-
-### PASS parisi-formula-and-ground-state-energy-in-sherrington-kirkpatrick-models
-- titulo: Parisi formula and ground state energy in Sherrington Kirkpatrick models
+### PASS carleson-pointwise-convergence-and-maximal-partial-sum-operators
+- titulo: Carleson pointwise convergence and maximal partial sum operators
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/parisi-formula-and-ground-state-energy-in-sherrington-kirkpatrick-models/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/carleson-pointwise-convergence-and-maximal-partial-sum-operators/
 - erro: nenhum
 
-### PASS second-harmonic-generation-phase-matching-in-lithium-niobate-waveguides
-- titulo: Second harmonic generation phase matching in lithium niobate waveguides
+### PASS sand-ripple-wavelength-selection-under-oscillatory-water-motion-in-a-wave-tank
+- titulo: Sand ripple wavelength selection under oscillatory water motion in a wave tank
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/second-harmonic-generation-phase-matching-in-lithium-niobate-waveguides/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/sand-ripple-wavelength-selection-under-oscillatory-water-motion-in-a-wave-tank/
 - erro: nenhum
 
-### PASS quantum-ergodicity-and-arithmetic-chaos-for-hecke-eigenfunctions
-- titulo: Quantum ergodicity and arithmetic chaos for Hecke eigenfunctions
+### PASS abd-al-qadir-algeria-french-conquest-resistance-1832-1847
+- titulo: Resistance in Algeria: Abd al-Qadir, French Conquest and State Building, 1832-1847
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/abd-al-qadir-algeria-french-conquest-resistance-1832-1847/
+- erro: nenhum
+
+### PASS stochastic-block-models-and-kesten-stigum-threshold-for-communities
+- titulo: Stochastic block models and Kesten Stigum threshold for communities
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/quantum-ergodicity-and-arithmetic-chaos-for-hecke-eigenfunctions/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/stochastic-block-models-and-kesten-stigum-threshold-for-communities/
 - erro: nenhum
 
-### PASS surface-enhanced-raman-hot-spot-reproducibility-on-gold-nanostar-substrates
-- titulo: Surface enhanced Raman hot spot reproducibility on gold nanostar substrates
+### PASS granular-avalanche-repose-angle-dependence-on-grain-shape-and-humidity
+- titulo: Granular avalanche repose angle dependence on grain shape and humidity
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/surface-enhanced-raman-hot-spot-reproducibility-on-gold-nanostar-substrates/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/granular-avalanche-repose-angle-dependence-on-grain-shape-and-humidity/
 - erro: nenhum
 
-### PASS nodal-sets-and-yau-conjecture-bounds-for-laplace-eigenfunctions
-- titulo: Nodal sets and Yau conjecture bounds for Laplace eigenfunctions
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/nodal-sets-and-yau-conjecture-bounds-for-laplace-eigenfunctions/
+### PASS lawrence-textile-strike-bread-roses-1912
+- titulo: Bread and Roses at Lawrence: Immigrant Textile Workers and the Strike of 1912
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/lawrence-textile-strike-bread-roses-1912/
 - erro: nenhum
 
-### PASS thermochromic-leuco-dye-microcapsules-crystal-violet-lactone-colour-changing-mug
-- titulo: Colour-changing mugs and labels: crystal violet lactone leuco-dye microcapsules, developer chemistry and solvent melting
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/thermochromic-leuco-dye-microcapsules-crystal-violet-lactone-colour-changing-mug/
+### PASS slavery-cape-dutch-british-rule-southern-africa-1652-1834
+- titulo: Slavery at the Cape: Dutch and British Rule in Southern Africa, 1652-1834
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/slavery-cape-dutch-british-rule-southern-africa-1652-1834/
 - erro: nenhum
 
-### PASS triboluminescence-crushed-sugar-fracture-charge-separation-nitrogen-discharge
-- titulo: Triboluminescence of crushed sugar and peeling tape: fracture charge separation and nitrogen discharge
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/triboluminescence-crushed-sugar-fracture-charge-separation-nitrogen-discharge/
-- erro: nenhum
-
-### PASS raman-scattering-thermometry-of-silicon-nanowires-under-laser-heating
-- titulo: Raman scattering thermometry of silicon nanowires under laser heating
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/raman-scattering-thermometry-of-silicon-nanowires-under-laser-heating/
-- erro: nenhum
-
-### PASS ai-meeting-summaries-english-action-items-accuracy-checks
-- titulo: Checking AI Meeting Summaries in English: Action Items, Decisions and Accuracy for Busy Teams
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/ai-meeting-summaries-english-action-items-accuracy-checks/
-- erro: nenhum
-
-### PASS operator-valued-free-probability-and-semicircular-systems
-- titulo: Operator valued free probability and semicircular systems
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/operator-valued-free-probability-and-semicircular-systems/
-- erro: nenhum
-
-### PASS laser-speckle-contrast-imaging-blood-perfusion-in-burned-skin-grafts
-- titulo: Laser speckle contrast imaging blood perfusion in burned skin grafts
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/laser-speckle-contrast-imaging-blood-perfusion-in-burned-skin-grafts/
-- erro: nenhum
-
-### PASS tasmanian-kelp-forests-and-canopy-loss-near-maria-island
-- titulo: Tasmanian kelp forests and canopy loss near Maria Island
+### PASS atlas-cedar-forest-snowpack-and-spring-flow-near-ifrane
+- titulo: Atlas cedar forest snowpack and spring flow near Ifrane
 - disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/tasmanian-kelp-forests-and-canopy-loss-near-maria-island/
+- url: https://andradepsa.github.io/dragonfly-geography/articles/atlas-cedar-forest-snowpack-and-spring-flow-near-ifrane/
 - erro: nenhum
 
-### PASS local-semicircle-laws-and-eigenvector-delocalisation-in-wigner-matrices
-- titulo: Local semicircle laws and eigenvector delocalisation in Wigner matrices
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/local-semicircle-laws-and-eigenvector-delocalisation-in-wigner-matrices/
-- erro: nenhum
-
-### PASS thermoacoustic-onset-temperature-ratio-in-a-standing-wave-prime-mover
-- titulo: Thermoacoustic onset temperature ratio in a standing wave prime mover
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/thermoacoustic-onset-temperature-ratio-in-a-standing-wave-prime-mover/
-- erro: nenhum
-
-### PASS mondragon-worker-cooperatives-basque-country-1943-1980
-- titulo: Owners on the Shop Floor: Mondragon Worker Cooperatives in the Basque Country, 1943-1980
+### PASS landless-workers-movement-encampments-brazil-1984-1999
+- titulo: Tents beside the Highway: Landless Encampments and Agrarian Reform, 1984-1999
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/mondragon-worker-cooperatives-basque-country-1943-1980/
+- url: https://andradepsa.github.io/dragonfly-history/articles/landless-workers-movement-encampments-brazil-1984-1999/
 - erro: nenhum
 
-### PASS ultrasonic-attenuation-in-trabecular-bone-samples-across-diagnostic-bands
-- titulo: Ultrasonic attenuation in trabecular bone samples across diagnostic bands
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/ultrasonic-attenuation-in-trabecular-bone-samples-across-diagnostic-bands/
-- erro: nenhum
-
-### PASS runtime-attestation-for-ballot-scanner-firmware-before-polling-station-opening
-- titulo: Runtime attestation for ballot scanner embedded code before polling station opening
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/runtime-attestation-for-ballot-scanner-firmware-before-polling-station-opening/
-- erro: nenhum
-
-### PASS acoustic-streaming-velocity-around-an-oscillating-microbubble-near-a-wall
-- titulo: Acoustic streaming velocity around an oscillating microbubble near a wall
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/acoustic-streaming-velocity-around-an-oscillating-microbubble-near-a-wall/
-- erro: nenhum
-
-### PASS vitaphone-sound-cinema-transition-warner-1926-1932
-- titulo: Voices on Disc: Vitaphone, Warner Bros. and the Transition to Sound Cinema, 1926-1932
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/vitaphone-sound-cinema-transition-warner-1926-1932/
-- erro: nenhum
-
-### PASS a2-conjecture-and-bellman-functions-for-dyadic-martingale-transforms
-- titulo: A2 conjecture and Bellman functions for dyadic martingale transforms
+### PASS decoupling-bounds-and-vinogradov-mean-value-estimates-for-curves
+- titulo: Decoupling bounds and Vinogradov mean value estimates for curves
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/a2-conjecture-and-bellman-functions-for-dyadic-martingale-transforms/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/decoupling-bounds-and-vinogradov-mean-value-estimates-for-curves/
 - erro: nenhum
 
-### PASS cavitation-bubble-collapse-jet-speed-near-a-rigid-boundary-wall
-- titulo: Cavitation bubble collapse jet speed near a rigid boundary wall
+### PASS capillary-rise-hysteresis-in-a-vertical-glass-tube-with-contact-angle-pinning
+- titulo: Capillary rise hysteresis in a vertical glass tube with contact angle pinning
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/cavitation-bubble-collapse-jet-speed-near-a-rigid-boundary-wall/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/capillary-rise-hysteresis-in-a-vertical-glass-tube-with-contact-angle-pinning/
 - erro: nenhum
 
-### PASS cathodic-protection-surveys-english-pipeline-potential-readings
-- titulo: Cathodic Protection Surveys in English: Pipeline Potential Readings
+### PASS constituent-assembly-popular-amendments-brazil-1987-1988
+- titulo: Writing Rights in Public: Constituent Assembly Amendments, 1987-1988
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/constituent-assembly-popular-amendments-brazil-1987-1988/
+- erro: nenhum
+
+### PASS collor-impeachment-street-protests-brazil-1992
+- titulo: Painted Faces in the Streets: Collor Impeachment and Protest, 1992
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/collor-impeachment-street-protests-brazil-1992/
+- erro: nenhum
+
+### PASS plano-real-stabilisation-inflation-brazil-1994-1999
+- titulo: Plano Real and the End of Hyperinflation: Money, Prices and Votes, 1994-1999
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/plano-real-stabilisation-inflation-brazil-1994-1999/
+- erro: nenhum
+
+### PASS getulio-vargas-suicide-letter-crisis-brazil-1954
+- titulo: The Letter Read after Death: Getulio Vargas and the Crisis of 1954
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/getulio-vargas-suicide-letter-crisis-brazil-1954/
+- erro: nenhum
+
+### PASS bochner-riesz-means-and-local-smoothing-estimates-for-wave-equations
+- titulo: Bochner Riesz means and local smoothing estimates for wave equations
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/bochner-riesz-means-and-local-smoothing-estimates-for-wave-equations/
+- erro: nenhum
+
+### PASS coroner-officers-english-inquest-openings-bereaved-families-post-mortem
+- titulo: Coroner Officers in English: Inquest Openings, Bereaved Families and Post-Mortem Reports
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/cathodic-protection-surveys-english-pipeline-potential-readings/
+- url: https://andradepsa.github.io/dragonfly-english/articles/coroner-officers-english-inquest-openings-bereaved-families-post-mortem/
 - erro: nenhum
 
-### PASS bubble-plume-entrainment-rate-in-a-deep-water-gas-release-column
-- titulo: Bubble plume entrainment rate in a deep water gas release column
+### PASS droplet-coalescence-bridge-growth-between-approaching-viscous-spheres
+- titulo: Droplet coalescence bridge growth between approaching viscous spheres
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/bubble-plume-entrainment-rate-in-a-deep-water-gas-release-column/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/droplet-coalescence-bridge-growth-between-approaching-viscous-spheres/
+- erro: nenhum
+
+### PASS triangle-shirtwaist-fire-factory-laws-new-york-1911-1914
+- titulo: Locked Doors in New York: The Triangle Shirtwaist Fire and Factory Law, 1911-1914
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/triangle-shirtwaist-fire-factory-laws-new-york-1911-1914/
+- erro: nenhum
+
+### PASS tupac-amaru-ii-andean-rebellion-bourbon-taxes-1780-1783
+- titulo: Rebellion in the Andes: Tupac Amaru II, Bourbon Taxes and Indigenous Resistance, 1780-1783
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/tupac-amaru-ii-andean-rebellion-bourbon-taxes-1780-1783/
+- erro: nenhum
+
+### PASS texture-streaming-budgets-for-heritage-site-walkthroughs-on-classroom-chromebooks
+- titulo: Texture streaming budgets for heritage site walkthroughs on classroom chromebooks
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/texture-streaming-budgets-for-heritage-site-walkthroughs-on-classroom-chromebooks/
+- erro: nenhum
+
+### PASS janio-quadros-resignation-parliamentarism-crisis-brazil-1961-1963
+- titulo: A President Resigns by Letter: Janio Quadros and Parliamentarism, 1961-1963
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/janio-quadros-resignation-parliamentarism-crisis-brazil-1961-1963/
+- erro: nenhum
+
+### PASS institutional-act-five-ai5-repression-brazil-1968-1978
+- titulo: Institutional Act Five: Decree, Congress Closed and Repression, 1968-1978
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/institutional-act-five-ai5-repression-brazil-1968-1978/
+- erro: nenhum
+
+### PASS tomas-stein-restriction-and-extension-estimates-on-the-paraboloid
+- titulo: Tomas Stein restriction and extension estimates on the paraboloid
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/tomas-stein-restriction-and-extension-estimates-on-the-paraboloid/
 - erro: nenhum
