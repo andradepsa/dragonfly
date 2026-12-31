@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 27282,
+  "catalog_total": 27285,
   "checked_total": 27257,
-  "failed": 25946,
-  "passed": 1311,
-  "remaining_never_checked": 25,
-  "updated_at": "2026-12-31T13:39:18Z"
+  "failed": 25921,
+  "passed": 1336,
+  "remaining_never_checked": 28,
+  "updated_at": "2026-12-31T14:01:55Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -6307,15 +6307,12 @@
   },
   "acetate-film-vinegar-syndrome-cold-storage-triage-archive-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/acetate-film-vinegar-syndrome-cold-storage-triage-archive-game-design/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T14:01:55Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/acetate-film-vinegar-syndrome-cold-storage-triage-archive-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/acetate-film-vinegar-syndrome-cold-storage-triage-archive-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "f61de313fa1c24cd",
    "published_at": "2026-12-27T00:03:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Smelling vinegar in the vault: acetate film decay and cold-storage triage in games"
   },
   "acetic-acid-vapour-preserving-museum-specimens-from-mould-outbreaks": {
@@ -16954,15 +16951,12 @@
   },
   "ancestry-dna-test-unexpected-parentage-family-secret-disclosure-sociology": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/ancestry-dna-test-unexpected-parentage-family-secret-disclosure-sociology/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T14:01:55Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/ancestry-dna-test-unexpected-parentage-family-secret-disclosure-sociology/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/ancestry-dna-test-unexpected-parentage-family-secret-disclosure-sociology/"
-   ],
+   "errors": [],
    "fingerprint": "f961bd1a7ca75d3f",
    "published_at": "2026-12-26T23:53:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Ancestry DNA Testing, Unexpected Parentage and the Disclosure of Family Secrets"
   },
   "anchieta-theatre-catechesis-tupi-stage": {
@@ -17380,15 +17374,12 @@
   },
   "anderson-localisation-length-disorder-strength-transmission-finite-sample-scaling": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/anderson-localisation-length-disorder-strength-transmission-finite-sample-scaling/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T14:01:55Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/anderson-localisation-length-disorder-strength-transmission-finite-sample-scaling/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/anderson-localisation-length-disorder-strength-transmission-finite-sample-scaling/"
-   ],
+   "errors": [],
    "fingerprint": "9a3f152040176d02",
    "published_at": "2026-12-26T23:53:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Anderson localisation length and transmission: disorder strength, finite sample size and exponential scaling"
   },
   "anderson-localization-and-exponential-decay-inside-disordered-random-lattices": {
@@ -26001,15 +25992,12 @@
   },
   "astrolabe-rete-plate-latitude-mismatch-almucantar-time-error-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/astrolabe-rete-plate-latitude-mismatch-almucantar-time-error-game-design/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T14:01:55Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/astrolabe-rete-plate-latitude-mismatch-almucantar-time-error-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/astrolabe-rete-plate-latitude-mismatch-almucantar-time-error-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "1c006ac64c026128",
    "published_at": "2026-12-27T00:03:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Carrying a home sky abroad: astrolabe plate latitude mismatch as game design"
   },
   "astrology-test-case-precise-charts-empirical": {
@@ -33282,15 +33270,12 @@
   },
   "barkhausen-avalanche-size-distribution-cutoff-duration-scaling-depinning": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/barkhausen-avalanche-size-distribution-cutoff-duration-scaling-depinning/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T14:01:55Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/barkhausen-avalanche-size-distribution-cutoff-duration-scaling-depinning/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/barkhausen-avalanche-size-distribution-cutoff-duration-scaling-depinning/"
-   ],
+   "errors": [],
    "fingerprint": "754447f4e89b16ae",
    "published_at": "2026-12-26T23:53:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Barkhausen avalanche size distribution: power-law exponent, exponential cutoff and duration scaling"
   },
   "barkhausen-noise-jumps-and-domain-wall-pinning-in-soft-iron-rods": {
@@ -61768,15 +61753,12 @@
   },
   "cephalotus-follicularis-heterophylly-convergent-digestive-enzymes-constitutive-pitcher": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/cephalotus-follicularis-heterophylly-convergent-digestive-enzymes-constitutive-pitcher/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T14:01:55Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/cephalotus-follicularis-heterophylly-convergent-digestive-enzymes-constitutive-pitcher/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/cephalotus-follicularis-heterophylly-convergent-digestive-enzymes-constitutive-pitcher/"
-   ],
+   "errors": [],
    "fingerprint": "d802abfef859a687",
    "published_at": "2026-12-27T00:04:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cephalotus follicularis heterophylly and convergent digestive enzymes in a constitutive pitcher"
   },
   "cer-verbs-nascer-conhecer-cedilla-present": {
@@ -111510,15 +111492,12 @@
   },
   "emily-hobhouse-boer-concentration-camps-inspection-report-1901-1902": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/emily-hobhouse-boer-concentration-camps-inspection-report-1901-1902/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T14:01:55Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/emily-hobhouse-boer-concentration-camps-inspection-report-1901-1902/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/emily-hobhouse-boer-concentration-camps-inspection-report-1901-1902/"
-   ],
+   "errors": [],
    "fingerprint": "444d181a8f353116",
    "published_at": "2026-12-26T23:55:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Emily Hobhouse and the Boer Camps: Inspection, Mortality and Imperial Accountability, 1901-1902"
   },
   "eminent-domain-takings-public-use-compensation": {
@@ -113191,15 +113170,12 @@
   },
   "english-cognate-object-construction-event-individuation-modification": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/english-cognate-object-construction-event-individuation-modification/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T14:01:55Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/english-cognate-object-construction-event-individuation-modification/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/english-cognate-object-construction-event-individuation-modification/"
-   ],
+   "errors": [],
    "fingerprint": "af320a777d8d877b",
    "published_at": "2026-12-26T23:53:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sleep a deep sleep: cognate objects, event individuation and modification in English"
   },
   "english-comic-strip-drawing-punchline-review": {
@@ -113530,15 +113506,12 @@
   },
   "english-even-focus-particle-scalar-presupposition-additivity": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/english-even-focus-particle-scalar-presupposition-additivity/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T14:01:55Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/english-even-focus-particle-scalar-presupposition-additivity/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/english-even-focus-particle-scalar-presupposition-additivity/"
-   ],
+   "errors": [],
    "fingerprint": "411f55a0bccde657",
    "published_at": "2026-12-26T23:53:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Even the intern solved it: scalar presupposition, additivity and focus in English even"
   },
   "english-exceptional-case-marking-believe-him-to-be-raising-object": {
@@ -150658,15 +150631,12 @@
   },
   "gunnera-nostoc-intracellular-cyanobacterial-symbiosis-stem-gland-hormogonia": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/gunnera-nostoc-intracellular-cyanobacterial-symbiosis-stem-gland-hormogonia/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T14:01:55Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/gunnera-nostoc-intracellular-cyanobacterial-symbiosis-stem-gland-hormogonia/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/gunnera-nostoc-intracellular-cyanobacterial-symbiosis-stem-gland-hormogonia/"
-   ],
+   "errors": [],
    "fingerprint": "b724704025ae92c3",
    "published_at": "2026-12-27T00:04:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Gunnera and Nostoc: intracellular cyanobacterial symbiosis through stem glands and hormogonia"
   },
   "guppy-colouration-predation-trinidad-stream-pools": {
@@ -158705,15 +158675,12 @@
   },
   "hobbes-leviathan-authorization-representation-sovereignty-philosophy": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/hobbes-leviathan-authorization-representation-sovereignty-philosophy/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T14:01:55Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/hobbes-leviathan-authorization-representation-sovereignty-philosophy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/hobbes-leviathan-authorization-representation-sovereignty-philosophy/"
-   ],
+   "errors": [],
    "fingerprint": "70a3fe1276f6d3f0",
    "published_at": "2026-12-27T00:03:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Authorisation without consent: representation and sovereignty in Hobbes"
   },
   "hobbes-leviathan-read-by-harbour-wardens-after-a-disturbance": {
@@ -191277,15 +191244,12 @@
   },
   "lobaria-pulmonaria-tripartite-lichen-cephalodia-holobiont-forest-continuity": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/lobaria-pulmonaria-tripartite-lichen-cephalodia-holobiont-forest-continuity/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T14:01:55Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/lobaria-pulmonaria-tripartite-lichen-cephalodia-holobiont-forest-continuity/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/lobaria-pulmonaria-tripartite-lichen-cephalodia-holobiont-forest-continuity/"
-   ],
+   "errors": [],
    "fingerprint": "5e6f482d23975c85",
    "published_at": "2026-12-27T00:04:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Lobaria pulmonaria as a tripartite holobiont: cephalodia, microbiome and forest continuity"
   },
   "lobato-reinacoes-narizinho-yellow-woodpecker-farm": {
@@ -195890,15 +195854,12 @@
   },
   "magnus-effect-spinning-cylinder-lift-circulation-reynolds-number": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/magnus-effect-spinning-cylinder-lift-circulation-reynolds-number/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T14:01:55Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/magnus-effect-spinning-cylinder-lift-circulation-reynolds-number/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/magnus-effect-spinning-cylinder-lift-circulation-reynolds-number/"
-   ],
+   "errors": [],
    "fingerprint": "cad4f772bf0875b7",
    "published_at": "2026-12-27T00:07:16Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Magnus effect on a spinning cylinder: lift, circulation, spin ratio and Reynolds number"
   },
   "magpie-goose-partly-webbed-toes-tree-roosting-and-floodplain-flocks": {
@@ -223337,15 +223298,12 @@
   },
   "notification-batching-exam-attention-interruption-cost-game-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/notification-batching-exam-attention-interruption-cost-game-audit/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T14:01:55Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/notification-batching-exam-attention-interruption-cost-game-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/notification-batching-exam-attention-interruption-cost-game-audit/"
-   ],
+   "errors": [],
    "fingerprint": "f166c8c9e3e0f0e3",
    "published_at": "2026-12-26T23:55:52Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Buzzing Examination: Notification Batching, Urgency Labels and the Interruption Game Audit"
   },
   "notification-batching-user-control-for-bookbinder-commission-order-forms": {
@@ -225972,15 +225930,12 @@
   },
   "oikopleura-dioica-filter-house-compact-genome-chordate-evolution": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/oikopleura-dioica-filter-house-compact-genome-chordate-evolution/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T14:01:55Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/oikopleura-dioica-filter-house-compact-genome-chordate-evolution/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/oikopleura-dioica-filter-house-compact-genome-chordate-evolution/"
-   ],
+   "errors": [],
    "fingerprint": "26a90cbed136fbe6",
    "published_at": "2026-12-27T00:02:43Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Filter House and Compact Genome of Oikopleura dioica Reveal Chordate Innovation"
   },
   "oikopleura-larvacean-mucus-houses-marine-snow": {
@@ -245563,15 +245518,12 @@
   },
   "plasmodium-falciparum-pfemp1-var-gene-switching-cytoadherence-sequestration-severe-malaria": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/plasmodium-falciparum-pfemp1-var-gene-switching-cytoadherence-sequestration-severe-malaria/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T14:01:55Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/plasmodium-falciparum-pfemp1-var-gene-switching-cytoadherence-sequestration-severe-malaria/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/plasmodium-falciparum-pfemp1-var-gene-switching-cytoadherence-sequestration-severe-malaria/"
-   ],
+   "errors": [],
    "fingerprint": "dd7ea9e8f392fc36",
    "published_at": "2026-12-26T23:54:25Z",
-   "status": "fail",
+   "status": "pass",
    "title": "PfEMP1, var Gene Switching, Cytoadherence and Sequestration in Plasmodium falciparum Severe Malaria"
   },
   "plasmodium-merozoite-invasion-motors-entering-red-blood-cells": {
@@ -258052,15 +258004,12 @@
   },
   "qualia-phenomenal-character-explanatory-gap-philosophy": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/qualia-phenomenal-character-explanatory-gap-philosophy/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T14:01:55Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/qualia-phenomenal-character-explanatory-gap-philosophy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/qualia-phenomenal-character-explanatory-gap-philosophy/"
-   ],
+   "errors": [],
    "fingerprint": "ae0b89980823375d",
    "published_at": "2026-12-26T23:53:30Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Qualia without extra ingredients: phenomenal character, presentation and the explanatory gap"
   },
   "qualified-immunity-police-accountability": {
@@ -263422,15 +263371,12 @@
   },
   "rebecca-riots-tollgates-wales-lime-carts-disguise-1839-1844": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/rebecca-riots-tollgates-wales-lime-carts-disguise-1839-1844/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T14:01:55Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/rebecca-riots-tollgates-wales-lime-carts-disguise-1839-1844/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/rebecca-riots-tollgates-wales-lime-carts-disguise-1839-1844/"
-   ],
+   "errors": [],
    "fingerprint": "f077c2e2d9178493",
    "published_at": "2026-12-26T23:54:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Rebecca at the Tollgate: Lime Carts, Disguise and Rural Protest in Wales, 1839-1844"
   },
   "rebuilding-worship-flood-interfaith-solidarity": {
@@ -279871,15 +279817,12 @@
   },
   "satsuma-rebellion-saigo-takamori-conscription-samurai-1877": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/satsuma-rebellion-saigo-takamori-conscription-samurai-1877/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T14:01:55Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/satsuma-rebellion-saigo-takamori-conscription-samurai-1877/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/satsuma-rebellion-saigo-takamori-conscription-samurai-1877/"
-   ],
+   "errors": [],
    "fingerprint": "c78f751ebbdb6cac",
    "published_at": "2026-12-26T23:56:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Last Rebellion of the Samurai: Saigo Takamori, Conscription and the Satsuma War of 1877"
   },
   "saturday-library-opening-burden-proof-nonuser-denominator-audit-portuguese": {
@@ -289659,15 +289602,12 @@
   },
   "shared-agency-we-intentions-joint-commitment-planning-philosophy": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/shared-agency-we-intentions-joint-commitment-planning-philosophy/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T14:01:55Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/shared-agency-we-intentions-joint-commitment-planning-philosophy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/shared-agency-we-intentions-joint-commitment-planning-philosophy/"
-   ],
+   "errors": [],
    "fingerprint": "4c63c5897e700acc",
    "published_at": "2026-12-27T00:07:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Shared agency, we-intentions and joint commitment in planning"
   },
   "shared-document-comments-resolving-suggestions-class": {
@@ -308924,15 +308864,12 @@
   },
   "sublime-vastness-formlessness-judgment-limits-philosophy": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/sublime-vastness-formlessness-judgment-limits-philosophy/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T14:01:55Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/sublime-vastness-formlessness-judgment-limits-philosophy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/sublime-vastness-formlessness-judgment-limits-philosophy/"
-   ],
+   "errors": [],
    "fingerprint": "bc1d7166ed2a17bf",
    "published_at": "2026-12-26T23:53:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The sublime as judgment of limits: vastness, formlessness and reflective uptake"
   },
   "submarine-ac-cable-capacitive-charging-current-length-limit-audit": {
@@ -323589,15 +323526,12 @@
   },
   "toleration-disagreement-coexistence-public-reason-philosophy": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/toleration-disagreement-coexistence-public-reason-philosophy/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T14:01:55Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/toleration-disagreement-coexistence-public-reason-philosophy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/toleration-disagreement-coexistence-public-reason-philosophy/"
-   ],
+   "errors": [],
    "fingerprint": "4a1d05cb2e0021e3",
    "published_at": "2026-12-26T23:54:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Toleration as principled restraint: disagreement, recognition and the limits of coexistence"
   },
   "toll-booth-operators-waving-night-lorries-through-a-motorway-plaza": {
@@ -324884,15 +324818,12 @@
   },
   "toxoplasma-gondii-apical-invasion-rhoptry-effectors-bradyzoite-cyst-persistence": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/toxoplasma-gondii-apical-invasion-rhoptry-effectors-bradyzoite-cyst-persistence/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T14:01:55Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/toxoplasma-gondii-apical-invasion-rhoptry-effectors-bradyzoite-cyst-persistence/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/toxoplasma-gondii-apical-invasion-rhoptry-effectors-bradyzoite-cyst-persistence/"
-   ],
+   "errors": [],
    "fingerprint": "3a6c879a377cec96",
    "published_at": "2026-12-26T23:54:25Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Apical Invasion, Rhoptry Effectors and Bradyzoite Cyst Persistence in Toxoplasma gondii"
   },
   "toxoplasma-gondii-cysts-cats-host-behaviour-questions": {
@@ -328316,15 +328247,12 @@
   },
   "trypanosoma-brucei-vsg-monoallelic-expression-antigenic-variation-expression-site-body": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/trypanosoma-brucei-vsg-monoallelic-expression-antigenic-variation-expression-site-body/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T14:01:55Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/trypanosoma-brucei-vsg-monoallelic-expression-antigenic-variation-expression-site-body/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/trypanosoma-brucei-vsg-monoallelic-expression-antigenic-variation-expression-site-body/"
-   ],
+   "errors": [],
    "fingerprint": "e8ea8d30cbe7b0c8",
    "published_at": "2026-12-26T23:54:25Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Monoallelic VSG Expression, Antigenic Variation and the Expression Site Body in Trypanosoma brucei"
   },
   "trypanosoma-surface-coats-switching-antigens-ahead-of-antibody-attack": {
@@ -334231,15 +334159,12 @@
   },
   "van-emde-boas-universe-size-recursion-depth-sparse-memory-predecessor": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/van-emde-boas-universe-size-recursion-depth-sparse-memory-predecessor/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T14:01:55Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/van-emde-boas-universe-size-recursion-depth-sparse-memory-predecessor/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/van-emde-boas-universe-size-recursion-depth-sparse-memory-predecessor/"
-   ],
+   "errors": [],
    "fingerprint": "67536d4ec6cba860",
    "published_at": "2026-12-27T00:07:16Z",
-   "status": "fail",
+   "status": "pass",
    "title": "How wide a universe can a predecessor search afford? Recursion depth and sparse memory in van Emde Boas trees"
   },
   "vanadium-catalyst-converter-beds-in-sulfuric-acid-contact-plants": {
