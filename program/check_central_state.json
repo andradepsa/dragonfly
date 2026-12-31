@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 27263,
+  "catalog_total": 27275,
   "checked_total": 27257,
-  "failed": 25996,
-  "passed": 1261,
-  "remaining_never_checked": 6,
-  "updated_at": "2026-12-31T12:14:24Z"
+  "failed": 25971,
+  "passed": 1286,
+  "remaining_never_checked": 18,
+  "updated_at": "2026-12-31T13:05:19Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -7380,15 +7380,12 @@
   },
   "adamastor-cape-storms-curse-empire-camoes-lusiads-portuguese": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/adamastor-cape-storms-curse-empire-camoes-lusiads-portuguese/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T13:05:19Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/adamastor-cape-storms-curse-empire-camoes-lusiads-portuguese/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/adamastor-cape-storms-curse-empire-camoes-lusiads-portuguese/"
-   ],
+   "errors": [],
    "fingerprint": "5d5abf24246330e8",
    "published_at": "2026-12-27T00:19:07Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Adamastor at the Cape of Storms: curse, prophecy and the price of empire in Camões"
   },
   "adams-onis-treaty-1819-florida-texas-transcontinental-border-diplomacy": {
@@ -9002,15 +8999,12 @@
   },
   "aequorea-victoria-green-fluorescent-protein-chromophore-maturation-live-cell-imaging": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/aequorea-victoria-green-fluorescent-protein-chromophore-maturation-live-cell-imaging/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T13:05:19Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/aequorea-victoria-green-fluorescent-protein-chromophore-maturation-live-cell-imaging/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/aequorea-victoria-green-fluorescent-protein-chromophore-maturation-live-cell-imaging/"
-   ],
+   "errors": [],
    "fingerprint": "6489b7c5f20afd5b",
    "published_at": "2026-12-27T00:32:48Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Aequorea victoria green fluorescent protein: chromophore maturation and the live-cell imaging revolution"
   },
   "aerial-images-counting-cattle-computer-vision-review": {
@@ -30794,15 +30788,12 @@
   },
   "baeyer-villiger-oxidation-migratory-aptitude-criegee-intermediate-oxidant-inventory-ledger": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/baeyer-villiger-oxidation-migratory-aptitude-criegee-intermediate-oxidant-inventory-ledger/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T13:05:19Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/baeyer-villiger-oxidation-migratory-aptitude-criegee-intermediate-oxidant-inventory-ledger/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/baeyer-villiger-oxidation-migratory-aptitude-criegee-intermediate-oxidant-inventory-ledger/"
-   ],
+   "errors": [],
    "fingerprint": "6f38ec9c008c3345",
    "published_at": "2026-12-27T00:32:52Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Baeyer-Villiger oxidation: migratory aptitude, Criegee intermediate geometry and oxidant inventory"
   },
   "baeyer-villiger-oxidation-of-cyclohexanone-with-peracetic-acid-toward-caprolactone": {
@@ -40808,15 +40799,12 @@
   },
   "birch-pollen-trap-height-rooftop-ground-distance-exposure-geography": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/birch-pollen-trap-height-rooftop-ground-distance-exposure-geography/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T13:05:19Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/birch-pollen-trap-height-rooftop-ground-distance-exposure-geography/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/birch-pollen-trap-height-rooftop-ground-distance-exposure-geography/"
-   ],
+   "errors": [],
    "fingerprint": "72b9452a3f989cb1",
    "published_at": "2026-12-27T00:16:57Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Birch pollen at rooftop and ground level: trap height, tree distance and everyday exposure"
   },
   "birchbark-house-erdrich-ojibwe-seasons": {
@@ -62706,15 +62694,12 @@
   },
   "champagne-bottle-size-names-magnum-jeroboam-volume-equivalents-census": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/champagne-bottle-size-names-magnum-jeroboam-volume-equivalents-census/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T13:05:19Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/champagne-bottle-size-names-magnum-jeroboam-volume-equivalents-census/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/champagne-bottle-size-names-magnum-jeroboam-volume-equivalents-census/"
-   ],
+   "errors": [],
    "fingerprint": "8d3a9293b3647683",
    "published_at": "2026-12-27T00:26:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Champagne bottle size names from magnum to Melchizedek: volume equivalents and regional ambiguity"
   },
   "champagne-cork-popping-with-a-cold-fog-at-the-bottle-neck": {
@@ -85345,15 +85330,12 @@
   },
   "costas-arrays-exact-census-orders-two-ten-symmetry-boundary": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/costas-arrays-exact-census-orders-two-ten-symmetry-boundary/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T13:05:19Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/costas-arrays-exact-census-orders-two-ten-symmetry-boundary/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/costas-arrays-exact-census-orders-two-ten-symmetry-boundary/"
-   ],
+   "errors": [],
    "fingerprint": "8494c7110c37b23b",
    "published_at": "2026-12-27T00:18:42Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Costas arrays of orders two to ten: exact census, symmetry orbits and boundary bias"
   },
   "costumar-habitual-aspect-acostumado-portuguese": {
@@ -101931,15 +101913,12 @@
   },
   "dogwhistles-coded-speech-plausible-deniability-democratic-discourse-philosophy": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/dogwhistles-coded-speech-plausible-deniability-democratic-discourse-philosophy/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T13:05:19Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/dogwhistles-coded-speech-plausible-deniability-democratic-discourse-philosophy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/dogwhistles-coded-speech-plausible-deniability-democratic-discourse-philosophy/"
-   ],
+   "errors": [],
    "fingerprint": "9db4e676afb1b7bb",
    "published_at": "2026-12-27T00:32:53Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Dogwhistles and coded speech: plausible deniability, manipulation and democratic discourse"
   },
   "dois-milhoes-de-pessoas-and-agreement-after-large-round-numbers": {
@@ -108052,15 +108031,12 @@
   },
   "edta-conditional-formation-constant-ph-window-calcium-titration": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/edta-conditional-formation-constant-ph-window-calcium-titration/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T13:05:19Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/edta-conditional-formation-constant-ph-window-calcium-titration/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/edta-conditional-formation-constant-ph-window-calcium-titration/"
-   ],
+   "errors": [],
    "fingerprint": "f6a79d4f7824bf8f",
    "published_at": "2026-12-27T00:16:53Z",
-   "status": "fail",
+   "status": "pass",
    "title": "EDTA conditional formation constants and the pH window for calcium titration"
   },
   "eduardo-pondal-queixumes-pinos-celtic-bard": {
@@ -126692,15 +126668,12 @@
   },
   "few-versus-a-few-polarity-expectation-focus-english-quantifiers": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/few-versus-a-few-polarity-expectation-focus-english-quantifiers/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T13:05:19Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/few-versus-a-few-polarity-expectation-focus-english-quantifiers/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/few-versus-a-few-polarity-expectation-focus-english-quantifiers/"
-   ],
+   "errors": [],
    "fingerprint": "428014a77adb7598",
    "published_at": "2026-12-27T00:28:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Few versus a few in English: polarity, expectation standards and quantifier focus"
   },
   "feyerabend-method-pluralism-science-and-freedom": {
@@ -144980,15 +144953,12 @@
   },
   "gold-karat-fineness-parts-per-thousand-alloy-colour-hardness-census": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/gold-karat-fineness-parts-per-thousand-alloy-colour-hardness-census/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T13:05:19Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/gold-karat-fineness-parts-per-thousand-alloy-colour-hardness-census/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/gold-karat-fineness-parts-per-thousand-alloy-colour-hardness-census/"
-   ],
+   "errors": [],
    "fingerprint": "c584726f0158d330",
    "published_at": "2026-12-27T00:26:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Gold karat grades as fineness: a census of parts per thousand, alloy colour and hardness"
   },
   "gold-mining-goias-enslaved-labour-river-placers-vila-boa-1725-1800": {
@@ -155056,15 +155026,12 @@
   },
   "heat-pump-installer-home-survey-radiator-trust-retrofit-sociology": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/heat-pump-installer-home-survey-radiator-trust-retrofit-sociology/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T13:05:19Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/heat-pump-installer-home-survey-radiator-trust-retrofit-sociology/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/heat-pump-installer-home-survey-radiator-trust-retrofit-sociology/"
-   ],
+   "errors": [],
    "fingerprint": "5f7b12f29f1d33be",
    "published_at": "2026-12-27T00:32:30Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Heat pump installer home survey, radiator sizing and trust in domestic retrofit"
   },
   "heat-pump-reversing-valve-winter-heating-efficiency": {
@@ -176924,15 +176891,12 @@
   },
   "kapitza-thermal-boundary-resistance-acoustic-mismatch-debye-temperature-jump": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/kapitza-thermal-boundary-resistance-acoustic-mismatch-debye-temperature-jump/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T13:05:19Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/kapitza-thermal-boundary-resistance-acoustic-mismatch-debye-temperature-jump/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/kapitza-thermal-boundary-resistance-acoustic-mismatch-debye-temperature-jump/"
-   ],
+   "errors": [],
    "fingerprint": "14f2c3dd0a416244",
    "published_at": "2026-12-27T00:14:36Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Kapitza thermal boundary resistance: acoustic mismatch, Debye scaling and temperature jump"
   },
   "kaplan-meier-risk-sets-under-right-censoring-and-tied-event-times": {
@@ -179650,15 +179614,12 @@
   },
   "kjeldahl-nitrogen-titre-conversion-factor-protein-inference-ledger": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/kjeldahl-nitrogen-titre-conversion-factor-protein-inference-ledger/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T13:05:19Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/kjeldahl-nitrogen-titre-conversion-factor-protein-inference-ledger/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/kjeldahl-nitrogen-titre-conversion-factor-protein-inference-ledger/"
-   ],
+   "errors": [],
    "fingerprint": "b40b98b74b5f46ab",
    "published_at": "2026-12-27T00:16:53Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Kjeldahl nitrogen titration and the conversion factor problem in protein estimation"
   },
   "kkkk-and-rsrs-in-a-chat-thread-and-laughter-spelled-with-letters-alone": {
@@ -222126,15 +222087,12 @@
   },
   "noise-barrier-height-receiver-distance-fresnel-insertion-loss-geography": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/noise-barrier-height-receiver-distance-fresnel-insertion-loss-geography/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T13:05:19Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/noise-barrier-height-receiver-distance-fresnel-insertion-loss-geography/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/noise-barrier-height-receiver-distance-fresnel-insertion-loss-geography/"
-   ],
+   "errors": [],
    "fingerprint": "11c34a168d36d4ed",
    "published_at": "2026-12-27T00:16:57Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Noise barrier height and receiver distance: Fresnel number, frequency and the geography of quiet"
   },
   "noise-cancelling-headphones-destructive-interference-active-control-limits": {
@@ -226667,15 +226625,12 @@
   },
   "olefin-metathesis-grubbs-catalyst-loading-ruthenium-residue-ethylene-equilibrium-ledger": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/olefin-metathesis-grubbs-catalyst-loading-ruthenium-residue-ethylene-equilibrium-ledger/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T13:05:19Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/olefin-metathesis-grubbs-catalyst-loading-ruthenium-residue-ethylene-equilibrium-ledger/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/olefin-metathesis-grubbs-catalyst-loading-ruthenium-residue-ethylene-equilibrium-ledger/"
-   ],
+   "errors": [],
    "fingerprint": "4bd3a2567edcb314",
    "published_at": "2026-12-27T00:32:52Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Olefin metathesis with Grubbs catalysts: loading, ruthenium residue and ethylene equilibrium"
   },
   "olfactory-aesthetics-perfume-memory-smell-art": {
@@ -251134,15 +251089,12 @@
   },
   "potato-spindle-tuber-viroid-rna-only-pathogen-rolling-circle-replication-host-silencing": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/potato-spindle-tuber-viroid-rna-only-pathogen-rolling-circle-replication-host-silencing/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T13:05:19Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/potato-spindle-tuber-viroid-rna-only-pathogen-rolling-circle-replication-host-silencing/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/potato-spindle-tuber-viroid-rna-only-pathogen-rolling-circle-replication-host-silencing/"
-   ],
+   "errors": [],
    "fingerprint": "65e4880fdf2f5685",
    "published_at": "2026-12-27T00:32:48Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Potato spindle tuber viroid: an RNA-only pathogen, rolling-circle replication and host silencing"
   },
   "potato-tubers-sprouting-in-a-dark-cupboard-and-the-eyes-that-grow-shoots": {
@@ -259544,15 +259496,12 @@
   },
   "quilombola-internet-production-sale-price-transport-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/quilombola-internet-production-sale-price-transport-audit/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T13:05:19Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/quilombola-internet-production-sale-price-transport-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/quilombola-internet-production-sale-price-transport-audit/"
-   ],
+   "errors": [],
    "fingerprint": "79ad2ba81bcc191c",
    "published_at": "2026-12-27T00:27:46Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Photograph Travels Farther Than the Jar: Auditing Online Sales After a Quilombola Community Gains Internet Access"
   },
   "quilombola-internet-shared-phone-shop-account-succession-otp-audit": {
@@ -272660,15 +272609,12 @@
   },
   "road-deicing-salt-spread-rate-meltwater-chloride-stream-dilution-geography": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/road-deicing-salt-spread-rate-meltwater-chloride-stream-dilution-geography/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T13:05:19Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/road-deicing-salt-spread-rate-meltwater-chloride-stream-dilution-geography/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/road-deicing-salt-spread-rate-meltwater-chloride-stream-dilution-geography/"
-   ],
+   "errors": [],
    "fingerprint": "838e1d67036d31d4",
    "published_at": "2026-12-27T00:16:57Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Road deicing salt, meltwater volume and stream dilution: when spread rate becomes a chloride pulse"
   },
   "road-ecology-and-wildlife-crossing-structures-for-mammal-movement": {
@@ -277558,15 +277504,12 @@
   },
   "sahara-pastoralist-gps-signal-mobile-money-seasonal-route-audit-history": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/sahara-pastoralist-gps-signal-mobile-money-seasonal-route-audit-history/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T13:05:19Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/sahara-pastoralist-gps-signal-mobile-money-seasonal-route-audit-history/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/sahara-pastoralist-gps-signal-mobile-money-seasonal-route-audit-history/"
-   ],
+   "errors": [],
    "fingerprint": "27edf111a41dd545",
    "published_at": "2026-12-27T00:30:18Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Signal on the Move: GPS, Mobile Money and the Price of Distance for Saharan Pastoralists"
   },
   "sahara-pastoralist-route-decision-weather-message-water-point-audit-history": {
@@ -296400,15 +296343,12 @@
   },
   "snooker-maximum-break-147-red-black-sequence-colour-clearance-census": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/snooker-maximum-break-147-red-black-sequence-colour-clearance-census/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T13:05:19Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/snooker-maximum-break-147-red-black-sequence-colour-clearance-census/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/snooker-maximum-break-147-red-black-sequence-colour-clearance-census/"
-   ],
+   "errors": [],
    "fingerprint": "db5c8c6a484d926e",
    "published_at": "2026-12-27T00:26:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The snooker maximum break of 147: a census of the red-black sequence and colour clearance"
   },
   "snow-algae-redden-alpine-snowfields-and-hasten-spring-surface-melt": {
@@ -306210,15 +306150,12 @@
   },
   "stonehenge-bluestones-sarsens-feasting-burial-solstice-landscape-3000-2500-bce": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/stonehenge-bluestones-sarsens-feasting-burial-solstice-landscape-3000-2500-bce/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T13:05:19Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/stonehenge-bluestones-sarsens-feasting-burial-solstice-landscape-3000-2500-bce/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/stonehenge-bluestones-sarsens-feasting-burial-solstice-landscape-3000-2500-bce/"
-   ],
+   "errors": [],
    "fingerprint": "5fefa224c1b111e1",
    "published_at": "2026-12-27T00:15:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Gathering in stone: quarries, feasts, ancestors and solstices at Stonehenge"
   },
   "stonewall-1969-police-raids-gay-liberation": {
@@ -311887,15 +311824,12 @@
   },
   "suzuki-miyaura-coupling-boronate-speciation-protodeboronation-palladium-residue-ledger": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/suzuki-miyaura-coupling-boronate-speciation-protodeboronation-palladium-residue-ledger/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T13:05:19Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/suzuki-miyaura-coupling-boronate-speciation-protodeboronation-palladium-residue-ledger/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/suzuki-miyaura-coupling-boronate-speciation-protodeboronation-palladium-residue-ledger/"
-   ],
+   "errors": [],
    "fingerprint": "268329f764be5026",
    "published_at": "2026-12-27T00:32:52Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Suzuki-Miyaura coupling: boronate speciation, protodeboronation risk and palladium residue"
   },
   "svalbard-seed-vault-black-box-duplication-regeneration-withdrawal-game-design": {
@@ -332086,15 +332020,12 @@
   },
   "university-office-hours-door-queue-help-seeking-status-sociology": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/university-office-hours-door-queue-help-seeking-status-sociology/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T13:05:19Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/university-office-hours-door-queue-help-seeking-status-sociology/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/university-office-hours-door-queue-help-seeking-status-sociology/"
-   ],
+   "errors": [],
    "fingerprint": "96a82b742d8d4500",
    "published_at": "2026-12-27T00:32:30Z",
-   "status": "fail",
+   "status": "pass",
    "title": "University office hours, the corridor queue and unequal help-seeking"
   },
   "university-open-day-livestreams-english-tours-questions-belonging": {
@@ -332229,15 +332160,12 @@
   },
   "unpaid-care-time-diary-recall-gap-household-labour-audit-sociology": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/unpaid-care-time-diary-recall-gap-household-labour-audit-sociology/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T13:05:19Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/unpaid-care-time-diary-recall-gap-household-labour-audit-sociology/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/unpaid-care-time-diary-recall-gap-household-labour-audit-sociology/"
-   ],
+   "errors": [],
    "fingerprint": "4dcfe45f0e69334a",
    "published_at": "2026-12-27T00:28:01Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Unpaid Care Time by Diary and Recall: How Fragmented Household Labour Disappears"
   },
   "unpaid-interns-coffee-runs-hope-as-a-form-wages": {
@@ -339147,15 +339075,12 @@
   },
   "voxel-destruction-structural-load-support-island-collapse-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/voxel-destruction-structural-load-support-island-collapse-design/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T13:05:19Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/voxel-destruction-structural-load-support-island-collapse-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/voxel-destruction-structural-load-support-island-collapse-design/"
-   ],
+   "errors": [],
    "fingerprint": "f766382500bbe083",
    "published_at": "2026-12-27T00:26:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Voxel destruction through structural load, support islands and readable collapse"
   },
   "voyager-golden-record-interstellar-message-cultural-selection-earth-audience-1977": {

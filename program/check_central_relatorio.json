@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-31 09:14:24 -03",
+  "gerado_em": "2026-12-31 10:05:19 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 27263,
+    "catalogo_total": 27275,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,19 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 26014
+    "restantes": 26001
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 26014",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 26001",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "leisure-idleness-right-unproductive-time-philosophy",
-      "title": "Leisure, idleness and the right to unproductive time",
+      "slug": "dogwhistles-coded-speech-plausible-deniability-democratic-discourse-philosophy",
+      "title": "Dogwhistles and coded speech: plausible deniability, manipulation and democratic discourse",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/leisure-idleness-right-unproductive-time-philosophy/",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/dogwhistles-coded-speech-plausible-deniability-democratic-discourse-philosophy/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -38,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "renaming-public-places-honour-memory-democratic-revision-philosophy",
-      "title": "Renaming public places: honour, memory and democratic revision",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/renaming-public-places-honour-memory-democratic-revision-philosophy/",
+      "slug": "baeyer-villiger-oxidation-migratory-aptitude-criegee-intermediate-oxidant-inventory-ledger",
+      "title": "Baeyer-Villiger oxidation: migratory aptitude, Criegee intermediate geometry and oxidant inventory",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/baeyer-villiger-oxidation-migratory-aptitude-criegee-intermediate-oxidant-inventory-ledger/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -53,10 +53,10 @@
       "erros": []
     },
     {
-      "slug": "haitian-remittance-fee-exchange-school-classroom-cost-audit-geography",
-      "title": "What Arrives at the Classroom: Haitian Remittance Fees, Exchange Margins and School Cost",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/haitian-remittance-fee-exchange-school-classroom-cost-audit-geography/",
+      "slug": "olefin-metathesis-grubbs-catalyst-loading-ruthenium-residue-ethylene-equilibrium-ledger",
+      "title": "Olefin metathesis with Grubbs catalysts: loading, ruthenium residue and ethylene equilibrium",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/olefin-metathesis-grubbs-catalyst-loading-ruthenium-residue-ethylene-equilibrium-ledger/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -68,10 +68,55 @@
       "erros": []
     },
     {
-      "slug": "playlist-repetition-recommendation-loop-taste-narrowing-audit-sociology",
-      "title": "Playlist Repetition and the Recommendation Loop: How Streaming Narrows Cultural Taste",
+      "slug": "suzuki-miyaura-coupling-boronate-speciation-protodeboronation-palladium-residue-ledger",
+      "title": "Suzuki-Miyaura coupling: boronate speciation, protodeboronation risk and palladium residue",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/suzuki-miyaura-coupling-boronate-speciation-protodeboronation-palladium-residue-ledger/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "aequorea-victoria-green-fluorescent-protein-chromophore-maturation-live-cell-imaging",
+      "title": "Aequorea victoria green fluorescent protein: chromophore maturation and the live-cell imaging revolution",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/aequorea-victoria-green-fluorescent-protein-chromophore-maturation-live-cell-imaging/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "potato-spindle-tuber-viroid-rna-only-pathogen-rolling-circle-replication-host-silencing",
+      "title": "Potato spindle tuber viroid: an RNA-only pathogen, rolling-circle replication and host silencing",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/potato-spindle-tuber-viroid-rna-only-pathogen-rolling-circle-replication-host-silencing/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "heat-pump-installer-home-survey-radiator-trust-retrofit-sociology",
+      "title": "Heat pump installer home survey, radiator sizing and trust in domestic retrofit",
       "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/playlist-repetition-recommendation-loop-taste-narrowing-audit-sociology/",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/heat-pump-installer-home-survey-radiator-trust-retrofit-sociology/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -83,10 +128,10 @@
       "erros": []
     },
     {
-      "slug": "flashlight-app-location-permission-consent-fatigue-game-audit",
-      "title": "The Flashlight That Asked for a Map: Location Permission, Consent Fatigue and the Consent Game Audit",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/flashlight-app-location-permission-consent-fatigue-game-audit/",
+      "slug": "university-office-hours-door-queue-help-seeking-status-sociology",
+      "title": "University office hours, the corridor queue and unequal help-seeking",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/university-office-hours-door-queue-help-seeking-status-sociology/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -98,85 +143,10 @@
       "erros": []
     },
     {
-      "slug": "unclosed-parenthesis-bracket-depth-stack-trace-recovery-audit",
-      "title": "The Unclosed Parenthesis: Bracket-Depth Stack Traces and Ranked Recovery Points",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/unclosed-parenthesis-bracket-depth-stack-trace-recovery-audit/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "steel-wool-burn-mass-gain-magnetite-hematite-spark-loss-audit-chemistry",
-      "title": "Heavier Ash, Uncertain Oxide: Auditing Steel Wool Mass Gain Against Magnetite, Hematite and Spark Loss",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/steel-wool-burn-mass-gain-magnetite-hematite-spark-loss-audit-chemistry/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "manacher-mirror-reuse-separator-baseline-repetitiveness-comparison-census",
-      "title": "Manacher mirror reuse and the separator baseline: a comparison census by repetitiveness",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/manacher-mirror-reuse-separator-baseline-repetitiveness-comparison-census/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "superparamagnetic-neel-relaxation-blocking-temperature-particle-volume-anisotropy",
-      "title": "Superparamagnetic Néel relaxation and blocking temperature: particle volume, anisotropy and measurement-time scaling",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/superparamagnetic-neel-relaxation-blocking-temperature-particle-volume-anisotropy/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "forster-resonance-energy-transfer-distance-sixth-power-orientation-factor-uncertainty",
-      "title": "Förster resonance energy transfer as a nanometre ruler: sixth-power distance sensitivity, orientation factor and uncertainty",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/forster-resonance-energy-transfer-distance-sixth-power-orientation-factor-uncertainty/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "henri-dunant-solferino-geneva-convention-red-cross-1859-1864",
-      "title": "From Solferino to Geneva: Henri Dunant, Neutral Relief and the First Geneva Convention",
+      "slug": "sahara-pastoralist-gps-signal-mobile-money-seasonal-route-audit-history",
+      "title": "Signal on the Move: GPS, Mobile Money and the Price of Distance for Saharan Pastoralists",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/henri-dunant-solferino-geneva-convention-red-cross-1859-1864/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/sahara-pastoralist-gps-signal-mobile-money-seasonal-route-audit-history/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -188,10 +158,40 @@
       "erros": []
     },
     {
-      "slug": "eighty-eight-constellations-iau-boundaries-area-figure-types-census",
-      "title": "The eighty-eight constellations: a census of IAU boundaries, areas and figure types",
+      "slug": "unpaid-care-time-diary-recall-gap-household-labour-audit-sociology",
+      "title": "Unpaid Care Time by Diary and Recall: How Fragmented Household Labour Disappears",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/unpaid-care-time-diary-recall-gap-household-labour-audit-sociology/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "few-versus-a-few-polarity-expectation-focus-english-quantifiers",
+      "title": "Few versus a few in English: polarity, expectation standards and quantifier focus",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/few-versus-a-few-polarity-expectation-focus-english-quantifiers/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "quilombola-internet-production-sale-price-transport-audit",
+      "title": "The Photograph Travels Farther Than the Jar: Auditing Online Sales After a Quilombola Community Gains Internet Access",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/eighty-eight-constellations-iau-boundaries-area-figure-types-census/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/quilombola-internet-production-sale-price-transport-audit/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -203,10 +203,10 @@
       "erros": []
     },
     {
-      "slug": "mohs-hardness-scale-ten-minerals-scratch-test-ordinal-ranking-census",
-      "title": "The Mohs hardness scale: a census of ten minerals, scratch tests and ordinal ranking",
+      "slug": "snooker-maximum-break-147-red-black-sequence-colour-clearance-census",
+      "title": "The snooker maximum break of 147: a census of the red-black sequence and colour clearance",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/mohs-hardness-scale-ten-minerals-scratch-test-ordinal-ranking-census/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/snooker-maximum-break-147-red-black-sequence-colour-clearance-census/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -218,10 +218,10 @@
       "erros": []
     },
     {
-      "slug": "e164-country-calling-codes-nine-zones-fifteen-digit-ceiling-census",
-      "title": "E.164 country calling codes: a census of nine zones and the fifteen-digit ceiling",
+      "slug": "champagne-bottle-size-names-magnum-jeroboam-volume-equivalents-census",
+      "title": "Champagne bottle size names from magnum to Melchizedek: volume equivalents and regional ambiguity",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/e164-country-calling-codes-nine-zones-fifteen-digit-ceiling-census/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/champagne-bottle-size-names-magnum-jeroboam-volume-equivalents-census/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -233,10 +233,55 @@
       "erros": []
     },
     {
-      "slug": "graceful-permutations-paths-exact-census-symmetry-endpoints-fifteen",
-      "title": "Graceful permutations of paths: exact census, symmetry orbits and endpoint laws to fifteen vertices",
+      "slug": "gold-karat-fineness-parts-per-thousand-alloy-colour-hardness-census",
+      "title": "Gold karat grades as fineness: a census of parts per thousand, alloy colour and hardness",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/gold-karat-fineness-parts-per-thousand-alloy-colour-hardness-census/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "voxel-destruction-structural-load-support-island-collapse-design",
+      "title": "Voxel destruction through structural load, support islands and readable collapse",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/voxel-destruction-structural-load-support-island-collapse-design/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "adamastor-cape-storms-curse-empire-camoes-lusiads-portuguese",
+      "title": "Adamastor at the Cape of Storms: curse, prophecy and the price of empire in Camões",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/adamastor-cape-storms-curse-empire-camoes-lusiads-portuguese/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "costas-arrays-exact-census-orders-two-ten-symmetry-boundary",
+      "title": "Costas arrays of orders two to ten: exact census, symmetry orbits and boundary bias",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/graceful-permutations-paths-exact-census-symmetry-endpoints-fifteen/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/costas-arrays-exact-census-orders-two-ten-symmetry-boundary/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -248,55 +293,10 @@
       "erros": []
     },
     {
-      "slug": "binary-irreducible-primitive-polynomials-census-weights-trinomials-sixty",
-      "title": "Binary irreducible and primitive polynomials: exact census, weights and trinomial degrees to sixty",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/binary-irreducible-primitive-polynomials-census-weights-trinomials-sixty/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "van-deemter-plate-height-optimum-velocity-particle-size-pressure-ledger",
-      "title": "Van Deemter plate height and optimum velocity: particle size, pressure and the real cost of faster chromatography",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/van-deemter-plate-height-optimum-velocity-particle-size-pressure-ledger/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "critical-micelle-concentration-surfactant-chain-length-salt-krafft-ledger",
-      "title": "Critical micelle concentration of surfactants: chain length, salt, Krafft temperature and measurement method",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/critical-micelle-concentration-surfactant-chain-length-salt-krafft-ledger/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "andean-rain-shadow-orographic-lifting-moisture-depletion-leeward-descent",
-      "title": "Andean rain shadow formation through orographic lifting, moisture depletion and leeward descent",
+      "slug": "noise-barrier-height-receiver-distance-fresnel-insertion-loss-geography",
+      "title": "Noise barrier height and receiver distance: Fresnel number, frequency and the geography of quiet",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/andean-rain-shadow-orographic-lifting-moisture-depletion-leeward-descent/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/noise-barrier-height-receiver-distance-fresnel-insertion-loss-geography/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,10 +308,10 @@
       "erros": []
     },
     {
-      "slug": "no-brasil-em-portugal-definite-article-toponyms-contraction-portuguese",
-      "title": "No Brasil, em Portugal: the definite article with toponyms and the contraction cascade in Portuguese",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/no-brasil-em-portugal-definite-article-toponyms-contraction-portuguese/",
+      "slug": "road-deicing-salt-spread-rate-meltwater-chloride-stream-dilution-geography",
+      "title": "Road deicing salt, meltwater volume and stream dilution: when spread rate becomes a chloride pulse",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/road-deicing-salt-spread-rate-meltwater-chloride-stream-dilution-geography/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,10 +323,10 @@
       "erros": []
     },
     {
-      "slug": "lavei-as-maos-definite-article-body-parts-inalienable-possession-portuguese",
-      "title": "Lavei as mãos, quebrei o braço: the definite article, body parts and inalienable possession in Portuguese",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/lavei-as-maos-definite-article-body-parts-inalienable-possession-portuguese/",
+      "slug": "birch-pollen-trap-height-rooftop-ground-distance-exposure-geography",
+      "title": "Birch pollen at rooftop and ground level: trap height, tree distance and everyday exposure",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/birch-pollen-trap-height-rooftop-ground-distance-exposure-geography/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,55 +338,55 @@
       "erros": []
     },
     {
-      "slug": "neutron-lifetime-bottle-beam-discrepancy-ultracold-storage-proton-counting",
-      "title": "Neutron lifetime bottle and beam discrepancy from ultracold storage and proton counting",
+      "slug": "edta-conditional-formation-constant-ph-window-calcium-titration",
+      "title": "EDTA conditional formation constants and the pH window for calcium titration",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/edta-conditional-formation-constant-ph-window-calcium-titration/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "kjeldahl-nitrogen-titre-conversion-factor-protein-inference-ledger",
+      "title": "Kjeldahl nitrogen titration and the conversion factor problem in protein estimation",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/kjeldahl-nitrogen-titre-conversion-factor-protein-inference-ledger/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "stonehenge-bluestones-sarsens-feasting-burial-solstice-landscape-3000-2500-bce",
+      "title": "Gathering in stone: quarries, feasts, ancestors and solstices at Stonehenge",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/stonehenge-bluestones-sarsens-feasting-burial-solstice-landscape-3000-2500-bce/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "kapitza-thermal-boundary-resistance-acoustic-mismatch-debye-temperature-jump",
+      "title": "Kapitza thermal boundary resistance: acoustic mismatch, Debye scaling and temperature jump",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/neutron-lifetime-bottle-beam-discrepancy-ultracold-storage-proton-counting/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "strassen-recursion-depth-leaf-size-addition-cost-crossover",
-      "title": "Strassen recursion depth and leaf size: addition cost and the practical crossover",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/strassen-recursion-depth-leaf-size-addition-cost-crossover/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "nudging-libertarian-paternalism-autonomy-manipulation-transparency-philosophy",
-      "title": "Nudging and libertarian paternalism: autonomy, manipulation and transparency in choice architecture",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/nudging-libertarian-paternalism-autonomy-manipulation-transparency-philosophy/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "meaningful-work-pointless-jobs-dignity-social-contribution-philosophy",
-      "title": "Meaningful work and pointless jobs: dignity, autonomy and social contribution",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/meaningful-work-pointless-jobs-dignity-social-contribution-philosophy/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/kapitza-thermal-boundary-resistance-acoustic-mismatch-debye-temperature-jump/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
