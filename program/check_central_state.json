@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 27188,
+  "catalog_total": 27205,
   "checked_total": 24472,
-  "failed": 16626,
-  "passed": 7846,
-  "remaining_never_checked": 2716,
-  "updated_at": "2026-12-31T07:31:46Z"
+  "failed": 16601,
+  "passed": 7871,
+  "remaining_never_checked": 2733,
+  "updated_at": "2026-12-31T08:26:52Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -8670,15 +8670,12 @@
   },
   "agnes-grey-and-governess-lessons-in-houses-that-ignore-her-in-anne-bronte": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/agnes-grey-and-governess-lessons-in-houses-that-ignore-her-in-anne-bronte/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T08:26:52Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/agnes-grey-and-governess-lessons-in-houses-that-ignore-her-in-anne-bronte/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/agnes-grey-and-governess-lessons-in-houses-that-ignore-her-in-anne-bronte/"
-   ],
+   "errors": [],
    "fingerprint": "06db18cc644cb8f8",
    "published_at": "2026-12-23T12:32:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Agnes Grey and governess lessons in houses that ignore her in Anne Bronte"
   },
   "agora-discourse-structuring-lectures-portuguese": {
@@ -11450,15 +11447,12 @@
   },
   "alkylation-of-isobutane-with-butene-over-sulfuric-acid-in-alkylation-units": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/alkylation-of-isobutane-with-butene-over-sulfuric-acid-in-alkylation-units/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T08:26:52Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/alkylation-of-isobutane-with-butene-over-sulfuric-acid-in-alkylation-units/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/alkylation-of-isobutane-with-butene-over-sulfuric-acid-in-alkylation-units/"
-   ],
+   "errors": [],
    "fingerprint": "fb37fc8cc2bb35e6",
    "published_at": "2026-12-23T12:34:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Alkylation of isobutane with butene over sulfuric acid in alkylation units"
   },
   "all-are-welcome-school-diversity-penfold": {
@@ -39101,15 +39095,12 @@
   },
   "book-club-discussion-guides-english-questions-spoilers-reading-groups": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/book-club-discussion-guides-english-questions-spoilers-reading-groups/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T08:26:52Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/book-club-discussion-guides-english-questions-spoilers-reading-groups/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/book-club-discussion-guides-english-questions-spoilers-reading-groups/"
-   ],
+   "errors": [],
    "fingerprint": "7af2c443fc344ad6",
    "published_at": "2026-12-23T12:33:33Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Book Club Discussion Guides in English: Questions, Spoilers and the Social Life of Reading"
   },
   "book-club-epistolary-novel-letters-shared-reading-review": {
@@ -41558,15 +41549,12 @@
   },
   "brand-slogan-wordplay-english-puns-memory-trademark-risk": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/brand-slogan-wordplay-english-puns-memory-trademark-risk/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T08:26:52Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/brand-slogan-wordplay-english-puns-memory-trademark-risk/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/brand-slogan-wordplay-english-puns-memory-trademark-risk/"
-   ],
+   "errors": [],
    "fingerprint": "ef03b2a68f5015b3",
    "published_at": "2026-12-23T12:33:23Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Brand Slogan Wordplay in English: Puns, Memory and the Risk Inside a Catchphrase"
   },
   "brandao-dialogues-greatness-sugar-economy": {
@@ -71260,15 +71248,12 @@
   },
   "constraint-propagation-for-crossword-grid-filling-with-themed-word-lists-from-editors": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/constraint-propagation-for-crossword-grid-filling-with-themed-word-lists-from-editors/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T08:26:52Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/constraint-propagation-for-crossword-grid-filling-with-themed-word-lists-from-editors/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/constraint-propagation-for-crossword-grid-filling-with-themed-word-lists-from-editors/"
-   ],
+   "errors": [],
    "fingerprint": "2d59570ef1680806",
    "published_at": "2026-12-23T12:33:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Constraint propagation for crossword grid packing with themed word lists from editors"
   },
   "constraint-writing-oulipo-classroom-invention-rules": {
@@ -76348,15 +76333,12 @@
   },
   "creator-apology-statements-english-accountability-audiences-repair": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/creator-apology-statements-english-accountability-audiences-repair/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T08:26:52Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/creator-apology-statements-english-accountability-audiences-repair/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/creator-apology-statements-english-accountability-audiences-repair/"
-   ],
+   "errors": [],
    "fingerprint": "16d8d63f90e15214",
    "published_at": "2026-12-23T12:33:43Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Creator Apology Statements in English: Accountability, Audiences and Repair After Public Harm"
   },
   "creator-codes-checkout-influencer-commissions-affiliate-game-storefronts": {
@@ -86104,15 +86086,12 @@
   },
   "dictation-tests-english-spelling-punctuation-listening-school-learners": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/dictation-tests-english-spelling-punctuation-listening-school-learners/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T08:26:52Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/dictation-tests-english-spelling-punctuation-listening-school-learners/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/dictation-tests-english-spelling-punctuation-listening-school-learners/"
-   ],
+   "errors": [],
    "fingerprint": "e34a6aaecff4c8b5",
    "published_at": "2026-12-23T12:34:15Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Dictation Tests in English Classes: Spelling, Punctuation and Listening Checks for School Learners"
   },
   "dictation-with-punctuation-decisions-listening-portuguese": {
@@ -89351,15 +89330,12 @@
   },
   "domain-decomposition-schwarz-iterations-and-overlap-width-in-convergence-rates": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/domain-decomposition-schwarz-iterations-and-overlap-width-in-convergence-rates/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T08:26:52Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/domain-decomposition-schwarz-iterations-and-overlap-width-in-convergence-rates/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/domain-decomposition-schwarz-iterations-and-overlap-width-in-convergence-rates/"
-   ],
+   "errors": [],
    "fingerprint": "8473fbb11adf28aa",
    "published_at": "2026-12-23T12:35:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Domain decomposition Schwarz iterations and overlap width in convergence rates"
   },
   "domain-wall-creep-exponent-in-cobalt-platinum-multilayer-magnets": {
@@ -101842,15 +101818,12 @@
   },
   "episode-recap-narration-english-previously-memory-serial-television": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/episode-recap-narration-english-previously-memory-serial-television/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T08:26:52Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/episode-recap-narration-english-previously-memory-serial-television/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/episode-recap-narration-english-previously-memory-serial-television/"
-   ],
+   "errors": [],
    "fingerprint": "4dd7ebe9954e0800",
    "published_at": "2026-12-23T12:34:05Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Episode Recap Narration in English: Previously On, Memory and Serial Television Storytelling"
   },
   "episodic-self-strawson-anti-narrative": {
@@ -104897,15 +104870,12 @@
   },
   "exam-command-words-english-analyse-evaluate-compare-answer-planning": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/exam-command-words-english-analyse-evaluate-compare-answer-planning/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T08:26:52Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/exam-command-words-english-analyse-evaluate-compare-answer-planning/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/exam-command-words-english-analyse-evaluate-compare-answer-planning/"
-   ],
+   "errors": [],
    "fingerprint": "6620aff05f1e9978",
    "published_at": "2026-12-23T12:35:18Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Exam Command Words in English: Analyse, Evaluate and Compare in Timed Answer Planning"
   },
   "exam-grade-appeals-and-families-who-can-pay-for-advice": {
@@ -124919,15 +124889,12 @@
   },
   "godunov-riemann-solvers-and-entropy-conditions-for-conservation-laws": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/godunov-riemann-solvers-and-entropy-conditions-for-conservation-laws/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T08:26:52Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/godunov-riemann-solvers-and-entropy-conditions-for-conservation-laws/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/godunov-riemann-solvers-and-entropy-conditions-for-conservation-laws/"
-   ],
+   "errors": [],
    "fingerprint": "f6cc5c97c67bd21e",
    "published_at": "2026-12-23T12:31:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Godunov Riemann solvers and entropy conditions for conservation laws"
   },
   "godwin-political-justice-anarchism-utility": {
@@ -142547,15 +142514,12 @@
   },
   "implicatura-and-the-meaning-suggested-over-a-cooling-coffee": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/implicatura-and-the-meaning-suggested-over-a-cooling-coffee/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T08:26:52Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/implicatura-and-the-meaning-suggested-over-a-cooling-coffee/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/implicatura-and-the-meaning-suggested-over-a-cooling-coffee/"
-   ],
+   "errors": [],
    "fingerprint": "d9112677a240a475",
    "published_at": "2026-12-23T12:33:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Implicatura and the meaning suggested over a cooling coffee"
   },
   "implicature-conversational-maxims-and-pragmatic-inference": {
@@ -163195,15 +163159,12 @@
   },
   "lord-jim-and-a-jump-from-the-patna-judged-in-harbour-courts-in-conrad": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/lord-jim-and-a-jump-from-the-patna-judged-in-harbour-courts-in-conrad/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T08:26:52Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/lord-jim-and-a-jump-from-the-patna-judged-in-harbour-courts-in-conrad/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/lord-jim-and-a-jump-from-the-patna-judged-in-harbour-courts-in-conrad/"
-   ],
+   "errors": [],
    "fingerprint": "4278531acfa48228",
    "published_at": "2026-12-23T12:33:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Lord Jim and a jump from the Patna judged in harbour courts in Conrad"
   },
   "lorde-erotic-anger-poetry-illumination": {
@@ -195248,15 +195209,12 @@
   },
   "pantanal-flood-pulse-and-cattle-refuge-mounds-near-pocone": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/pantanal-flood-pulse-and-cattle-refuge-mounds-near-pocone/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T08:26:52Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/pantanal-flood-pulse-and-cattle-refuge-mounds-near-pocone/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/pantanal-flood-pulse-and-cattle-refuge-mounds-near-pocone/"
-   ],
+   "errors": [],
    "fingerprint": "4bdbcaa9e007186c",
    "published_at": "2026-12-23T12:35:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Pantanal flood pulse and cattle refuge mounds near Pocone"
   },
   "pantanal-wetland-fire-drought-cycles": {
@@ -207669,15 +207627,12 @@
   },
   "polymerization-of-styrene-by-atom-transfer-radical-methods-with-copper-bromide-ligands": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/polymerization-of-styrene-by-atom-transfer-radical-methods-with-copper-bromide-ligands/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T08:26:52Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/polymerization-of-styrene-by-atom-transfer-radical-methods-with-copper-bromide-ligands/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/polymerization-of-styrene-by-atom-transfer-radical-methods-with-copper-bromide-ligands/"
-   ],
+   "errors": [],
    "fingerprint": "f635dbe16c744a71",
    "published_at": "2026-12-23T12:35:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Polymerization of styrene by atom transfer radical methods with copper bromide ligands"
   },
   "polynesian-tree-snail-partula-taeniata-live-birth-and": {
@@ -208111,15 +208066,12 @@
   },
   "pop-song-chorus-repetition-english-hooks-memory-singalong": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/pop-song-chorus-repetition-english-hooks-memory-singalong/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T08:26:52Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/pop-song-chorus-repetition-english-hooks-memory-singalong/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/pop-song-chorus-repetition-english-hooks-memory-singalong/"
-   ],
+   "errors": [],
    "fingerprint": "4013b354c33d5688",
    "published_at": "2026-12-23T12:32:51Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Pop Song Chorus Repetition in English: Hooks, Memory and the Singalong Crowd"
   },
   "popcorn-kernels-popping-pericarp-steam-pressure-starch-foam": {
@@ -210466,15 +210418,12 @@
   },
   "preconditioned-conjugate-gradients-and-clustering-of-spectra-in-elliptic-solvers": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/preconditioned-conjugate-gradients-and-clustering-of-spectra-in-elliptic-solvers/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T08:26:52Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/preconditioned-conjugate-gradients-and-clustering-of-spectra-in-elliptic-solvers/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/preconditioned-conjugate-gradients-and-clustering-of-spectra-in-elliptic-solvers/"
-   ],
+   "errors": [],
    "fingerprint": "e111df15dac304e7",
    "published_at": "2026-12-23T12:34:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Preconditioned conjugate gradients and clustering of spectra in elliptic solvers"
   },
   "preconditioning-choices-for-ill-conditioned-systems-from-discretized-elliptic-equations": {
@@ -224958,15 +224907,12 @@
   },
   "resenha-and-the-review-that-weighs-a-book-for-new-readers": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/resenha-and-the-review-that-weighs-a-book-for-new-readers/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T08:26:52Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/resenha-and-the-review-that-weighs-a-book-for-new-readers/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/resenha-and-the-review-that-weighs-a-book-for-new-readers/"
-   ],
+   "errors": [],
    "fingerprint": "4f972cc668f3e101",
    "published_at": "2026-12-23T12:33:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Resenha and the review that weighs a book for new readers"
   },
   "reservoir-13-thirteen-years-of-seasons-around-a-missing-girl": {
@@ -239627,15 +239573,12 @@
   },
   "second-order-wave-schemes-and-dispersive-phase-lag-in-propagation-tests": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/second-order-wave-schemes-and-dispersive-phase-lag-in-propagation-tests/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T08:26:52Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/second-order-wave-schemes-and-dispersive-phase-lag-in-propagation-tests/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/second-order-wave-schemes-and-dispersive-phase-lag-in-propagation-tests/"
-   ],
+   "errors": [],
    "fingerprint": "b09ff47c93577d0b",
    "published_at": "2026-12-23T12:32:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Second order wave schemes and dispersive phase lag in propagation tests"
   },
   "second-person-address-in-english-user-guides-and-the-reader-built-by-each-command": {
@@ -240796,15 +240739,12 @@
   },
   "selective-catalytic-reduction-of-nitrogen-oxides-with-ammonia-over-vanadia-titania": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/selective-catalytic-reduction-of-nitrogen-oxides-with-ammonia-over-vanadia-titania/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T08:26:52Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/selective-catalytic-reduction-of-nitrogen-oxides-with-ammonia-over-vanadia-titania/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/selective-catalytic-reduction-of-nitrogen-oxides-with-ammonia-over-vanadia-titania/"
-   ],
+   "errors": [],
    "fingerprint": "a9d1ec48afaf98c8",
    "published_at": "2026-12-23T12:31:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Selective catalytic reduction of nitrogen oxides with ammonia over vanadia titania"
   },
   "selective-statistics-criminal-majority-school-debate-philosophy-review": {
@@ -241229,15 +241169,12 @@
   },
   "seminar-discussion-english-turn-taking-interruption-yielding-university": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/seminar-discussion-english-turn-taking-interruption-yielding-university/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T08:26:52Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/seminar-discussion-english-turn-taking-interruption-yielding-university/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/seminar-discussion-english-turn-taking-interruption-yielding-university/"
-   ],
+   "errors": [],
    "fingerprint": "09f025a05d25a488",
    "published_at": "2026-12-23T12:34:45Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Seminar Discussion in English: Turn-Taking, Polite Interruption and Yielding the Floor at University"
   },
   "semisynthetic-artemisinin-artemisinic-acid-singlet-oxygen-yield-fermentation-ledger": {
@@ -258079,15 +258016,12 @@
   },
   "streaming-subtitle-condensation-english-timing-reading-speed-drama": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/streaming-subtitle-condensation-english-timing-reading-speed-drama/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T08:26:52Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/streaming-subtitle-condensation-english-timing-reading-speed-drama/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/streaming-subtitle-condensation-english-timing-reading-speed-drama/"
-   ],
+   "errors": [],
    "fingerprint": "dbcade5b73d8bc7f",
    "published_at": "2026-12-23T12:32:40Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Streaming Subtitle Condensation in English: Timing, Reading Speed and Dramatic Voice"
   },
   "streaming-synopses-and-the-art-of-not-telling-the-ending": {
@@ -266199,15 +266133,12 @@
   },
   "tenants-association-members-repairing-a-shared-laundry-room": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/tenants-association-members-repairing-a-shared-laundry-room/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T08:26:52Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/tenants-association-members-repairing-a-shared-laundry-room/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/tenants-association-members-repairing-a-shared-laundry-room/"
-   ],
+   "errors": [],
    "fingerprint": "2c1b801e377ed1e6",
    "published_at": "2026-12-23T12:32:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Tenants association members repairing a shared laundry room"
   },
   "tenants-in-a-subdivided-house-share-one-washing-machine-through-a-chalk-rota": {
@@ -268125,15 +268056,12 @@
   },
   "the-good-soldier-and-a-narrator-retelling-betrayals-in-spa-hotels-in-madox-ford": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/the-good-soldier-and-a-narrator-retelling-betrayals-in-spa-hotels-in-madox-ford/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T08:26:52Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/the-good-soldier-and-a-narrator-retelling-betrayals-in-spa-hotels-in-madox-ford/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/the-good-soldier-and-a-narrator-retelling-betrayals-in-spa-hotels-in-madox-ford/"
-   ],
+   "errors": [],
    "fingerprint": "9834d5cf189ae9e4",
    "published_at": "2026-12-23T12:35:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Good Soldier and a narrator retelling betrayals in spa hotels in Madox Ford"
   },
   "the-great-gatsby-green-light-wealth-and-longing-in-f-scott-fitzgerald": {
@@ -270380,15 +270308,12 @@
   },
   "three-way-catalyst-oxygen-storage-in-ceria-zirconia-washcoats-during-lean-rich-cycling": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/three-way-catalyst-oxygen-storage-in-ceria-zirconia-washcoats-during-lean-rich-cycling/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T08:26:52Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/three-way-catalyst-oxygen-storage-in-ceria-zirconia-washcoats-during-lean-rich-cycling/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/three-way-catalyst-oxygen-storage-in-ceria-zirconia-washcoats-during-lean-rich-cycling/"
-   ],
+   "errors": [],
    "fingerprint": "caa4585514fe554c",
    "published_at": "2026-12-23T12:32:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Three way catalyst oxygen storage in ceria zirconia washcoats during lean rich cycling"
   },
   "three-way-spatial-reference-speaker-hearer-review": {

@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-31 04:31:46 -03",
+  "gerado_em": "2026-12-31 05:26:52 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 27188,
+    "catalogo_total": 27205,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,19 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 19354
+    "restantes": 19346
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 19354",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 19346",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "cellulose-acetate-membrane-casting-from-acetone-dopes-for-reverse-osmosis-desalination",
-      "title": "Cellulose acetate membrane casting from acetone dopes for reverse osmosis desalination",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/cellulose-acetate-membrane-casting-from-acetone-dopes-for-reverse-osmosis-desalination/",
+      "slug": "exam-command-words-english-analyse-evaluate-compare-answer-planning",
+      "title": "Exam Command Words in English: Analyse, Evaluate and Compare in Timed Answer Planning",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/exam-command-words-english-analyse-evaluate-compare-answer-planning/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -38,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "boundary-integral-layer-potentials-and-jump-relations-across-smooth-curves",
-      "title": "Boundary integral layer potentials and jump relations across smooth curves",
+      "slug": "domain-decomposition-schwarz-iterations-and-overlap-width-in-convergence-rates",
+      "title": "Domain decomposition Schwarz iterations and overlap width in convergence rates",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/boundary-integral-layer-potentials-and-jump-relations-across-smooth-curves/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/domain-decomposition-schwarz-iterations-and-overlap-width-in-convergence-rates/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -53,10 +53,40 @@
       "erros": []
     },
     {
-      "slug": "for-whom-the-bell-tolls-and-a-bridge-wired-above-a-gorge-in-hemingway",
-      "title": "For Whom the Bell Tolls and a bridge wired above a gorge in Hemingway",
+      "slug": "polymerization-of-styrene-by-atom-transfer-radical-methods-with-copper-bromide-ligands",
+      "title": "Polymerization of styrene by atom transfer radical methods with copper bromide ligands",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/polymerization-of-styrene-by-atom-transfer-radical-methods-with-copper-bromide-ligands/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "pantanal-flood-pulse-and-cattle-refuge-mounds-near-pocone",
+      "title": "Pantanal flood pulse and cattle refuge mounds near Pocone",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/pantanal-flood-pulse-and-cattle-refuge-mounds-near-pocone/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "the-good-soldier-and-a-narrator-retelling-betrayals-in-spa-hotels-in-madox-ford",
+      "title": "The Good Soldier and a narrator retelling betrayals in spa hotels in Madox Ford",
       "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/for-whom-the-bell-tolls-and-a-bridge-wired-above-a-gorge-in-hemingway/",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/the-good-soldier-and-a-narrator-retelling-betrayals-in-spa-hotels-in-madox-ford/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -68,10 +98,175 @@
       "erros": []
     },
     {
-      "slug": "homomorphic-tallying-for-union-branch-elections-counted-on-borrowed-laptops",
-      "title": "Homomorphic tallying for union branch elections counted on borrowed laptops",
+      "slug": "seminar-discussion-english-turn-taking-interruption-yielding-university",
+      "title": "Seminar Discussion in English: Turn-Taking, Polite Interruption and Yielding the Floor at University",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/seminar-discussion-english-turn-taking-interruption-yielding-university/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "dictation-tests-english-spelling-punctuation-listening-school-learners",
+      "title": "Dictation Tests in English Classes: Spelling, Punctuation and Listening Checks for School Learners",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/dictation-tests-english-spelling-punctuation-listening-school-learners/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "episode-recap-narration-english-previously-memory-serial-television",
+      "title": "Episode Recap Narration in English: Previously On, Memory and Serial Television Storytelling",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/episode-recap-narration-english-previously-memory-serial-television/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "preconditioned-conjugate-gradients-and-clustering-of-spectra-in-elliptic-solvers",
+      "title": "Preconditioned conjugate gradients and clustering of spectra in elliptic solvers",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/preconditioned-conjugate-gradients-and-clustering-of-spectra-in-elliptic-solvers/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "alkylation-of-isobutane-with-butene-over-sulfuric-acid-in-alkylation-units",
+      "title": "Alkylation of isobutane with butene over sulfuric acid in alkylation units",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/alkylation-of-isobutane-with-butene-over-sulfuric-acid-in-alkylation-units/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "creator-apology-statements-english-accountability-audiences-repair",
+      "title": "Creator Apology Statements in English: Accountability, Audiences and Repair After Public Harm",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/creator-apology-statements-english-accountability-audiences-repair/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "book-club-discussion-guides-english-questions-spoilers-reading-groups",
+      "title": "Book Club Discussion Guides in English: Questions, Spoilers and the Social Life of Reading",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/book-club-discussion-guides-english-questions-spoilers-reading-groups/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "brand-slogan-wordplay-english-puns-memory-trademark-risk",
+      "title": "Brand Slogan Wordplay in English: Puns, Memory and the Risk Inside a Catchphrase",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/brand-slogan-wordplay-english-puns-memory-trademark-risk/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "resenha-and-the-review-that-weighs-a-book-for-new-readers",
+      "title": "Resenha and the review that weighs a book for new readers",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/resenha-and-the-review-that-weighs-a-book-for-new-readers/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "implicatura-and-the-meaning-suggested-over-a-cooling-coffee",
+      "title": "Implicatura and the meaning suggested over a cooling coffee",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/implicatura-and-the-meaning-suggested-over-a-cooling-coffee/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "lord-jim-and-a-jump-from-the-patna-judged-in-harbour-courts-in-conrad",
+      "title": "Lord Jim and a jump from the Patna judged in harbour courts in Conrad",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/lord-jim-and-a-jump-from-the-patna-judged-in-harbour-courts-in-conrad/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "constraint-propagation-for-crossword-grid-filling-with-themed-word-lists-from-editors",
+      "title": "Constraint propagation for crossword grid packing with themed word lists from editors",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/homomorphic-tallying-for-union-branch-elections-counted-on-borrowed-laptops/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/constraint-propagation-for-crossword-grid-filling-with-themed-word-lists-from-editors/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -83,10 +278,40 @@
       "erros": []
     },
     {
-      "slug": "spectral-element-quadrature-lumping-and-diagonal-mass-matrices-on-tensor-grids",
-      "title": "Spectral element quadrature lumping and diagonal mass matrices on tensor grids",
+      "slug": "pop-song-chorus-repetition-english-hooks-memory-singalong",
+      "title": "Pop Song Chorus Repetition in English: Hooks, Memory and the Singalong Crowd",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/pop-song-chorus-repetition-english-hooks-memory-singalong/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "streaming-subtitle-condensation-english-timing-reading-speed-drama",
+      "title": "Streaming Subtitle Condensation in English: Timing, Reading Speed and Dramatic Voice",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/streaming-subtitle-condensation-english-timing-reading-speed-drama/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "second-order-wave-schemes-and-dispersive-phase-lag-in-propagation-tests",
+      "title": "Second order wave schemes and dispersive phase lag in propagation tests",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/spectral-element-quadrature-lumping-and-diagonal-mass-matrices-on-tensor-grids/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/second-order-wave-schemes-and-dispersive-phase-lag-in-propagation-tests/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -98,10 +323,10 @@
       "erros": []
     },
     {
-      "slug": "metafora-conceitual-and-time-spent-like-money-in-a-market",
-      "title": "Metafora conceitual and time spent like money in a market",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/metafora-conceitual-and-time-spent-like-money-in-a-market/",
+      "slug": "three-way-catalyst-oxygen-storage-in-ceria-zirconia-washcoats-during-lean-rich-cycling",
+      "title": "Three way catalyst oxygen storage in ceria zirconia washcoats during lean rich cycling",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/three-way-catalyst-oxygen-storage-in-ceria-zirconia-washcoats-during-lean-rich-cycling/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -113,25 +338,10 @@
       "erros": []
     },
     {
-      "slug": "tirinha-and-the-comic-strip-that-lands-its-joke-in-three-panels",
-      "title": "Tirinha and the comic strip that lands its joke in three panels",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/tirinha-and-the-comic-strip-that-lands-its-joke-in-three-panels/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "amateur-astronomers-sharing-telescopes-at-a-dark-sky-park",
-      "title": "Amateur astronomers sharing telescopes at a dark sky park",
+      "slug": "tenants-association-members-repairing-a-shared-laundry-room",
+      "title": "Tenants association members repairing a shared laundry room",
       "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/amateur-astronomers-sharing-telescopes-at-a-dark-sky-park/",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/tenants-association-members-repairing-a-shared-laundry-room/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -143,10 +353,10 @@
       "erros": []
     },
     {
-      "slug": "the-sun-also-rises-and-bullring-rituals-watched-through-wine-and-wounds-in-hemingway",
-      "title": "The Sun Also Rises and bullring rituals watched through wine and wounds in Hemingway",
+      "slug": "agnes-grey-and-governess-lessons-in-houses-that-ignore-her-in-anne-bronte",
+      "title": "Agnes Grey and governess lessons in houses that ignore her in Anne Bronte",
       "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/the-sun-also-rises-and-bullring-rituals-watched-through-wine-and-wounds-in-hemingway/",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/agnes-grey-and-governess-lessons-in-houses-that-ignore-her-in-anne-bronte/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -158,25 +368,10 @@
       "erros": []
     },
     {
-      "slug": "infusing-garlic-in-oil-with-acid-safety-precautions",
-      "title": "Infusing garlic in oil with acid safety precautions",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/infusing-garlic-in-oil-with-acid-safety-precautions/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "discontinuous-galerkin-jump-penalties-and-upwind-traces-on-element-edges",
-      "title": "Discontinuous Galerkin jump penalties and upwind traces on element edges",
+      "slug": "godunov-riemann-solvers-and-entropy-conditions-for-conservation-laws",
+      "title": "Godunov Riemann solvers and entropy conditions for conservation laws",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/discontinuous-galerkin-jump-penalties-and-upwind-traces-on-element-edges/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/godunov-riemann-solvers-and-entropy-conditions-for-conservation-laws/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -188,205 +383,10 @@
       "erros": []
     },
     {
-      "slug": "vulcanization-of-natural-rubber-with-sulfur-accelerators-and-zinc-oxide-activators",
-      "title": "Vulcanization of natural rubber with sulfur accelerators and zinc oxide activators",
+      "slug": "selective-catalytic-reduction-of-nitrogen-oxides-with-ammonia-over-vanadia-titania",
+      "title": "Selective catalytic reduction of nitrogen oxides with ammonia over vanadia titania",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/vulcanization-of-natural-rubber-with-sulfur-accelerators-and-zinc-oxide-activators/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "east-of-eden-and-timshel-spoken-over-a-dying-father-in-steinbeck",
-      "title": "East of Eden and timshel spoken over a dying father in Steinbeck",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/east-of-eden-and-timshel-spoken-over-a-dying-father-in-steinbeck/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "mixed-methods-saddle-point-structure-and-inf-sup-stability-conditions",
-      "title": "Mixed methods saddle point structure and inf sup stability conditions",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/mixed-methods-saddle-point-structure-and-inf-sup-stability-conditions/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "emulsion-polymerization-of-methyl-methacrylate-stabilized-by-sodium-dodecyl-sulfate-surfactant",
-      "title": "Emulsion polymerization of methyl methacrylate stabilized by sodium dodecyl sulfate surfactant",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/emulsion-polymerization-of-methyl-methacrylate-stabilized-by-sodium-dodecyl-sulfate-surfactant/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "the-rainbow-and-cathedral-arches-measuring-brangwen-generations-in-lawrence",
-      "title": "The Rainbow and cathedral arches measuring Brangwen generations in Lawrence",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/the-rainbow-and-cathedral-arches-measuring-brangwen-generations-in-lawrence/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "bluetooth-pairing-english-headphones-speakers-failed-connections",
-      "title": "Bluetooth Pairing in English: Headphones, Speakers and Failed Connections",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/bluetooth-pairing-english-headphones-speakers-failed-connections/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "esim-activation-english-qr-codes-carrier-switching-travel-data",
-      "title": "eSIM Activation in English: QR Codes, Carrier Switching and Travel Data",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/esim-activation-english-qr-codes-carrier-switching-travel-data/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "hat-basis-assembly-and-element-matrices-on-triangular-meshes",
-      "title": "Hat basis assembly and element matrices on triangular meshes",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/hat-basis-assembly-and-element-matrices-on-triangular-meshes/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "eufemismo-and-the-softened-word-at-a-hospital-door",
-      "title": "Eufemismo and the softened word at a hospital door",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/eufemismo-and-the-softened-word-at-a-hospital-door/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "manchete-and-the-headline-shouting-from-the-newsstand-at-dawn",
-      "title": "Manchete and the headline shouting from the newsstand at dawn",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/manchete-and-the-headline-shouting-from-the-newsstand-at-dawn/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "ring-opening-polymerization-of-lactide-with-tin-octoate-toward-polylactic-acid-chains",
-      "title": "Ring opening polymerization of lactide with tin octoate toward polylactic acid chains",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/ring-opening-polymerization-of-lactide-with-tin-octoate-toward-polylactic-acid-chains/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "women-in-love-and-wrestling-beside-a-library-hearth-in-lawrence",
-      "title": "Women in Love and wrestling beside a library hearth in Lawrence",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/women-in-love-and-wrestling-beside-a-library-hearth-in-lawrence/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "edging-lawn-borders-with-a-half-moon-iron-tool",
-      "title": "Edging lawn borders with a half moon iron tool",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/edging-lawn-borders-with-a-half-moon-iron-tool/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "lecture-signposting-english-first-however-finally-listening-notes",
-      "title": "Lecture Signposting in English: First, However and Finally as Listening Cues for Student Notes",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/lecture-signposting-english-first-however-finally-listening-notes/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/selective-catalytic-reduction-of-nitrogen-oxides-with-ammonia-over-vanadia-titania/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
