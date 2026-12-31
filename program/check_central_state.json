@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 27353,
+  "catalog_total": 27357,
   "checked_total": 27257,
-  "failed": 25796,
-  "passed": 1461,
-  "remaining_never_checked": 96,
-  "updated_at": "2026-12-31T17:49:15Z"
+  "failed": 25771,
+  "passed": 1486,
+  "remaining_never_checked": 100,
+  "updated_at": "2026-12-31T18:05:53Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -12925,15 +12925,12 @@
   },
   "alkali-activated-fly-ash-geopolymer-silicon-aluminium-sodium-activator-ledger": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/alkali-activated-fly-ash-geopolymer-silicon-aluminium-sodium-activator-ledger/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T18:05:53Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/alkali-activated-fly-ash-geopolymer-silicon-aluminium-sodium-activator-ledger/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/alkali-activated-fly-ash-geopolymer-silicon-aluminium-sodium-activator-ledger/"
-   ],
+   "errors": [],
    "fingerprint": "ca27c05dbfb72363",
    "published_at": "2026-12-26T22:19:04Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Alkali-activated fly ash geopolymer: silicon, aluminium, sodium and activator modulus ledger"
   },
   "alkali-silica-reaction-gel-expansion-in-dam-concrete-aggregates": {
@@ -45913,15 +45910,12 @@
   },
   "boston-tea-party-1773-east-india-company-taxation-representation": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/boston-tea-party-1773-east-india-company-taxation-representation/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T18:05:53Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/boston-tea-party-1773-east-india-company-taxation-representation/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/boston-tea-party-1773-east-india-company-taxation-representation/"
-   ],
+   "errors": [],
    "fingerprint": "08a4ab4bd5b641f0",
    "published_at": "2026-12-26T22:22:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Boston Tea Party of 1773: East India Company Tea, Taxation and Representation in the Atlantic Empire"
   },
   "bot-challenge-escalation-for-stadium-booking-queues-during-seasonal-rushes": {
@@ -50698,15 +50692,12 @@
   },
   "burst-trie-threshold-container-scan-node-count-sorted-dictionary": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/burst-trie-threshold-container-scan-node-count-sorted-dictionary/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T18:05:53Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/burst-trie-threshold-container-scan-node-count-sorted-dictionary/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/burst-trie-threshold-container-scan-node-count-sorted-dictionary/"
-   ],
+   "errors": [],
    "fingerprint": "0fe3ea1ab6be409f",
    "published_at": "2026-12-26T22:22:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The threshold that sorted insertion ignores: burst trie containers, node counts and scan cost"
   },
   "burying-a-sealed-box-for-strangers-a-century-from-now": {
@@ -61732,15 +61723,12 @@
   },
   "ceramic-membrane-oily-water-separation-flux-resistance-rejection-area-ledger": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/ceramic-membrane-oily-water-separation-flux-resistance-rejection-area-ledger/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T18:05:53Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/ceramic-membrane-oily-water-separation-flux-resistance-rejection-area-ledger/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/ceramic-membrane-oily-water-separation-flux-resistance-rejection-area-ledger/"
-   ],
+   "errors": [],
    "fingerprint": "1c087029c56693cb",
    "published_at": "2026-12-26T22:19:04Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Ceramic membrane separation of oily water: flux, resistance, rejection and membrane area ledger"
   },
   "ceramic-mug-glaze-pinhole-sampling-on-a-pottery-production-shelf": {
@@ -81022,15 +81010,12 @@
   },
   "constructed-wetland-depth-residence-time-nitrogen-removal-geography": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/constructed-wetland-depth-residence-time-nitrogen-removal-geography/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T18:05:53Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/constructed-wetland-depth-residence-time-nitrogen-removal-geography/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/constructed-wetland-depth-residence-time-nitrogen-removal-geography/"
-   ],
+   "errors": [],
    "fingerprint": "734458ea5ff56e28",
    "published_at": "2026-12-26T22:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "How deep should the wetland be: depth, residence time and nitrogen removal"
   },
   "construction-crane-steel-beams": {
@@ -94960,15 +94945,12 @@
   },
   "delta-debugging-ddmin-test-count-failure-subset-size-input-length": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/delta-debugging-ddmin-test-count-failure-subset-size-input-length/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T18:05:53Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/delta-debugging-ddmin-test-count-failure-subset-size-input-length/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/delta-debugging-ddmin-test-count-failure-subset-size-input-length/"
-   ],
+   "errors": [],
    "fingerprint": "836ca92a5c43d4e6",
    "published_at": "2026-12-26T22:23:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The size of the cause, not the size of the input: ddmin test counts as the failure subset grows"
   },
   "delta-distributary-abandonment-and-marsh-creation-in-the-atchafalaya-basin": {
@@ -96832,15 +96814,12 @@
   },
   "desmodus-rotundus-vampire-bat-blood-sharing-reciprocity-grooming-bonds": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/desmodus-rotundus-vampire-bat-blood-sharing-reciprocity-grooming-bonds/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T18:05:53Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/desmodus-rotundus-vampire-bat-blood-sharing-reciprocity-grooming-bonds/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/desmodus-rotundus-vampire-bat-blood-sharing-reciprocity-grooming-bonds/"
-   ],
+   "errors": [],
    "fingerprint": "0310c4ce2e7e5ab2",
    "published_at": "2026-12-26T22:13:29Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Insurance in blood: Desmodus rotundus food sharing, grooming bonds and reciprocity"
   },
   "desmoglein-plakoglobin-desmosomes-keratin-skin-shear": {
@@ -102224,15 +102203,12 @@
   },
   "domineering-rectangles-outcome-classes-square-boards-census": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/domineering-rectangles-outcome-classes-square-boards-census/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T18:05:53Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/domineering-rectangles-outcome-classes-square-boards-census/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/domineering-rectangles-outcome-classes-square-boards-census/"
-   ],
+   "errors": [],
    "fingerprint": "61aa44c0e4517acd",
    "published_at": "2026-12-26T22:13:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Domineering on rectangles: outcome classes, the second-player five-by-five board and aspect ratio as a balance dial"
   },
   "domingos-olimpio-luzia-homem-drought-labour": {
@@ -114771,15 +114747,12 @@
   },
   "english-scrabble-tile-distribution-points-vowels-blank-census": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/english-scrabble-tile-distribution-points-vowels-blank-census/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T18:05:53Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/english-scrabble-tile-distribution-points-vowels-blank-census/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/english-scrabble-tile-distribution-points-vowels-blank-census/"
-   ],
+   "errors": [],
    "fingerprint": "1862106dba4cd2b4",
    "published_at": "2026-12-26T22:21:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "One hundred tiles, one hundred eighty-seven points: the English Scrabble tile census"
   },
   "english-second-conditional-hypothetical-community-project-proposals": {
@@ -118096,15 +118069,12 @@
   },
   "esse-livro-eu-ja-li-left-dislocation-topic-brazilian-portuguese": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/esse-livro-eu-ja-li-left-dislocation-topic-brazilian-portuguese/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T18:05:53Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/esse-livro-eu-ja-li-left-dislocation-topic-brazilian-portuguese/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/esse-livro-eu-ja-li-left-dislocation-topic-brazilian-portuguese/"
-   ],
+   "errors": [],
    "fingerprint": "505264f1d640297a",
    "published_at": "2026-12-26T22:14:45Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Esse livro, eu já li: left dislocation, topic and resumption in Portuguese"
   },
   "essen-in-october-board-game-trade-fairs-publisher-hall-economics": {
@@ -126623,15 +126593,12 @@
   },
   "fibonacci-nim-doubling-quota-zeckendorf-cold-states-census": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/fibonacci-nim-doubling-quota-zeckendorf-cold-states-census/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T18:05:53Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/fibonacci-nim-doubling-quota-zeckendorf-cold-states-census/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/fibonacci-nim-doubling-quota-zeckendorf-cold-states-census/"
-   ],
+   "errors": [],
    "fingerprint": "bc35dcde8fbb6318",
    "published_at": "2026-12-26T22:13:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Fibonacci Nim and the doubling quota: Zeckendorf cold states, scarce winning takes and long optimal games"
   },
   "fibre-bragg-grating-strain-sensing-wavelength-shift-and-temperature-cross-sensitivity": {
@@ -150982,15 +150949,12 @@
   },
   "haber-bosch-ammonia-synthesis-hydrogen-nitrogen-recycle-compression-ledger": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/haber-bosch-ammonia-synthesis-hydrogen-nitrogen-recycle-compression-ledger/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T18:05:53Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/haber-bosch-ammonia-synthesis-hydrogen-nitrogen-recycle-compression-ledger/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/haber-bosch-ammonia-synthesis-hydrogen-nitrogen-recycle-compression-ledger/"
-   ],
+   "errors": [],
    "fingerprint": "edf35de5eebaaf95",
    "published_at": "2026-12-26T22:19:04Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Haber-Bosch synthesis loop: hydrogen, nitrogen, recycle and compression ledger per tonne of ammonia"
   },
   "haber-process-history-ethics-food": {
@@ -153923,15 +153887,12 @@
   },
   "hastings-1066-harold-godwinson-william-normandy-shield-wall": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/hastings-1066-harold-godwinson-william-normandy-shield-wall/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T18:05:53Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/hastings-1066-harold-godwinson-william-normandy-shield-wall/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/hastings-1066-harold-godwinson-william-normandy-shield-wall/"
-   ],
+   "errors": [],
    "fingerprint": "2324f831390a375c",
    "published_at": "2026-12-26T22:21:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Battle of Hastings in 1066: Harold Godwinson, William of Normandy and the Broken Shield Wall"
   },
   "hat-basis-assembly-and-element-matrices-on-triangular-meshes": {
@@ -164150,15 +164111,12 @@
   },
   "hypocrisy-standing-to-blame-exemption-repair-philosophy": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/hypocrisy-standing-to-blame-exemption-repair-philosophy/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T18:05:53Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/hypocrisy-standing-to-blame-exemption-repair-philosophy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/hypocrisy-standing-to-blame-exemption-repair-philosophy/"
-   ],
+   "errors": [],
    "fingerprint": "864df5102e1b90e8",
    "published_at": "2026-12-26T22:26:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Who are you to say that? Hypocrisy, standing to blame and the surrender of exemption"
   },
   "hyponyms-in-seed-catalogues-and-many-names-under-one-bean": {
@@ -171024,15 +170982,12 @@
   },
   "involutions-telephone-numbers-fixed-points-sign-census-hundred": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/involutions-telephone-numbers-fixed-points-sign-census-hundred/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T18:05:53Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/involutions-telephone-numbers-fixed-points-sign-census-hundred/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/involutions-telephone-numbers-fixed-points-sign-census-hundred/"
-   ],
+   "errors": [],
    "fingerprint": "55e8ffbdf548e496",
    "published_at": "2026-12-26T22:16:43Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Involutions to one hundred elements: telephone numbers, fixed points and sign balance"
   },
   "io-uring-submission-queues-batching-asynchronous-reads-for-a-log-indexer": {
@@ -177108,15 +177063,12 @@
   },
   "kayles-octal-077-period-twelve-no-cold-row-census": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/kayles-octal-077-period-twelve-no-cold-row-census/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T18:05:53Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/kayles-octal-077-period-twelve-no-cold-row-census/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/kayles-octal-077-period-twelve-no-cold-row-census/"
-   ],
+   "errors": [],
    "fingerprint": "5f5fa0ea6878ab3c",
    "published_at": "2026-12-26T22:13:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Kayles to two thousand: a period of twelve, no cold single row and the rare values three, five and six"
   },
   "kazakh-zhuz-tribute-herds-and-fort-trade-permits-near-orenburg": {
@@ -206952,15 +206904,12 @@
   },
   "midwife-continuity-caseload-known-carer-trust-disclosure-sociology": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/midwife-continuity-caseload-known-carer-trust-disclosure-sociology/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T18:05:53Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/midwife-continuity-caseload-known-carer-trust-disclosure-sociology/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/midwife-continuity-caseload-known-carer-trust-disclosure-sociology/"
-   ],
+   "errors": [],
    "fingerprint": "87a9142bd26b4bcd",
    "published_at": "2026-12-26T22:13:23Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Known by One Midwife: Caseload Continuity, Trust and Disclosure in Maternity Care"
   },
   "midwife-toad-male-egg-carrying-stone-walls-and-nocturnal-calls": {
@@ -211611,15 +211560,12 @@
   },
   "moral-uncertainty-hedging-theories-fanaticism-threshold-philosophy": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/moral-uncertainty-hedging-theories-fanaticism-threshold-philosophy/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T18:05:53Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/moral-uncertainty-hedging-theories-fanaticism-threshold-philosophy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/moral-uncertainty-hedging-theories-fanaticism-threshold-philosophy/"
-   ],
+   "errors": [],
    "fingerprint": "27e3035e7f470cb1",
    "published_at": "2026-12-26T22:26:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Insurance against being wrong: moral uncertainty, hedging between theories and the fanaticism guardrail"
   },
   "morality-alignment-systems-karma-faction-memory-ending-variation": {
@@ -221007,15 +220953,12 @@
   },
   "nightclub-door-staff-discretion-refusal-discrimination-licensing-sociology": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/nightclub-door-staff-discretion-refusal-discrimination-licensing-sociology/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T18:05:53Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/nightclub-door-staff-discretion-refusal-discrimination-licensing-sociology/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/nightclub-door-staff-discretion-refusal-discrimination-licensing-sociology/"
-   ],
+   "errors": [],
    "fingerprint": "0df9b7d2abccca2b",
    "published_at": "2026-12-26T22:13:23Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Not Tonight: Door Staff Discretion, Refusal and Discrimination at the Nightclub Threshold"
   },
   "nightingale-urn-and-autumn-odes-in-john-keats-lyric-poetry": {
@@ -246502,15 +246445,12 @@
   },
   "pluralia-tantum-scissors-trousers-pair-counting-english-agreement": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/pluralia-tantum-scissors-trousers-pair-counting-english-agreement/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T18:05:53Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/pluralia-tantum-scissors-trousers-pair-counting-english-agreement/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/pluralia-tantum-scissors-trousers-pair-counting-english-agreement/"
-   ],
+   "errors": [],
    "fingerprint": "c80b1cd5bbdd0477",
    "published_at": "2026-12-26T22:25:06Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Pluralia Tantum in English: Agreement, Individuation and Pair-of Counting"
   },
   "pluralism-many-paths-truth-claims-dialogue": {
@@ -259578,15 +259518,12 @@
   },
   "quotient-filter-remainder-bits-load-factor-run-scan-insertion-shift": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/quotient-filter-remainder-bits-load-factor-run-scan-insertion-shift/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T18:05:53Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/quotient-filter-remainder-bits-load-factor-run-scan-insertion-shift/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/quotient-filter-remainder-bits-load-factor-run-scan-insertion-shift/"
-   ],
+   "errors": [],
    "fingerprint": "0644d3cd06dea8dc",
    "published_at": "2026-12-26T22:11:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The run stays short, the shift grows: quotient filters at high load"
   },
   "quotient-summaries-counting-duplicate-bird-sightings-on-a-reserve-tablet": {
@@ -260203,15 +260140,12 @@
   },
   "radix-heap-redistribution-cost-integer-weights-dijkstra-frontier": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/radix-heap-redistribution-cost-integer-weights-dijkstra-frontier/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T18:05:53Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/radix-heap-redistribution-cost-integer-weights-dijkstra-frontier/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/radix-heap-redistribution-cost-integer-weights-dijkstra-frontier/"
-   ],
+   "errors": [],
    "fingerprint": "7e82bf7f619c548a",
    "published_at": "2026-12-26T22:21:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Redistribution is the price of monotone keys: radix heap cost as integer weights widen"
   },
   "radix-sort-counting-sort-linear-time-stability": {
@@ -271148,15 +271082,12 @@
   },
   "right-dislocation-tails-accessibility-stance-english-conversation": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/right-dislocation-tails-accessibility-stance-english-conversation/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T18:05:53Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/right-dislocation-tails-accessibility-stance-english-conversation/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/right-dislocation-tails-accessibility-stance-english-conversation/"
-   ],
+   "errors": [],
    "fingerprint": "adcb10854073e65d",
    "published_at": "2026-12-26T22:25:06Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Right Dislocation in English Conversation: Accessibility, Tails and Stance"
   },
   "right-hand-on-the-wall-maze-robot-island-walls-game": {
@@ -312250,15 +312181,12 @@
   },
   "synechococcus-elongatus-kaiabc-posttranslational-circadian-oscillator-phosphorylation": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/synechococcus-elongatus-kaiabc-posttranslational-circadian-oscillator-phosphorylation/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T18:05:53Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/synechococcus-elongatus-kaiabc-posttranslational-circadian-oscillator-phosphorylation/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/synechococcus-elongatus-kaiabc-posttranslational-circadian-oscillator-phosphorylation/"
-   ],
+   "errors": [],
    "fingerprint": "fcc77bb3398905b4",
    "published_at": "2026-12-26T22:13:29Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Three proteins measure a day: KaiABC phosphorylation order and cyanobacterial time"
   },
   "synechococcus-picocyanobacteria-ocean-carbon": {
@@ -323529,15 +323457,12 @@
   },
   "tool-library-borrowing-membership-maintenance-repair-sharing-sociology": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/tool-library-borrowing-membership-maintenance-repair-sharing-sociology/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T18:05:53Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/tool-library-borrowing-membership-maintenance-repair-sharing-sociology/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/tool-library-borrowing-membership-maintenance-repair-sharing-sociology/"
-   ],
+   "errors": [],
    "fingerprint": "277b0de7e857df2d",
    "published_at": "2026-12-26T22:13:23Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Borrow the Drill, Keep the Street: Tool Libraries, Trust and Maintenance"
   },
   "tool-library-members-lending-drills-and-ladders-from-a-converted-garage": {
