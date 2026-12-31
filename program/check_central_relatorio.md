@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-31 02:21:19 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-31 02:42:14 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 27142
+- catalogo_total: 27144
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-31 02:21:19 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 19483
+- restantes: 19460
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 19483
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 19460
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS fresh-counter-english-supermarkets-portion-weights-allergen-questions-queue-tickets
-- titulo: Fresh Counter English in Supermarkets: Portion Weights, Allergen Questions and Queue Tickets
+### PASS afonso-i-kongo-christianity-portuguese-alliance-1506-1543
+- titulo: Letters to Lisbon: Afonso I of Kongo, Christianity and Portuguese Alliance, 1506-1543
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/afonso-i-kongo-christianity-portuguese-alliance-1506-1543/
+- erro: nenhum
+
+### PASS church-tithes-sugar-districts-ecclesiastical-finance-brazil-1550-1822
+- titulo: Church Tithes in the Sugar Districts: Ecclesiastical Finance, Farming Contracts and Resistance in Brazil, 1550-1822
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/church-tithes-sugar-districts-ecclesiastical-finance-brazil-1550-1822/
+- erro: nenhum
+
+### PASS town-councils-camaras-municipal-government-colonial-brazil-1549-1828
+- titulo: Town Councils and Municipal Government: Local Elites, Markets and Public Works in Colonial Brazil, 1549-1828
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/town-councils-camaras-municipal-government-colonial-brazil-1549-1828/
+- erro: nenhum
+
+### PASS dvir-polynomial-method-and-kakeya-sets-over-prime-moduli
+- titulo: Dvir polynomial method and Kakeya sets over prime moduli
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/dvir-polynomial-method-and-kakeya-sets-over-prime-moduli/
+- erro: nenhum
+
+### PASS reverse-logistics-english-grading-returned-goods-refurbishment-routes-resale-disposition
+- titulo: Reverse Logistics English: Grading Returned Goods, Refurbishment Routes and Resale Disposition
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/fresh-counter-english-supermarkets-portion-weights-allergen-questions-queue-tickets/
+- url: https://andradepsa.github.io/dragonfly-english/articles/reverse-logistics-english-grading-returned-goods-refurbishment-routes-resale-disposition/
 - erro: nenhum
 
-### PASS taylor-couette-vortex-wavelength-under-counter-rotation-of-concentric-cylinders
-- titulo: Taylor Couette vortex wavelength under counter rotation of concentric cylinders
+### PASS mpemba-effect-warm-water-freezing-sooner-supercooling-evaporation-convection
+- titulo: The Mpemba effect: supercooling, evaporation and convection in the race to freeze
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/taylor-couette-vortex-wavelength-under-counter-rotation-of-concentric-cylinders/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/mpemba-effect-warm-water-freezing-sooner-supercooling-evaporation-convection/
 - erro: nenhum
 
-### PASS tropicalia-electric-guitars-festival-stage-brazil-1967-1969
-- titulo: Tropicalia Electric Guitars: Festival Stages and Counterculture, 1967-1969
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/tropicalia-electric-guitars-festival-stage-brazil-1967-1969/
+### PASS kimberley-gorge-pools-and-dry-season-refugia-on-the-fitzroy-river
+- titulo: Kimberley gorge pools and dry season refugia on the Fitzroy river
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/kimberley-gorge-pools-and-dry-season-refugia-on-the-fitzroy-river/
 - erro: nenhum
 
-### PASS bossa-nova-apartment-records-rio-youth-culture-1958-1964
-- titulo: Bossa Nova Apartments and Records: Rio Youth Culture, 1958-1964
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/bossa-nova-apartment-records-rio-youth-culture-1958-1964/
-- erro: nenhum
-
-### PASS train-conductors-ticket-checks-discretion-toward-fare-evaders
-- titulo: Train Conductors: Ticket Checks, Discretion toward Fare Evaders
+### PASS synagogue-guards-security-rituals-jewish-belonging-threat
+- titulo: Synagogue Guards: Security Rituals, Jewish Belonging, Threat
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/train-conductors-ticket-checks-discretion-toward-fare-evaders/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/synagogue-guards-security-rituals-jewish-belonging-threat/
 - erro: nenhum
 
-### PASS umayyad-coinage-reform-abd-al-malik-dinar-dirham
-- titulo: Umayyad Coinage Reform, Abd al-Malik and Imperial Monetary Imagery
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/umayyad-coinage-reform-abd-al-malik-dinar-dirham/
-- erro: nenhum
-
-### PASS gowers-uniformity-norms-and-inverse-theorems-with-nilsequences
-- titulo: Gowers uniformity norms and inverse theorems with nilsequences
+### PASS freiman-ruzsa-structure-and-small-doubling-in-abelian-groups
+- titulo: Freiman Ruzsa structure and small doubling in abelian groups
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/gowers-uniformity-norms-and-inverse-theorems-with-nilsequences/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/freiman-ruzsa-structure-and-small-doubling-in-abelian-groups/
 - erro: nenhum
 
-### PASS bakery-production-leads-english-dough-fermentation-proofing-schedules-oven-loading
-- titulo: Bakery Production Leads in English: Dough Fermentation, Proofing Schedules and Oven Loading
+### PASS trailer-loading-english-outbound-dispatch-pallet-stacking-load-plans-cut-off-decisions
+- titulo: Trailer Loading English for Outbound Dispatch: Pallet Stacking, Load Plans and Cut-Off Decisions
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/bakery-production-leads-english-dough-fermentation-proofing-schedules-oven-loading/
+- url: https://andradepsa.github.io/dragonfly-english/articles/trailer-loading-english-outbound-dispatch-pallet-stacking-load-plans-cut-off-decisions/
 - erro: nenhum
 
-### PASS ocean-internal-wave-beam-generation-at-a-submarine-ridge-crest
-- titulo: Ocean internal wave beam generation at a submarine ridge crest
+### PASS burglar-alarm-installers-english-detectors-sirens-monitoring-contracts
+- titulo: Burglar Alarm Installers in English: Detectors, Sirens and Monitoring Contract Explanations
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/burglar-alarm-installers-english-detectors-sirens-monitoring-contracts/
+- erro: nenhum
+
+### PASS gravitational-wave-chirp-mass-measurement-from-binary-neutron-star-inspiral-signals
+- titulo: Gravitational wave chirp mass measurement from binary neutron star inspiral signals
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/ocean-internal-wave-beam-generation-at-a-submarine-ridge-crest/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/gravitational-wave-chirp-mass-measurement-from-binary-neutron-star-inspiral-signals/
 - erro: nenhum
 
-### PASS bismarck-social-insurance-sickness-accident-pensions-1883-1889
-- titulo: Insurance against Revolution: Bismarck, Sickness Funds, Accident Law and Pensions, 1883-1889
+### PASS lowell-mill-women-turnouts-boardinghouses-1834-1848
+- titulo: Turnouts at Lowell: Mill Women, Boardinghouses and the Ten-Hour Campaign, 1834-1848
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/bismarck-social-insurance-sickness-accident-pensions-1883-1889/
+- url: https://andradepsa.github.io/dragonfly-history/articles/lowell-mill-women-turnouts-boardinghouses-1834-1848/
 - erro: nenhum
 
-### PASS ufa-weimar-cinema-studios-babelsberg-1917-1933
-- titulo: Babelsberg on the Spree: UFA Studios and Weimar Cinema between Art and Industry, 1917-1933
+### PASS hollywood-hays-code-studio-censorship-1930-1948
+- titulo: Seals of Approval: The Hays Code, Studio Self-Censorship and Classical Hollywood, 1930-1948
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/ufa-weimar-cinema-studios-babelsberg-1917-1933/
+- url: https://andradepsa.github.io/dragonfly-history/articles/hollywood-hays-code-studio-censorship-1930-1948/
 - erro: nenhum
 
-### PASS barbados-slave-act-1661-sugar-plantation-order-1640-1688
-- titulo: Codifying Slavery in Sugar Barbados: The 1661 Slave Act and Plantation Order, 1640-1688
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/barbados-slave-act-1661-sugar-plantation-order-1640-1688/
+### PASS sunday-lunches-recipe-inheritance-authority-women-cooks
+- titulo: Sunday Lunches: Recipe Inheritance, Authority, Women Cooks
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/sunday-lunches-recipe-inheritance-authority-women-cooks/
 - erro: nenhum
 
-### PASS tripitaka-koreana-woodblocks-goryeo-printing-mongol-war
-- titulo: Tripitaka Koreana Woodblocks, Goryeo Buddhism and Wartime Printing
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/tripitaka-koreana-woodblocks-goryeo-printing-mongol-war/
-- erro: nenhum
-
-### PASS bimaristan-waqf-hospitals-islamic-medicine-cities
-- titulo: Bimaristan Hospitals, Waqf Endowments and Islamic Urban Medicine
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/bimaristan-waqf-hospitals-islamic-medicine-cities/
-- erro: nenhum
-
-### PASS green-tao-transference-and-long-progressions-among-the-primes
-- titulo: Green Tao transference and long progressions among the primes
+### PASS minor-arc-weyl-sums-and-the-circle-method-for-waring-problems
+- titulo: Minor arc Weyl sums and the circle method for Waring problems
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/green-tao-transference-and-long-progressions-among-the-primes/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/minor-arc-weyl-sums-and-the-circle-method-for-waring-problems/
 - erro: nenhum
 
-### PASS distribution-centre-slotting-english-velocity-classes-golden-zones-travel-time-trade-offs
-- titulo: Distribution Centre Slotting English: Velocity Classes, Golden Zones and Travel-Time Trade-Offs
+### PASS cartonization-english-packing-bench-box-choice-void-fill-label-verification
+- titulo: Cartonization English at the Packing Bench: Box Choice, Void Fill and Label Verification
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/distribution-centre-slotting-english-velocity-classes-golden-zones-travel-time-trade-offs/
+- url: https://andradepsa.github.io/dragonfly-english/articles/cartonization-english-packing-bench-box-choice-void-fill-label-verification/
 - erro: nenhum
 
-### PASS seismic-wave-attenuation-quality-factor-in-sedimentary-basin-deposits
-- titulo: Seismic wave attenuation quality factor in sedimentary basin deposits
+### PASS cosmic-ray-muon-bundle-energy-estimation-with-deep-ice-cherenkov-detectors
+- titulo: Cosmic ray muon bundle energy estimation with deep ice Cherenkov detectors
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/seismic-wave-attenuation-quality-factor-in-sedimentary-basin-deposits/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/cosmic-ray-muon-bundle-energy-estimation-with-deep-ice-cherenkov-detectors/
 - erro: nenhum
 
-### PASS goa-inquisition-portuguese-asia-surveillance-1560-1812
-- titulo: Faith under Surveillance: The Goa Inquisition and Portuguese Asia, 1560-1812
+### PASS multipath-tcp-scheduling-for-ambulance-tablets-uploading-scans-from-moving-vehicles
+- titulo: Multipath TCP scheduling for ambulance tablets uploading scans from moving vehicles
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/multipath-tcp-scheduling-for-ambulance-tablets-uploading-scans-from-moving-vehicles/
+- erro: nenhum
+
+### PASS wave-planning-english-order-picking-release-timing-pick-faces-short-pick-escalation
+- titulo: Wave Planning English in Order Picking: Release Timing, Pick Faces and Short-Pick Escalation
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/wave-planning-english-order-picking-release-timing-pick-faces-short-pick-escalation/
+- erro: nenhum
+
+### PASS bbc-reith-public-service-broadcasting-charter-1922-1939
+- titulo: Inform, Educate, Entertain: Reith, the BBC Charter and Public Service Broadcasting, 1922-1939
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/goa-inquisition-portuguese-asia-surveillance-1560-1812/
+- url: https://andradepsa.github.io/dragonfly-history/articles/bbc-reith-public-service-broadcasting-charter-1922-1939/
 - erro: nenhum
 
-### PASS roman-aqueducts-water-distribution-castella-urban-life
-- titulo: Roman Aqueducts, Distribution Tanks and Urban Water Access
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/roman-aqueducts-water-distribution-castella-urban-life/
+### PASS street-party-organisers-road-closures-neighbours-meeting-last
+- titulo: Street Party Organisers: Road Closures, Neighbours meeting, Last
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/street-party-organisers-road-closures-neighbours-meeting-last/
 - erro: nenhum
 
-### PASS athenian-trireme-liturgies-navy-democracy-finance
-- titulo: Athenian Trireme Liturgies, Naval Finance and Democratic Obligation
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/athenian-trireme-liturgies-navy-democracy-finance/
+### PASS street-money-changers-exchange-rates-trust-without-written-receipts
+- titulo: Street Money Changers: Exchange Rates, Trust without Written Receipts
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/street-money-changers-exchange-rates-trust-without-written-receipts/
 - erro: nenhum
 
-### PASS deir-el-medina-tomb-artisans-strikes-ramesside-egypt
-- titulo: Deir el-Medina Tomb Artisans, Strikes and Rations in Ramesside Egypt
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/deir-el-medina-tomb-artisans-strikes-ramesside-egypt/
-- erro: nenhum
-
-### PASS szemeredi-trotter-incidence-bounds-and-unit-distance-graphs
-- titulo: Szemeredi Trotter incidence bounds and unit distance graphs
+### PASS selberg-trace-formula-and-spectral-counting-on-hyperbolic-surfaces
+- titulo: Selberg trace formula and spectral counting on hyperbolic surfaces
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/szemeredi-trotter-incidence-bounds-and-unit-distance-graphs/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/selberg-trace-formula-and-spectral-counting-on-hyperbolic-surfaces/
 - erro: nenhum
 
-### PASS chilled-cross-dock-english-logger-downloads-excursion-quarantine-rapid-transfer-decisions
-- titulo: Chilled Cross-Dock English: Logger Downloads, Excursion Quarantine and Rapid Transfer Decisions
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/chilled-cross-dock-english-logger-downloads-excursion-quarantine-rapid-transfer-decisions/
-- erro: nenhum
-
-### PASS lightning-leader-step-length-and-charge-transfer-in-negative-cloud-to-ground-strokes
-- titulo: Lightning leader step length and charge transfer in negative cloud to ground strokes
+### PASS atomic-clock-comparison-between-ytterbium-and-strontium-lattice-standards
+- titulo: Atomic clock comparison between ytterbium and strontium lattice standards
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/lightning-leader-step-length-and-charge-transfer-in-negative-cloud-to-ground-strokes/
-- erro: nenhum
-
-### PASS london-dock-strike-1889-tanner-new-unionism
-- titulo: The Tanner and the Gates: London Dockers, Casual Labour and New Unionism in 1889
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/london-dock-strike-1889-tanner-new-unionism/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/atomic-clock-comparison-between-ytterbium-and-strontium-lattice-standards/
 - erro: nenhum
