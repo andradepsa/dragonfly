@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 26982,
+  "catalog_total": 26990,
   "checked_total": 24472,
-  "failed": 17201,
-  "passed": 7271,
-  "remaining_never_checked": 2510,
-  "updated_at": "2026-12-31T00:13:59Z"
+  "failed": 17176,
+  "passed": 7296,
+  "remaining_never_checked": 2518,
+  "updated_at": "2026-12-31T00:26:08Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -28802,15 +28802,12 @@
   },
   "bangu-textile-factory-industrial-village-rio-1889-1930": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/bangu-textile-factory-industrial-village-rio-1889-1930/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T00:26:08Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/bangu-textile-factory-industrial-village-rio-1889-1930/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/bangu-textile-factory-industrial-village-rio-1889-1930/"
-   ],
+   "errors": [],
    "fingerprint": "c491697b317b2bdb",
    "published_at": "2026-12-23T14:26:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bangu Textile Factory and Industrial Village Life in Rio, 1889-1930"
   },
   "bangweulu-swamp-papyrus-channels-and-shoebill-nesting-mounds-near-samfya": {
@@ -47121,15 +47118,12 @@
   },
   "calanus-copepod-lipid-sacs-fuelling-overwintering-diapause-at-depth": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/calanus-copepod-lipid-sacs-fuelling-overwintering-diapause-at-depth/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T00:26:08Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/calanus-copepod-lipid-sacs-fuelling-overwintering-diapause-at-depth/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/calanus-copepod-lipid-sacs-fuelling-overwintering-diapause-at-depth/"
-   ],
+   "errors": [],
    "fingerprint": "1e2c9e5d922cbfc2",
    "published_at": "2026-12-23T14:25:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Calanus copepod lipid sacs fuelling overwintering diapause at depth"
   },
   "calcadao-pedestrian-street-signage-translation-portuguese-cities": {
@@ -62371,15 +62365,12 @@
   },
   "cleistogamous-violet-flowers-self-pollinating-inside-permanently-closed-buds": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/cleistogamous-violet-flowers-self-pollinating-inside-permanently-closed-buds/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T00:26:08Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/cleistogamous-violet-flowers-self-pollinating-inside-permanently-closed-buds/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/cleistogamous-violet-flowers-self-pollinating-inside-permanently-closed-buds/"
-   ],
+   "errors": [],
    "fingerprint": "a4f855596dbd1bda",
    "published_at": "2026-12-23T14:24:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cleistogamous violet blooms self pollinating inside permanently closed buds"
   },
   "clement-alexandria-paideia-faith-gnosis": {
@@ -71991,15 +71982,12 @@
   },
   "content-defined-chunking-for-backup-deduplication-of-school-media-project-files": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/content-defined-chunking-for-backup-deduplication-of-school-media-project-files/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T00:26:08Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/content-defined-chunking-for-backup-deduplication-of-school-media-project-files/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/content-defined-chunking-for-backup-deduplication-of-school-media-project-files/"
-   ],
+   "errors": [],
    "fingerprint": "1b54d50cf556a362",
    "published_at": "2026-12-23T14:25:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Content based chunking for backup deduplication of school media project records"
   },
   "content-delivery-cache-invalidation-when-emergency-notices-change-every-few-minutes": {
@@ -77186,15 +77174,12 @@
   },
   "cristero-rebellion-catholic-resistance-mexico-1926-1929": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/cristero-rebellion-catholic-resistance-mexico-1926-1929/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T00:26:08Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/cristero-rebellion-catholic-resistance-mexico-1926-1929/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/cristero-rebellion-catholic-resistance-mexico-1926-1929/"
-   ],
+   "errors": [],
    "fingerprint": "67a6d45b325ffdd8",
    "published_at": "2026-12-23T14:25:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cristero Resistance: Catholic Rebellion and Revolutionary Secularism in Mexico, 1926-1929"
   },
   "cristiane-sobral-nao-vou-lavar-pratos-black-women": {
@@ -80317,15 +80302,12 @@
   },
   "daphnia-ephippial-eggs-hatching-after-decades-buried-in-lake-sediment": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/daphnia-ephippial-eggs-hatching-after-decades-buried-in-lake-sediment/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T00:26:08Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/daphnia-ephippial-eggs-hatching-after-decades-buried-in-lake-sediment/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/daphnia-ephippial-eggs-hatching-after-decades-buried-in-lake-sediment/"
-   ],
+   "errors": [],
    "fingerprint": "28a9f434685e595b",
    "published_at": "2026-12-23T14:25:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Daphnia ephippial eggs hatching after decades buried in lake sediment"
   },
   "daphnia-population-growth-in-a-classroom-jar-over-two-weeks": {
@@ -92455,15 +92437,12 @@
   },
   "duckweed-turions-sinking-to-pond-bottoms-for-winter-survival-storage": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/duckweed-turions-sinking-to-pond-bottoms-for-winter-survival-storage/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T00:26:08Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/duckweed-turions-sinking-to-pond-bottoms-for-winter-survival-storage/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/duckweed-turions-sinking-to-pond-bottoms-for-winter-survival-storage/"
-   ],
+   "errors": [],
    "fingerprint": "4dd63fb2697008c1",
    "published_at": "2026-12-23T14:23:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Duckweed turions sinking to pond bottoms for winter survival storage"
   },
   "duet-stitch-videos-english-quoted-speech-alignment-reply-timing": {
@@ -99705,15 +99684,12 @@
   },
   "english-dog-cat-owners-feeding-vet-visits-neighbour-complaints": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/english-dog-cat-owners-feeding-vet-visits-neighbour-complaints/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T00:26:08Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/english-dog-cat-owners-feeding-vet-visits-neighbour-complaints/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/english-dog-cat-owners-feeding-vet-visits-neighbour-complaints/"
-   ],
+   "errors": [],
    "fingerprint": "e9af3106fc59fc1a",
    "published_at": "2026-12-23T14:24:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "English for Dog and Cat Owners: Feeding Routines, Vet Visits and Neighbour Complaints"
   },
   "english-double-is-copula-doubling-thing-is-framing-amalgam-prosody": {
@@ -99801,15 +99777,12 @@
   },
   "english-families-moving-house-packing-utilities-address-changes": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/english-families-moving-house-packing-utilities-address-changes/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T00:26:08Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/english-families-moving-house-packing-utilities-address-changes/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/english-families-moving-house-packing-utilities-address-changes/"
-   ],
+   "errors": [],
    "fingerprint": "e6ffadc9c71edfd5",
    "published_at": "2026-12-23T14:26:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "English for Families Moving House: Packing Boxes, Utility Accounts and Address Changes"
   },
   "english-ferry-safety-announcements-muster-lifejackets-crew-instructions": {
@@ -100178,15 +100151,12 @@
   },
   "english-housemates-sharing-kitchen-cleaning-rotas-food-labels-guest-rules": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/english-housemates-sharing-kitchen-cleaning-rotas-food-labels-guest-rules/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T00:26:08Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/english-housemates-sharing-kitchen-cleaning-rotas-food-labels-guest-rules/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/english-housemates-sharing-kitchen-cleaning-rotas-food-labels-guest-rules/"
-   ],
+   "errors": [],
    "fingerprint": "4c961aa78dbf641b",
    "published_at": "2026-12-23T14:25:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "English for Housemates Sharing a Kitchen: Cleaning Rotas, Food Labels and Guest Rules"
   },
   "english-in-online-game-chat-emojis-abbreviations-and-teamwork": {
@@ -117703,15 +117673,12 @@
   },
   "french-law-1905-separation-church-state-laicite": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/french-law-1905-separation-church-state-laicite/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T00:26:08Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/french-law-1905-separation-church-state-laicite/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/french-law-1905-separation-church-state-laicite/"
-   ],
+   "errors": [],
    "fingerprint": "36ea5e523bbf30c0",
    "published_at": "2026-12-23T14:24:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Separating Church and State: The French Law of 1905 and the Making of Laicite"
   },
   "french-revolution-and-declaration-of-rights": {
@@ -121095,15 +121062,12 @@
   },
   "gas-lighting-rio-de-janeiro-maua-concession-1854-1880": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/gas-lighting-rio-de-janeiro-maua-concession-1854-1880/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T00:26:08Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/gas-lighting-rio-de-janeiro-maua-concession-1854-1880/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/gas-lighting-rio-de-janeiro-maua-concession-1854-1880/"
-   ],
+   "errors": [],
    "fingerprint": "823ac6113891098b",
    "published_at": "2026-12-23T14:25:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Gas Lighting in Rio de Janeiro under the Maua Concession, 1854-1880"
   },
   "gas-solubility-industrial-wastewater-temperature-dependence": {
@@ -135703,15 +135667,12 @@
   },
   "hermit-crab-vacancy-chains-exchanging-shells-in-size-ordered-queues": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/hermit-crab-vacancy-chains-exchanging-shells-in-size-ordered-queues/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T00:26:08Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/hermit-crab-vacancy-chains-exchanging-shells-in-size-ordered-queues/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/hermit-crab-vacancy-chains-exchanging-shells-in-size-ordered-queues/"
-   ],
+   "errors": [],
    "fingerprint": "37313a0289b32877",
    "published_at": "2026-12-23T14:26:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Hermit crab vacancy chains exchanging shells in size ordered queues"
   },
   "hermite-normal-form-and-solving-integer-linear-systems-by-row-operations": {
@@ -144114,15 +144075,12 @@
   },
   "indian-councils-act-1909-morley-minto-separate-electorates": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/indian-councils-act-1909-morley-minto-separate-electorates/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T00:26:08Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/indian-councils-act-1909-morley-minto-separate-electorates/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/indian-councils-act-1909-morley-minto-separate-electorates/"
-   ],
+   "errors": [],
    "fingerprint": "d3427a0cee5bd9f5",
    "published_at": "2026-12-23T14:25:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Representation by Community: The Indian Councils Act of 1909 and Separate Electorates"
   },
   "indian-english-polite-formulas-and-bureaucratic-correspondence": {
@@ -154661,15 +154619,12 @@
   },
   "kulturkampf-bismarck-catholic-mobilization-germany-1871-1878": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/kulturkampf-bismarck-catholic-mobilization-germany-1871-1878/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T00:26:08Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/kulturkampf-bismarck-catholic-mobilization-germany-1871-1878/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/kulturkampf-bismarck-catholic-mobilization-germany-1871-1878/"
-   ],
+   "errors": [],
    "fingerprint": "ece68a0e8706228e",
    "published_at": "2026-12-23T14:23:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Kulturkampf: Bismarck, Catholic Mobilization and State Power in Germany, 1871-1878"
   },
   "kumasi-asante-golden-stool-forest-kingdom-1701-1874": {
@@ -170048,15 +170003,12 @@
   },
   "marmelos-hydroelectric-plant-electric-light-juiz-de-fora-1889-1914": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/marmelos-hydroelectric-plant-electric-light-juiz-de-fora-1889-1914/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T00:26:08Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/marmelos-hydroelectric-plant-electric-light-juiz-de-fora-1889-1914/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/marmelos-hydroelectric-plant-electric-light-juiz-de-fora-1889-1914/"
-   ],
+   "errors": [],
    "fingerprint": "3f3efd4b8eb44cc3",
    "published_at": "2026-12-23T14:24:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Marmelos Hydroelectric Plant and Electric Light in Juiz de Fora, 1889-1914"
   },
   "marmot-hibernation-arousal-cycles-rewarming-brown-adipose-tissue": {
@@ -176146,15 +176098,12 @@
   },
   "millipede-ozopore-glands-secreting-cyanide-defence-along-body-segments": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/millipede-ozopore-glands-secreting-cyanide-defence-along-body-segments/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T00:26:08Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/millipede-ozopore-glands-secreting-cyanide-defence-along-body-segments/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/millipede-ozopore-glands-secreting-cyanide-defence-along-body-segments/"
-   ],
+   "errors": [],
    "fingerprint": "c510bd5fc11311e6",
    "published_at": "2026-12-23T14:24:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Millipede ozopore glands secreting cyanide defence along body segments"
   },
   "millisecond-pulsar-spin-period-derivative-in-globular-cluster-cores": {
@@ -181300,15 +181249,12 @@
   },
   "murray-darling-irrigation-salinity-australia-1887-1956": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/murray-darling-irrigation-salinity-australia-1887-1956/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T00:26:08Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/murray-darling-irrigation-salinity-australia-1887-1956/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/murray-darling-irrigation-salinity-australia-1887-1956/"
-   ],
+   "errors": [],
    "fingerprint": "7dc828ef169840d1",
    "published_at": "2026-12-23T14:23:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Salt in the Furrows: Murray-Darling Irrigation, River Politics and Salinity, 1887-1956"
   },
   "musandam-drowned-valley-inlets-and-limestone-headlands-near-khasab": {
@@ -193217,15 +193163,12 @@
   },
   "orchid-pollinia-clipping-onto-visiting-bees-through-viscidium-glue-pads": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/orchid-pollinia-clipping-onto-visiting-bees-through-viscidium-glue-pads/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T00:26:08Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/orchid-pollinia-clipping-onto-visiting-bees-through-viscidium-glue-pads/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/orchid-pollinia-clipping-onto-visiting-bees-through-viscidium-glue-pads/"
-   ],
+   "errors": [],
    "fingerprint": "62729647a1020c57",
    "published_at": "2026-12-23T14:25:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Orchid pollinia clipping onto visiting bees through viscidium glue pads"
   },
   "ordered-shelf-duplicate-copies-leftmost-binary-search-audit": {
@@ -194262,15 +194205,12 @@
   },
   "ottoman-constitution-1876-parliament-midhat-suspension-restoration": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/ottoman-constitution-1876-parliament-midhat-suspension-restoration/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T00:26:08Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/ottoman-constitution-1876-parliament-midhat-suspension-restoration/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/ottoman-constitution-1876-parliament-midhat-suspension-restoration/"
-   ],
+   "errors": [],
    "fingerprint": "8198328e06316d6e",
    "published_at": "2026-12-23T14:24:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A Constitution Suspended: Midhat Pasha, the Ottoman Parliament of 1876 and Its Restoration in 1908"
   },
   "ottoman-devshirme-levy-registers-and-janissary-intake-in-rumelia": {
@@ -204835,15 +204775,12 @@
   },
   "pigeon-crop-milk-secretion-feeding-squabs-under-prolactin-hormonal-control": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/pigeon-crop-milk-secretion-feeding-squabs-under-prolactin-hormonal-control/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T00:26:08Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/pigeon-crop-milk-secretion-feeding-squabs-under-prolactin-hormonal-control/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/pigeon-crop-milk-secretion-feeding-squabs-under-prolactin-hormonal-control/"
-   ],
+   "errors": [],
    "fingerprint": "f47d87e634c5d0d0",
    "published_at": "2026-12-23T14:26:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Pigeon crop milk secretion feeding squabs under prolactin hormonal control"
   },
   "pigeon-fanciers-timing-their-birds-home-on-a-windy-race-day": {
@@ -215569,15 +215506,12 @@
   },
   "pseudoscorpion-phoresy-hitchhiking-beneath-beetle-wing-cases-between-habitats": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/pseudoscorpion-phoresy-hitchhiking-beneath-beetle-wing-cases-between-habitats/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T00:26:08Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/pseudoscorpion-phoresy-hitchhiking-beneath-beetle-wing-cases-between-habitats/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/pseudoscorpion-phoresy-hitchhiking-beneath-beetle-wing-cases-between-habitats/"
-   ],
+   "errors": [],
    "fingerprint": "ae40da67292bbf29",
    "published_at": "2026-12-23T14:23:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Pseudoscorpion phoresy hitchhiking beneath beetle wing cases between habitats"
   },
   "psilotum-whisk-fern-reduced-body-plan": {
@@ -219418,15 +219352,12 @@
   },
   "rafflesia-carrion-flower-heating-and-scent-release-attracting-blowflies": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/rafflesia-carrion-flower-heating-and-scent-release-attracting-blowflies/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T00:26:08Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/rafflesia-carrion-flower-heating-and-scent-release-attracting-blowflies/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/rafflesia-carrion-flower-heating-and-scent-release-attracting-blowflies/"
-   ],
+   "errors": [],
    "fingerprint": "7a3434126cc633d7",
    "published_at": "2026-12-23T14:24:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "corpse bloom carrion bloom heating and scent release attracting insects"
   },
   "rafflesia-giant-flowers-parasitising-tetrastigma-vines-without-leaves": {
@@ -240146,15 +240077,12 @@
   },
   "sea-urchin-aristotle-lantern-jaw-apparatus-scraping-algae-from-reef-rock": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/sea-urchin-aristotle-lantern-jaw-apparatus-scraping-algae-from-reef-rock/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T00:26:08Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/sea-urchin-aristotle-lantern-jaw-apparatus-scraping-algae-from-reef-rock/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/sea-urchin-aristotle-lantern-jaw-apparatus-scraping-algae-from-reef-rock/"
-   ],
+   "errors": [],
    "fingerprint": "8a44a9cb51687510",
    "published_at": "2026-12-23T14:26:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sea urchin Aristotle lantern jaw apparatus scraping algae from reef rock"
   },
   "sea-urchin-larval-development-skeleton": {
@@ -290347,15 +290275,12 @@
   },
   "wesley-methodist-revival-itinerant-preaching-england-1738-1791": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/wesley-methodist-revival-itinerant-preaching-england-1738-1791/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T00:26:08Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/wesley-methodist-revival-itinerant-preaching-england-1738-1791/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/wesley-methodist-revival-itinerant-preaching-england-1738-1791/"
-   ],
+   "errors": [],
    "fingerprint": "4de4b25455cc1161",
    "published_at": "2026-12-23T14:26:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Methodist Revival: John Wesley, Itinerant Preaching and Popular Religion in England, 1738-1791"
   },
   "west-african-monsoon-sahel-rainfall-recovery": {
