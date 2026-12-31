@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 27114,
+  "catalog_total": 27120,
   "checked_total": 24472,
-  "failed": 16926,
-  "passed": 7546,
-  "remaining_never_checked": 2642,
-  "updated_at": "2026-12-31T03:58:00Z"
+  "failed": 16901,
+  "passed": 7571,
+  "remaining_never_checked": 2648,
+  "updated_at": "2026-12-31T04:13:57Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -27448,15 +27448,12 @@
   },
   "bahia-medical-school-salvador-anatomy-clinical-teaching-1808-1889": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/bahia-medical-school-salvador-anatomy-clinical-teaching-1808-1889/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T04:13:57Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/bahia-medical-school-salvador-anatomy-clinical-teaching-1808-1889/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/bahia-medical-school-salvador-anatomy-clinical-teaching-1808-1889/"
-   ],
+   "errors": [],
    "fingerprint": "6de367d41b2e9680",
    "published_at": "2026-12-23T13:42:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Anatomy in Salvador: Bahia Medical School and Clinical Teaching, 1808-1889"
   },
   "bahia-tobacco-rolls-angola-trade-enslaved-people-1640-1800": {
@@ -29117,15 +29114,12 @@
   },
   "baptismal-compadrio-brazil-godparents-kinship-obligation-1700-1900": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/baptismal-compadrio-brazil-godparents-kinship-obligation-1700-1900/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T04:13:57Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/baptismal-compadrio-brazil-godparents-kinship-obligation-1700-1900/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/baptismal-compadrio-brazil-godparents-kinship-obligation-1700-1900/"
-   ],
+   "errors": [],
    "fingerprint": "bd0c8c4f42b843be",
    "published_at": "2026-12-23T13:41:20Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Baptismal Compadrio in Brazil: Godparents, Kinship and Obligation across Slavery and Freedom, 1700-1900"
   },
   "bar-cocktail-descriptions-english-flavour-strength-low-alcohol": {
@@ -33980,15 +33974,12 @@
   },
   "bible-colporteurs-brazilian-roads-protestant-print-1850-1930": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/bible-colporteurs-brazilian-roads-protestant-print-1850-1930/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T04:13:57Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/bible-colporteurs-brazilian-roads-protestant-print-1850-1930/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/bible-colporteurs-brazilian-roads-protestant-print-1850-1930/"
-   ],
+   "errors": [],
    "fingerprint": "30107c9a659258bf",
    "published_at": "2026-12-23T13:41:03Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bible Colporteurs on Brazilian Roads: Protestant Print, Peddling and Conversion, 1850-1930"
   },
   "biblioburro-donkeys-books-rural-colombia": {
@@ -59490,15 +59481,12 @@
   },
   "choro-circles-instrumental-sociability-backyards-radio-brazil-1870-1940": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/choro-circles-instrumental-sociability-backyards-radio-brazil-1870-1940/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T04:13:57Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/choro-circles-instrumental-sociability-backyards-radio-brazil-1870-1940/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/choro-circles-instrumental-sociability-backyards-radio-brazil-1870-1940/"
-   ],
+   "errors": [],
    "fingerprint": "90cde3a1cd88f9b1",
    "published_at": "2026-12-23T13:41:53Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Choro Circles and Instrumental Sociability: Backyards, Radio and Respectability in Brazil, 1870-1940"
   },
   "choro-mandolin-repertoire-terminology-portuguese-musicology": {
@@ -63639,15 +63627,12 @@
   },
   "coach-tour-guides-english-headcounts-rest-stops-delayed-departures": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/coach-tour-guides-english-headcounts-rest-stops-delayed-departures/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T04:13:57Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/coach-tour-guides-english-headcounts-rest-stops-delayed-departures/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/coach-tour-guides-english-headcounts-rest-stops-delayed-departures/"
-   ],
+   "errors": [],
    "fingerprint": "b1fe9f926fd46bb4",
    "published_at": "2026-12-23T13:42:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Coach Tour Guides in English: Headcounts, Rest Stops and Delayed Departures"
   },
   "coaching-children-to-pass-a-netball-without-travelling": {
@@ -91843,15 +91828,12 @@
   },
   "dry-shampoo-starch-oil-absorption-aerosol-propellant-scalp-residue": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/dry-shampoo-starch-oil-absorption-aerosol-propellant-scalp-residue/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T04:13:57Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/dry-shampoo-starch-oil-absorption-aerosol-propellant-scalp-residue/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/dry-shampoo-starch-oil-absorption-aerosol-propellant-scalp-residue/"
-   ],
+   "errors": [],
    "fingerprint": "95f3d689ec7c75a7",
    "published_at": "2026-12-23T13:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Dry Shampoo Chemistry: Starch Oil Uptake, Aerosol Propellants, Scalp Residue and Benzene Risk"
   },
   "dry-stone-terrace-riser-height-bench-width-moisture-stability-geography": {
@@ -92733,15 +92715,12 @@
   },
   "dusty-plasma-crystal-melting-transition-under-laser-heating-perturbation": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/dusty-plasma-crystal-melting-transition-under-laser-heating-perturbation/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T04:13:57Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/dusty-plasma-crystal-melting-transition-under-laser-heating-perturbation/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/dusty-plasma-crystal-melting-transition-under-laser-heating-perturbation/"
-   ],
+   "errors": [],
    "fingerprint": "b62a9628298d49e3",
    "published_at": "2026-12-23T13:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Dusty plasma crystal melting transition under laser heating perturbation"
   },
   "dutch-brazil-and-atlantic-rivalry": {
@@ -105150,15 +105129,12 @@
   },
   "ex-voto-rooms-brazilian-shrines-painted-miracles-promises-1800-1970": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/ex-voto-rooms-brazilian-shrines-painted-miracles-promises-1800-1970/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T04:13:57Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/ex-voto-rooms-brazilian-shrines-painted-miracles-promises-1800-1970/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/ex-voto-rooms-brazilian-shrines-painted-miracles-promises-1800-1970/"
-   ],
+   "errors": [],
    "fingerprint": "0917880151b396d8",
    "published_at": "2026-12-23T13:40:52Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Ex-Voto Rooms at Brazilian Shrines: Painted Miracles, Promises and Public Memory, 1800-1970"
   },
   "exam-candidates-phone-silence-rule-dawn-public-library": {
@@ -114225,15 +114201,12 @@
   },
   "folia-de-reis-house-visits-song-blessing-brazil-1900-1970": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/folia-de-reis-house-visits-song-blessing-brazil-1900-1970/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T04:13:57Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/folia-de-reis-house-visits-song-blessing-brazil-1900-1970/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/folia-de-reis-house-visits-song-blessing-brazil-1900-1970/"
-   ],
+   "errors": [],
    "fingerprint": "5c6c8dec8695d632",
    "published_at": "2026-12-23T13:40:30Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Folia de Reis House Visits: Song, Blessing and Reciprocity in Interior Brazil, 1900-1970"
   },
   "folk-musicians-pub-sessions-tradition-renewed-improvisation": {
@@ -115762,15 +115735,12 @@
   },
   "forro-dance-halls-accordion-migration-courtship-brazil-1940-1980": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/forro-dance-halls-accordion-migration-courtship-brazil-1940-1980/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T04:13:57Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/forro-dance-halls-accordion-migration-courtship-brazil-1940-1980/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/forro-dance-halls-accordion-migration-courtship-brazil-1940-1980/"
-   ],
+   "errors": [],
    "fingerprint": "cb262f39e9faad5c",
    "published_at": "2026-12-23T13:41:37Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Forro Dance Halls and the Accordion: Migration, Courtship and Northeastern Sound in Brazil, 1940-1980"
   },
   "forsey-aesthetics-design-function-beauty-use": {
@@ -116996,15 +116966,12 @@
   },
   "free-electron-laser-gain-length-saturation-in-undulator-sections": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/free-electron-laser-gain-length-saturation-in-undulator-sections/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T04:13:57Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/free-electron-laser-gain-length-saturation-in-undulator-sections/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/free-electron-laser-gain-length-saturation-in-undulator-sections/"
-   ],
+   "errors": [],
    "fingerprint": "00877ed6e17294ab",
    "published_at": "2026-12-23T13:43:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Free electron laser gain length saturation in undulator sections"
   },
   "free-fair-porters-market-day-labour-brazilian-street-markets-1914-1970": {
@@ -122954,15 +122921,12 @@
   },
   "gesture-recognition-latency-for-sign-language-practice-apps-on-older-phones": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/gesture-recognition-latency-for-sign-language-practice-apps-on-older-phones/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T04:13:57Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/gesture-recognition-latency-for-sign-language-practice-apps-on-older-phones/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/gesture-recognition-latency-for-sign-language-practice-apps-on-older-phones/"
-   ],
+   "errors": [],
    "fingerprint": "f3ef0396ec8d07aa",
    "published_at": "2026-12-23T13:43:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Gesture recognition latency for sign language practice apps on older phones"
   },
   "gettier-cases-luck-knowledge-analysis-aftermath": {
@@ -127134,15 +127098,12 @@
   },
   "graph-minors-and-excluded-grid-theorems-in-robertson-seymour-theory": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/graph-minors-and-excluded-grid-theorems-in-robertson-seymour-theory/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T04:13:57Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/graph-minors-and-excluded-grid-theorems-in-robertson-seymour-theory/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/graph-minors-and-excluded-grid-theorems-in-robertson-seymour-theory/"
-   ],
+   "errors": [],
    "fingerprint": "51bab82c01b563c2",
    "published_at": "2026-12-23T13:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Graph minors and excluded grid theorems in Robertson Seymour theory"
   },
   "graph-neural-network-oversmoothing-after-repeated-neighbourhood-aggregation": {
@@ -139181,15 +139142,12 @@
   },
   "housekeeping-supervisors-english-room-inspections-defect-reports-release-decisions": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/housekeeping-supervisors-english-room-inspections-defect-reports-release-decisions/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T04:13:57Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/housekeeping-supervisors-english-room-inspections-defect-reports-release-decisions/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/housekeeping-supervisors-english-room-inspections-defect-reports-release-decisions/"
-   ],
+   "errors": [],
    "fingerprint": "f17351e34c2d94aa",
    "published_at": "2026-12-23T13:41:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Housekeeping Supervisors in English: Room Inspections, Defect Reports and Release Decisions"
   },
   "housing-activism-tenant-unions-rent": {
@@ -141343,15 +141301,12 @@
   },
   "hypergraph-containers-and-counting-independent-sets-in-sparse-graphs": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/hypergraph-containers-and-counting-independent-sets-in-sparse-graphs/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T04:13:57Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/hypergraph-containers-and-counting-independent-sets-in-sparse-graphs/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/hypergraph-containers-and-counting-independent-sets-in-sparse-graphs/"
-   ],
+   "errors": [],
    "fingerprint": "9ad93bfeda62ca62",
    "published_at": "2026-12-23T13:41:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Hypergraph containers and counting independent sets in sparse graphs"
   },
   "hyperloglog-cardinality-alarms-for-museum-ticketing-entry-scans": {
@@ -143749,15 +143704,12 @@
   },
   "indian-indentured-labour-mauritius-sugar-plantations-1834-1917": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/indian-indentured-labour-mauritius-sugar-plantations-1834-1917/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T04:13:57Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/indian-indentured-labour-mauritius-sugar-plantations-1834-1917/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/indian-indentured-labour-mauritius-sugar-plantations-1834-1917/"
-   ],
+   "errors": [],
    "fingerprint": "5603d9fea3aa6d84",
    "published_at": "2026-12-23T13:39:57Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Indian Indentured Labour, Sugar Plantations and Migration to Mauritius, 1834-1917"
   },
   "indian-ocean-dhow-sail-repairs-and-clove-cargo-manifests": {
@@ -144300,15 +144252,12 @@
   },
   "inertial-fusion-capsule-implosion-symmetry-from-x-ray-drive-asymmetry": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/inertial-fusion-capsule-implosion-symmetry-from-x-ray-drive-asymmetry/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T04:13:57Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/inertial-fusion-capsule-implosion-symmetry-from-x-ray-drive-asymmetry/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/inertial-fusion-capsule-implosion-symmetry-from-x-ray-drive-asymmetry/"
-   ],
+   "errors": [],
    "fingerprint": "e0bf73ec8f5db7c0",
    "published_at": "2026-12-23T13:42:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Inertial fusion capsule implosion symmetry from X ray drive asymmetry"
   },
   "infant-mortality-falling-faster-sanitation-arrives-region-sociology-review": {
@@ -149068,15 +149017,12 @@
   },
   "java-cultivation-system-forced-crops-colonial-revenue-1830-1870": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/java-cultivation-system-forced-crops-colonial-revenue-1830-1870/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T04:13:57Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/java-cultivation-system-forced-crops-colonial-revenue-1830-1870/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/java-cultivation-system-forced-crops-colonial-revenue-1830-1870/"
-   ],
+   "errors": [],
    "fingerprint": "77efda06d79a71ae",
    "published_at": "2026-12-23T13:39:26Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Forced Crops, Village Labour and Colonial Revenue under the Java Cultivation System, 1830-1870"
   },
   "javelin-shaft-vibration-and-cord-grip-release-at-the-runway": {
@@ -171860,15 +171806,12 @@
   },
   "meiji-land-tax-conscription-state-building-japan-1873-1889": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/meiji-land-tax-conscription-state-building-japan-1873-1889/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T04:13:57Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/meiji-land-tax-conscription-state-building-japan-1873-1889/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/meiji-land-tax-conscription-state-building-japan-1873-1889/"
-   ],
+   "errors": [],
    "fingerprint": "10f609a0eb8b99a6",
    "published_at": "2026-12-23T13:40:08Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Land Tax, Conscription and State Building in Meiji Japan, 1873-1889"
   },
   "meiji-railway-station-clocks-and-timetable-boards-at-yokohama-terminus": {
@@ -188713,15 +188656,12 @@
   },
   "o-tico-tico-brazilian-childhood-comics-school-humour-1905-1962": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/o-tico-tico-brazilian-childhood-comics-school-humour-1905-1962/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T04:13:57Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/o-tico-tico-brazilian-childhood-comics-school-humour-1905-1962/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/o-tico-tico-brazilian-childhood-comics-school-humour-1905-1962/"
-   ],
+   "errors": [],
    "fingerprint": "8951144a2279bcad",
    "published_at": "2026-12-23T13:42:26Z",
-   "status": "fail",
+   "status": "pass",
    "title": "O Tico-Tico and Brazilian Childhood: Comics, School Humour and Print Citizenship, 1905-1962"
   },
   "oak-gall-wasps-and-the-plant-tissues-hijacked-into-nurseries": {
@@ -216537,15 +216477,12 @@
   },
   "quadrilha-dance-june-bonfires-school-festivals-brazil-1930-1980": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/quadrilha-dance-june-bonfires-school-festivals-brazil-1930-1980/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T04:13:57Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/quadrilha-dance-june-bonfires-school-festivals-brazil-1930-1980/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/quadrilha-dance-june-bonfires-school-festivals-brazil-1930-1980/"
-   ],
+   "errors": [],
    "fingerprint": "ee5eb55ce15068fd",
    "published_at": "2026-12-23T13:40:19Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Quadrilha Dance Floors and June Bonfires: School Festivals and Rural Memory in Brazil, 1930-1980"
   },
   "quadrilha-junina-caller-commands-dance": {
@@ -226159,15 +226096,12 @@
   },
   "restaurant-sommeliers-english-wine-lists-decanting-rituals-guest-budgets": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/restaurant-sommeliers-english-wine-lists-decanting-rituals-guest-budgets/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T04:13:57Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/restaurant-sommeliers-english-wine-lists-decanting-rituals-guest-budgets/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/restaurant-sommeliers-english-wine-lists-decanting-rituals-guest-budgets/"
-   ],
+   "errors": [],
    "fingerprint": "7d3cad64c2f1ac6e",
    "published_at": "2026-12-23T13:43:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Restaurant Sommeliers in English: Wine Lists, Decanting Rituals and Guest Budgets"
   },
   "rested-experience-offline-accrual-design": {
@@ -257368,15 +257302,12 @@
   },
   "stellarator-neoclassical-transport-ripple-loss-in-quasi-symmetric-geometry": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/stellarator-neoclassical-transport-ripple-loss-in-quasi-symmetric-geometry/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T04:13:57Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/stellarator-neoclassical-transport-ripple-loss-in-quasi-symmetric-geometry/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/stellarator-neoclassical-transport-ripple-loss-in-quasi-symmetric-geometry/"
-   ],
+   "errors": [],
    "fingerprint": "2cc8e91dce062b55",
    "published_at": "2026-12-23T13:41:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Stellarator neoclassical transport ripple loss in quasi symmetric geometry"
   },
   "stellarator-neoclassical-transport-ripple-optimization-across-rotational-transform-scans": {
@@ -264400,15 +264331,12 @@
   },
   "taiping-heavenly-kingdom-rebellion-qing-china-1851-1864": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/taiping-heavenly-kingdom-rebellion-qing-china-1851-1864/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T04:13:57Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/taiping-heavenly-kingdom-rebellion-qing-china-1851-1864/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/taiping-heavenly-kingdom-rebellion-qing-china-1851-1864/"
-   ],
+   "errors": [],
    "fingerprint": "310db6db5f881d39",
    "published_at": "2026-12-23T13:39:47Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Taiping Heavenly Kingdom, War and Social Reform in Qing China, 1851-1864"
   },
   "taiwan-camphor-forests-treaty-ports-monopoly-1850-1895": {
@@ -291425,15 +291353,12 @@
   },
   "william-farr-registration-mortality-statistics-england-1837-1883": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/william-farr-registration-mortality-statistics-england-1837-1883/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T04:13:57Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/william-farr-registration-mortality-statistics-england-1837-1883/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/william-farr-registration-mortality-statistics-england-1837-1883/"
-   ],
+   "errors": [],
    "fingerprint": "47246d855eba311b",
    "published_at": "2026-12-23T13:43:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Counting the Dead: William Farr, Registration and Mortality Statistics, 1837-1883"
   },
   "william-gorgas-mosquito-brigades-canal-zone-1904-1914": {

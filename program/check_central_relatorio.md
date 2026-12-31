@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-31 00:58:00 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-31 01:13:57 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 27114
+- catalogo_total: 27120
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-31 00:58:00 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 19580
+- restantes: 19561
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 19580
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 19561
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS jefferson-books-library-of-congress-washington-1815-1897
-- titulo: Jefferson Books and the Library of Congress in Washington, 1815-1897
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/jefferson-books-library-of-congress-washington-1815-1897/
-- erro: nenhum
-
-### PASS la-condamine-peru-geodesic-mission-equator-1735-1744
-- titulo: La Condamine in Peru: The Geodesic Mission to the Equator, 1735-1744
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/la-condamine-peru-geodesic-mission-equator-1735-1744/
-- erro: nenhum
-
-### PASS maury-wind-current-charts-ocean-routes-1847-1861
-- titulo: Matthew Fontaine Maury and the Wind and Current Charts: Data, Routes and Ocean Science, 1847-1861
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/maury-wind-current-charts-ocean-routes-1847-1861/
-- erro: nenhum
-
-### PASS museu-paulista-ipiranga-independence-memory-1890-1922
-- titulo: Museu Paulista at Ipiranga and Independence Memory, 1890-1922
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/museu-paulista-ipiranga-independence-memory-1890-1922/
-- erro: nenhum
-
-### PASS opening-vatican-apostolic-archive-scholars-1881-1925
-- titulo: Opening the Vatican Apostolic Archive to Scholars, 1881-1925
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/opening-vatican-apostolic-archive-scholars-1881-1925/
-- erro: nenhum
-
-### PASS ortelius-theatrum-orbis-terrarum-atlas-1570
-- titulo: Ortelius and the Theatrum Orbis Terrarum of 1570: The Atlas as a Book of Maps
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/ortelius-theatrum-orbis-terrarum-atlas-1570/
-- erro: nenhum
-
-### PASS portuguese-reading-cabinet-recife-immigrant-reading-1850-1930
-- titulo: Portuguese Reading Cabinet and Immigrant Reading in Recife, 1850-1930
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/portuguese-reading-cabinet-recife-immigrant-reading-1850-1930/
-- erro: nenhum
-
-### PASS rennell-bengal-survey-hindoostan-map-1764-1793
-- titulo: James Rennell and the Survey of Bengal: Rivers, Routes and the Map of Hindoostan, 1764-1793
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/rennell-bengal-survey-hindoostan-map-1764-1793/
-- erro: nenhum
-
-### PASS rumyantsev-museum-library-lenin-library-moscow-1862-1945
-- titulo: Rumyantsev Museum Library to Lenin Library in Moscow, 1862-1945
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/rumyantsev-museum-library-lenin-library-moscow-1862-1945/
-- erro: nenhum
-
-### PASS lillian-wald-henry-street-visiting-nurses-new-york-1893-1933
-- titulo: Nurses on Henry Street: Lillian Wald and Visiting Care in New York, 1893-1933
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/lillian-wald-henry-street-visiting-nurses-new-york-1893-1933/
-- erro: nenhum
-
-### PASS western-ghats-shola-grasslands-and-stream-headwaters-near-munnar
-- titulo: Western Ghats shola grasslands and stream headwaters near Munnar
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/western-ghats-shola-grasslands-and-stream-headwaters-near-munnar/
-- erro: nenhum
-
-### PASS apprentice-artificers-schools-federal-technical-training-brazil-1909-1942
-- titulo: Schools of Apprentice Artificers and Federal Technical Training in Brazil, 1909-1942
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/apprentice-artificers-schools-federal-technical-training-brazil-1909-1942/
-- erro: nenhum
-
-### PASS berlin-1810-humboldtian-research-university-seminar-bildung
-- titulo: Berlin 1810 and the Humboldtian Research University: Seminar, Laboratory and Bildung
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/berlin-1810-humboldtian-research-university-seminar-bildung/
-- erro: nenhum
-
-### PASS forty-hours-angicos-adult-literacy-popular-culture-brazil-1963
-- titulo: Forty Hours in Angicos: Adult Literacy and Popular Culture in Brazil, 1963
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/forty-hours-angicos-adult-literacy-popular-culture-brazil-1963/
-- erro: nenhum
-
-### PASS founding-usp-1934-philosophy-science-letters-brazil
-- titulo: Founding USP in 1934: Philosophy, Science and Letters in Brazil
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/founding-usp-1934-philosophy-science-letters-brazil/
-- erro: nenhum
-
-### PASS morrill-land-grant-act-1862-public-university-united-states
-- titulo: The Morrill Land-Grant Act of 1862 and the Public University in the United States
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/morrill-land-grant-act-1862-public-university-united-states/
-- erro: nenhum
-
-### PASS payment-by-results-school-inspection-revised-code-england-1862-1897
-- titulo: Payment by Results: School Inspection and the Revised Code in England, 1862-1897
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/payment-by-results-school-inspection-revised-code-england-1862-1897/
-- erro: nenhum
-
-### PASS rugby-school-thomas-arnold-boarding-chapel-prefects-1828-1842
-- titulo: Rugby School under Thomas Arnold: Boarding, Chapel and Prefects, 1828-1842
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/rugby-school-thomas-arnold-boarding-chapel-prefects-1828-1842/
-- erro: nenhum
-
-### PASS noise-sensitivity-and-fourier-spectra-of-boolean-voting-rules
-- titulo: Noise sensitivity and Fourier spectra of Boolean voting rules
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/noise-sensitivity-and-fourier-spectra-of-boolean-voting-rules/
-- erro: nenhum
-
-### PASS conference-registration-desks-english-badge-printing-speaker-arrivals-session-changes
-- titulo: Conference Registration Desks in English: Badge Printing, Speaker Arrivals and Session Changes
+### PASS restaurant-sommeliers-english-wine-lists-decanting-rituals-guest-budgets
+- titulo: Restaurant Sommeliers in English: Wine Lists, Decanting Rituals and Guest Budgets
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/conference-registration-desks-english-badge-printing-speaker-arrivals-session-changes/
+- url: https://andradepsa.github.io/dragonfly-english/articles/restaurant-sommeliers-english-wine-lists-decanting-rituals-guest-budgets/
 - erro: nenhum
 
-### PASS hadron-calorimeter-energy-resolution-for-pions-in-test-beam-runs
-- titulo: Hadron calorimeter energy resolution for pions in test beam runs
+### PASS free-electron-laser-gain-length-saturation-in-undulator-sections
+- titulo: Free electron laser gain length saturation in undulator sections
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/hadron-calorimeter-energy-resolution-for-pions-in-test-beam-runs/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/free-electron-laser-gain-length-saturation-in-undulator-sections/
 - erro: nenhum
 
-### PASS behring-diphtheria-antitoxin-serum-production-horses-1890-1901
-- titulo: Serum from Horses: Behring, Diphtheria Antitoxin and Laboratory Production, 1890-1901
+### PASS william-farr-registration-mortality-statistics-england-1837-1883
+- titulo: Counting the Dead: William Farr, Registration and Mortality Statistics, 1837-1883
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/behring-diphtheria-antitoxin-serum-production-horses-1890-1901/
+- url: https://andradepsa.github.io/dragonfly-history/articles/william-farr-registration-mortality-statistics-england-1837-1883/
 - erro: nenhum
 
-### PASS chagos-archipelago-depopulation-diego-garcia-mauritius-decolonization-justice
-- titulo: The Chagos Archipelago Depopulation: Diego Garcia, Mauritius and Decolonization Justice
+### PASS gesture-recognition-latency-for-sign-language-practice-apps-on-older-phones
+- titulo: Gesture recognition latency for sign language practice apps on older phones
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/gesture-recognition-latency-for-sign-language-practice-apps-on-older-phones/
+- erro: nenhum
+
+### PASS o-tico-tico-brazilian-childhood-comics-school-humour-1905-1962
+- titulo: O Tico-Tico and Brazilian Childhood: Comics, School Humour and Print Citizenship, 1905-1962
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/chagos-archipelago-depopulation-diego-garcia-mauritius-decolonization-justice/
+- url: https://andradepsa.github.io/dragonfly-history/articles/o-tico-tico-brazilian-childhood-comics-school-humour-1905-1962/
 - erro: nenhum
 
-### PASS nauru-phosphate-mining-trusteeship-independence-1968-environmental-damage
-- titulo: Nauru Phosphate Mining and Trusteeship: Independence in 1968 and Environmental Damage
+### PASS coach-tour-guides-english-headcounts-rest-stops-delayed-departures
+- titulo: Coach Tour Guides in English: Headcounts, Rest Stops and Delayed Departures
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/coach-tour-guides-english-headcounts-rest-stops-delayed-departures/
+- erro: nenhum
+
+### PASS inertial-fusion-capsule-implosion-symmetry-from-x-ray-drive-asymmetry
+- titulo: Inertial fusion capsule implosion symmetry from X ray drive asymmetry
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/inertial-fusion-capsule-implosion-symmetry-from-x-ray-drive-asymmetry/
+- erro: nenhum
+
+### PASS bahia-medical-school-salvador-anatomy-clinical-teaching-1808-1889
+- titulo: Anatomy in Salvador: Bahia Medical School and Clinical Teaching, 1808-1889
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/nauru-phosphate-mining-trusteeship-independence-1968-environmental-damage/
+- url: https://andradepsa.github.io/dragonfly-history/articles/bahia-medical-school-salvador-anatomy-clinical-teaching-1808-1889/
 - erro: nenhum
 
-### PASS kahn-kalai-spread-lemma-and-thresholds-for-random-subgraphs
-- titulo: Kahn Kalai spread lemma and thresholds for random subgraphs
+### PASS choro-circles-instrumental-sociability-backyards-radio-brazil-1870-1940
+- titulo: Choro Circles and Instrumental Sociability: Backyards, Radio and Respectability in Brazil, 1870-1940
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/choro-circles-instrumental-sociability-backyards-radio-brazil-1870-1940/
+- erro: nenhum
+
+### PASS forro-dance-halls-accordion-migration-courtship-brazil-1940-1980
+- titulo: Forro Dance Halls and the Accordion: Migration, Courtship and Northeastern Sound in Brazil, 1940-1980
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/forro-dance-halls-accordion-migration-courtship-brazil-1940-1980/
+- erro: nenhum
+
+### PASS baptismal-compadrio-brazil-godparents-kinship-obligation-1700-1900
+- titulo: Baptismal Compadrio in Brazil: Godparents, Kinship and Obligation across Slavery and Freedom, 1700-1900
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/baptismal-compadrio-brazil-godparents-kinship-obligation-1700-1900/
+- erro: nenhum
+
+### PASS bible-colporteurs-brazilian-roads-protestant-print-1850-1930
+- titulo: Bible Colporteurs on Brazilian Roads: Protestant Print, Peddling and Conversion, 1850-1930
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/bible-colporteurs-brazilian-roads-protestant-print-1850-1930/
+- erro: nenhum
+
+### PASS hypergraph-containers-and-counting-independent-sets-in-sparse-graphs
+- titulo: Hypergraph containers and counting independent sets in sparse graphs
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/kahn-kalai-spread-lemma-and-thresholds-for-random-subgraphs/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/hypergraph-containers-and-counting-independent-sets-in-sparse-graphs/
+- erro: nenhum
+
+### PASS housekeeping-supervisors-english-room-inspections-defect-reports-release-decisions
+- titulo: Housekeeping Supervisors in English: Room Inspections, Defect Reports and Release Decisions
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/housekeeping-supervisors-english-room-inspections-defect-reports-release-decisions/
+- erro: nenhum
+
+### PASS stellarator-neoclassical-transport-ripple-loss-in-quasi-symmetric-geometry
+- titulo: Stellarator neoclassical transport ripple loss in quasi symmetric geometry
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/stellarator-neoclassical-transport-ripple-loss-in-quasi-symmetric-geometry/
+- erro: nenhum
+
+### PASS ex-voto-rooms-brazilian-shrines-painted-miracles-promises-1800-1970
+- titulo: Ex-Voto Rooms at Brazilian Shrines: Painted Miracles, Promises and Public Memory, 1800-1970
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/ex-voto-rooms-brazilian-shrines-painted-miracles-promises-1800-1970/
+- erro: nenhum
+
+### PASS folia-de-reis-house-visits-song-blessing-brazil-1900-1970
+- titulo: Folia de Reis House Visits: Song, Blessing and Reciprocity in Interior Brazil, 1900-1970
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/folia-de-reis-house-visits-song-blessing-brazil-1900-1970/
+- erro: nenhum
+
+### PASS quadrilha-dance-june-bonfires-school-festivals-brazil-1930-1980
+- titulo: Quadrilha Dance Floors and June Bonfires: School Festivals and Rural Memory in Brazil, 1930-1980
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/quadrilha-dance-june-bonfires-school-festivals-brazil-1930-1980/
+- erro: nenhum
+
+### PASS meiji-land-tax-conscription-state-building-japan-1873-1889
+- titulo: Land Tax, Conscription and State Building in Meiji Japan, 1873-1889
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/meiji-land-tax-conscription-state-building-japan-1873-1889/
+- erro: nenhum
+
+### PASS graph-minors-and-excluded-grid-theorems-in-robertson-seymour-theory
+- titulo: Graph minors and excluded grid theorems in Robertson Seymour theory
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/graph-minors-and-excluded-grid-theorems-in-robertson-seymour-theory/
+- erro: nenhum
+
+### PASS dry-shampoo-starch-oil-absorption-aerosol-propellant-scalp-residue
+- titulo: Dry Shampoo Chemistry: Starch Oil Uptake, Aerosol Propellants, Scalp Residue and Benzene Risk
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/dry-shampoo-starch-oil-absorption-aerosol-propellant-scalp-residue/
+- erro: nenhum
+
+### PASS dusty-plasma-crystal-melting-transition-under-laser-heating-perturbation
+- titulo: Dusty plasma crystal melting transition under laser heating perturbation
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/dusty-plasma-crystal-melting-transition-under-laser-heating-perturbation/
+- erro: nenhum
+
+### PASS indian-indentured-labour-mauritius-sugar-plantations-1834-1917
+- titulo: Indian Indentured Labour, Sugar Plantations and Migration to Mauritius, 1834-1917
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/indian-indentured-labour-mauritius-sugar-plantations-1834-1917/
+- erro: nenhum
+
+### PASS taiping-heavenly-kingdom-rebellion-qing-china-1851-1864
+- titulo: The Taiping Heavenly Kingdom, War and Social Reform in Qing China, 1851-1864
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/taiping-heavenly-kingdom-rebellion-qing-china-1851-1864/
+- erro: nenhum
+
+### PASS java-cultivation-system-forced-crops-colonial-revenue-1830-1870
+- titulo: Forced Crops, Village Labour and Colonial Revenue under the Java Cultivation System, 1830-1870
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/java-cultivation-system-forced-crops-colonial-revenue-1830-1870/
 - erro: nenhum
