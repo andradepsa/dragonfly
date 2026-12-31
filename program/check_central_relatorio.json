@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-31 05:39:58 -03",
+  "gerado_em": "2026-12-31 06:04:14 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 27205,
+    "catalogo_total": 27212,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,79 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 19321
+    "restantes": 19303
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 19321",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 19303",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "shirley-keeldar-and-mill-workers-marching-through-yorkshire-lanes-in-bronte",
-      "title": "Shirley Keeldar and mill workers marching through Yorkshire lanes in Bronte",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/shirley-keeldar-and-mill-workers-marching-through-yorkshire-lanes-in-bronte/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "upwind-donor-cell-transport-and-numerical-viscosity-in-advection-schemes",
-      "title": "Upwind donor cell transport and numerical viscosity in advection schemes",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/upwind-donor-cell-transport-and-numerical-viscosity-in-advection-schemes/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "requerimento-and-the-formal-request-that-knocks-on-an-office-door",
-      "title": "Requerimento and the formal request that knocks on an office door",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/requerimento-and-the-formal-request-that-knocks-on-an-office-door/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "maggie-tulliver-and-river-water-rising-over-st-ogg-town-in-eliot",
-      "title": "Maggie Tulliver and river water rising over St Ogg town in Eliot",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/maggie-tulliver-and-river-water-rising-over-st-ogg-town-in-eliot/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "western-samoa-independence-1962-matai-mau-new-zealand-trusteeship",
-      "title": "Western Samoa Independence in 1962: Matai Authority, the Mau Movement and New Zealand Trusteeship",
+      "slug": "mato-grosso-paraguay-border-river-forts-1775-1870",
+      "title": "River Forts, Indigenous Diplomacy and the Mato Grosso-Paraguay Borderland, 1775-1870",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/western-samoa-independence-1962-matai-mau-new-zealand-trusteeship/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/mato-grosso-paraguay-border-river-forts-1775-1870/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -98,25 +38,10 @@
       "erros": []
     },
     {
-      "slug": "senegal-independence-1960-senghor-negritude-mali-federation-france",
-      "title": "Senegal Independence in 1960: Senghor, Negritude, the Mali Federation and France",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/senegal-independence-1960-senghor-negritude-mali-federation-france/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "courant-number-restrictions-and-domain-dependence-in-explicit-wave-schemes",
-      "title": "Courant number restrictions and domain dependence in explicit wave schemes",
+      "slug": "de-giorgi-nash-moser-iteration-and-holder-bounds-from-energy-estimates",
+      "title": "De Giorgi Nash Moser iteration and Holder bounds from energy estimates",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/courant-number-restrictions-and-domain-dependence-in-explicit-wave-schemes/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/de-giorgi-nash-moser-iteration-and-holder-bounds-from-energy-estimates/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -128,10 +53,10 @@
       "erros": []
     },
     {
-      "slug": "nominal-relative-clauses-in-proverbs-about-patience-and-neighbourly-help",
-      "title": "Nominal relative clauses in proverbs about patience and neighbourly help",
+      "slug": "reduced-relative-clauses-in-property-listings-describing-converted-barns-near-market-towns",
+      "title": "Reduced relative clauses in property listings describing converted barns near market towns",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/nominal-relative-clauses-in-proverbs-about-patience-and-neighbourly-help/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/reduced-relative-clauses-in-property-listings-describing-converted-barns-near-market-towns/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -143,160 +68,10 @@
       "erros": []
     },
     {
-      "slug": "scarifying-a-tired-lawn-and-overseeding-bare-patches",
-      "title": "Scarifying a tired lawn and overseeding bare patches",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/scarifying-a-tired-lawn-and-overseeding-bare-patches/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "malaya-merdeka-1957-alliance-tunku-emergency-communal-bargain",
-      "title": "Malaya Merdeka in 1957: The Alliance, Tunku Abdul Rahman and Emergency Communal Bargain",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/malaya-merdeka-1957-alliance-tunku-emergency-communal-bargain/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "fiji-independence-1970-mara-indigenous-indofijian-sugar-politics",
-      "title": "Fiji Independence in 1970: Ratu Mara, Indigenous Paramountcy and Indo-Fijian Sugar Politics",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/fiji-independence-1970-mara-indigenous-indofijian-sugar-politics/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "lax-equivalence-theorem-linking-consistency-and-stability-in-scheme-design",
-      "title": "Lax equivalence theorem linking consistency and stability in scheme design",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/lax-equivalence-theorem-linking-consistency-and-stability-in-scheme-design/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "comparative-deletion-in-advertisements-claiming-cleaner-laundry-with-less-powder",
-      "title": "Comparative deletion in advertisements claiming cleaner laundry with less powder",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/comparative-deletion-in-advertisements-claiming-cleaner-laundry-with-less-powder/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "wadden-sea-salt-marsh-accretion-and-dike-forelands-near-husum",
-      "title": "Wadden Sea salt marsh accretion and dike forelands near Husum",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/wadden-sea-salt-marsh-accretion-and-dike-forelands-near-husum/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "kenya-independence-1963-mau-mau-land-settler-emergency",
-      "title": "Kenya Independence in 1963: Mau Mau, Land Alienation and the Settler Emergency",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/kenya-independence-1963-mau-mau-land-settler-emergency/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "rellich-compactness-embeddings-and-strong-convergence-of-bounded-sobolev-sequences",
-      "title": "Rellich compactness embeddings and strong convergence of bounded Sobolev sequences",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/rellich-compactness-embeddings-and-strong-convergence-of-bounded-sobolev-sequences/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "anafora-textual-and-the-pronoun-that-points-backward-to-a-name",
-      "title": "Anafora textual and the pronoun that points backward to a name",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/anafora-textual-and-the-pronoun-that-points-backward-to-a-name/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "article-omission-in-newspaper-headlines-reporting-storms-over-coastal-towns",
-      "title": "Article omission in newspaper headlines reporting storms over coastal towns",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/article-omission-in-newspaper-headlines-reporting-storms-over-coastal-towns/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "ammonia-synthesis-over-promoted-iron-catalysts-under-high-pressure-haber-bosch-conditions",
-      "title": "Ammonia synthesis over promoted iron catalysts under high pressure Haber Bosch conditions",
+      "slug": "vanadium-redox-battery-membrane-crossover-and-capacity-imbalance-during-long-cycling",
+      "title": "Vanadium redox battery membrane crossover and capacity imbalance during long cycling",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/ammonia-synthesis-over-promoted-iron-catalysts-under-high-pressure-haber-bosch-conditions/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/vanadium-redox-battery-membrane-crossover-and-capacity-imbalance-during-long-cycling/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,10 +83,40 @@
       "erros": []
     },
     {
-      "slug": "indonesia-independence-1945-1949-revolution-diplomacy-dutch-return",
-      "title": "Indonesia Independence 1945-1949: Revolution, Diplomacy and the Dutch Attempted Return",
+      "slug": "volunteers-checking-dates-inside-a-neighbourhood-food-fridge",
+      "title": "Volunteers checking dates inside a neighbourhood food fridge",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/volunteers-checking-dates-inside-a-neighbourhood-food-fridge/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "litter-training-a-kitten-in-a-quiet-corner",
+      "title": "Litter training a kitten in a quiet corner",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/litter-training-a-kitten-in-a-quiet-corner/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "roraima-guyana-border-rupununi-cattle-1904-1966",
+      "title": "Cattle, Indigenous Diplomacy and the Roraima-Guyana Borderland of the Rupununi Savannas, 1904-1966",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/indonesia-independence-1945-1949-revolution-diplomacy-dutch-return/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/roraima-guyana-border-rupununi-cattle-1904-1966/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,10 +128,10 @@
       "erros": []
     },
     {
-      "slug": "algeria-independence-1962-fln-evian-settler-colonial-war",
-      "title": "Algeria Independence in 1962: The FLN, the Evian Accords and Settler Colonial War",
+      "slug": "triple-frontier-iguazu-smuggling-river-trade-1900-1982",
+      "title": "Smuggling and River Trade at the Iguazu Triple Frontier of Brazil, Paraguay and Argentina, 1900-1982",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/algeria-independence-1962-fln-evian-settler-colonial-war/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/triple-frontier-iguazu-smuggling-river-trade-1900-1982/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,10 +143,70 @@
       "erros": []
     },
     {
-      "slug": "verb-particle-placement-in-instructions-for-pitching-tents-on-windy-moorland",
-      "title": "Verb particle placement in instructions for pitching tents on windy moorland",
+      "slug": "coastal-fortresses-artillery-ports-brazil-1530-1822",
+      "title": "Coastal Fortresses, Artillery and Port Towns in Portuguese Brazil, 1530-1822",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/coastal-fortresses-artillery-ports-brazil-1530-1822/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "cerrado-soy-frontier-land-speculation-1970-2000",
+      "title": "The Cerrado Soy Frontier: Land Speculation, State Credit and Agronomic Science in Brazil, 1970-2000",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/cerrado-soy-frontier-land-speculation-1970-2000/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "dirichlet-boundary-layers-and-barrier-constructions-for-harmonic-extension",
+      "title": "Dirichlet boundary layers and barrier constructions for harmonic extension",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/dirichlet-boundary-layers-and-barrier-constructions-for-harmonic-extension/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "outra-vez-and-the-song-requested-again-at-a-family-party",
+      "title": "Outra vez and the song requested again at a family party",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/outra-vez-and-the-song-requested-again-at-a-family-party/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "subject-auxiliary-inversion-in-quiz-show-questions-posed-under-studio-lights",
+      "title": "Subject auxiliary inversion in quiz show questions posed under studio lights",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/verb-particle-placement-in-instructions-for-pitching-tents-on-windy-moorland/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/subject-auxiliary-inversion-in-quiz-show-questions-posed-under-studio-lights/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,25 +218,10 @@
       "erros": []
     },
     {
-      "slug": "flow-table-eviction-in-software-switches-carrying-campus-lecture-capture-streams",
-      "title": "current table eviction in software switches carrying campus lecture capture streams",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/flow-table-eviction-in-software-switches-carrying-campus-lecture-capture-streams/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "sao-francisco-river-irrigation-settlements-1948-1988",
-      "title": "Irrigation Settlements and Water Politics along the Sao Francisco River, 1948-1988",
+      "slug": "pampas-gaucho-estancia-cattle-borderlands-1777-1889",
+      "title": "Gauchos, Estancias and Cattle Borderlands in the Pampas of Brazil, Uruguay and Argentina, 1777-1889",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/sao-francisco-river-irrigation-settlements-1948-1988/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/pampas-gaucho-estancia-cattle-borderlands-1777-1889/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +233,160 @@
       "erros": []
     },
     {
-      "slug": "internal-frontiers-state-creation-tocantins-rondonia-1943-1988",
-      "title": "Internal Frontiers and State Creation in Brazil: From Federal Territories to Rondonia and Tocantins, 1943-1988",
+      "slug": "sertao-drought-migration-retirantes-roads-1877-1932",
+      "title": "Drought Migration and Retirantes on the Roads of the Brazilian Sertao, 1877-1932",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/internal-frontiers-state-creation-tocantins-rondonia-1943-1988/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/sertao-drought-migration-retirantes-roads-1877-1932/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "legal-amazon-boundary-state-planning-frontier-1953-1988",
+      "title": "The Legal Amazon Boundary and State Planning as a Frontier Licence in Brazil, 1953-1988",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/legal-amazon-boundary-state-planning-frontier-1953-1988/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "duhamel-integral-formulas-and-source-term-superposition-for-parabolic-equations",
+      "title": "Duhamel integral formulas and source term superposition for parabolic equations",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/duhamel-integral-formulas-and-source-term-superposition-for-parabolic-equations/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "obligatory-control-verbs-in-recipe-steps-telling-cooks-to-rest-dough",
+      "title": "Obligatory control verbs in recipe steps telling cooks to rest dough",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/obligatory-control-verbs-in-recipe-steps-telling-cooks-to-rest-dough/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "magdeburg-law-town-charters-eastern-europe-1188-1400",
+      "title": "Charters that Travelled: Magdeburg Law, Town Foundations and Urban Autonomy in Eastern Europe",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/magdeburg-law-town-charters-eastern-europe-1188-1400/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "novgorod-birch-bark-letters-veche-fur-trade",
+      "title": "Writing on Birch Bark: Novgorod, the Veche and Fur Trade in Medieval Rus",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/novgorod-birch-bark-letters-veche-fur-trade/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "sasanian-fire-temples-zoroastrian-priests-land",
+      "title": "Keeping the Fire: Sasanian Fire Temples, Zoroastrian Priests and Landed Endowment in Iran",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/sasanian-fire-temples-zoroastrian-priests-land/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "melnikov-integrals-and-homoclinic-tangency-detection-in-perturbed-pendulums",
+      "title": "Melnikov integrals and homoclinic tangency detection in perturbed pendulums",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/melnikov-integrals-and-homoclinic-tangency-detection-in-perturbed-pendulums/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "counterfactual-wishes-in-reunion-speeches-by-retired-trawler-crews",
+      "title": "Counterfactual wishes in reunion speeches by retired trawler crews",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/counterfactual-wishes-in-reunion-speeches-by-retired-trawler-crews/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "manganese-dissolution-from-spinel-cathodes-during-warm-storage-in-carbonate-electrolyte-cells",
+      "title": "Manganese dissolution from spinel cathodes during warm storage in carbonate electrolyte cells",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/manganese-dissolution-from-spinel-cathodes-during-warm-storage-in-carbonate-electrolyte-cells/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "servicing-a-petrol-mower-blade-and-air-filter-in-spring",
+      "title": "Servicing a petrol mower blade and air sieve in spring",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/servicing-a-petrol-mower-blade-and-air-filter-in-spring/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
