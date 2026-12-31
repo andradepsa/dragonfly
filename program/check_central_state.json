@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 27013,
+  "catalog_total": 27027,
   "checked_total": 24472,
-  "failed": 17126,
-  "passed": 7346,
-  "remaining_never_checked": 2541,
-  "updated_at": "2026-12-31T01:20:44Z"
+  "failed": 17101,
+  "passed": 7371,
+  "remaining_never_checked": 2555,
+  "updated_at": "2026-12-31T01:38:28Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -23159,15 +23159,12 @@
   },
   "aswan-high-dam-nile-nubia-resettlement-1952-1971": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/aswan-high-dam-nile-nubia-resettlement-1952-1971/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T01:38:28Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/aswan-high-dam-nile-nubia-resettlement-1952-1971/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/aswan-high-dam-nile-nubia-resettlement-1952-1971/"
-   ],
+   "errors": [],
    "fingerprint": "f8eadda733135e2a",
    "published_at": "2026-12-23T14:15:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The River Held Back: Aswan High Dam, the Nile and Nubian Resettlement, 1952-1971"
   },
   "asylum-applicants-reception-centres-suspended-biographies-administrative-delay": {
@@ -34546,15 +34543,12 @@
   },
   "bicycle-workshop-mechanics-english-gear-diagnosis-repair-estimates-collection": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/bicycle-workshop-mechanics-english-gear-diagnosis-repair-estimates-collection/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T01:38:28Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/bicycle-workshop-mechanics-english-gear-diagnosis-repair-estimates-collection/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/bicycle-workshop-mechanics-english-gear-diagnosis-repair-estimates-collection/"
-   ],
+   "errors": [],
    "fingerprint": "fe4f9f5d2afdbea7",
    "published_at": "2026-12-23T14:14:40Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bicycle Workshop Mechanics in English: Gear Diagnosis, Repair Estimates and Collection Checks"
   },
   "bicycle-workshop-primary-secondary-defect-kappa-counting-unit-audit-mathematics": {
@@ -39140,15 +39134,12 @@
   },
   "bombay-chawls-improvement-trust-mill-housing-girangaon-1898-1947": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/bombay-chawls-improvement-trust-mill-housing-girangaon-1898-1947/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T01:38:28Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/bombay-chawls-improvement-trust-mill-housing-girangaon-1898-1947/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/bombay-chawls-improvement-trust-mill-housing-girangaon-1898-1947/"
-   ],
+   "errors": [],
    "fingerprint": "fee1cc5c1d448176",
    "published_at": "2026-12-23T14:15:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bombay Chawls and the Improvement Trust: Mill Housing in Girangaon, 1898-1947"
   },
   "bombril-xerox-generic-trademarks": {
@@ -44048,15 +44039,12 @@
   },
   "buenos-aires-conventillos-immigrant-tenements-rent-strikes-1880-1930": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/buenos-aires-conventillos-immigrant-tenements-rent-strikes-1880-1930/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T01:38:28Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/buenos-aires-conventillos-immigrant-tenements-rent-strikes-1880-1930/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/buenos-aires-conventillos-immigrant-tenements-rent-strikes-1880-1930/"
-   ],
+   "errors": [],
    "fingerprint": "ad9940be3e77de19",
    "published_at": "2026-12-23T14:15:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Buenos Aires Conventillos: Immigrant Tenements, Rent Strikes and Reform, 1880-1930"
   },
   "buenos-aires-subte-line-a-anglo-argentine-tramways-1913-1930": {
@@ -52623,15 +52611,12 @@
   },
   "catch-up-tuition-tutors-english-baseline-checks-session-logs-parent-updates": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/catch-up-tuition-tutors-english-baseline-checks-session-logs-parent-updates/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T01:38:28Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/catch-up-tuition-tutors-english-baseline-checks-session-logs-parent-updates/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/catch-up-tuition-tutors-english-baseline-checks-session-logs-parent-updates/"
-   ],
+   "errors": [],
    "fingerprint": "97ba068c7d960d1c",
    "published_at": "2026-12-23T14:13:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Catch-Up Tuition Tutors in English: Baseline Checks, Session Logs and Parent Updates"
   },
   "categorial-grammar-lambek-calculus-syntax": {
@@ -55008,15 +54993,12 @@
   },
   "chaetognath-grasping-spines-snapping-shut-around-copepod-prey-in-plankton": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/chaetognath-grasping-spines-snapping-shut-around-copepod-prey-in-plankton/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T01:38:28Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/chaetognath-grasping-spines-snapping-shut-around-copepod-prey-in-plankton/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/chaetognath-grasping-spines-snapping-shut-around-copepod-prey-in-plankton/"
-   ],
+   "errors": [],
    "fingerprint": "775e44dda7baf8cc",
    "published_at": "2026-12-23T14:14:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Chaetognath grasping spines snapping shut around copepod prey in plankton"
   },
   "chagos-archipelago-depopulation-diego-garcia-mauritius-decolonization-justice": {
@@ -68259,15 +68241,12 @@
   },
   "community-radio-presenters-english-interview-cues-phone-in-rules-emergency-bulletins": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/community-radio-presenters-english-interview-cues-phone-in-rules-emergency-bulletins/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T01:38:28Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/community-radio-presenters-english-interview-cues-phone-in-rules-emergency-bulletins/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/community-radio-presenters-english-interview-cues-phone-in-rules-emergency-bulletins/"
-   ],
+   "errors": [],
    "fingerprint": "be961d4cce61d54e",
    "published_at": "2026-12-23T14:14:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Community Radio Presenters in English: Interview Cues, Phone-In Rules and Emergency Bulletins"
   },
   "community-radio-regional-accent-brazil": {
@@ -78801,15 +78780,12 @@
   },
   "curtain-wall-installers-english-mullions-gaskets-pressure-plates": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/curtain-wall-installers-english-mullions-gaskets-pressure-plates/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T01:38:28Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/curtain-wall-installers-english-mullions-gaskets-pressure-plates/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/curtain-wall-installers-english-mullions-gaskets-pressure-plates/"
-   ],
+   "errors": [],
    "fingerprint": "cb3e045d984bea73",
    "published_at": "2026-12-23T14:13:10Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Curtain Wall Installers in English: Mullions, Gaskets and Pressure Plates"
   },
   "curtius-rearrangement-of-acyl-azide-toward-isocyanate-and-trapped-carbamate": {
@@ -92411,15 +92387,12 @@
   },
   "duet-stitch-videos-english-quoted-speech-alignment-reply-timing": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/duet-stitch-videos-english-quoted-speech-alignment-reply-timing/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T01:38:28Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/duet-stitch-videos-english-quoted-speech-alignment-reply-timing/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/duet-stitch-videos-english-quoted-speech-alignment-reply-timing/"
-   ],
+   "errors": [],
    "fingerprint": "a4b7a9bf46443fda",
    "published_at": "2026-12-23T14:15:17Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Duet and Stitch Videos in English: Quoted Speech, Visual Alignment and Reply Timing"
   },
   "duhamel-integral-formulas-and-source-term-superposition-for-parabolic-equations": {
@@ -93461,15 +93434,12 @@
   },
   "dyslexia-support-tutors-english-multisensory-spelling-overlays-assistive-technology": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/dyslexia-support-tutors-english-multisensory-spelling-overlays-assistive-technology/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T01:38:28Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/dyslexia-support-tutors-english-multisensory-spelling-overlays-assistive-technology/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/dyslexia-support-tutors-english-multisensory-spelling-overlays-assistive-technology/"
-   ],
+   "errors": [],
    "fingerprint": "0ef46f9996c2d728",
    "published_at": "2026-12-23T14:14:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Dyslexia Support Tutors in English: Multisensory Spelling, Overlays and Assistive Technology"
   },
   "dyslexia-timed-examinations-accessibility-fairness": {
@@ -118706,15 +118676,12 @@
   },
   "fundacao-casa-popular-social-housing-policy-brazil-1946-1964": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/fundacao-casa-popular-social-housing-policy-brazil-1946-1964/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T01:38:28Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/fundacao-casa-popular-social-housing-policy-brazil-1946-1964/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/fundacao-casa-popular-social-housing-policy-brazil-1946-1964/"
-   ],
+   "errors": [],
    "fingerprint": "024b6fa908812767",
    "published_at": "2026-12-23T14:15:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Fundacao Casa Popular: Early Social Housing Policy under Dutra and Vargas, 1946-1964"
   },
   "fundamental-constant-variation-clock-searches": {
@@ -135422,15 +135389,12 @@
   },
   "herero-war-german-south-west-africa-genocide-1904-1908": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/herero-war-german-south-west-africa-genocide-1904-1908/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T01:38:28Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/herero-war-german-south-west-africa-genocide-1904-1908/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/herero-war-german-south-west-africa-genocide-1904-1908/"
-   ],
+   "errors": [],
    "fingerprint": "5209f66f57439726",
    "published_at": "2026-12-23T14:14:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Extermination Orders in the Desert: The Herero War and German South-West Africa, 1904-1908"
   },
   "heritage-building-conservation-history-general-knowledge": {
@@ -137605,15 +137569,12 @@
   },
   "home-router-placement-english-signal-dead-zones-channel-choice-cable-runs": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/home-router-placement-english-signal-dead-zones-channel-choice-cable-runs/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T01:38:28Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/home-router-placement-english-signal-dead-zones-channel-choice-cable-runs/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/home-router-placement-english-signal-dead-zones-channel-choice-cable-runs/"
-   ],
+   "errors": [],
    "fingerprint": "229cb4fa4ff1d58c",
    "published_at": "2026-12-23T14:14:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Home Router Placement in English: Signal Dead Zones, Channel Choice and Cable Runs"
   },
   "home-safety-fire-carbon-monoxide-falls": {
@@ -156301,15 +156262,12 @@
   },
   "laptop-fan-noise-overheating-reports-english-vent-checks-thermal-paste-repair-decisions": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/laptop-fan-noise-overheating-reports-english-vent-checks-thermal-paste-repair-decisions/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T01:38:28Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/laptop-fan-noise-overheating-reports-english-vent-checks-thermal-paste-repair-decisions/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/laptop-fan-noise-overheating-reports-english-vent-checks-thermal-paste-repair-decisions/"
-   ],
+   "errors": [],
    "fingerprint": "331c056b1e33c8a5",
    "published_at": "2026-12-23T14:13:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Laptop Fan Noise and Overheating Reports in English: Vent Checks, Thermal Paste and Repair Decisions"
   },
   "lar-gibbon-duets-pair-bonds-and-canopy-fruit": {
@@ -159260,15 +159218,12 @@
   },
   "letchworth-garden-city-howard-land-tenure-planning-1903-1939": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/letchworth-garden-city-howard-land-tenure-planning-1903-1939/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T01:38:28Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/letchworth-garden-city-howard-land-tenure-planning-1903-1939/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/letchworth-garden-city-howard-land-tenure-planning-1903-1939/"
-   ],
+   "errors": [],
    "fingerprint": "4469545a6ea58a1d",
    "published_at": "2026-12-23T14:15:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Letchworth Garden City: Howard, Land Tenure and Town-Country Planning, 1903-1939"
   },
   "lethal-autonomous-weapons-meaningful-human-control-and-accountability": {
@@ -160427,15 +160382,12 @@
   },
   "lichen-soredia-co-dispersing-fungal-hyphae-with-photosynthetic-partner-cells": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/lichen-soredia-co-dispersing-fungal-hyphae-with-photosynthetic-partner-cells/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T01:38:28Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/lichen-soredia-co-dispersing-fungal-hyphae-with-photosynthetic-partner-cells/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/lichen-soredia-co-dispersing-fungal-hyphae-with-photosynthetic-partner-cells/"
-   ],
+   "errors": [],
    "fingerprint": "202995b7c40ee457",
    "published_at": "2026-12-23T14:15:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Lichen soredia co dispersing fungal hyphae with photosynthetic partner cells"
   },
   "lichen-symbiosis-desiccation-tolerance-rocks-biology-review": {
@@ -172880,15 +172832,12 @@
   },
   "memphis-separate-sewers-george-waring-yellow-fever-1878-1900": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/memphis-separate-sewers-george-waring-yellow-fever-1878-1900/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T01:38:28Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/memphis-separate-sewers-george-waring-yellow-fever-1878-1900/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/memphis-separate-sewers-george-waring-yellow-fever-1878-1900/"
-   ],
+   "errors": [],
    "fingerprint": "87ad3421dc194c3a",
    "published_at": "2026-12-23T14:15:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Memphis Separate Sewers: George Waring, Yellow Fever and Drainage Reform, 1878-1900"
   },
   "mems-accelerometer-proof-mass-spring-stiffness-and-cross-axis-sensitivity": {
@@ -192943,15 +192892,12 @@
   },
   "orchestra-librarians-english-part-markings-bowings-hire-set-returns": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/orchestra-librarians-english-part-markings-bowings-hire-set-returns/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T01:38:28Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/orchestra-librarians-english-part-markings-bowings-hire-set-returns/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/orchestra-librarians-english-part-markings-bowings-hire-set-returns/"
-   ],
+   "errors": [],
    "fingerprint": "454b6283d2983324",
    "published_at": "2026-12-23T14:15:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Orchestra Librarians in English: Part Markings, Bowings and Hire-Set Returns"
   },
   "orchestra-librarians-marking-bowings-into-parts-before-rehearsal": {
@@ -199534,15 +199480,12 @@
   },
   "pedregulho-housing-complex-rio-reidy-portinho-1946-1958": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/pedregulho-housing-complex-rio-reidy-portinho-1946-1958/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T01:38:28Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/pedregulho-housing-complex-rio-reidy-portinho-1946-1958/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/pedregulho-housing-complex-rio-reidy-portinho-1946-1958/"
-   ],
+   "errors": [],
    "fingerprint": "71c57ca65da6c02c",
    "published_at": "2026-12-23T14:15:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Pedregulho Housing Complex in Rio de Janeiro: Reidy, Portinho and Welfare Design, 1946-1958"
   },
   "pedro-paramo-a-town-of-murmurs-where-the-dead-still-owe-debts": {
@@ -222605,15 +222548,12 @@
   },
   "red-vienna-gemeindebau-karl-marx-hof-municipal-housing-1919-1934": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/red-vienna-gemeindebau-karl-marx-hof-municipal-housing-1919-1934/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T01:38:28Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/red-vienna-gemeindebau-karl-marx-hof-municipal-housing-1919-1934/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/red-vienna-gemeindebau-karl-marx-hof-municipal-housing-1919-1934/"
-   ],
+   "errors": [],
    "fingerprint": "5077979f01b899a5",
    "published_at": "2026-12-23T14:15:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Red Vienna Gemeindebau: Karl-Marx-Hof and Municipal Housing, 1919-1934"
   },
   "red-wood-ant-formica-rufa-huge-thatched-nests": {
@@ -224451,15 +224391,12 @@
   },
   "remote-desktop-support-sessions-english-consent-cursor-control-session-closing": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/remote-desktop-support-sessions-english-consent-cursor-control-session-closing/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T01:38:28Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/remote-desktop-support-sessions-english-consent-cursor-control-session-closing/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/remote-desktop-support-sessions-english-consent-cursor-control-session-closing/"
-   ],
+   "errors": [],
    "fingerprint": "24f8366907f963da",
    "published_at": "2026-12-23T14:15:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Remote Desktop Support Sessions in English: Consent, Cursor Control and Session Closing"
   },
   "remote-programmer-dollar-fee-evening-overlap-self-funded-protection-audit-sociology": {
@@ -239879,15 +239816,12 @@
   },
   "sea-squirt-larval-tail-resorption-during-settlement-metamorphosis-on-harbour-piles": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/sea-squirt-larval-tail-resorption-during-settlement-metamorphosis-on-harbour-piles/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T01:38:28Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/sea-squirt-larval-tail-resorption-during-settlement-metamorphosis-on-harbour-piles/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/sea-squirt-larval-tail-resorption-during-settlement-metamorphosis-on-harbour-piles/"
-   ],
+   "errors": [],
    "fingerprint": "a452d1c67bc404df",
    "published_at": "2026-12-23T14:15:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sea squirt larval tail resorption during settlement metamorphosis on harbour piles"
   },
   "sea-star-tube-feet-prising-mussel-shells-on-wave-beaten-shores": {
@@ -247362,15 +247296,12 @@
   },
   "simone-de-beauvoir-second-sex-motherhood-postwar-family-norms-1949-1975": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/simone-de-beauvoir-second-sex-motherhood-postwar-family-norms-1949-1975/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T01:38:28Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/simone-de-beauvoir-second-sex-motherhood-postwar-family-norms-1949-1975/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/simone-de-beauvoir-second-sex-motherhood-postwar-family-norms-1949-1975/"
-   ],
+   "errors": [],
    "fingerprint": "1cd00bb82fe20f6a",
    "published_at": "2026-12-23T14:14:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Motherhood under Question: Simone de Beauvoir, The Second Sex and Postwar Family Norms, 1949-1975"
   },
   "simone-weil-and-attention-beside-a-hospice-volunteer-listening-without-advice": {
@@ -272559,15 +272490,12 @@
   },
   "tillandsia-trichome-scales-absorbing-fog-droplets-across-epiphyte-leaf-surfaces": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/tillandsia-trichome-scales-absorbing-fog-droplets-across-epiphyte-leaf-surfaces/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T01:38:28Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/tillandsia-trichome-scales-absorbing-fog-droplets-across-epiphyte-leaf-surfaces/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/tillandsia-trichome-scales-absorbing-fog-droplets-across-epiphyte-leaf-surfaces/"
-   ],
+   "errors": [],
    "fingerprint": "7ad013999e456d05",
    "published_at": "2026-12-23T14:14:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Tillandsia trichome scales absorbing fog droplets across epiphyte leaf surfaces"
   },
   "tillich-courage-to-be-anxiety-nonbeing": {
@@ -283998,15 +283926,12 @@
   },
   "ver-o-peso-market-belem-river-trade-iron-sheds-1899-1960": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/ver-o-peso-market-belem-river-trade-iron-sheds-1899-1960/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T01:38:28Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/ver-o-peso-market-belem-river-trade-iron-sheds-1899-1960/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/ver-o-peso-market-belem-river-trade-iron-sheds-1899-1960/"
-   ],
+   "errors": [],
    "fingerprint": "242ac7b586d483bd",
    "published_at": "2026-12-23T14:15:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Ver-o-Peso Market in Belem: River Trade, Iron Sheds and Municipal Order, 1899-1960"
   },
   "ver-vir-future-forms-verei-virei": {

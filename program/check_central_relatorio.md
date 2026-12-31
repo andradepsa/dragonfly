@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-30 22:20:44 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-30 22:38:28 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 27013
+- catalogo_total: 27027
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-30 22:20:44 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 19679
+- restantes: 19668
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 19679
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 19668
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS brachiopod-pedicle-anchoring-shells-while-lophophore-crowns-filter-suspended-food
-- titulo: Brachiopod pedicle anchoring shells while lophophore crowns sieve suspended food
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/brachiopod-pedicle-anchoring-shells-while-lophophore-crowns-filter-suspended-food/
-- erro: nenhum
-
-### PASS spoon-worm-sex-determination-triggered-by-contact-with-female-proboscis
-- titulo: Spoon worm sex determination triggered by contact with female proboscis
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/spoon-worm-sex-determination-triggered-by-contact-with-female-proboscis/
-- erro: nenhum
-
-### PASS solid-state-drive-health-warnings-english-smart-values-cloning-choices-replacement-timing
-- titulo: Solid-State Drive Health Warnings in English: SMART Values, Cloning Choices and Replacement Timing
+### PASS duet-stitch-videos-english-quoted-speech-alignment-reply-timing
+- titulo: Duet and Stitch Videos in English: Quoted Speech, Visual Alignment and Reply Timing
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/solid-state-drive-health-warnings-english-smart-values-cloning-choices-replacement-timing/
+- url: https://andradepsa.github.io/dragonfly-english/articles/duet-stitch-videos-english-quoted-speech-alignment-reply-timing/
 - erro: nenhum
 
-### PASS rif-war-abd-el-krim-spain-france-morocco-1921-1926
-- titulo: Rifles in the Rif: Abd el-Krim, Spain, France and Colonial War in Morocco, 1921-1926
+### PASS remote-desktop-support-sessions-english-consent-cursor-control-session-closing
+- titulo: Remote Desktop Support Sessions in English: Consent, Cursor Control and Session Closing
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/remote-desktop-support-sessions-english-consent-cursor-control-session-closing/
+- erro: nenhum
+
+### PASS orchestra-librarians-english-part-markings-bowings-hire-set-returns
+- titulo: Orchestra Librarians in English: Part Markings, Bowings and Hire-Set Returns
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/orchestra-librarians-english-part-markings-bowings-hire-set-returns/
+- erro: nenhum
+
+### PASS bombay-chawls-improvement-trust-mill-housing-girangaon-1898-1947
+- titulo: Bombay Chawls and the Improvement Trust: Mill Housing in Girangaon, 1898-1947
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/rif-war-abd-el-krim-spain-france-morocco-1921-1926/
+- url: https://andradepsa.github.io/dragonfly-history/articles/bombay-chawls-improvement-trust-mill-housing-girangaon-1898-1947/
 - erro: nenhum
 
-### PASS ginkgo-motile-sperm-swimming-through-ovule-fluid-toward-archegonia
-- titulo: Ginkgo motile sperm swimming through ovule liquid toward archegonia
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/ginkgo-motile-sperm-swimming-through-ovule-fluid-toward-archegonia/
-- erro: nenhum
-
-### PASS phoronid-tube-worms-extending-lophophore-crowns-into-tidal-feeding-currents
-- titulo: Phoronid tube worms extending lophophore crowns into tidal feeding currents
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/phoronid-tube-worms-extending-lophophore-crowns-into-tidal-feeding-currents/
-- erro: nenhum
-
-### PASS grammar-fuzzing-for-railway-signalling-data-files-exchanged-between-contractors
-- titulo: Grammar fuzzing for railway signalling data records exchanged between contractors
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/grammar-fuzzing-for-railway-signalling-data-files-exchanged-between-contractors/
-- erro: nenhum
-
-### PASS language-exchange-tandem-chats-english-correction-offers-reciprocity-topic-drift
-- titulo: Language-Exchange Tandem Chats in English: Correction Offers, Reciprocity and Topic Drift
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/language-exchange-tandem-chats-english-correction-offers-reciprocity-topic-drift/
-- erro: nenhum
-
-### PASS chladni-plate-sand-nodal-lines-vibrating-plate-eigenmodes
-- titulo: Sand that draws a sound: Chladni nodal lines, vibrating-plate eigenmodes and the limits of a beautiful pattern
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/chladni-plate-sand-nodal-lines-vibrating-plate-eigenmodes/
-- erro: nenhum
-
-### PASS sahel-drought-desertification-famine-relief-1968-1985
-- titulo: When the Rains Failed: Sahel Drought, Desertification Claims and Famine Relief, 1968-1985
+### PASS buenos-aires-conventillos-immigrant-tenements-rent-strikes-1880-1930
+- titulo: Buenos Aires Conventillos: Immigrant Tenements, Rent Strikes and Reform, 1880-1930
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/sahel-drought-desertification-famine-relief-1968-1985/
+- url: https://andradepsa.github.io/dragonfly-history/articles/buenos-aires-conventillos-immigrant-tenements-rent-strikes-1880-1930/
 - erro: nenhum
 
-### PASS acorn-worm-proboscis-burrowing-through-mud-while-gill-slits-strain-particles
-- titulo: Acorn worm proboscis burrowing through mud while gill slits strain particles
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/acorn-worm-proboscis-burrowing-through-mud-while-gill-slits-strain-particles/
-- erro: nenhum
-
-### PASS horsetail-spore-elaters-flexing-hygroscopically-to-scatter-spores-in-dry-air
-- titulo: Horsetail spore elaters bending hygroscopically to scatter spores in dry air
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/horsetail-spore-elaters-flexing-hygroscopically-to-scatter-spores-in-dry-air/
-- erro: nenhum
-
-### PASS fan-wiki-edit-summaries-english-canon-disputes-spoilers-revision-etiquette
-- titulo: Fan Wiki Edit Summaries in English: Canon Disputes, Spoilers and Revision Etiquette
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/fan-wiki-edit-summaries-english-canon-disputes-spoilers-revision-etiquette/
-- erro: nenhum
-
-### PASS playlist-descriptions-english-sequencing-mood-transitions-listener-invitations
-- titulo: Playlist Descriptions in English: Sequencing, Mood Transitions and Listener Invitations
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/playlist-descriptions-english-sequencing-mood-transitions-listener-invitations/
-- erro: nenhum
-
-### PASS ebook-annotations-english-highlight-sharing-margin-notes-reading-circles
-- titulo: E-Book Annotations in English: Highlight Sharing, Margin Notes and Reading Circles
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/ebook-annotations-english-highlight-sharing-margin-notes-reading-circles/
-- erro: nenhum
-
-### PASS podcast-show-notes-english-timestamps-chapter-labels-link-trails
-- titulo: Podcast Show Notes in English: Timestamps, Chapter Labels and Link Trails
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/podcast-show-notes-english-timestamps-chapter-labels-link-trails/
-- erro: nenhum
-
-### PASS reaction-stickers-english-chats-stance-timing-playful-ambiguity
-- titulo: Reaction Stickers in English Chats: Stance, Timing and Playful Ambiguity
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/reaction-stickers-english-chats-stance-timing-playful-ambiguity/
-- erro: nenhum
-
-### PASS gallery-invigilators-english-visitor-boundaries-alarm-responses-incident-logs
-- titulo: Gallery Invigilators in English: Visitor Boundaries, Alarm Responses and Incident Logs
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/gallery-invigilators-english-visitor-boundaries-alarm-responses-incident-logs/
-- erro: nenhum
-
-### PASS aquafaba-chickpea-liquid-foam-saponins-proteins-egg-white-substitute
-- titulo: Aquafaba Chemistry: How Chickpea Liquid Foams with Saponins, Proteins and Polysaccharides
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/aquafaba-chickpea-liquid-foam-saponins-proteins-egg-white-substitute/
-- erro: nenhum
-
-### PASS leticia-incident-colombia-peru-amazon-mediation-1932-1934
-- titulo: A Port Seized on the Amazon: Leticia, Colombia, Peru and League Mediation, 1932-1934
+### PASS fundacao-casa-popular-social-housing-policy-brazil-1946-1964
+- titulo: Fundacao Casa Popular: Early Social Housing Policy under Dutra and Vargas, 1946-1964
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/leticia-incident-colombia-peru-amazon-mediation-1932-1934/
+- url: https://andradepsa.github.io/dragonfly-history/articles/fundacao-casa-popular-social-housing-policy-brazil-1946-1964/
 - erro: nenhum
 
-### PASS lancelet-oral-cirri-screening-sand-grains-during-burrowed-filter-feeding
-- titulo: Lancelet oral cirri screening sand grains during burrowed sieve feeding
+### PASS letchworth-garden-city-howard-land-tenure-planning-1903-1939
+- titulo: Letchworth Garden City: Howard, Land Tenure and Town-Country Planning, 1903-1939
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/letchworth-garden-city-howard-land-tenure-planning-1903-1939/
+- erro: nenhum
+
+### PASS memphis-separate-sewers-george-waring-yellow-fever-1878-1900
+- titulo: Memphis Separate Sewers: George Waring, Yellow Fever and Drainage Reform, 1878-1900
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/memphis-separate-sewers-george-waring-yellow-fever-1878-1900/
+- erro: nenhum
+
+### PASS pedregulho-housing-complex-rio-reidy-portinho-1946-1958
+- titulo: Pedregulho Housing Complex in Rio de Janeiro: Reidy, Portinho and Welfare Design, 1946-1958
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/pedregulho-housing-complex-rio-reidy-portinho-1946-1958/
+- erro: nenhum
+
+### PASS red-vienna-gemeindebau-karl-marx-hof-municipal-housing-1919-1934
+- titulo: Red Vienna Gemeindebau: Karl-Marx-Hof and Municipal Housing, 1919-1934
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/red-vienna-gemeindebau-karl-marx-hof-municipal-housing-1919-1934/
+- erro: nenhum
+
+### PASS ver-o-peso-market-belem-river-trade-iron-sheds-1899-1960
+- titulo: Ver-o-Peso Market in Belem: River Trade, Iron Sheds and Municipal Order, 1899-1960
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/ver-o-peso-market-belem-river-trade-iron-sheds-1899-1960/
+- erro: nenhum
+
+### PASS aswan-high-dam-nile-nubia-resettlement-1952-1971
+- titulo: The River Held Back: Aswan High Dam, the Nile and Nubian Resettlement, 1952-1971
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/aswan-high-dam-nile-nubia-resettlement-1952-1971/
+- erro: nenhum
+
+### PASS lichen-soredia-co-dispersing-fungal-hyphae-with-photosynthetic-partner-cells
+- titulo: Lichen soredia co dispersing fungal hyphae with photosynthetic partner cells
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/lancelet-oral-cirri-screening-sand-grains-during-burrowed-filter-feeding/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/lichen-soredia-co-dispersing-fungal-hyphae-with-photosynthetic-partner-cells/
 - erro: nenhum
 
-### PASS moss-peristome-teeth-metering-spore-release-during-drying-wind-gusts
-- titulo: Moss peristome teeth metering spore release during drying wind gusts
+### PASS sea-squirt-larval-tail-resorption-during-settlement-metamorphosis-on-harbour-piles
+- titulo: Sea squirt larval tail resorption during settlement metamorphosis on harbour piles
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/moss-peristome-teeth-metering-spore-release-during-drying-wind-gusts/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/sea-squirt-larval-tail-resorption-during-settlement-metamorphosis-on-harbour-piles/
 - erro: nenhum
 
-### PASS autocomplete-suggestions-english-search-query-completion-bias-correction
-- titulo: Autocomplete Suggestions in English Search: Query Completion, Bias and Self-Correction
+### PASS bicycle-workshop-mechanics-english-gear-diagnosis-repair-estimates-collection
+- titulo: Bicycle Workshop Mechanics in English: Gear Diagnosis, Repair Estimates and Collection Checks
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/autocomplete-suggestions-english-search-query-completion-bias-correction/
+- url: https://andradepsa.github.io/dragonfly-english/articles/bicycle-workshop-mechanics-english-gear-diagnosis-repair-estimates-collection/
 - erro: nenhum
 
-### PASS paywall-prompts-english-news-apps-metering-trials-refusal-routes
-- titulo: Paywall Prompts in English News Apps: Metering, Trial Offers and Refusal Routes
+### PASS home-router-placement-english-signal-dead-zones-channel-choice-cable-runs
+- titulo: Home Router Placement in English: Signal Dead Zones, Channel Choice and Cable Runs
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/paywall-prompts-english-news-apps-metering-trials-refusal-routes/
+- url: https://andradepsa.github.io/dragonfly-english/articles/home-router-placement-english-signal-dead-zones-channel-choice-cable-runs/
 - erro: nenhum
 
-### PASS hashtag-chains-english-posts-topic-stacking-search-paths-fatigue
-- titulo: Hashtag Chains in English Posts: Topic Stacking, Search Paths and Reader Fatigue
+### PASS community-radio-presenters-english-interview-cues-phone-in-rules-emergency-bulletins
+- titulo: Community Radio Presenters in English: Interview Cues, Phone-In Rules and Emergency Bulletins
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/hashtag-chains-english-posts-topic-stacking-search-paths-fatigue/
+- url: https://andradepsa.github.io/dragonfly-english/articles/community-radio-presenters-english-interview-cues-phone-in-rules-emergency-bulletins/
+- erro: nenhum
+
+### PASS dyslexia-support-tutors-english-multisensory-spelling-overlays-assistive-technology
+- titulo: Dyslexia Support Tutors in English: Multisensory Spelling, Overlays and Assistive Technology
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/dyslexia-support-tutors-english-multisensory-spelling-overlays-assistive-technology/
+- erro: nenhum
+
+### PASS simone-de-beauvoir-second-sex-motherhood-postwar-family-norms-1949-1975
+- titulo: Motherhood under Question: Simone de Beauvoir, The Second Sex and Postwar Family Norms, 1949-1975
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/simone-de-beauvoir-second-sex-motherhood-postwar-family-norms-1949-1975/
+- erro: nenhum
+
+### PASS herero-war-german-south-west-africa-genocide-1904-1908
+- titulo: Extermination Orders in the Desert: The Herero War and German South-West Africa, 1904-1908
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/herero-war-german-south-west-africa-genocide-1904-1908/
+- erro: nenhum
+
+### PASS chaetognath-grasping-spines-snapping-shut-around-copepod-prey-in-plankton
+- titulo: Chaetognath grasping spines snapping shut around copepod prey in plankton
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/chaetognath-grasping-spines-snapping-shut-around-copepod-prey-in-plankton/
+- erro: nenhum
+
+### PASS tillandsia-trichome-scales-absorbing-fog-droplets-across-epiphyte-leaf-surfaces
+- titulo: Tillandsia trichome scales absorbing fog droplets across epiphyte leaf surfaces
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/tillandsia-trichome-scales-absorbing-fog-droplets-across-epiphyte-leaf-surfaces/
+- erro: nenhum
+
+### PASS curtain-wall-installers-english-mullions-gaskets-pressure-plates
+- titulo: Curtain Wall Installers in English: Mullions, Gaskets and Pressure Plates
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/curtain-wall-installers-english-mullions-gaskets-pressure-plates/
+- erro: nenhum
+
+### PASS laptop-fan-noise-overheating-reports-english-vent-checks-thermal-paste-repair-decisions
+- titulo: Laptop Fan Noise and Overheating Reports in English: Vent Checks, Thermal Paste and Repair Decisions
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/laptop-fan-noise-overheating-reports-english-vent-checks-thermal-paste-repair-decisions/
+- erro: nenhum
+
+### PASS catch-up-tuition-tutors-english-baseline-checks-session-logs-parent-updates
+- titulo: Catch-Up Tuition Tutors in English: Baseline Checks, Session Logs and Parent Updates
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/catch-up-tuition-tutors-english-baseline-checks-session-logs-parent-updates/
 - erro: nenhum

@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-30 22:20:44 -03",
+  "gerado_em": "2026-12-30 22:38:28 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 27013,
+    "catalogo_total": 27027,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,49 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 19679
+    "restantes": 19668
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 19679",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 19668",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "brachiopod-pedicle-anchoring-shells-while-lophophore-crowns-filter-suspended-food",
-      "title": "Brachiopod pedicle anchoring shells while lophophore crowns sieve suspended food",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/brachiopod-pedicle-anchoring-shells-while-lophophore-crowns-filter-suspended-food/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "spoon-worm-sex-determination-triggered-by-contact-with-female-proboscis",
-      "title": "Spoon worm sex determination triggered by contact with female proboscis",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/spoon-worm-sex-determination-triggered-by-contact-with-female-proboscis/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "solid-state-drive-health-warnings-english-smart-values-cloning-choices-replacement-timing",
-      "title": "Solid-State Drive Health Warnings in English: SMART Values, Cloning Choices and Replacement Timing",
+      "slug": "duet-stitch-videos-english-quoted-speech-alignment-reply-timing",
+      "title": "Duet and Stitch Videos in English: Quoted Speech, Visual Alignment and Reply Timing",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/solid-state-drive-health-warnings-english-smart-values-cloning-choices-replacement-timing/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/duet-stitch-videos-english-quoted-speech-alignment-reply-timing/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -68,10 +38,40 @@
       "erros": []
     },
     {
-      "slug": "rif-war-abd-el-krim-spain-france-morocco-1921-1926",
-      "title": "Rifles in the Rif: Abd el-Krim, Spain, France and Colonial War in Morocco, 1921-1926",
+      "slug": "remote-desktop-support-sessions-english-consent-cursor-control-session-closing",
+      "title": "Remote Desktop Support Sessions in English: Consent, Cursor Control and Session Closing",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/remote-desktop-support-sessions-english-consent-cursor-control-session-closing/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "orchestra-librarians-english-part-markings-bowings-hire-set-returns",
+      "title": "Orchestra Librarians in English: Part Markings, Bowings and Hire-Set Returns",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/orchestra-librarians-english-part-markings-bowings-hire-set-returns/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "bombay-chawls-improvement-trust-mill-housing-girangaon-1898-1947",
+      "title": "Bombay Chawls and the Improvement Trust: Mill Housing in Girangaon, 1898-1947",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/rif-war-abd-el-krim-spain-france-morocco-1921-1926/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/bombay-chawls-improvement-trust-mill-housing-girangaon-1898-1947/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -83,85 +83,10 @@
       "erros": []
     },
     {
-      "slug": "ginkgo-motile-sperm-swimming-through-ovule-fluid-toward-archegonia",
-      "title": "Ginkgo motile sperm swimming through ovule liquid toward archegonia",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/ginkgo-motile-sperm-swimming-through-ovule-fluid-toward-archegonia/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "phoronid-tube-worms-extending-lophophore-crowns-into-tidal-feeding-currents",
-      "title": "Phoronid tube worms extending lophophore crowns into tidal feeding currents",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/phoronid-tube-worms-extending-lophophore-crowns-into-tidal-feeding-currents/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "grammar-fuzzing-for-railway-signalling-data-files-exchanged-between-contractors",
-      "title": "Grammar fuzzing for railway signalling data records exchanged between contractors",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/grammar-fuzzing-for-railway-signalling-data-files-exchanged-between-contractors/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "language-exchange-tandem-chats-english-correction-offers-reciprocity-topic-drift",
-      "title": "Language-Exchange Tandem Chats in English: Correction Offers, Reciprocity and Topic Drift",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/language-exchange-tandem-chats-english-correction-offers-reciprocity-topic-drift/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "chladni-plate-sand-nodal-lines-vibrating-plate-eigenmodes",
-      "title": "Sand that draws a sound: Chladni nodal lines, vibrating-plate eigenmodes and the limits of a beautiful pattern",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/chladni-plate-sand-nodal-lines-vibrating-plate-eigenmodes/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "sahel-drought-desertification-famine-relief-1968-1985",
-      "title": "When the Rains Failed: Sahel Drought, Desertification Claims and Famine Relief, 1968-1985",
+      "slug": "buenos-aires-conventillos-immigrant-tenements-rent-strikes-1880-1930",
+      "title": "Buenos Aires Conventillos: Immigrant Tenements, Rent Strikes and Reform, 1880-1930",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/sahel-drought-desertification-famine-relief-1968-1985/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/buenos-aires-conventillos-immigrant-tenements-rent-strikes-1880-1930/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -173,145 +98,10 @@
       "erros": []
     },
     {
-      "slug": "acorn-worm-proboscis-burrowing-through-mud-while-gill-slits-strain-particles",
-      "title": "Acorn worm proboscis burrowing through mud while gill slits strain particles",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/acorn-worm-proboscis-burrowing-through-mud-while-gill-slits-strain-particles/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "horsetail-spore-elaters-flexing-hygroscopically-to-scatter-spores-in-dry-air",
-      "title": "Horsetail spore elaters bending hygroscopically to scatter spores in dry air",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/horsetail-spore-elaters-flexing-hygroscopically-to-scatter-spores-in-dry-air/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "fan-wiki-edit-summaries-english-canon-disputes-spoilers-revision-etiquette",
-      "title": "Fan Wiki Edit Summaries in English: Canon Disputes, Spoilers and Revision Etiquette",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/fan-wiki-edit-summaries-english-canon-disputes-spoilers-revision-etiquette/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "playlist-descriptions-english-sequencing-mood-transitions-listener-invitations",
-      "title": "Playlist Descriptions in English: Sequencing, Mood Transitions and Listener Invitations",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/playlist-descriptions-english-sequencing-mood-transitions-listener-invitations/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "ebook-annotations-english-highlight-sharing-margin-notes-reading-circles",
-      "title": "E-Book Annotations in English: Highlight Sharing, Margin Notes and Reading Circles",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/ebook-annotations-english-highlight-sharing-margin-notes-reading-circles/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "podcast-show-notes-english-timestamps-chapter-labels-link-trails",
-      "title": "Podcast Show Notes in English: Timestamps, Chapter Labels and Link Trails",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/podcast-show-notes-english-timestamps-chapter-labels-link-trails/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "reaction-stickers-english-chats-stance-timing-playful-ambiguity",
-      "title": "Reaction Stickers in English Chats: Stance, Timing and Playful Ambiguity",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/reaction-stickers-english-chats-stance-timing-playful-ambiguity/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "gallery-invigilators-english-visitor-boundaries-alarm-responses-incident-logs",
-      "title": "Gallery Invigilators in English: Visitor Boundaries, Alarm Responses and Incident Logs",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/gallery-invigilators-english-visitor-boundaries-alarm-responses-incident-logs/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "aquafaba-chickpea-liquid-foam-saponins-proteins-egg-white-substitute",
-      "title": "Aquafaba Chemistry: How Chickpea Liquid Foams with Saponins, Proteins and Polysaccharides",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/aquafaba-chickpea-liquid-foam-saponins-proteins-egg-white-substitute/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "leticia-incident-colombia-peru-amazon-mediation-1932-1934",
-      "title": "A Port Seized on the Amazon: Leticia, Colombia, Peru and League Mediation, 1932-1934",
+      "slug": "fundacao-casa-popular-social-housing-policy-brazil-1946-1964",
+      "title": "Fundacao Casa Popular: Early Social Housing Policy under Dutra and Vargas, 1946-1964",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/leticia-incident-colombia-peru-amazon-mediation-1932-1934/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/fundacao-casa-popular-social-housing-policy-brazil-1946-1964/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,10 +113,100 @@
       "erros": []
     },
     {
-      "slug": "lancelet-oral-cirri-screening-sand-grains-during-burrowed-filter-feeding",
-      "title": "Lancelet oral cirri screening sand grains during burrowed sieve feeding",
+      "slug": "letchworth-garden-city-howard-land-tenure-planning-1903-1939",
+      "title": "Letchworth Garden City: Howard, Land Tenure and Town-Country Planning, 1903-1939",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/letchworth-garden-city-howard-land-tenure-planning-1903-1939/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "memphis-separate-sewers-george-waring-yellow-fever-1878-1900",
+      "title": "Memphis Separate Sewers: George Waring, Yellow Fever and Drainage Reform, 1878-1900",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/memphis-separate-sewers-george-waring-yellow-fever-1878-1900/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "pedregulho-housing-complex-rio-reidy-portinho-1946-1958",
+      "title": "Pedregulho Housing Complex in Rio de Janeiro: Reidy, Portinho and Welfare Design, 1946-1958",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/pedregulho-housing-complex-rio-reidy-portinho-1946-1958/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "red-vienna-gemeindebau-karl-marx-hof-municipal-housing-1919-1934",
+      "title": "Red Vienna Gemeindebau: Karl-Marx-Hof and Municipal Housing, 1919-1934",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/red-vienna-gemeindebau-karl-marx-hof-municipal-housing-1919-1934/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "ver-o-peso-market-belem-river-trade-iron-sheds-1899-1960",
+      "title": "Ver-o-Peso Market in Belem: River Trade, Iron Sheds and Municipal Order, 1899-1960",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/ver-o-peso-market-belem-river-trade-iron-sheds-1899-1960/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "aswan-high-dam-nile-nubia-resettlement-1952-1971",
+      "title": "The River Held Back: Aswan High Dam, the Nile and Nubian Resettlement, 1952-1971",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/aswan-high-dam-nile-nubia-resettlement-1952-1971/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "lichen-soredia-co-dispersing-fungal-hyphae-with-photosynthetic-partner-cells",
+      "title": "Lichen soredia co dispersing fungal hyphae with photosynthetic partner cells",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/lancelet-oral-cirri-screening-sand-grains-during-burrowed-filter-feeding/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/lichen-soredia-co-dispersing-fungal-hyphae-with-photosynthetic-partner-cells/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,10 +218,10 @@
       "erros": []
     },
     {
-      "slug": "moss-peristome-teeth-metering-spore-release-during-drying-wind-gusts",
-      "title": "Moss peristome teeth metering spore release during drying wind gusts",
+      "slug": "sea-squirt-larval-tail-resorption-during-settlement-metamorphosis-on-harbour-piles",
+      "title": "Sea squirt larval tail resorption during settlement metamorphosis on harbour piles",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/moss-peristome-teeth-metering-spore-release-during-drying-wind-gusts/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/sea-squirt-larval-tail-resorption-during-settlement-metamorphosis-on-harbour-piles/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +233,10 @@
       "erros": []
     },
     {
-      "slug": "autocomplete-suggestions-english-search-query-completion-bias-correction",
-      "title": "Autocomplete Suggestions in English Search: Query Completion, Bias and Self-Correction",
+      "slug": "bicycle-workshop-mechanics-english-gear-diagnosis-repair-estimates-collection",
+      "title": "Bicycle Workshop Mechanics in English: Gear Diagnosis, Repair Estimates and Collection Checks",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/autocomplete-suggestions-english-search-query-completion-bias-correction/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/bicycle-workshop-mechanics-english-gear-diagnosis-repair-estimates-collection/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +248,10 @@
       "erros": []
     },
     {
-      "slug": "paywall-prompts-english-news-apps-metering-trials-refusal-routes",
-      "title": "Paywall Prompts in English News Apps: Metering, Trial Offers and Refusal Routes",
+      "slug": "home-router-placement-english-signal-dead-zones-channel-choice-cable-runs",
+      "title": "Home Router Placement in English: Signal Dead Zones, Channel Choice and Cable Runs",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/paywall-prompts-english-news-apps-metering-trials-refusal-routes/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/home-router-placement-english-signal-dead-zones-channel-choice-cable-runs/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +263,130 @@
       "erros": []
     },
     {
-      "slug": "hashtag-chains-english-posts-topic-stacking-search-paths-fatigue",
-      "title": "Hashtag Chains in English Posts: Topic Stacking, Search Paths and Reader Fatigue",
+      "slug": "community-radio-presenters-english-interview-cues-phone-in-rules-emergency-bulletins",
+      "title": "Community Radio Presenters in English: Interview Cues, Phone-In Rules and Emergency Bulletins",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/hashtag-chains-english-posts-topic-stacking-search-paths-fatigue/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/community-radio-presenters-english-interview-cues-phone-in-rules-emergency-bulletins/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "dyslexia-support-tutors-english-multisensory-spelling-overlays-assistive-technology",
+      "title": "Dyslexia Support Tutors in English: Multisensory Spelling, Overlays and Assistive Technology",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/dyslexia-support-tutors-english-multisensory-spelling-overlays-assistive-technology/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "simone-de-beauvoir-second-sex-motherhood-postwar-family-norms-1949-1975",
+      "title": "Motherhood under Question: Simone de Beauvoir, The Second Sex and Postwar Family Norms, 1949-1975",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/simone-de-beauvoir-second-sex-motherhood-postwar-family-norms-1949-1975/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "herero-war-german-south-west-africa-genocide-1904-1908",
+      "title": "Extermination Orders in the Desert: The Herero War and German South-West Africa, 1904-1908",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/herero-war-german-south-west-africa-genocide-1904-1908/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "chaetognath-grasping-spines-snapping-shut-around-copepod-prey-in-plankton",
+      "title": "Chaetognath grasping spines snapping shut around copepod prey in plankton",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/chaetognath-grasping-spines-snapping-shut-around-copepod-prey-in-plankton/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "tillandsia-trichome-scales-absorbing-fog-droplets-across-epiphyte-leaf-surfaces",
+      "title": "Tillandsia trichome scales absorbing fog droplets across epiphyte leaf surfaces",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/tillandsia-trichome-scales-absorbing-fog-droplets-across-epiphyte-leaf-surfaces/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "curtain-wall-installers-english-mullions-gaskets-pressure-plates",
+      "title": "Curtain Wall Installers in English: Mullions, Gaskets and Pressure Plates",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/curtain-wall-installers-english-mullions-gaskets-pressure-plates/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "laptop-fan-noise-overheating-reports-english-vent-checks-thermal-paste-repair-decisions",
+      "title": "Laptop Fan Noise and Overheating Reports in English: Vent Checks, Thermal Paste and Repair Decisions",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/laptop-fan-noise-overheating-reports-english-vent-checks-thermal-paste-repair-decisions/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "catch-up-tuition-tutors-english-baseline-checks-session-logs-parent-updates",
+      "title": "Catch-Up Tuition Tutors in English: Baseline Checks, Session Logs and Parent Updates",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/catch-up-tuition-tutors-english-baseline-checks-session-logs-parent-updates/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
