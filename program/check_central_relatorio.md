@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-31 03:48:28 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-31 04:03:44 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 27171
+- catalogo_total: 27177
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-31 03:48:28 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 19412
+- restantes: 19393
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 19412
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 19393
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS anticoagulant-clinic-english-warfarin-inr-bleeding-advice
-- titulo: Anticoagulant Clinic English: Warfarin, INR Results and Bleeding Advice
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/anticoagulant-clinic-english-warfarin-inr-bleeding-advice/
-- erro: nenhum
-
-### PASS azuma-martingale-concentration-and-bounded-increment-tail-estimates
-- titulo: Azuma martingale concentration and bounded increment tail estimates
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/azuma-martingale-concentration-and-bounded-increment-tail-estimates/
-- erro: nenhum
-
-### PASS lipid-oxidation-in-linoleic-seed-oil-during-repeated-heating-and-antioxidant-depletion
-- titulo: Lipid oxidation in linoleic seed oil during repeated heating and antioxidant depletion
+### PASS cadmium-transfer-into-rice-grain-under-alternate-wetting-drying-paddy-management
+- titulo: Cadmium transfer into rice grain under alternate wetting drying paddy management
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/lipid-oxidation-in-linoleic-seed-oil-during-repeated-heating-and-antioxidant-depletion/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/cadmium-transfer-into-rice-grain-under-alternate-wetting-drying-paddy-management/
 - erro: nenhum
 
-### PASS the-caretaker-and-a-tramp-given-a-room-crowded-with-junk-in-pinter
-- titulo: The Caretaker and a tramp given a room crowded with junk in Pinter
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/the-caretaker-and-a-tramp-given-a-room-crowded-with-junk-in-pinter/
-- erro: nenhum
-
-### PASS in-game-purchases-english-virtual-currency-parental-controls-refunds
-- titulo: In-Game Purchases in English: Virtual Currency, Parental Controls and Refunds
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/in-game-purchases-english-virtual-currency-parental-controls-refunds/
-- erro: nenhum
-
-### PASS mcdiarmid-bounded-changes-concentration-for-functions-of-independent-inputs
-- titulo: McDiarmid bounded changes concentration for functions of independent inputs
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/mcdiarmid-bounded-changes-concentration-for-functions-of-independent-inputs/
-- erro: nenhum
-
-### PASS predicativo-and-the-quality-pinned-to-the-subject-after-the-verb
-- titulo: Predicativo and the quality pinned to the subject after the verb
+### PASS preconceito-linguistico-and-the-accent-judged-before-the-argument
+- titulo: Preconceito linguistico and the accent judged before the argument
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/predicativo-and-the-quality-pinned-to-the-subject-after-the-verb/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/preconceito-linguistico-and-the-accent-judged-before-the-argument/
 - erro: nenhum
 
-### PASS maillard-browning-in-baked-bread-crusts-from-reducing-sugars-and-amino-compounds
-- titulo: Maillard browning in baked bread crusts from reducing sugars and amino compounds
+### PASS methylmercury-production-in-anoxic-wetland-pore-waters-under-sulfate-rich-conditions
+- titulo: Methylmercury production in anoxic wetland pore waters under sulfate rich conditions
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/maillard-browning-in-baked-bread-crusts-from-reducing-sugars-and-amino-compounds/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/methylmercury-production-in-anoxic-wetland-pore-waters-under-sulfate-rich-conditions/
 - erro: nenhum
 
-### PASS a-taste-of-honey-and-a-sailor-promise-fading-in-a-salford-room-in-delaney
-- titulo: A Taste of Honey and a sailor promise fading in a Salford room in Delaney
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/a-taste-of-honey-and-a-sailor-promise-fading-in-a-salford-room-in-delaney/
-- erro: nenhum
-
-### PASS lighting-a-wood-stove-with-a-top-down-kindling-stack
-- titulo: Lighting a wood stove with a top down kindling stack
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/lighting-a-wood-stove-with-a-top-down-kindling-stack/
-- erro: nenhum
-
-### PASS exponential-tilting-bounds-and-rate-functions-for-sums-of-bounded-variables
-- titulo: Exponential tilting bounds and rate functions for sums of bounded variables
+### PASS gibbs-sampling-mixing-times-and-conductance-bottlenecks-in-markov-chains
+- titulo: Gibbs sampling mixing times and conductance bottlenecks in Markov chains
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/exponential-tilting-bounds-and-rate-functions-for-sums-of-bounded-variables/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/gibbs-sampling-mixing-times-and-conductance-bottlenecks-in-markov-chains/
 - erro: nenhum
 
-### PASS composting-of-green-waste-and-ammonia-emission-losses-during-thermophilic-decomposition-phases
-- titulo: Composting of green waste and ammonia emission losses during thermophilic decomposition phases
+### PASS the-seagull-and-a-dead-bird-laid-before-nina-beside-a-country-lake-in-chekhov
+- titulo: The Seagull and a dead bird laid before Nina beside a country lake in Chekhov
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/the-seagull-and-a-dead-bird-laid-before-nina-beside-a-country-lake-in-chekhov/
+- erro: nenhum
+
+### PASS building-a-raised-bed-from-reclaimed-scaffold-boards
+- titulo: Building a raised bed from reclaimed staging boards
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/building-a-raised-bed-from-reclaimed-scaffold-boards/
+- erro: nenhum
+
+### PASS expectation-maximization-monotonicity-and-latent-variable-lower-bounds
+- titulo: Expectation maximization monotonicity and latent variable lower bounds
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/expectation-maximization-monotonicity-and-latent-variable-lower-bounds/
+- erro: nenhum
+
+### PASS lead-corrosion-scale-release-from-old-plumbing-under-orthophosphate-corrosion-control-dosing
+- titulo: Lead corrosion scale release from old plumbing under orthophosphate corrosion control dosing
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/composting-of-green-waste-and-ammonia-emission-losses-during-thermophilic-decomposition-phases/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/lead-corrosion-scale-release-from-old-plumbing-under-orthophosphate-corrosion-control-dosing/
 - erro: nenhum
 
-### PASS azores-caldera-lakes-and-pasture-runoff-on-flores-island
-- titulo: Azores caldera lakes and pasture runoff on Flores island
+### PASS kamchatka-volcanic-ash-fall-and-salmon-river-turbidity-near-petropavlovsk
+- titulo: Kamchatka volcanic ash fall and salmon river turbidity near Petropavlovsk
 - disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/azores-caldera-lakes-and-pasture-runoff-on-flores-island/
+- url: https://andradepsa.github.io/dragonfly-geography/articles/kamchatka-volcanic-ash-fall-and-salmon-river-turbidity-near-petropavlovsk/
 - erro: nenhum
 
-### PASS look-back-in-anger-and-an-ironing-board-dominating-a-cramped-attic-in-osborne
-- titulo: Look Back in Anger and an ironing board dominating a cramped attic in Osborne
+### PASS three-sisters-and-a-moscow-dream-deferred-through-provincial-winters-in-chekhov
+- titulo: Three Sisters and a Moscow dream deferred through provincial winters in Chekhov
 - disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/look-back-in-anger-and-an-ironing-board-dominating-a-cramped-attic-in-osborne/
+- url: https://andradepsa.github.io/dragonfly-literature/articles/three-sisters-and-a-moscow-dream-deferred-through-provincial-winters-in-chekhov/
 - erro: nenhum
 
-### PASS benjamini-hochberg-false-discovery-control-under-dependent-test-statistics
-- titulo: Benjamini Hochberg false discovery control under dependent test statistics
+### PASS bahia-tobacco-rolls-angola-trade-enslaved-people-1640-1800
+- titulo: Bahia Tobacco Rolls and the Angola Trade: A Currency for Purchasing Enslaved People, 1640-1800
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/bahia-tobacco-rolls-angola-trade-enslaved-people-1640-1800/
+- erro: nenhum
+
+### PASS whaling-stations-bahia-coast-oil-bone-enslaved-crews-1602-1820
+- titulo: Whaling Stations on the Bahia Coast: Oil, Bone and Enslaved Crews in Colonial Brazil, 1602-1820
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/whaling-stations-bahia-coast-oil-bone-enslaved-crews-1602-1820/
+- erro: nenhum
+
+### PASS logistic-regression-newton-steps-and-hessian-conditioning-under-class-imbalance
+- titulo: Logistic regression Newton steps and Hessian conditioning under class imbalance
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/benjamini-hochberg-false-discovery-control-under-dependent-test-statistics/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/logistic-regression-newton-steps-and-hessian-conditioning-under-class-imbalance/
 - erro: nenhum
 
-### PASS anaerobic-digestion-of-food-waste-with-volatile-fatty-acid-accumulation-and-recovery
-- titulo: Anaerobic digestion of food waste with volatile fatty acid accumulation and recovery
+### PASS chlorination-of-drinking-water-and-trihalomethane-formation-from-natural-organic-matter
+- titulo: Chlorination of drinking water and trihalomethane formation from natural organic matter
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/anaerobic-digestion-of-food-waste-with-volatile-fatty-acid-accumulation-and-recovery/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/chlorination-of-drinking-water-and-trihalomethane-formation-from-natural-organic-matter/
 - erro: nenhum
 
-### PASS the-birthday-party-and-two-strangers-arriving-at-a-seaside-boarding-house-in-pinter
-- titulo: The Birthday Party and two strangers arriving at a seaside boarding house in Pinter
+### PASS a-hero-of-our-time-and-a-duel-staged-above-a-caucasus-ravine-in-lermontov
+- titulo: A Hero of Our Time and a duel staged above a Caucasus ravine in Lermontov
 - disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/the-birthday-party-and-two-strangers-arriving-at-a-seaside-boarding-house-in-pinter/
+- url: https://andradepsa.github.io/dragonfly-literature/articles/a-hero-of-our-time-and-a-duel-staged-above-a-caucasus-ravine-in-lermontov/
 - erro: nenhum
 
-### PASS vocativo-and-the-name-called-across-a-noisy-playground
-- titulo: Vocativo and the name called across a noisy playground
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/vocativo-and-the-name-called-across-a-noisy-playground/
+### PASS cotton-export-boom-maranhao-planter-credit-enslaved-labour-1760-1820
+- titulo: Cotton, Planter Credit and Enslaved Labour: The Export Boom of Maranhao in Northern Brazil, 1760-1820
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/cotton-export-boom-maranhao-planter-credit-enslaved-labour-1760-1820/
 - erro: nenhum
 
-### PASS peer-gynt-and-an-onion-peeled-layer-by-layer-on-the-moor-in-ibsen
-- titulo: Peer Gynt and an onion peeled layer by layer on the moor in Ibsen
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/peer-gynt-and-an-onion-peeled-layer-by-layer-on-the-moor-in-ibsen/
+### PASS brazilwood-royal-monopoly-feitorias-coastal-brazil-1501-1534
+- titulo: Brazilwood, Royal Monopoly and Coastal Trading Posts: Dyewood Extraction in Early Colonial Brazil, 1501-1534
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/brazilwood-royal-monopoly-feitorias-coastal-brazil-1501-1534/
 - erro: nenhum
 
-### PASS log-structured-merge-tiering-for-air-quality-sensors-writing-minute-readings
-- titulo: Log structured merge tiering for air quality sensors writing minute readings
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/log-structured-merge-tiering-for-air-quality-sensors-writing-minute-readings/
-- erro: nenhum
-
-### PASS studentised-bootstrap-pivots-and-coverage-order-improvements-for-interval-estimation
-- titulo: Studentised bootstrap pivots and coverage order improvements for interval estimation
+### PASS support-vector-margins-and-hinge-loss-geometry-for-separable-data
+- titulo: Support vector margins and hinge loss geometry for separable data
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/studentised-bootstrap-pivots-and-coverage-order-improvements-for-interval-estimation/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/support-vector-margins-and-hinge-loss-geometry-for-separable-data/
 - erro: nenhum
 
-### PASS exam-invigilators-patrolling-rows-inside-a-silent-sports-hall
-- titulo: Exam invigilators patrolling rows inside a silent sports hall
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/exam-invigilators-patrolling-rows-inside-a-silent-sports-hall/
+### PASS photodegradation-of-atrazine-herbicide-in-sunlit-surface-waters-with-nitrate-sensitizers
+- titulo: Photodegradation of atrazine herbicide in sunlit surface waters with nitrate sensitizers
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/photodegradation-of-atrazine-herbicide-in-sunlit-surface-waters-with-nitrate-sensitizers/
 - erro: nenhum
 
-### PASS the-wild-duck-and-an-attic-loft-where-a-wounded-bird-hides-in-ibsen
-- titulo: The Wild Duck and an attic loft where a wounded bird hides in Ibsen
+### PASS fathers-and-sons-and-nihilist-arguments-across-a-country-estate-in-turgenev
+- titulo: Fathers and Sons and nihilist arguments across a country estate in Turgenev
 - disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/the-wild-duck-and-an-attic-loft-where-a-wounded-bird-hides-in-ibsen/
+- url: https://andradepsa.github.io/dragonfly-literature/articles/fathers-and-sons-and-nihilist-arguments-across-a-country-estate-in-turgenev/
 - erro: nenhum
 
-### PASS steaming-dumplings-in-bamboo-baskets-over-simmering-water
-- titulo: Steaming dumplings in bamboo baskets over simmering water
+### PASS tiling-a-kitchen-splashback-with-spacers-and-powdered-adhesive
+- titulo: Tiling a kitchen splashback with spacers and powdered adhesive
 - disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/steaming-dumplings-in-bamboo-baskets-over-simmering-water/
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/tiling-a-kitchen-splashback-with-spacers-and-powdered-adhesive/
 - erro: nenhum
 
-### PASS importance-sampling-weight-degeneracy-and-proposal-tail-heaviness-diagnostics
-- titulo: Importance sampling weight degeneracy and proposal tail heaviness diagnostics
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/importance-sampling-weight-degeneracy-and-proposal-tail-heaviness-diagnostics/
+### PASS depth-completion-for-greenhouse-robot-arms-reaching-through-tomato-vines
+- titulo: Depth completion for greenhouse robot arms reaching through tomato vines
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/depth-completion-for-greenhouse-robot-arms-reaching-through-tomato-vines/
+- erro: nenhum
+
+### PASS dutch-polders-water-boards-windmill-drainage-1500-1700
+- titulo: Dutch Polders, Water Boards and Windmill Drainage: Making Land in the Low Countries, 1500-1700
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/dutch-polders-water-boards-windmill-drainage-1500-1700/
+- erro: nenhum
+
+### PASS roman-index-prohibited-books-censorship-print-1559-1664
+- titulo: Roman Index of Prohibited Books, Censorship and Print Control from Paul IV to Alexander VII
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/roman-index-prohibited-books-censorship-print-1559-1664/
+- erro: nenhum
+
+### PASS london-coffeehouses-news-print-sociability-1652-1714
+- titulo: London Coffeehouses, News Print and Urban Sociability from Pasqua Rosée to Queen Anne
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/london-coffeehouses-news-print-sociability-1652-1714/
 - erro: nenhum
