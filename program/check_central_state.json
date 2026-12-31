@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 27246,
+  "catalog_total": 27250,
   "checked_total": 27257,
-  "failed": 26046,
-  "passed": 1211,
+  "failed": 26021,
+  "passed": 1236,
   "remaining_never_checked": 0,
-  "updated_at": "2026-12-31T11:37:32Z"
+  "updated_at": "2026-12-31T11:50:04Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -34103,15 +34103,12 @@
   },
   "basketball-team-height-histogram-bin-width-rounding-position-audit-mathematics": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/basketball-team-height-histogram-bin-width-rounding-position-audit-mathematics/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T11:50:04Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/basketball-team-height-histogram-bin-width-rounding-position-audit-mathematics/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/basketball-team-height-histogram-bin-width-rounding-position-audit-mathematics/"
-   ],
+   "errors": [],
    "fingerprint": "1a02c0923616cef5",
    "published_at": "2026-12-27T00:55:30Z",
-   "status": "fail",
+   "status": "pass",
    "title": "One Squad, Several Silhouettes: Bin Width, Bin Origin and Rounding in a Basketball Height Histogram"
   },
   "basketball-two-three-point-baskets-linear-system-mathematics-review": {
@@ -37252,15 +37249,12 @@
   },
   "benford-leading-digit-census-powers-fibonacci-factorials-primes-controls": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/benford-leading-digit-census-powers-fibonacci-factorials-primes-controls/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T11:50:04Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/benford-leading-digit-census-powers-fibonacci-factorials-primes-controls/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/benford-leading-digit-census-powers-fibonacci-factorials-primes-controls/"
-   ],
+   "errors": [],
    "fingerprint": "0a0aad9cbcfbe1ae",
    "published_at": "2026-12-27T00:57:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Benford leading digits across powers, Fibonacci numbers, factorials and primes: a reproducible census"
   },
   "bengal-indigo-planters-peasant-contracts-revolt-1770-1860": {
@@ -77878,15 +77872,12 @@
   },
   "compassion-without-empathic-distress-sustainable-care-philosophy": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/compassion-without-empathic-distress-sustainable-care-philosophy/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T11:50:04Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/compassion-without-empathic-distress-sustainable-care-philosophy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/compassion-without-empathic-distress-sustainable-care-philosophy/"
-   ],
+   "errors": [],
    "fingerprint": "1820b38ef1389422",
    "published_at": "2026-12-27T00:43:45Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Compassion without empathic distress: sustainable care and moral attention"
   },
   "compelled-pledge-allegiance-schools": {
@@ -93621,15 +93612,12 @@
   },
   "debye-waller-factor-bragg-intensity-atomic-displacement-scattering-vector-temperature": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/debye-waller-factor-bragg-intensity-atomic-displacement-scattering-vector-temperature/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T11:50:04Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/debye-waller-factor-bragg-intensity-atomic-displacement-scattering-vector-temperature/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/debye-waller-factor-bragg-intensity-atomic-displacement-scattering-vector-temperature/"
-   ],
+   "errors": [],
    "fingerprint": "945d5271381c4756",
    "published_at": "2026-12-27T00:54:57Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Debye-Waller factor and Bragg intensity: atomic displacement, scattering vector and temperature dependence"
   },
   "decameron-plague-storytellers-florence-boccaccio": {
@@ -99812,15 +99800,12 @@
   },
   "dinic-blocking-flow-phase-count-unit-capacity-layered-network-census": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/dinic-blocking-flow-phase-count-unit-capacity-layered-network-census/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T11:50:04Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/dinic-blocking-flow-phase-count-unit-capacity-layered-network-census/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/dinic-blocking-flow-phase-count-unit-capacity-layered-network-census/"
-   ],
+   "errors": [],
    "fingerprint": "261095e309f4a6dc",
    "published_at": "2026-12-27T00:53:33Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Dinic blocking flows versus shortest augmentations: a phase and edge-visit census"
   },
   "dinner-guests-dietary-announcements-hosts-managing-moral-eating": {
@@ -108951,15 +108936,12 @@
   },
   "elder-futhark-twenty-four-runes-three-aettir-reconstructed-names-census": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/elder-futhark-twenty-four-runes-three-aettir-reconstructed-names-census/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T11:50:04Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/elder-futhark-twenty-four-runes-three-aettir-reconstructed-names-census/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/elder-futhark-twenty-four-runes-three-aettir-reconstructed-names-census/"
-   ],
+   "errors": [],
    "fingerprint": "370acf5f99de5155",
    "published_at": "2026-12-27T00:54:42Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Elder Futhark: twenty-four runes, three groups of eight and reconstructed names"
   },
   "elder-shares-seed-knowledge-refuses-company-contract": {
@@ -114780,15 +114762,12 @@
   },
   "english-prepositional-passive-pseudopassive-affectedness-stranding": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/english-prepositional-passive-pseudopassive-affectedness-stranding/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T11:50:04Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/english-prepositional-passive-pseudopassive-affectedness-stranding/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/english-prepositional-passive-pseudopassive-affectedness-stranding/"
-   ],
+   "errors": [],
    "fingerprint": "dfe6b657277b70af",
    "published_at": "2026-12-27T00:55:19Z",
-   "status": "fail",
+   "status": "pass",
    "title": "This bed was slept in: affectedness, stranding and selection in the English prepositional passive"
   },
   "english-prepositions-time-scheduling-instruction-learners": {
@@ -115988,15 +115967,12 @@
   },
   "entao-sequencing-conclusion-repair-discourse-marker-brazilian-portuguese": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/entao-sequencing-conclusion-repair-discourse-marker-brazilian-portuguese/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T11:50:04Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/entao-sequencing-conclusion-repair-discourse-marker-brazilian-portuguese/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/entao-sequencing-conclusion-repair-discourse-marker-brazilian-portuguese/"
-   ],
+   "errors": [],
    "fingerprint": "09e9a9d12ee88f46",
    "published_at": "2026-12-27T00:45:11Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Then, So and Well Then: Então as Sequencing, Inference and Repair in Brazilian Portuguese"
   },
   "entente-cordiale-1904-egypt-morocco-anglo-french": {
@@ -123234,15 +123210,12 @@
   },
   "family-group-rumor-correction-race-branching-lag-audit-game": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/family-group-rumor-correction-race-branching-lag-audit-game/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T11:50:04Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/family-group-rumor-correction-race-branching-lag-audit-game/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/family-group-rumor-correction-race-branching-lag-audit-game/"
-   ],
+   "errors": [],
    "fingerprint": "eca2e0239e2205cc",
    "published_at": "2026-12-27T00:56:07Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Correction Arrived After the Rumor Had Won: Branching, Lag and Seeding in the Family-Group Correction Race Audit"
   },
   "family-group-rumour-debunked-after-spread-review": {
@@ -137812,15 +137785,12 @@
   },
   "galveston-hurricane-1900-storm-surge-seawall-grade-raising": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/galveston-hurricane-1900-storm-surge-seawall-grade-raising/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T11:50:04Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/galveston-hurricane-1900-storm-surge-seawall-grade-raising/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/galveston-hurricane-1900-storm-surge-seawall-grade-raising/"
-   ],
+   "errors": [],
    "fingerprint": "c7663992d989f1b4",
    "published_at": "2026-12-27T00:52:08Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Night the Sea Took Galveston: Storm Surge, the 1900 Hurricane and the Raising of a City"
   },
   "gambaro-information-foreigners-argentina-violence": {
@@ -139470,15 +139440,12 @@
   },
   "gasterosteus-aculeatus-stickleback-eda-armor-pitx1-pelvic-reduction-parallel-evolution": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/gasterosteus-aculeatus-stickleback-eda-armor-pitx1-pelvic-reduction-parallel-evolution/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T11:50:04Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/gasterosteus-aculeatus-stickleback-eda-armor-pitx1-pelvic-reduction-parallel-evolution/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/gasterosteus-aculeatus-stickleback-eda-armor-pitx1-pelvic-reduction-parallel-evolution/"
-   ],
+   "errors": [],
    "fingerprint": "df2fbb8f56e1284c",
    "published_at": "2026-12-27T00:55:22Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Threespine Stickleback Parallel Evolution Reuses Eda Armor and Pitx1 Pelvic Regulatory Alleles"
   },
   "gastric-parietal-cell-acid-secretion-proton-pump": {
@@ -144042,15 +144009,12 @@
   },
   "global-solar-uv-index-levels-categories-erythemal-dose-rate-census": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/global-solar-uv-index-levels-categories-erythemal-dose-rate-census/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T11:50:04Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/global-solar-uv-index-levels-categories-erythemal-dose-rate-census/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/global-solar-uv-index-levels-categories-erythemal-dose-rate-census/"
-   ],
+   "errors": [],
    "fingerprint": "ac4f9f95e82502ca",
    "published_at": "2026-12-27T00:54:42Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Global Solar UV Index: levels, five categories and erythemal dose rates"
   },
   "global-workspace-ignition-threshold-dynamics": {
@@ -152530,15 +152494,12 @@
   },
   "hammett-equation-sigma-rho-charge-development-resonance-demand-mechanism-ledger": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/hammett-equation-sigma-rho-charge-development-resonance-demand-mechanism-ledger/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T11:50:04Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/hammett-equation-sigma-rho-charge-development-resonance-demand-mechanism-ledger/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/hammett-equation-sigma-rho-charge-development-resonance-demand-mechanism-ledger/"
-   ],
+   "errors": [],
    "fingerprint": "02599541bbe9f381",
    "published_at": "2026-12-27T00:55:09Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Hammett equation: sigma, rho, charge development and resonance demand in mechanism diagnosis"
   },
   "hamming-code-parity-bits-error-correction": {
@@ -193980,15 +193941,12 @@
   },
   "luck-egalitarianism-brute-option-luck-graded-responsibility-philosophy": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/luck-egalitarianism-brute-option-luck-graded-responsibility-philosophy/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T11:50:04Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/luck-egalitarianism-brute-option-luck-graded-responsibility-philosophy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/luck-egalitarianism-brute-option-luck-graded-responsibility-philosophy/"
-   ],
+   "errors": [],
    "fingerprint": "7858a2d6e19fcebc",
    "published_at": "2026-12-27T00:54:54Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Luck egalitarianism beyond the binary: brute luck, option luck and graded responsibility"
   },
   "lucretius-and-the-swerve-beside-billiard-players-watching-balls-collide": {
@@ -214305,15 +214263,12 @@
   },
   "multiplication-table-distinct-products-ford-scale-divisor-window-census": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/multiplication-table-distinct-products-ford-scale-divisor-window-census/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T11:50:04Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/multiplication-table-distinct-products-ford-scale-divisor-window-census/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/multiplication-table-distinct-products-ford-scale-divisor-window-census/"
-   ],
+   "errors": [],
    "fingerprint": "064e7d2b8ff21002",
    "published_at": "2026-12-27T00:56:53Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Distinct products in the multiplication table: exact census, Ford scale and the divisor window"
   },
   "multiplication-table-loop-printing-rows-badge-audit": {
@@ -243633,15 +243588,12 @@
   },
   "piano-tuner-front-room-visit-household-silence-musical-value-sociology": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/piano-tuner-front-room-visit-household-silence-musical-value-sociology/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T11:50:04Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/piano-tuner-front-room-visit-household-silence-musical-value-sociology/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/piano-tuner-front-room-visit-household-silence-musical-value-sociology/"
-   ],
+   "errors": [],
    "fingerprint": "e656e86e1b1a9658",
    "published_at": "2026-12-27T00:45:38Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The tuner in the front room: piano tuning visits, household silence and the maintenance of musical value"
   },
   "piano-tuners-afinadores-salons-conservatories-brazil-1850-1960": {
@@ -250588,15 +250540,12 @@
   },
   "positive-anymore-nonpolarity-midland-english-presupposition-affect": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/positive-anymore-nonpolarity-midland-english-presupposition-affect/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T11:50:04Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/positive-anymore-nonpolarity-midland-english-presupposition-affect/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/positive-anymore-nonpolarity-midland-english-presupposition-affect/"
-   ],
+   "errors": [],
    "fingerprint": "ffd6acd70e974573",
    "published_at": "2026-12-27T00:55:19Z",
-   "status": "fail",
+   "status": "pass",
    "title": "I write letters anymore: positive anymore, presupposition reversal and Midland English identity"
   },
   "positive-screening-test-rare-disease-bayes-review": {
@@ -282588,15 +282537,12 @@
   },
   "school-photograph-day-portrait-package-sibling-uniform-sociology": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/school-photograph-day-portrait-package-sibling-uniform-sociology/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T11:50:04Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/school-photograph-day-portrait-package-sibling-uniform-sociology/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/school-photograph-day-portrait-package-sibling-uniform-sociology/"
-   ],
+   "errors": [],
    "fingerprint": "843011fb0834c8f0",
    "published_at": "2026-12-27T00:55:20Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Say cheese in uniform: school photograph day, sibling poses and the proof sheet"
   },
   "school-photograph-novel-and-the-faces-cropped-from-official-history": {
@@ -295323,15 +295269,12 @@
   },
   "sling-library-carrier-fitting-embodied-expertise-parenting-sociology": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/sling-library-carrier-fitting-embodied-expertise-parenting-sociology/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T11:50:04Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/sling-library-carrier-fitting-embodied-expertise-parenting-sociology/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/sling-library-carrier-fitting-embodied-expertise-parenting-sociology/"
-   ],
+   "errors": [],
    "fingerprint": "86c824bc61b00cd7",
    "published_at": "2026-12-27T00:47:38Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Trying the carrier in the church hall: sling library fittings, embodied expertise and good parenting"
   },
   "slingshot-band-stretch-hysteresis-and-pouch-release-speed": {
@@ -305790,15 +305733,12 @@
   },
   "stern-volmer-fluorescence-quenching-dynamic-static-lifetime-inner-filter-ledger": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/stern-volmer-fluorescence-quenching-dynamic-static-lifetime-inner-filter-ledger/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T11:50:04Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/stern-volmer-fluorescence-quenching-dynamic-static-lifetime-inner-filter-ledger/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/stern-volmer-fluorescence-quenching-dynamic-static-lifetime-inner-filter-ledger/"
-   ],
+   "errors": [],
    "fingerprint": "ef5cf3c62ad7eef8",
    "published_at": "2026-12-27T00:55:09Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Stern-Volmer fluorescence quenching: dynamic and static mechanisms, lifetimes and inner-filter artefacts"
   },
   "stethoscope-diaphragm-chest-sound-acoustics-physics-review": {
@@ -326053,15 +325993,12 @@
   },
   "transcontinental-railroad-promontory-summit-chinese-labour-1869": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/transcontinental-railroad-promontory-summit-chinese-labour-1869/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T11:50:04Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/transcontinental-railroad-promontory-summit-chinese-labour-1869/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/transcontinental-railroad-promontory-summit-chinese-labour-1869/"
-   ],
+   "errors": [],
    "fingerprint": "f6f13a37b2041b34",
    "published_at": "2026-12-27T00:52:08Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Joining a Continent by Rail: Promontory Summit, Chinese Labour and the Transcontinental Railroad of 1869"
   },
   "transcribing-breath-punctuation-pause-and-the-remaking-of-oral": {
@@ -328908,15 +328845,12 @@
   },
   "tudo-todos-todas-whole-everything-everyone-quantification-brazilian-portuguese": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/tudo-todos-todas-whole-everything-everyone-quantification-brazilian-portuguese/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T11:50:04Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/tudo-todos-todas-whole-everything-everyone-quantification-brazilian-portuguese/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/tudo-todos-todas-whole-everything-everyone-quantification-brazilian-portuguese/"
-   ],
+   "errors": [],
    "fingerprint": "04aae5fd0484416d",
    "published_at": "2026-12-27T00:45:11Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Tudo, Todos and the Whole: Quantification, Agreement and Definiteness in Brazilian Portuguese"
   },
   "tudor-parish-poor-badges-and-local-relief-administration": {
@@ -341863,15 +341797,12 @@
   },
   "weapon-overheat-barrel-heat-cook-off-sustained-fire-burst-discipline-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/weapon-overheat-barrel-heat-cook-off-sustained-fire-burst-discipline-design/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T11:50:04Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/weapon-overheat-barrel-heat-cook-off-sustained-fire-burst-discipline-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/weapon-overheat-barrel-heat-cook-off-sustained-fire-burst-discipline-design/"
-   ],
+   "errors": [],
    "fingerprint": "a08ed6dd012f332b",
    "published_at": "2026-12-27T00:55:09Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Weapon overheating and burst discipline: barrel heat as time-shaped ammunition"
   },
   "weapon-recoil-spread-gun-feel-shooter-games": {
@@ -345021,15 +344952,12 @@
   },
   "wiedemann-franz-law-lorenz-number-elastic-inelastic-scattering-temperature-regimes": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/wiedemann-franz-law-lorenz-number-elastic-inelastic-scattering-temperature-regimes/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T11:50:04Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/wiedemann-franz-law-lorenz-number-elastic-inelastic-scattering-temperature-regimes/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/wiedemann-franz-law-lorenz-number-elastic-inelastic-scattering-temperature-regimes/"
-   ],
+   "errors": [],
    "fingerprint": "ed2c97b2f90222d1",
    "published_at": "2026-12-27T00:54:57Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Wiedemann-Franz law and the Lorenz number: elastic and inelastic scattering across temperature regimes"
   },
   "wifi-walls-distant-bedroom-signal": {
@@ -346332,15 +346260,12 @@
   },
   "wittig-olefination-ylide-stabilisation-z-e-selectivity-phosphine-oxide-waste-ledger": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/wittig-olefination-ylide-stabilisation-z-e-selectivity-phosphine-oxide-waste-ledger/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T11:50:04Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/wittig-olefination-ylide-stabilisation-z-e-selectivity-phosphine-oxide-waste-ledger/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/wittig-olefination-ylide-stabilisation-z-e-selectivity-phosphine-oxide-waste-ledger/"
-   ],
+   "errors": [],
    "fingerprint": "b45ca76e0b5ed56d",
    "published_at": "2026-12-27T00:55:09Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Wittig olefination: ylide stabilisation, Z/E selectivity and the phosphine oxide waste ledger"
   },
   "wittig-reaction-between-benzyltriphenylphosphonium-ylide-and-benzaldehyde-toward-stilbene": {
