@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-31 12:00:57 -03",
+  "gerado_em": "2026-12-31 12:15:58 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 27303,
+    "catalogo_total": 27306,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,154 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 25904
+    "restantes": 25882
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 25904",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 25882",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "berlin-wall-fall-leipzig-monday-demonstrations-1989",
-      "title": "When Obedience Broke: Leipzig, Exit and the Peaceful Fall of the Berlin Wall, 1989",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/berlin-wall-fall-leipzig-monday-demonstrations-1989/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "primeiro-andar-terreo-res-do-chao-floor-numbering-vertical-reference-portuguese",
-      "title": "Primeiro andar, térreo, rés-do-chão: floor numbering and vertical reference in Portuguese",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/primeiro-andar-terreo-res-do-chao-floor-numbering-vertical-reference-portuguese/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "olympic-medal-table-ranking-gold-first-total-medals-lexicographic-order",
-      "title": "Gold first or most medals: Olympic medal table ranking, lexicographic order and weighted points",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/olympic-medal-table-ranking-gold-first-total-medals-lexicographic-order/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "nobel-prize-selection-nomination-committees-fifty-year-secrecy-ceremony",
-      "title": "How a Nobel Prize is chosen: nomination, committees, fifty year secrecy and the December ceremony",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/nobel-prize-selection-nomination-committees-fifty-year-secrecy-ceremony/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "chess-elo-rating-expected-score-k-factor-rating-inflation-deflation",
-      "title": "Four hundred points and ten to one: chess Elo ratings, expected score, K factor and rating drift",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/chess-elo-rating-expected-score-k-factor-rating-inflation-deflation/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "library-late-fines-amnesty-return-access-trust-sociology",
-      "title": "Library Late Fines, Amnesty and the Return of Excluded Readers",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/library-late-fines-amnesty-return-access-trust-sociology/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "shared-laundry-room-scheduling-tenants-commons-etiquette-sociology",
-      "title": "Shared Laundry Rooms, Scheduling and the Etiquette of Neighbouring",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/shared-laundry-room-scheduling-tenants-commons-etiquette-sociology/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "volunteer-firefighter-recruitment-retention-belonging-risk-sociology",
-      "title": "Volunteer Firefighters, Recruitment, Retention and Belonging under Risk",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/volunteer-firefighter-recruitment-retention-belonging-risk-sociology/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "blind-preacher-fake-eyes-hazel-motes-wise-blood-oconnor",
-      "title": "The preacher who could not blind himself: exhibits, counterfeits and real blindness in Wise Blood",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/blind-preacher-fake-eyes-hazel-motes-wise-blood-oconnor/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "obsidian-knapping-platform-angle-depth-force-termination-scar-game-design",
-      "title": "Platform Angle, Depth, and Force in Obsidian Knapping: Pricing the Strike and Reading the Scar in Game Design",
+      "slug": "honeybee-waggle-dance-recruitment-error-mentorship-search-area-game-design",
+      "title": "The Dance Floor Decides: Waggle Dance Recruitment Error, Mentorship and Search Area in Game Design",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/obsidian-knapping-platform-angle-depth-force-termination-scar-game-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/honeybee-waggle-dance-recruitment-error-mentorship-search-area-game-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -173,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "neighbourhood-bottle-drive-free-rider-shapley-fair-share-audit-game",
-      "title": "Whose Bottles Crossed the Line: Free Riders, Threshold Bonuses and the Shapley Fair Share Audit Game in a Neighbourhood Bottle Drive",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/neighbourhood-bottle-drive-free-rider-shapley-fair-share-audit-game/",
+      "slug": "doppler-voigt-spectral-line-profile-temperature-mass-pressure-broadening",
+      "title": "Doppler and Voigt spectral line profiles: temperature, mass and pressure broadening",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/doppler-voigt-spectral-line-profile-temperature-mass-pressure-broadening/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -188,10 +53,10 @@
       "erros": []
     },
     {
-      "slug": "anole-hurricane-toe-pad-survival-selection-heredity-audit",
-      "title": "Holding On Through the Storm: Auditing Hurricane Selection, Toe Pads and Heredity in Island Anoles",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/anole-hurricane-toe-pad-survival-selection-heredity-audit/",
+      "slug": "squid-critical-current-modulation-flux-period-loop-area-sensitivity",
+      "title": "DC SQUID critical-current modulation: flux period, loop area and field sensitivity",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/squid-critical-current-modulation-flux-period-loop-area-sensitivity/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -203,10 +68,10 @@
       "erros": []
     },
     {
-      "slug": "open-source-issue-template-reproduction-steps-maintainer-triage-audit",
-      "title": "Reproduction Steps as the Executable Heart of an Open Source Issue Template Audit",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/open-source-issue-template-reproduction-steps-maintainer-triage-audit/",
+      "slug": "solar-sail-radiation-pressure-reflectivity-areal-density-characteristic-acceleration",
+      "title": "Solar sail radiation pressure: reflectivity, areal density and characteristic acceleration",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/solar-sail-radiation-pressure-reflectivity-areal-density-characteristic-acceleration/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -218,10 +83,40 @@
       "erros": []
     },
     {
-      "slug": "equal-radius-unequal-exposure-landfill-wind-groundwater-route-audit-geography",
-      "title": "Equal Radius, Unequal Exposure: Wind, Groundwater and Truck Routes in a Landfill Siting Audit",
+      "slug": "causative-inchoative-alternation-unaccusativity-agentivity-english-verb-classes",
+      "title": "The door opened and someone opened the door: causative-inchoative alternation in English",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/causative-inchoative-alternation-unaccusativity-agentivity-english-verb-classes/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "demonstrative-this-that-discourse-anaphora-stance-english-academic-writing",
+      "title": "This result and that claim: demonstratives, discourse anaphora and stance in English",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/demonstrative-this-that-discourse-anaphora-stance-english-academic-writing/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "sorted-circle-diameter-active-layer-depth-frost-heave-circulation-geography",
+      "title": "Stone circles that organise themselves: active-layer depth, frost heave and circulation time",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/equal-radius-unequal-exposure-landfill-wind-groundwater-route-audit-geography/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/sorted-circle-diameter-active-layer-depth-frost-heave-circulation-geography/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -233,10 +128,10 @@
       "erros": []
     },
     {
-      "slug": "stadium-facial-recognition-base-rate-alert-queue-threshold-audit",
-      "title": "Ninety-Nine Percent Accurate, Mostly Wrong: Base Rates, Thresholds and the Alert Queue at a Stadium Gate",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/stadium-facial-recognition-base-rate-alert-queue-threshold-audit/",
+      "slug": "six-characters-demand-form-rehearsal-pirandello-author-refusal",
+      "title": "Six characters demand a form: rehearsal, refusal and the unfinished family in Pirandello",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/six-characters-demand-form-rehearsal-pirandello-author-refusal/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -248,145 +143,250 @@
       "erros": []
     },
     {
-      "slug": "ghs-exclamation-mark-pictogram-nine-statements-new-worker-audit-chemistry",
-      "title": "One Exclamation Mark, Nine Hazards: Reading GHS07 Before First Use",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/ghs-exclamation-mark-pictogram-nine-statements-new-worker-audit-chemistry/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "pothole-repair-deadline-missed-follow-up-update-cohesion-audit-portuguese",
-      "title": "Friday Never Came: Auditing the Follow-Up Update After a Missed Pothole Repair Deadline in Portuguese",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/pothole-repair-deadline-missed-follow-up-update-cohesion-audit-portuguese/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "smooth-numbers-dickman-function-exact-counts-trillion-finite-size",
-      "title": "Smooth numbers and the Dickman function: exact counts to one trillion and finite-size corrections",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/smooth-numbers-dickman-function-exact-counts-trillion-finite-size/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "peixe-pexe-caixa-caxa-diphthong-monophthongization-brazilian-portuguese",
-      "title": "Peixe becomes pexe, caixa becomes caxa: diphthong monophthongisation in Brazilian Portuguese",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/peixe-pexe-caixa-caxa-diphthong-monophthongization-brazilian-portuguese/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "proline-organocatalytic-aldol-enamine-enantioselectivity-temperature-background-reaction-window",
-      "title": "Proline organocatalytic aldol reaction: enamine enantioselectivity, temperature and background reaction window",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/proline-organocatalytic-aldol-enamine-enantioselectivity-temperature-background-reaction-window/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "dewey-decimal-classification-notation-shelf-order-bias-revision",
-      "title": "Ten classes for everything: Dewey Decimal Classification, notation, shelf order, bias and revision",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/dewey-decimal-classification-notation-shelf-order-bias-revision/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "roundabout-entry-capacity-circulating-flow-deflection-safety",
-      "title": "Yield to the circle: roundabout entry capacity, circulating flow, deflection and safety",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/roundabout-entry-capacity-circulating-flow-deflection-safety/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "bronze-age-collapse-eastern-mediterranean-drought-migration-1200-bce",
-      "title": "When Palaces Fell Together: Drought, Migration and Systems Collapse in the Eastern Mediterranean, c. 1200 BCE",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/bronze-age-collapse-eastern-mediterranean-drought-migration-1200-bce/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "salt-march-gandhi-dandi-civil-disobedience-india-1930",
-      "title": "A Handful of Salt Against an Empire: Gandhi, the Dandi March and Civil Disobedience in India, 1930",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/salt-march-gandhi-dandi-civil-disobedience-india-1930/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "coral-mass-spawning-synchrony-lunar-cue-dilution-fertilisation-game-design",
-      "title": "One Night After the Full Moon: Coral Mass Spawning Synchrony, Dilution and Fertilisation in Game Design",
+      "slug": "curling-sweeping-window-late-curl-scratch-guide-game-design",
+      "title": "Sweep Late, Curl More: Sweeping Windows, Scratch Guidance and the Late Bend in Curling Game Design",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/coral-mass-spawning-synchrony-lunar-cue-dilution-fertilisation-game-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/curling-sweeping-window-late-curl-scratch-guide-game-design/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "tide-pool-isolation-depth-oxygen-salinity-shore-height-game-design",
+      "title": "Six Hours Alone: Tide Pool Isolation, Depth, Oxygen and Salinity in a Shore-Height Game",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/tide-pool-isolation-depth-oxygen-salinity-shore-height-game-design/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "cap-sets-set-game-lines-greedy-census-affine-space-three",
+      "title": "Cap sets in affine space over three elements: exact census, Set board line distribution and greedy growth",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/cap-sets-set-game-lines-greedy-census-affine-space-three/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "battle-tours-poitiers-732-charles-martel-abd-al-rahman-frankish-power",
+      "title": "Battle of Tours and Poitiers in 732: Charles Martel, Abd al-Rahman and Frankish Power",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/battle-tours-poitiers-732-charles-martel-abd-al-rahman-frankish-power/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "qin-shi-huang-terracotta-army-standardisation-unification-221-210-bce",
+      "title": "Qin Shi Huang, the Terracotta Army and Standardisation in Unifying China, 221-210 BCE",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/qin-shi-huang-terracotta-army-standardisation-unification-221-210-bce/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "hummingbird-nocturnal-torpor-heterothermic-spectrum-energy-savings-rewarming",
+      "title": "The Heterothermic Spectrum of Hummingbird Torpor: Energy Savings, Depth, and Rewarming Costs",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/hummingbird-nocturnal-torpor-heterothermic-spectrum-energy-savings-rewarming/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "tridacna-maxima-iridocyte-photonic-cooperation-symbiodiniaceae-light-management",
+      "title": "Iridocyte Photonic Cooperation and Symbiont Light Management in Tridacna maxima",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/tridacna-maxima-iridocyte-photonic-cooperation-symbiodiniaceae-light-management/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "barium-titanate-grain-size-domain-wall-boundary-permittivity-maximum",
+      "title": "Barium titanate grain size and permittivity maximum: domain walls, grain boundaries and tetragonality",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/barium-titanate-grain-size-domain-wall-boundary-permittivity-maximum/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "conhecer-versus-saber-acquaintance-proposition-skill-portuguese",
+      "title": "Conhecer a cidade, saber o caminho: acquaintance, proposition, and skill in Portuguese",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/conhecer-versus-saber-acquaintance-proposition-skill-portuguese/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "collective-noun-agreement-notional-number-target-hierarchy-english",
+      "title": "The committee has or have decided: collective noun agreement, notional number and target hierarchy in English",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/collective-noun-agreement-notional-number-target-hierarchy-english/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "night-shelter-bed-allocation-curfew-safety-belonging-sociology",
+      "title": "A Bed Is Never Only a Bed: Allocation, Curfew and Belonging in Night Shelters",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/night-shelter-bed-allocation-curfew-safety-belonging-sociology/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "eviction-court-duty-adviser-corridor-negotiation-sociology",
+      "title": "Justice in the Corridor: Duty Advisers and Negotiation in Eviction Courts",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/eviction-court-duty-adviser-corridor-negotiation-sociology/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "fire-doors-self-closing-latching-seals-inspection-wedging",
+      "title": "The door that must click shut: fire doors, self-closing action, latching, seals, inspection and wedging",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/fire-doors-self-closing-latching-seals-inspection-wedging/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "kant-categorical-imperative-universalizability-humanity-formula-philosophy",
+      "title": "Two screens for one law: Kant, universalizability and the humanity formula",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/kant-categorical-imperative-universalizability-humanity-formula-philosophy/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "hospital-interpreter-booking-language-triage-consent-sociology",
+      "title": "Who Gets Heard: Hospital Interpreter Booking, Language Triage and Consent",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/hospital-interpreter-booking-language-triage-consent-sociology/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "kibble-balance-mass-realisation-alignment-gravity-power-sensitivity",
+      "title": "Kibble balance mass realisation: alignment, gravity and power sensitivity",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/kibble-balance-mass-realisation-alignment-gravity-power-sensitivity/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "pockels-effect-half-wave-voltage-bulk-crystal-thin-film-lithium-niobate-geometry",
+      "title": "Pockels effect half-wave voltage: bulk crystals versus thin-film lithium niobate geometry",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/pockels-effect-half-wave-voltage-bulk-crystal-thin-film-lithium-niobate-geometry/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
