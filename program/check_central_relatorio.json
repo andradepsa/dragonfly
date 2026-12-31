@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-30 20:58:29 -03",
+  "gerado_em": "2026-12-30 21:13:59 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 26976,
+    "catalogo_total": 26982,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,184 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 19742
+    "restantes": 19723
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 19742",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 19723",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "tet-offensive-1968-vietnam-war-television-credibility",
-      "title": "The Tet Offensive of 1968: Urban Battle, Television and the Credibility Gap in Vietnam",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/tet-offensive-1968-vietnam-war-television-credibility/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "congo-crisis-1960-1965-lumumba-katanga-un-intervention",
-      "title": "The Congo Crisis, 1960-1965: Lumumba, Katanga Secession and United Nations Intervention",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/congo-crisis-1960-1965-lumumba-katanga-un-intervention/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "nato-founding-1949-washington-treaty-article-five-alliance",
-      "title": "Founding NATO in 1949: The Washington Treaty, Article 5 and the Atlantic Alliance",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/nato-founding-1949-washington-treaty-article-five-alliance/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "united-nations-founding-1945-san-francisco-charter-veto",
-      "title": "Founding the United Nations in 1945: San Francisco, the Charter and the Veto Bargain",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/united-nations-founding-1945-san-francisco-charter-veto/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "tokyo-war-crimes-tribunal-1946-1948-justice-empire",
-      "title": "The Tokyo War Crimes Tribunal, 1946-1948: Justice, Empire and Selective Prosecution",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/tokyo-war-crimes-tribunal-1946-1948-justice-empire/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "yalta-conference-1945-allied-diplomacy-poland-germany",
-      "title": "The Yalta Conference of 1945: Allied Diplomacy, Poland and the Division of Germany",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/yalta-conference-1945-allied-diplomacy-poland-germany/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "battle-of-the-somme-1916-attrition-artillery-infantry-memory",
-      "title": "The Battle of the Somme in 1916: Attrition, Artillery and Infantry under Industrial Fire",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/battle-of-the-somme-1916-attrition-artillery-infantry-memory/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "lake-eyre-filling-cycles-and-pelican-breeding-islands-near-marree",
-      "title": "Lake Eyre filling cycles and pelican breeding islands near Marree",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/lake-eyre-filling-cycles-and-pelican-breeding-islands-near-marree/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "english-intercity-coach-terminal-boarding-staff-departure-calls-luggage-tags-late-passengers",
-      "title": "English for Intercity Coach Terminal Boarding Staff: Departure Calls, Luggage Tags and Late Passengers",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/english-intercity-coach-terminal-boarding-staff-departure-calls-luggage-tags-late-passengers/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "english-airport-baggage-reclaim-agents-missing-bags-damage-reports-delivery-promises",
-      "title": "English for Airport Baggage Reclaim Agents: Missing Bags, Damage Reports and Delivery Promises",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/english-airport-baggage-reclaim-agents-missing-bags-damage-reports-delivery-promises/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "olbia-black-sea-grain-trade-greek-colony-600-300-bce",
-      "title": "Grain from the Steppe: Olbia, Black Sea Trade and the Greek Colonial World, 600-300 BCE",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/olbia-black-sea-grain-trade-greek-colony-600-300-bce/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "adaptive-sampling-intervals-for-river-level-gauges-during-flash-flood-warnings",
-      "title": "Adaptive sampling intervals for river level gauges during sudden surge warnings",
+      "slug": "spectral-clustering-of-bus-route-graphs-to-redraw-night-service-maps-for-passengers",
+      "title": "Spectral clustering of bus route graphs to redraw night service maps for passengers",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/adaptive-sampling-intervals-for-river-level-gauges-during-flash-flood-warnings/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/spectral-clustering-of-bus-route-graphs-to-redraw-night-service-maps-for-passengers/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -203,25 +38,10 @@
       "erros": []
     },
     {
-      "slug": "english-tram-drivers-stop-announcements-door-safety-track-obstructions",
-      "title": "English for Tram Drivers: Stop Announcements, Door Safety and Track Obstructions",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/english-tram-drivers-stop-announcements-door-safety-track-obstructions/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "justinian-digest-codification-roman-law-530-565",
-      "title": "Digesting Rome: Justinian, Tribonian and the Codification of Roman Law, 530-565",
+      "slug": "hisba-muhtasib-market-inspection-islamic-cities-800-1400",
+      "title": "Guarding the Market: Hisba, the Muhtasib and Urban Order in Islamic Cities, 800-1400",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/justinian-digest-codification-roman-law-530-565/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/hisba-muhtasib-market-inspection-islamic-cities-800-1400/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -233,40 +53,10 @@
       "erros": []
     },
     {
-      "slug": "english-taxi-drivers-rank-pickups-route-choices-night-fares",
-      "title": "English for Taxi Drivers: Rank Pickups, Route Choices and Night Fares",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/english-taxi-drivers-rank-pickups-route-choices-night-fares/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "english-bus-fare-inspectors-ticket-checks-penalty-fares-calm-challenges",
-      "title": "English for Bus Fare Inspectors: Ticket Checks, Penalty Fares and Calm Challenges",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/english-bus-fare-inspectors-ticket-checks-penalty-fares-calm-challenges/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "homestead-act-1862-public-land-settlers-united-states",
-      "title": "Free Land, Costly Farms: The Homestead Act and Settler Claims, 1862-1934",
+      "slug": "carolingian-missi-dominici-capitularies-inspection-empire-789-840",
+      "title": "Inspecting an Empire: Carolingian Missi Dominici, Capitularies and Royal Oversight, 789-840",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/homestead-act-1862-public-land-settlers-united-states/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/carolingian-missi-dominici-capitularies-inspection-empire-789-840/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -278,40 +68,10 @@
       "erros": []
     },
     {
-      "slug": "henry-ii-itinerant-justices-assizes-common-law-1166-1189",
-      "title": "Justice on Horseback: Henry II, Itinerant Justices and the Making of English Common Law",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/henry-ii-itinerant-justices-assizes-common-law-1166-1189/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "english-train-station-information-assistants-connections-delays-platform-guidance",
-      "title": "English for Train Station Information Assistants: Connections, Delays and Platform Guidance",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/english-train-station-information-assistants-connections-delays-platform-guidance/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "black-sea-anoxic-deep-water-and-mussel-beds-off-varna",
-      "title": "Black Sea anoxic deep water and mussel beds off Varna",
+      "slug": "estuary-management-mississippi-delta-food-inflation",
+      "title": "Estuary Management in the Mississippi Delta under Food Price Inflation",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/black-sea-anoxic-deep-water-and-mussel-beds-off-varna/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/estuary-management-mississippi-delta-food-inflation/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,10 +83,55 @@
       "erros": []
     },
     {
-      "slug": "english-airline-cabin-crew-safety-demonstrations-meal-service-turbulence-updates",
-      "title": "English for Airline Cabin Crew: Safety Demonstrations, Meal Service and Turbulence Updates",
+      "slug": "fly-haltere-gyroscopic-organs-sensing-body-rotation-during-aerial-manoeuvres",
+      "title": "insect haltere gyroscopic organs sensing body rotation during aerial manoeuvres",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/fly-haltere-gyroscopic-organs-sensing-body-rotation-during-aerial-manoeuvres/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "kiwi-bill-tip-nostrils-sniffing-earthworms-beneath-forest-leaf-litter",
+      "title": "Kiwi bill tip nostrils scenting earthworms beneath forest leaf litter",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/kiwi-bill-tip-nostrils-sniffing-earthworms-beneath-forest-leaf-litter/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "whirligig-beetle-divided-eyes-watching-air-and-water-simultaneously",
+      "title": "Whirligig beetle divided eyes watching air and water simultaneously",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/whirligig-beetle-divided-eyes-watching-air-and-water-simultaneously/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "english-hosts-family-guests-sleeping-arrangements-meals-departure-plans",
+      "title": "English for Hosts Receiving Family Guests: Sleeping Arrangements, Meal Preferences and Departure Plans",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/english-airline-cabin-crew-safety-demonstrations-meal-service-turbulence-updates/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/english-hosts-family-guests-sleeping-arrangements-meals-departure-plans/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,10 +143,10 @@
       "erros": []
     },
     {
-      "slug": "irish-land-acts-tenant-purchase-1870-1909",
-      "title": "From Rent War to Purchase: The Irish Land Acts and Tenant Ownership, 1870-1909",
+      "slug": "festa-divino-holy-spirit-festivals-brotherhoods-brazil-1700-1900",
+      "title": "Festa do Divino: Holy Spirit Festivals, Brotherhoods and Popular Catholicism in Brazil, 1700-1900",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/irish-land-acts-tenant-purchase-1870-1909/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/festa-divino-holy-spirit-festivals-brotherhoods-brazil-1700-1900/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +158,10 @@
       "erros": []
     },
     {
-      "slug": "norman-sicily-diwan-royal-administration-roger-ii-1130-1154",
-      "title": "Governing in Three Languages: The Diwan and Royal Administration of Norman Sicily, 1130-1154",
+      "slug": "bakelite-early-plastics-industry-1907-1935",
+      "title": "Bakelite and the Early Plastics Industry, 1907-1935",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/norman-sicily-diwan-royal-administration-roger-ii-1130-1154/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/bakelite-early-plastics-industry-1907-1935/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +173,55 @@
       "erros": []
     },
     {
-      "slug": "english-airport-security-screeners-tray-instructions-body-scans-prohibited-items",
-      "title": "English for Airport Security Screeners: Tray Instructions, Body Scans and Prohibited Items",
+      "slug": "beetle-elytra-locking-over-folded-hindwings-before-explosive-takeoff-unfolding",
+      "title": "Beetle elytra locking over folded hindwings before explosive departure unfolding",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/beetle-elytra-locking-over-folded-hindwings-before-explosive-takeoff-unfolding/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "bloodworm-haemoglobin-storing-oxygen-within-anoxic-pond-sediment-burrows",
+      "title": "Bloodworm haemoglobin storing oxygen within anoxic pond sediment burrows",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/bloodworm-haemoglobin-storing-oxygen-within-anoxic-pond-sediment-burrows/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "hoatzin-crop-fermentation-digesting-leaves-with-foregut-microbial-symbionts",
+      "title": "Hoatzin crop fermentation digesting leaves with foregut microbial symbionts",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/hoatzin-crop-fermentation-digesting-leaves-with-foregut-microbial-symbionts/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "english-home-gardeners-watering-schedules-tool-borrowing-fence-boundaries",
+      "title": "English for Home Gardeners: Watering Schedules, Tool Borrowing and Fence Boundaries",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/english-airport-security-screeners-tray-instructions-body-scans-prohibited-items/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/english-home-gardeners-watering-schedules-tool-borrowing-fence-boundaries/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +233,160 @@
       "erros": []
     },
     {
-      "slug": "lubeck-law-baltic-town-charters-trade-1226-1400",
-      "title": "Law That Travelled: Lübeck Town Law and Baltic Merchant Cities, 1226-1400",
+      "slug": "australia-compulsory-voting-1924-preferential-ballot-turnout",
+      "title": "Democracy as Duty: Compulsory Voting, Preferential Ballots and Turnout in Australia, 1918-1949",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/lubeck-law-baltic-town-charters-trade-1226-1400/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/australia-compulsory-voting-1924-preferential-ballot-turnout/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "aleijadinho-prophets-soapstone-baroque-devotion-minas-1790-1805",
+      "title": "Prophets in Soapstone: Aleijadinho, Baroque Sculpture and Devotion in Minas Gerais, 1790-1805",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/aleijadinho-prophets-soapstone-baroque-devotion-minas-1790-1805/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "kodak-brownie-camera-amateur-snapshot-photography-1900-1930",
+      "title": "Kodak Brownie Camera and Amateur Snapshot Photography, 1900-1930",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/kodak-brownie-camera-amateur-snapshot-photography-1900-1930/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "cricket-stridulation-file-and-scraper-producing-pulsed-calling-song-rhythms",
+      "title": "Cricket stridulation record and scraper producing pulsed calling song rhythms",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/cricket-stridulation-file-and-scraper-producing-pulsed-calling-song-rhythms/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "medicinal-leech-crop-storage-and-hirudin-anticoagulant-feeding-mechanics",
+      "title": "Medicinal leech crop storage and hirudin anticoagulant feeding mechanics",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/medicinal-leech-crop-storage-and-hirudin-anticoagulant-feeding-mechanics/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "megapode-mound-incubation-using-compost-heat-regulated-by-bill-probing",
+      "title": "Megapode mound incubation using compost heat regulated by bill probing",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/megapode-mound-incubation-using-compost-heat-regulated-by-bill-probing/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "english-grandparents-grandchildren-meals-playtime-collection-permissions",
+      "title": "English for Grandparents Caring for Grandchildren: Meals, Playtime Safety and Collection Permissions",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/english-grandparents-grandchildren-meals-playtime-collection-permissions/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "pyrenees-transhumance-passes-and-alpine-pasture-tenure-near-gavarnie",
+      "title": "Pyrenees transhumance passes and alpine pasture tenure near Gavarnie",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/pyrenees-transhumance-passes-and-alpine-pasture-tenure-near-gavarnie/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "limpet-homing-scars-guiding-radula-grazing-routes-across-intertidal-rock",
+      "title": "Limpet homing scars guiding radula grazing routes across intertidal rock",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/limpet-homing-scars-guiding-radula-grazing-routes-across-intertidal-rock/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "scallop-mantle-mirror-eyes-forming-images-along-shell-margins",
+      "title": "Scallop mantle mirror eyes forming images along shell margins",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/scallop-mantle-mirror-eyes-forming-images-along-shell-margins/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "spider-trichobothria-hairs-sensing-faint-air-currents-from-approaching-prey",
+      "title": "Spider trichobothria hairs sensing faint air currents from approaching prey",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/spider-trichobothria-hairs-sensing-faint-air-currents-from-approaching-prey/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-30 20:58:29 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-30 21:13:59 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 26976
+- catalogo_total: 26982
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-30 20:58:29 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 19742
+- restantes: 19723
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 19742
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 19723
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS tet-offensive-1968-vietnam-war-television-credibility
-- titulo: The Tet Offensive of 1968: Urban Battle, Television and the Credibility Gap in Vietnam
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/tet-offensive-1968-vietnam-war-television-credibility/
-- erro: nenhum
-
-### PASS congo-crisis-1960-1965-lumumba-katanga-un-intervention
-- titulo: The Congo Crisis, 1960-1965: Lumumba, Katanga Secession and United Nations Intervention
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/congo-crisis-1960-1965-lumumba-katanga-un-intervention/
-- erro: nenhum
-
-### PASS nato-founding-1949-washington-treaty-article-five-alliance
-- titulo: Founding NATO in 1949: The Washington Treaty, Article 5 and the Atlantic Alliance
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/nato-founding-1949-washington-treaty-article-five-alliance/
-- erro: nenhum
-
-### PASS united-nations-founding-1945-san-francisco-charter-veto
-- titulo: Founding the United Nations in 1945: San Francisco, the Charter and the Veto Bargain
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/united-nations-founding-1945-san-francisco-charter-veto/
-- erro: nenhum
-
-### PASS tokyo-war-crimes-tribunal-1946-1948-justice-empire
-- titulo: The Tokyo War Crimes Tribunal, 1946-1948: Justice, Empire and Selective Prosecution
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/tokyo-war-crimes-tribunal-1946-1948-justice-empire/
-- erro: nenhum
-
-### PASS yalta-conference-1945-allied-diplomacy-poland-germany
-- titulo: The Yalta Conference of 1945: Allied Diplomacy, Poland and the Division of Germany
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/yalta-conference-1945-allied-diplomacy-poland-germany/
-- erro: nenhum
-
-### PASS battle-of-the-somme-1916-attrition-artillery-infantry-memory
-- titulo: The Battle of the Somme in 1916: Attrition, Artillery and Infantry under Industrial Fire
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/battle-of-the-somme-1916-attrition-artillery-infantry-memory/
-- erro: nenhum
-
-### PASS lake-eyre-filling-cycles-and-pelican-breeding-islands-near-marree
-- titulo: Lake Eyre filling cycles and pelican breeding islands near Marree
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/lake-eyre-filling-cycles-and-pelican-breeding-islands-near-marree/
-- erro: nenhum
-
-### PASS english-intercity-coach-terminal-boarding-staff-departure-calls-luggage-tags-late-passengers
-- titulo: English for Intercity Coach Terminal Boarding Staff: Departure Calls, Luggage Tags and Late Passengers
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/english-intercity-coach-terminal-boarding-staff-departure-calls-luggage-tags-late-passengers/
-- erro: nenhum
-
-### PASS english-airport-baggage-reclaim-agents-missing-bags-damage-reports-delivery-promises
-- titulo: English for Airport Baggage Reclaim Agents: Missing Bags, Damage Reports and Delivery Promises
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/english-airport-baggage-reclaim-agents-missing-bags-damage-reports-delivery-promises/
-- erro: nenhum
-
-### PASS olbia-black-sea-grain-trade-greek-colony-600-300-bce
-- titulo: Grain from the Steppe: Olbia, Black Sea Trade and the Greek Colonial World, 600-300 BCE
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/olbia-black-sea-grain-trade-greek-colony-600-300-bce/
-- erro: nenhum
-
-### PASS adaptive-sampling-intervals-for-river-level-gauges-during-flash-flood-warnings
-- titulo: Adaptive sampling intervals for river level gauges during sudden surge warnings
+### PASS spectral-clustering-of-bus-route-graphs-to-redraw-night-service-maps-for-passengers
+- titulo: Spectral clustering of bus route graphs to redraw night service maps for passengers
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/adaptive-sampling-intervals-for-river-level-gauges-during-flash-flood-warnings/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/spectral-clustering-of-bus-route-graphs-to-redraw-night-service-maps-for-passengers/
 - erro: nenhum
 
-### PASS english-tram-drivers-stop-announcements-door-safety-track-obstructions
-- titulo: English for Tram Drivers: Stop Announcements, Door Safety and Track Obstructions
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/english-tram-drivers-stop-announcements-door-safety-track-obstructions/
-- erro: nenhum
-
-### PASS justinian-digest-codification-roman-law-530-565
-- titulo: Digesting Rome: Justinian, Tribonian and the Codification of Roman Law, 530-565
+### PASS hisba-muhtasib-market-inspection-islamic-cities-800-1400
+- titulo: Guarding the Market: Hisba, the Muhtasib and Urban Order in Islamic Cities, 800-1400
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/justinian-digest-codification-roman-law-530-565/
+- url: https://andradepsa.github.io/dragonfly-history/articles/hisba-muhtasib-market-inspection-islamic-cities-800-1400/
 - erro: nenhum
 
-### PASS english-taxi-drivers-rank-pickups-route-choices-night-fares
-- titulo: English for Taxi Drivers: Rank Pickups, Route Choices and Night Fares
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/english-taxi-drivers-rank-pickups-route-choices-night-fares/
-- erro: nenhum
-
-### PASS english-bus-fare-inspectors-ticket-checks-penalty-fares-calm-challenges
-- titulo: English for Bus Fare Inspectors: Ticket Checks, Penalty Fares and Calm Challenges
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/english-bus-fare-inspectors-ticket-checks-penalty-fares-calm-challenges/
-- erro: nenhum
-
-### PASS homestead-act-1862-public-land-settlers-united-states
-- titulo: Free Land, Costly Farms: The Homestead Act and Settler Claims, 1862-1934
+### PASS carolingian-missi-dominici-capitularies-inspection-empire-789-840
+- titulo: Inspecting an Empire: Carolingian Missi Dominici, Capitularies and Royal Oversight, 789-840
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/homestead-act-1862-public-land-settlers-united-states/
+- url: https://andradepsa.github.io/dragonfly-history/articles/carolingian-missi-dominici-capitularies-inspection-empire-789-840/
 - erro: nenhum
 
-### PASS henry-ii-itinerant-justices-assizes-common-law-1166-1189
-- titulo: Justice on Horseback: Henry II, Itinerant Justices and the Making of English Common Law
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/henry-ii-itinerant-justices-assizes-common-law-1166-1189/
-- erro: nenhum
-
-### PASS english-train-station-information-assistants-connections-delays-platform-guidance
-- titulo: English for Train Station Information Assistants: Connections, Delays and Platform Guidance
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/english-train-station-information-assistants-connections-delays-platform-guidance/
-- erro: nenhum
-
-### PASS black-sea-anoxic-deep-water-and-mussel-beds-off-varna
-- titulo: Black Sea anoxic deep water and mussel beds off Varna
+### PASS estuary-management-mississippi-delta-food-inflation
+- titulo: Estuary Management in the Mississippi Delta under Food Price Inflation
 - disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/black-sea-anoxic-deep-water-and-mussel-beds-off-varna/
+- url: https://andradepsa.github.io/dragonfly-geography/articles/estuary-management-mississippi-delta-food-inflation/
 - erro: nenhum
 
-### PASS english-airline-cabin-crew-safety-demonstrations-meal-service-turbulence-updates
-- titulo: English for Airline Cabin Crew: Safety Demonstrations, Meal Service and Turbulence Updates
+### PASS fly-haltere-gyroscopic-organs-sensing-body-rotation-during-aerial-manoeuvres
+- titulo: insect haltere gyroscopic organs sensing body rotation during aerial manoeuvres
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/fly-haltere-gyroscopic-organs-sensing-body-rotation-during-aerial-manoeuvres/
+- erro: nenhum
+
+### PASS kiwi-bill-tip-nostrils-sniffing-earthworms-beneath-forest-leaf-litter
+- titulo: Kiwi bill tip nostrils scenting earthworms beneath forest leaf litter
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/kiwi-bill-tip-nostrils-sniffing-earthworms-beneath-forest-leaf-litter/
+- erro: nenhum
+
+### PASS whirligig-beetle-divided-eyes-watching-air-and-water-simultaneously
+- titulo: Whirligig beetle divided eyes watching air and water simultaneously
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/whirligig-beetle-divided-eyes-watching-air-and-water-simultaneously/
+- erro: nenhum
+
+### PASS english-hosts-family-guests-sleeping-arrangements-meals-departure-plans
+- titulo: English for Hosts Receiving Family Guests: Sleeping Arrangements, Meal Preferences and Departure Plans
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/english-airline-cabin-crew-safety-demonstrations-meal-service-turbulence-updates/
+- url: https://andradepsa.github.io/dragonfly-english/articles/english-hosts-family-guests-sleeping-arrangements-meals-departure-plans/
 - erro: nenhum
 
-### PASS irish-land-acts-tenant-purchase-1870-1909
-- titulo: From Rent War to Purchase: The Irish Land Acts and Tenant Ownership, 1870-1909
+### PASS festa-divino-holy-spirit-festivals-brotherhoods-brazil-1700-1900
+- titulo: Festa do Divino: Holy Spirit Festivals, Brotherhoods and Popular Catholicism in Brazil, 1700-1900
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/irish-land-acts-tenant-purchase-1870-1909/
+- url: https://andradepsa.github.io/dragonfly-history/articles/festa-divino-holy-spirit-festivals-brotherhoods-brazil-1700-1900/
 - erro: nenhum
 
-### PASS norman-sicily-diwan-royal-administration-roger-ii-1130-1154
-- titulo: Governing in Three Languages: The Diwan and Royal Administration of Norman Sicily, 1130-1154
+### PASS bakelite-early-plastics-industry-1907-1935
+- titulo: Bakelite and the Early Plastics Industry, 1907-1935
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/norman-sicily-diwan-royal-administration-roger-ii-1130-1154/
+- url: https://andradepsa.github.io/dragonfly-history/articles/bakelite-early-plastics-industry-1907-1935/
 - erro: nenhum
 
-### PASS english-airport-security-screeners-tray-instructions-body-scans-prohibited-items
-- titulo: English for Airport Security Screeners: Tray Instructions, Body Scans and Prohibited Items
+### PASS beetle-elytra-locking-over-folded-hindwings-before-explosive-takeoff-unfolding
+- titulo: Beetle elytra locking over folded hindwings before explosive departure unfolding
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/beetle-elytra-locking-over-folded-hindwings-before-explosive-takeoff-unfolding/
+- erro: nenhum
+
+### PASS bloodworm-haemoglobin-storing-oxygen-within-anoxic-pond-sediment-burrows
+- titulo: Bloodworm haemoglobin storing oxygen within anoxic pond sediment burrows
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/bloodworm-haemoglobin-storing-oxygen-within-anoxic-pond-sediment-burrows/
+- erro: nenhum
+
+### PASS hoatzin-crop-fermentation-digesting-leaves-with-foregut-microbial-symbionts
+- titulo: Hoatzin crop fermentation digesting leaves with foregut microbial symbionts
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/hoatzin-crop-fermentation-digesting-leaves-with-foregut-microbial-symbionts/
+- erro: nenhum
+
+### PASS english-home-gardeners-watering-schedules-tool-borrowing-fence-boundaries
+- titulo: English for Home Gardeners: Watering Schedules, Tool Borrowing and Fence Boundaries
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/english-airport-security-screeners-tray-instructions-body-scans-prohibited-items/
+- url: https://andradepsa.github.io/dragonfly-english/articles/english-home-gardeners-watering-schedules-tool-borrowing-fence-boundaries/
 - erro: nenhum
 
-### PASS lubeck-law-baltic-town-charters-trade-1226-1400
-- titulo: Law That Travelled: Lübeck Town Law and Baltic Merchant Cities, 1226-1400
+### PASS australia-compulsory-voting-1924-preferential-ballot-turnout
+- titulo: Democracy as Duty: Compulsory Voting, Preferential Ballots and Turnout in Australia, 1918-1949
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/lubeck-law-baltic-town-charters-trade-1226-1400/
+- url: https://andradepsa.github.io/dragonfly-history/articles/australia-compulsory-voting-1924-preferential-ballot-turnout/
+- erro: nenhum
+
+### PASS aleijadinho-prophets-soapstone-baroque-devotion-minas-1790-1805
+- titulo: Prophets in Soapstone: Aleijadinho, Baroque Sculpture and Devotion in Minas Gerais, 1790-1805
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/aleijadinho-prophets-soapstone-baroque-devotion-minas-1790-1805/
+- erro: nenhum
+
+### PASS kodak-brownie-camera-amateur-snapshot-photography-1900-1930
+- titulo: Kodak Brownie Camera and Amateur Snapshot Photography, 1900-1930
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/kodak-brownie-camera-amateur-snapshot-photography-1900-1930/
+- erro: nenhum
+
+### PASS cricket-stridulation-file-and-scraper-producing-pulsed-calling-song-rhythms
+- titulo: Cricket stridulation record and scraper producing pulsed calling song rhythms
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/cricket-stridulation-file-and-scraper-producing-pulsed-calling-song-rhythms/
+- erro: nenhum
+
+### PASS medicinal-leech-crop-storage-and-hirudin-anticoagulant-feeding-mechanics
+- titulo: Medicinal leech crop storage and hirudin anticoagulant feeding mechanics
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/medicinal-leech-crop-storage-and-hirudin-anticoagulant-feeding-mechanics/
+- erro: nenhum
+
+### PASS megapode-mound-incubation-using-compost-heat-regulated-by-bill-probing
+- titulo: Megapode mound incubation using compost heat regulated by bill probing
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/megapode-mound-incubation-using-compost-heat-regulated-by-bill-probing/
+- erro: nenhum
+
+### PASS english-grandparents-grandchildren-meals-playtime-collection-permissions
+- titulo: English for Grandparents Caring for Grandchildren: Meals, Playtime Safety and Collection Permissions
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/english-grandparents-grandchildren-meals-playtime-collection-permissions/
+- erro: nenhum
+
+### PASS pyrenees-transhumance-passes-and-alpine-pasture-tenure-near-gavarnie
+- titulo: Pyrenees transhumance passes and alpine pasture tenure near Gavarnie
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/pyrenees-transhumance-passes-and-alpine-pasture-tenure-near-gavarnie/
+- erro: nenhum
+
+### PASS limpet-homing-scars-guiding-radula-grazing-routes-across-intertidal-rock
+- titulo: Limpet homing scars guiding radula grazing routes across intertidal rock
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/limpet-homing-scars-guiding-radula-grazing-routes-across-intertidal-rock/
+- erro: nenhum
+
+### PASS scallop-mantle-mirror-eyes-forming-images-along-shell-margins
+- titulo: Scallop mantle mirror eyes forming images along shell margins
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/scallop-mantle-mirror-eyes-forming-images-along-shell-margins/
+- erro: nenhum
+
+### PASS spider-trichobothria-hairs-sensing-faint-air-currents-from-approaching-prey
+- titulo: Spider trichobothria hairs sensing faint air currents from approaching prey
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/spider-trichobothria-hairs-sensing-faint-air-currents-from-approaching-prey/
 - erro: nenhum
