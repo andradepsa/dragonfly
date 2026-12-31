@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-31 01:13:57 -03",
+  "gerado_em": "2026-12-31 01:27:50 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 27120,
+    "catalogo_total": 27121,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,19 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 19561
+    "restantes": 19537
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 19561",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 19537",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "restaurant-sommeliers-english-wine-lists-decanting-rituals-guest-budgets",
-      "title": "Restaurant Sommeliers in English: Wine Lists, Decanting Rituals and Guest Budgets",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/restaurant-sommeliers-english-wine-lists-decanting-rituals-guest-budgets/",
+      "slug": "lovasz-theta-number-and-shannon-capacity-of-pentagon-graphs",
+      "title": "Lovasz theta number and Shannon capacity of pentagon graphs",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/lovasz-theta-number-and-shannon-capacity-of-pentagon-graphs/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -38,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "free-electron-laser-gain-length-saturation-in-undulator-sections",
-      "title": "Free electron laser gain length saturation in undulator sections",
+      "slug": "plasma-sheath-potential-drop-near-a-biased-electrode-in-argon-discharge",
+      "title": "Plasma sheath potential drop near a biased electrode in argon discharge",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/free-electron-laser-gain-length-saturation-in-undulator-sections/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/plasma-sheath-potential-drop-near-a-biased-electrode-in-argon-discharge/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -53,10 +53,10 @@
       "erros": []
     },
     {
-      "slug": "william-farr-registration-mortality-statistics-england-1837-1883",
-      "title": "Counting the Dead: William Farr, Registration and Mortality Statistics, 1837-1883",
+      "slug": "sokoto-caliphate-jihad-state-building-west-africa-1804-1837",
+      "title": "Jihad, Scholarship and State Building in the Sokoto Caliphate, 1804-1837",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/william-farr-registration-mortality-statistics-england-1837-1883/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/sokoto-caliphate-jihad-state-building-west-africa-1804-1837/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -68,10 +68,100 @@
       "erros": []
     },
     {
-      "slug": "gesture-recognition-latency-for-sign-language-practice-apps-on-older-phones",
-      "title": "Gesture recognition latency for sign language practice apps on older phones",
+      "slug": "goemans-williamson-rounding-and-convex-bounds-for-max-cut",
+      "title": "Goemans Williamson rounding and convex bounds for max cut",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/goemans-williamson-rounding-and-convex-bounds-for-max-cut/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "interstellar-dust-polarization-angle-dispersion-in-molecular-cloud-envelopes",
+      "title": "Interstellar dust polarization angle dispersion in molecular cloud envelopes",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/interstellar-dust-polarization-angle-dispersion-in-molecular-cloud-envelopes/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "barvinok-algorithm-and-lattice-point-counting-in-low-dimension",
+      "title": "Barvinok algorithm and lattice point counting in low dimension",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/barvinok-algorithm-and-lattice-point-counting-in-low-dimension/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "globular-cluster-mass-segregation-timescale-from-two-body-relaxation",
+      "title": "Globular cluster mass segregation timescale from two body relaxation",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/globular-cluster-mass-segregation-timescale-from-two-body-relaxation/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "ehrhart-series-and-h-star-vectors-of-lattice-polytopes",
+      "title": "Ehrhart series and h star vectors of lattice polytopes",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/ehrhart-series-and-h-star-vectors-of-lattice-polytopes/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "red-giant-branch-bump-luminosity-as-a-helium-core-mass-indicator",
+      "title": "Red giant branch bump luminosity as a helium core mass indicator",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/red-giant-branch-bump-luminosity-as-a-helium-core-mass-indicator/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "columnar-compression-dictionaries-for-smart-meter-readings-stored-by-housing-associations",
+      "title": "Columnar compression dictionaries for smart meter readings stored by housing associations",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/gesture-recognition-latency-for-sign-language-practice-apps-on-older-phones/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/columnar-compression-dictionaries-for-smart-meter-readings-stored-by-housing-associations/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -83,130 +173,10 @@
       "erros": []
     },
     {
-      "slug": "o-tico-tico-brazilian-childhood-comics-school-humour-1905-1962",
-      "title": "O Tico-Tico and Brazilian Childhood: Comics, School Humour and Print Citizenship, 1905-1962",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/o-tico-tico-brazilian-childhood-comics-school-humour-1905-1962/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "coach-tour-guides-english-headcounts-rest-stops-delayed-departures",
-      "title": "Coach Tour Guides in English: Headcounts, Rest Stops and Delayed Departures",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/coach-tour-guides-english-headcounts-rest-stops-delayed-departures/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "inertial-fusion-capsule-implosion-symmetry-from-x-ray-drive-asymmetry",
-      "title": "Inertial fusion capsule implosion symmetry from X ray drive asymmetry",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/inertial-fusion-capsule-implosion-symmetry-from-x-ray-drive-asymmetry/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "bahia-medical-school-salvador-anatomy-clinical-teaching-1808-1889",
-      "title": "Anatomy in Salvador: Bahia Medical School and Clinical Teaching, 1808-1889",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/bahia-medical-school-salvador-anatomy-clinical-teaching-1808-1889/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "choro-circles-instrumental-sociability-backyards-radio-brazil-1870-1940",
-      "title": "Choro Circles and Instrumental Sociability: Backyards, Radio and Respectability in Brazil, 1870-1940",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/choro-circles-instrumental-sociability-backyards-radio-brazil-1870-1940/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "forro-dance-halls-accordion-migration-courtship-brazil-1940-1980",
-      "title": "Forro Dance Halls and the Accordion: Migration, Courtship and Northeastern Sound in Brazil, 1940-1980",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/forro-dance-halls-accordion-migration-courtship-brazil-1940-1980/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "baptismal-compadrio-brazil-godparents-kinship-obligation-1700-1900",
-      "title": "Baptismal Compadrio in Brazil: Godparents, Kinship and Obligation across Slavery and Freedom, 1700-1900",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/baptismal-compadrio-brazil-godparents-kinship-obligation-1700-1900/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "bible-colporteurs-brazilian-roads-protestant-print-1850-1930",
-      "title": "Bible Colporteurs on Brazilian Roads: Protestant Print, Peddling and Conversion, 1850-1930",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/bible-colporteurs-brazilian-roads-protestant-print-1850-1930/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "hypergraph-containers-and-counting-independent-sets-in-sparse-graphs",
-      "title": "Hypergraph containers and counting independent sets in sparse graphs",
+      "slug": "hodge-theory-in-combinatorics-and-kazhdan-lusztig-polynomials",
+      "title": "Hodge theory in combinatorics and Kazhdan Lusztig polynomials",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/hypergraph-containers-and-counting-independent-sets-in-sparse-graphs/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/hodge-theory-in-combinatorics-and-kazhdan-lusztig-polynomials/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -218,25 +188,10 @@
       "erros": []
     },
     {
-      "slug": "housekeeping-supervisors-english-room-inspections-defect-reports-release-decisions",
-      "title": "Housekeeping Supervisors in English: Room Inspections, Defect Reports and Release Decisions",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/housekeeping-supervisors-english-room-inspections-defect-reports-release-decisions/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "stellarator-neoclassical-transport-ripple-loss-in-quasi-symmetric-geometry",
-      "title": "Stellarator neoclassical transport ripple loss in quasi symmetric geometry",
+      "slug": "white-dwarf-asteroseismology-mode-trapping-in-hydrogen-envelope-layers",
+      "title": "White dwarf asteroseismology mode trapping in hydrogen envelope layers",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/stellarator-neoclassical-transport-ripple-loss-in-quasi-symmetric-geometry/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/white-dwarf-asteroseismology-mode-trapping-in-hydrogen-envelope-layers/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -248,70 +203,10 @@
       "erros": []
     },
     {
-      "slug": "ex-voto-rooms-brazilian-shrines-painted-miracles-promises-1800-1970",
-      "title": "Ex-Voto Rooms at Brazilian Shrines: Painted Miracles, Promises and Public Memory, 1800-1970",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/ex-voto-rooms-brazilian-shrines-painted-miracles-promises-1800-1970/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "folia-de-reis-house-visits-song-blessing-brazil-1900-1970",
-      "title": "Folia de Reis House Visits: Song, Blessing and Reciprocity in Interior Brazil, 1900-1970",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/folia-de-reis-house-visits-song-blessing-brazil-1900-1970/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "quadrilha-dance-june-bonfires-school-festivals-brazil-1930-1980",
-      "title": "Quadrilha Dance Floors and June Bonfires: School Festivals and Rural Memory in Brazil, 1930-1980",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/quadrilha-dance-june-bonfires-school-festivals-brazil-1930-1980/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "meiji-land-tax-conscription-state-building-japan-1873-1889",
-      "title": "Land Tax, Conscription and State Building in Meiji Japan, 1873-1889",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/meiji-land-tax-conscription-state-building-japan-1873-1889/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "graph-minors-and-excluded-grid-theorems-in-robertson-seymour-theory",
-      "title": "Graph minors and excluded grid theorems in Robertson Seymour theory",
+      "slug": "lorentzian-polynomials-and-log-concavity-for-matroid-basis-sets",
+      "title": "Lorentzian polynomials and log concavity for matroid basis sets",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/graph-minors-and-excluded-grid-theorems-in-robertson-seymour-theory/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/lorentzian-polynomials-and-log-concavity-for-matroid-basis-sets/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,25 +218,10 @@
       "erros": []
     },
     {
-      "slug": "dry-shampoo-starch-oil-absorption-aerosol-propellant-scalp-residue",
-      "title": "Dry Shampoo Chemistry: Starch Oil Uptake, Aerosol Propellants, Scalp Residue and Benzene Risk",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/dry-shampoo-starch-oil-absorption-aerosol-propellant-scalp-residue/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "dusty-plasma-crystal-melting-transition-under-laser-heating-perturbation",
-      "title": "Dusty plasma crystal melting transition under laser heating perturbation",
+      "slug": "radial-velocity-jitter-from-granulation-noise-in-sun-like-host-stars",
+      "title": "Radial velocity jitter from granulation noise in Sun like host stars",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/dusty-plasma-crystal-melting-transition-under-laser-heating-perturbation/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/radial-velocity-jitter-from-granulation-noise-in-sun-like-host-stars/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +233,10 @@
       "erros": []
     },
     {
-      "slug": "indian-indentured-labour-mauritius-sugar-plantations-1834-1917",
-      "title": "Indian Indentured Labour, Sugar Plantations and Migration to Mauritius, 1834-1917",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/indian-indentured-labour-mauritius-sugar-plantations-1834-1917/",
+      "slug": "honest-causal-forests-and-treatment-heterogeneity-estimation",
+      "title": "Honest causal forests and treatment heterogeneity estimation",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/honest-causal-forests-and-treatment-heterogeneity-estimation/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +248,10 @@
       "erros": []
     },
     {
-      "slug": "taiping-heavenly-kingdom-rebellion-qing-china-1851-1864",
-      "title": "The Taiping Heavenly Kingdom, War and Social Reform in Qing China, 1851-1864",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/taiping-heavenly-kingdom-rebellion-qing-china-1851-1864/",
+      "slug": "kilonova-colour-evolution-from-lanthanide-opacity-in-merger-ejecta",
+      "title": "Kilonova colour evolution from lanthanide opacity in merger ejecta",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/kilonova-colour-evolution-from-lanthanide-opacity-in-merger-ejecta/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +263,130 @@
       "erros": []
     },
     {
-      "slug": "java-cultivation-system-forced-crops-colonial-revenue-1830-1870",
-      "title": "Forced Crops, Village Labour and Colonial Revenue under the Java Cultivation System, 1830-1870",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/java-cultivation-system-forced-crops-colonial-revenue-1830-1870/",
+      "slug": "markov-bases-and-toric-models-in-algebraic-statistics",
+      "title": "Markov bases and toric models in algebraic statistics",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/markov-bases-and-toric-models-in-algebraic-statistics/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "neutron-imaging-hydrogen-distribution-in-fuel-cell-membrane-assemblies",
+      "title": "Neutron imaging hydrogen distribution in fuel cell membrane assemblies",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/neutron-imaging-hydrogen-distribution-in-fuel-cell-membrane-assemblies/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "tensor-rank-uniqueness-and-kruskal-decomposition-bounds",
+      "title": "Tensor rank uniqueness and Kruskal decomposition bounds",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/tensor-rank-uniqueness-and-kruskal-decomposition-bounds/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "sparse-plus-low-rank-decomposition-and-robust-principal-component-recovery",
+      "title": "Sparse plus low rank decomposition and robust principal component recovery",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/sparse-plus-low-rank-decomposition-and-robust-principal-component-recovery/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "x-ray-phase-contrast-imaging-edge-enhancement-in-breast-tissue-phantoms",
+      "title": "X ray phase contrast imaging edge enhancement in breast tissue phantoms",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/x-ray-phase-contrast-imaging-edge-enhancement-in-breast-tissue-phantoms/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "phase-retrieval-and-convex-relaxation-with-random-masks",
+      "title": "Phase retrieval and convex relaxation with random masks",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/phase-retrieval-and-convex-relaxation-with-random-masks/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "terahertz-time-domain-spectroscopy-water-vapour-absorption-line-strengths",
+      "title": "Terahertz time domain spectroscopy water vapour absorption line strengths",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/terahertz-time-domain-spectroscopy-water-vapour-absorption-line-strengths/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "simulated-annealing-restarts-for-exam-timetable-repair-after-room-closures",
+      "title": "Simulated annealing restarts for exam timetable repair after room closures",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/simulated-annealing-restarts-for-exam-timetable-repair-after-room-closures/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "calderon-inverse-conductivity-problem-and-uniqueness-from-boundary-data",
+      "title": "Calderon inverse conductivity problem and uniqueness from boundary data",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/calderon-inverse-conductivity-problem-and-uniqueness-from-boundary-data/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

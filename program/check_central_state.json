@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 27120,
+  "catalog_total": 27121,
   "checked_total": 24472,
-  "failed": 16901,
-  "passed": 7571,
-  "remaining_never_checked": 2648,
-  "updated_at": "2026-12-31T04:13:57Z"
+  "failed": 16876,
+  "passed": 7596,
+  "remaining_never_checked": 2649,
+  "updated_at": "2026-12-31T04:27:50Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -29871,15 +29871,12 @@
   },
   "barvinok-algorithm-and-lattice-point-counting-in-low-dimension": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/barvinok-algorithm-and-lattice-point-counting-in-low-dimension/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T04:27:50Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/barvinok-algorithm-and-lattice-point-counting-in-low-dimension/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/barvinok-algorithm-and-lattice-point-counting-in-low-dimension/"
-   ],
+   "errors": [],
    "fingerprint": "cd65a03050d8e11d",
    "published_at": "2026-12-23T13:37:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Barvinok algorithm and lattice point counting in low dimension"
   },
   "baryon-acoustic-oscillation-damping-from-nonlinear-structure-growth": {
@@ -47210,15 +47207,12 @@
   },
   "calderon-inverse-conductivity-problem-and-uniqueness-from-boundary-data": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/calderon-inverse-conductivity-problem-and-uniqueness-from-boundary-data/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T04:27:50Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/calderon-inverse-conductivity-problem-and-uniqueness-from-boundary-data/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/calderon-inverse-conductivity-problem-and-uniqueness-from-boundary-data/"
-   ],
+   "errors": [],
    "fingerprint": "35e095945f9dffe2",
    "published_at": "2026-12-23T13:28:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Calderon inverse conductivity problem and uniqueness from boundary data"
   },
   "calderon-zygmund-decompositions-and-singular-integral-kernel-estimates": {
@@ -66201,15 +66195,12 @@
   },
   "columnar-compression-dictionaries-for-smart-meter-readings-stored-by-housing-associations": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/columnar-compression-dictionaries-for-smart-meter-readings-stored-by-housing-associations/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T04:27:50Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/columnar-compression-dictionaries-for-smart-meter-readings-stored-by-housing-associations/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/columnar-compression-dictionaries-for-smart-meter-readings-stored-by-housing-associations/"
-   ],
+   "errors": [],
    "fingerprint": "9b57bee9e5142224",
    "published_at": "2026-12-23T13:36:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Columnar compression dictionaries for smart meter readings stored by housing associations"
   },
   "columnar-storage-for-orchard-yield-ledger-analytics-over-decades": {
@@ -95219,15 +95210,12 @@
   },
   "ehrhart-series-and-h-star-vectors-of-lattice-polytopes": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/ehrhart-series-and-h-star-vectors-of-lattice-polytopes/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T04:27:50Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/ehrhart-series-and-h-star-vectors-of-lattice-polytopes/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/ehrhart-series-and-h-star-vectors-of-lattice-polytopes/"
-   ],
+   "errors": [],
    "fingerprint": "803397783a8de45c",
    "published_at": "2026-12-23T13:36:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Ehrhart series and h star vectors of lattice polytopes"
   },
   "eigenmannia-avoid-jamming-by-shifting-electric-organ-discharge-rates": {
@@ -124497,15 +124485,12 @@
   },
   "globular-cluster-mass-segregation-timescale-from-two-body-relaxation": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/globular-cluster-mass-segregation-timescale-from-two-body-relaxation/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T04:27:50Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/globular-cluster-mass-segregation-timescale-from-two-body-relaxation/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/globular-cluster-mass-segregation-timescale-from-two-body-relaxation/"
-   ],
+   "errors": [],
    "fingerprint": "a64a214974be72bb",
    "published_at": "2026-12-23T13:37:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Globular cluster mass segregation timescale from two body relaxation"
   },
   "glomerular-sieving-and-tubular-reabsorption-in-mammalian-kidneys": {
@@ -125255,15 +125240,12 @@
   },
   "goemans-williamson-rounding-and-convex-bounds-for-max-cut": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/goemans-williamson-rounding-and-convex-bounds-for-max-cut/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T04:27:50Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/goemans-williamson-rounding-and-convex-bounds-for-max-cut/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/goemans-williamson-rounding-and-convex-bounds-for-max-cut/"
-   ],
+   "errors": [],
    "fingerprint": "e7fe2f7c6f392ce3",
    "published_at": "2026-12-23T13:38:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Goemans Williamson rounding and convex bounds for max cut"
   },
   "gogol-refusing-the-name-his-parents-carried-from-calcutta": {
@@ -136783,15 +136765,12 @@
   },
   "hodge-theory-in-combinatorics-and-kazhdan-lusztig-polynomials": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/hodge-theory-in-combinatorics-and-kazhdan-lusztig-polynomials/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T04:27:50Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/hodge-theory-in-combinatorics-and-kazhdan-lusztig-polynomials/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/hodge-theory-in-combinatorics-and-kazhdan-lusztig-polynomials/"
-   ],
+   "errors": [],
    "fingerprint": "dbaeec07a807ca92",
    "published_at": "2026-12-23T13:35:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Hodge theory in combinatorics and Kazhdan Lusztig polynomials"
   },
   "hohlraum-laser-entrance-hole-closure-and-radiation-temperature-symmetry": {
@@ -137649,15 +137628,12 @@
   },
   "honest-causal-forests-and-treatment-heterogeneity-estimation": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/honest-causal-forests-and-treatment-heterogeneity-estimation/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T04:27:50Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/honest-causal-forests-and-treatment-heterogeneity-estimation/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/honest-causal-forests-and-treatment-heterogeneity-estimation/"
-   ],
+   "errors": [],
    "fingerprint": "e637fc8c023cdf41",
    "published_at": "2026-12-23T13:33:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Honest causal forests and treatment heterogeneity estimation"
   },
   "honesty-lying-deception-trust-and-truthfulness": {
@@ -146329,15 +146305,12 @@
   },
   "interstellar-dust-polarization-angle-dispersion-in-molecular-cloud-envelopes": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/interstellar-dust-polarization-angle-dispersion-in-molecular-cloud-envelopes/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T04:27:50Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/interstellar-dust-polarization-angle-dispersion-in-molecular-cloud-envelopes/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/interstellar-dust-polarization-angle-dispersion-in-molecular-cloud-envelopes/"
-   ],
+   "errors": [],
    "fingerprint": "4f3e05339cb464d2",
    "published_at": "2026-12-23T13:38:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Interstellar dust polarization angle dispersion in molecular cloud envelopes"
   },
   "interstellar-grain-alignment-loss-inside-dense-molecular-cloud-cores": {
@@ -152435,15 +152408,12 @@
   },
   "kilonova-colour-evolution-from-lanthanide-opacity-in-merger-ejecta": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/kilonova-colour-evolution-from-lanthanide-opacity-in-merger-ejecta/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T04:27:50Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/kilonova-colour-evolution-from-lanthanide-opacity-in-merger-ejecta/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/kilonova-colour-evolution-from-lanthanide-opacity-in-merger-ejecta/"
-   ],
+   "errors": [],
    "fingerprint": "dbb1733fe90f67a0",
    "published_at": "2026-12-23T13:33:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Kilonova colour evolution from lanthanide opacity in merger ejecta"
   },
   "kilonova-light-curve-heating-from-radioactive-r-process-decay-chains": {
@@ -163653,15 +163623,12 @@
   },
   "lorentzian-polynomials-and-log-concavity-for-matroid-basis-sets": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/lorentzian-polynomials-and-log-concavity-for-matroid-basis-sets/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T04:27:50Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/lorentzian-polynomials-and-log-concavity-for-matroid-basis-sets/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/lorentzian-polynomials-and-log-concavity-for-matroid-basis-sets/"
-   ],
+   "errors": [],
    "fingerprint": "5eca40f86ae7391c",
    "published_at": "2026-12-23T13:34:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Lorentzian polynomials and log concavity for matroid basis sets"
   },
   "lorenz-attractor-weather-predictability": {
@@ -164011,15 +163978,12 @@
   },
   "lovasz-theta-number-and-shannon-capacity-of-pentagon-graphs": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/lovasz-theta-number-and-shannon-capacity-of-pentagon-graphs/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T04:27:50Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/lovasz-theta-number-and-shannon-capacity-of-pentagon-graphs/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/lovasz-theta-number-and-shannon-capacity-of-pentagon-graphs/"
-   ],
+   "errors": [],
    "fingerprint": "762959e703ae09b7",
    "published_at": "2026-12-23T13:39:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Lovasz theta number and Shannon capacity of pentagon graphs"
   },
   "love-canal-niagara-chemical-waste-1976-1980": {
@@ -169420,15 +169384,12 @@
   },
   "markov-bases-and-toric-models-in-algebraic-statistics": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/markov-bases-and-toric-models-in-algebraic-statistics/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T04:27:50Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/markov-bases-and-toric-models-in-algebraic-statistics/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/markov-bases-and-toric-models-in-algebraic-statistics/"
-   ],
+   "errors": [],
    "fingerprint": "ccbc685e8a39cfc0",
    "published_at": "2026-12-23T13:32:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Markov bases and toric models in algebraic statistics"
   },
   "markov-blanket-realism-free-energy-ontology": {
@@ -184504,15 +184465,12 @@
   },
   "neutron-imaging-hydrogen-distribution-in-fuel-cell-membrane-assemblies": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/neutron-imaging-hydrogen-distribution-in-fuel-cell-membrane-assemblies/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T04:27:50Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/neutron-imaging-hydrogen-distribution-in-fuel-cell-membrane-assemblies/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/neutron-imaging-hydrogen-distribution-in-fuel-cell-membrane-assemblies/"
-   ],
+   "errors": [],
    "fingerprint": "6bb8d8fc99e4f446",
    "published_at": "2026-12-23T13:32:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Neutron imaging hydrogen distribution in fuel cell membrane assemblies"
   },
   "neutron-interferometry-phase-sensitivity-enclosed-area-wavelength-gravitational-tilt": {
@@ -201742,15 +201700,12 @@
   },
   "phase-retrieval-and-convex-relaxation-with-random-masks": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/phase-retrieval-and-convex-relaxation-with-random-masks/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T04:27:50Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/phase-retrieval-and-convex-relaxation-with-random-masks/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/phase-retrieval-and-convex-relaxation-with-random-masks/"
-   ],
+   "errors": [],
    "fingerprint": "642ad9084685cc37",
    "published_at": "2026-12-23T13:29:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Phase retrieval and convex relaxation with random masks"
   },
   "phedre-naming-a-stepson-desire-before-a-nurse-in-a-tragedy-by-jean-racine": {
@@ -205626,15 +205581,12 @@
   },
   "plasma-sheath-potential-drop-near-a-biased-electrode-in-argon-discharge": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/plasma-sheath-potential-drop-near-a-biased-electrode-in-argon-discharge/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T04:27:50Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/plasma-sheath-potential-drop-near-a-biased-electrode-in-argon-discharge/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/plasma-sheath-potential-drop-near-a-biased-electrode-in-argon-discharge/"
-   ],
+   "errors": [],
    "fingerprint": "e0d722ddcb26ca62",
    "published_at": "2026-12-23T13:39:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Plasma sheath potential drop near a biased electrode in argon discharge"
   },
   "plasma-sheath-thickness-in-low-pressure-capacitive-discharges": {
@@ -218325,15 +218277,12 @@
   },
   "radial-velocity-jitter-from-granulation-noise-in-sun-like-host-stars": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/radial-velocity-jitter-from-granulation-noise-in-sun-like-host-stars/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T04:27:50Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/radial-velocity-jitter-from-granulation-noise-in-sun-like-host-stars/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/radial-velocity-jitter-from-granulation-noise-in-sun-like-host-stars/"
-   ],
+   "errors": [],
    "fingerprint": "b6c3324a1ca6e6d8",
    "published_at": "2026-12-23T13:34:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Radial velocity jitter from granulation noise in Sun like host stars"
   },
   "radiated-tortoise-madagascar-star-shell-herbivory-and-trade-pressure": {
@@ -221865,15 +221814,12 @@
   },
   "red-giant-branch-bump-luminosity-as-a-helium-core-mass-indicator": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/red-giant-branch-bump-luminosity-as-a-helium-core-mass-indicator/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T04:27:50Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/red-giant-branch-bump-luminosity-as-a-helium-core-mass-indicator/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/red-giant-branch-bump-luminosity-as-a-helium-core-mass-indicator/"
-   ],
+   "errors": [],
    "fingerprint": "112e68a279c23fca",
    "published_at": "2026-12-23T13:36:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Red giant branch bump luminosity as a helium core mass indicator"
   },
   "red-giant-engulfing-planets-expanding-sun-orbit-game": {
@@ -246917,15 +246863,12 @@
   },
   "simulated-annealing-restarts-for-exam-timetable-repair-after-room-closures": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/simulated-annealing-restarts-for-exam-timetable-repair-after-room-closures/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T04:27:50Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/simulated-annealing-restarts-for-exam-timetable-repair-after-room-closures/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/simulated-annealing-restarts-for-exam-timetable-repair-after-room-closures/"
-   ],
+   "errors": [],
    "fingerprint": "125316453c5f674e",
    "published_at": "2026-12-23T13:29:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Simulated annealing restarts for exam timetable repair after room closures"
   },
   "simulated-annealing-temperature-schedules-rough-landscapes": {
@@ -250885,15 +250828,12 @@
   },
   "sokoto-caliphate-jihad-state-building-west-africa-1804-1837": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/sokoto-caliphate-jihad-state-building-west-africa-1804-1837/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T04:27:50Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/sokoto-caliphate-jihad-state-building-west-africa-1804-1837/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/sokoto-caliphate-jihad-state-building-west-africa-1804-1837/"
-   ],
+   "errors": [],
    "fingerprint": "c4f822e39ae03cb1",
    "published_at": "2026-12-23T13:38:55Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Jihad, Scholarship and State Building in the Sokoto Caliphate, 1804-1837"
   },
   "sol-gel-silica-aerogel-drying-from-tetraethyl-orthosilicate-gel-network": {
@@ -253325,15 +253265,12 @@
   },
   "sparse-plus-low-rank-decomposition-and-robust-principal-component-recovery": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/sparse-plus-low-rank-decomposition-and-robust-principal-component-recovery/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T04:27:50Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/sparse-plus-low-rank-decomposition-and-robust-principal-component-recovery/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/sparse-plus-low-rank-decomposition-and-robust-principal-component-recovery/"
-   ],
+   "errors": [],
    "fingerprint": "1a27b160e84ec814",
    "published_at": "2026-12-23T13:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sparse plus low rank decomposition and robust principal component recovery"
   },
   "sparse-tables-answering-idempotent-range-queries-over-static-tide-tables": {
@@ -267121,15 +267058,12 @@
   },
   "tensor-rank-uniqueness-and-kruskal-decomposition-bounds": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/tensor-rank-uniqueness-and-kruskal-decomposition-bounds/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T04:27:50Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/tensor-rank-uniqueness-and-kruskal-decomposition-bounds/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/tensor-rank-uniqueness-and-kruskal-decomposition-bounds/"
-   ],
+   "errors": [],
    "fingerprint": "54bbb82602d57ac7",
    "published_at": "2026-12-23T13:31:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Tensor rank uniqueness and Kruskal decomposition bounds"
   },
   "tent-guy-rope-angles-and-peg-spacing-on-a-sloping-campsite-pitch": {
@@ -267263,15 +267197,12 @@
   },
   "terahertz-time-domain-spectroscopy-water-vapour-absorption-line-strengths": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/terahertz-time-domain-spectroscopy-water-vapour-absorption-line-strengths/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T04:27:50Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/terahertz-time-domain-spectroscopy-water-vapour-absorption-line-strengths/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/terahertz-time-domain-spectroscopy-water-vapour-absorption-line-strengths/"
-   ],
+   "errors": [],
    "fingerprint": "02d0c765755edae8",
    "published_at": "2026-12-23T13:29:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Terahertz time domain spectroscopy water vapour absorption line strengths"
   },
   "terephthalic-acid-oxidation-bromide-corrosion-in-titanium-reactors": {
@@ -290338,15 +290269,12 @@
   },
   "white-dwarf-asteroseismology-mode-trapping-in-hydrogen-envelope-layers": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/white-dwarf-asteroseismology-mode-trapping-in-hydrogen-envelope-layers/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T04:27:50Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/white-dwarf-asteroseismology-mode-trapping-in-hydrogen-envelope-layers/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/white-dwarf-asteroseismology-mode-trapping-in-hydrogen-envelope-layers/"
-   ],
+   "errors": [],
    "fingerprint": "7d06c16b2505dc8a",
    "published_at": "2026-12-23T13:35:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "White dwarf asteroseismology mode trapping in hydrogen envelope layers"
   },
   "white-dwarf-cooling-planetary-nebula-centre-review": {
@@ -293406,15 +293334,12 @@
   },
   "x-ray-phase-contrast-imaging-edge-enhancement-in-breast-tissue-phantoms": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/x-ray-phase-contrast-imaging-edge-enhancement-in-breast-tissue-phantoms/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T04:27:50Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/x-ray-phase-contrast-imaging-edge-enhancement-in-breast-tissue-phantoms/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/x-ray-phase-contrast-imaging-edge-enhancement-in-breast-tissue-phantoms/"
-   ],
+   "errors": [],
    "fingerprint": "fe1c0258526bd054",
    "published_at": "2026-12-23T13:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "X ray phase contrast imaging edge enhancement in breast tissue phantoms"
   },
   "x-ray-wrist-examination-and-lead-apron-protection-for-companions": {
