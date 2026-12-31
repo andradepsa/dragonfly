@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 27243,
+  "catalog_total": 27246,
   "checked_total": 27257,
-  "failed": 26071,
-  "passed": 1186,
+  "failed": 26046,
+  "passed": 1211,
   "remaining_never_checked": 0,
-  "updated_at": "2026-12-31T11:26:27Z"
+  "updated_at": "2026-12-31T11:37:32Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -15431,15 +15431,12 @@
   },
   "amborella-trichopoda-basal-angiosperm-genome-mitochondrial-capture-flower": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/amborella-trichopoda-basal-angiosperm-genome-mitochondrial-capture-flower/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T11:37:32Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/amborella-trichopoda-basal-angiosperm-genome-mitochondrial-capture-flower/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/amborella-trichopoda-basal-angiosperm-genome-mitochondrial-capture-flower/"
-   ],
+   "errors": [],
    "fingerprint": "859d44b15f1ba8e2",
    "published_at": "2026-12-27T01:06:44Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Amborella Trichopoda Links a Conserved Basal Angiosperm Genome to Mitochondrial Genome Capture"
   },
   "amborella-trichopoda-new-caledonia-flowering-plant-sister": {
@@ -38992,15 +38989,12 @@
   },
   "bicycle-workshop-primary-secondary-defect-kappa-counting-unit-audit-mathematics": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/bicycle-workshop-primary-secondary-defect-kappa-counting-unit-audit-mathematics/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T11:37:32Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/bicycle-workshop-primary-secondary-defect-kappa-counting-unit-audit-mathematics/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/bicycle-workshop-primary-secondary-defect-kappa-counting-unit-audit-mathematics/"
-   ],
+   "errors": [],
    "fingerprint": "248a641c0a703486",
    "published_at": "2026-12-27T01:06:39Z",
-   "status": "fail",
+   "status": "pass",
    "title": "One Bicycle, Two Defects: Primary Labels, Mention Prevalence and Coder Agreement in a Workshop Frequency Table"
   },
   "bicycle-workshop-repeat-visit-incidence-frequency-denominator-audit-mathematics": {
@@ -49931,15 +49925,12 @@
   },
   "buffer-capacity-henderson-hasselbalch-van-slyke-temperature-ionic-strength-ledger": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/buffer-capacity-henderson-hasselbalch-van-slyke-temperature-ionic-strength-ledger/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T11:37:32Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/buffer-capacity-henderson-hasselbalch-van-slyke-temperature-ionic-strength-ledger/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/buffer-capacity-henderson-hasselbalch-van-slyke-temperature-ionic-strength-ledger/"
-   ],
+   "errors": [],
    "fingerprint": "a40f4c655faa650d",
    "published_at": "2026-12-27T01:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Buffer capacity: Henderson-Hasselbalch, Van Slyke and the temperature ledger"
   },
   "buffer-capacity-textile-dye-bath-energy-cost": {
@@ -55778,15 +55769,12 @@
   },
   "cantigas-de-amigo-refrain-parallelism-nature-female-voice-portuguese": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/cantigas-de-amigo-refrain-parallelism-nature-female-voice-portuguese/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T11:37:32Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/cantigas-de-amigo-refrain-parallelism-nature-female-voice-portuguese/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/cantigas-de-amigo-refrain-parallelism-nature-female-voice-portuguese/"
-   ],
+   "errors": [],
    "fingerprint": "0276a207cec90899",
    "published_at": "2026-12-27T01:04:13Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Refrain, parallelism and nature imagery in the female voice of cantigas de amigo"
   },
   "canto-a-tenore-sardinia-shepherd-polyphony": {
@@ -92647,15 +92635,12 @@
   },
   "daylight-saving-time-transition-rules-duration-mismatch-census-2026-2055": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/daylight-saving-time-transition-rules-duration-mismatch-census-2026-2055/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T11:37:32Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/daylight-saving-time-transition-rules-duration-mismatch-census-2026-2055/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/daylight-saving-time-transition-rules-duration-mismatch-census-2026-2055/"
-   ],
+   "errors": [],
    "fingerprint": "fcf542e2e19486ed",
    "published_at": "2026-12-27T00:58:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Daylight saving time rules in five regimes: transition dates, durations and transatlantic mismatch"
   },
   "dbscan-clustering-of-lightning-strikes-over-a-moorland-summer": {
@@ -98975,15 +98960,12 @@
   },
   "diffraction-grating-resolving-power-order-groove-number-angular-dispersion": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/diffraction-grating-resolving-power-order-groove-number-angular-dispersion/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T11:37:32Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/diffraction-grating-resolving-power-order-groove-number-angular-dispersion/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/diffraction-grating-resolving-power-order-groove-number-angular-dispersion/"
-   ],
+   "errors": [],
    "fingerprint": "48766692de9c145f",
    "published_at": "2026-12-27T01:01:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Diffraction grating resolving power: diffraction order, illuminated grooves and angular dispersion limits"
   },
   "diffraction-gratings-spectroscopy": {
@@ -114238,15 +114220,12 @@
   },
   "english-let-alone-scalar-focus-a-fortiori-ellipsis": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/english-let-alone-scalar-focus-a-fortiori-ellipsis/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T11:37:32Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/english-let-alone-scalar-focus-a-fortiori-ellipsis/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/english-let-alone-scalar-focus-a-fortiori-ellipsis/"
-   ],
+   "errors": [],
    "fingerprint": "c7eb40ad41d231b8",
    "published_at": "2026-12-27T01:06:36Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Let alone in English: scalar focus, a fortiori inference and ellipsis"
   },
   "english-limitations-sections-research-articles-scope-uncertainty-next-steps": {
@@ -114778,15 +114757,12 @@
   },
   "english-poss-ing-acc-ing-gerund-subject-case-register": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/english-poss-ing-acc-ing-gerund-subject-case-register/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T11:37:32Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/english-poss-ing-acc-ing-gerund-subject-case-register/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/english-poss-ing-acc-ing-gerund-subject-case-register/"
-   ],
+   "errors": [],
    "fingerprint": "f2801da27465abeb",
    "published_at": "2026-12-27T01:06:36Z",
-   "status": "fail",
+   "status": "pass",
    "title": "His leaving or him leaving: gerund subject case, reference and register in English"
   },
   "english-post-office-parcel-label-fragile-this-way-up": {
@@ -114996,15 +114972,12 @@
   },
   "english-reportedly-allegedly-evidential-attribution-stance": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/english-reportedly-allegedly-evidential-attribution-stance/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T11:37:32Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/english-reportedly-allegedly-evidential-attribution-stance/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/english-reportedly-allegedly-evidential-attribution-stance/"
-   ],
+   "errors": [],
    "fingerprint": "541a139a9107869d",
    "published_at": "2026-12-27T01:06:36Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Reportedly and allegedly in English: evidential attribution, commitment and stance"
   },
   "english-reporting-language-literature-synthesis-stance-evidence": {
@@ -142962,15 +142935,12 @@
   },
   "gil-vicente-boat-hell-embarkation-judgement-social-satire-portuguese": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/gil-vicente-boat-hell-embarkation-judgement-social-satire-portuguese/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T11:37:32Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/gil-vicente-boat-hell-embarkation-judgement-social-satire-portuguese/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/gil-vicente-boat-hell-embarkation-judgement-social-satire-portuguese/"
-   ],
+   "errors": [],
    "fingerprint": "954a3197c424bcb9",
    "published_at": "2026-12-27T01:04:13Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Embarkation, judgement and social satire in Gil Vicente and the boat of Hell"
   },
   "gila-monster-sonoran-venom-fat-tail-and-slow-desert-foraging": {
@@ -149355,15 +149325,12 @@
   },
   "grignard-schlenk-equilibrium-speciation-moisture-quench-turbo-licl-ledger": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/grignard-schlenk-equilibrium-speciation-moisture-quench-turbo-licl-ledger/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T11:37:32Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/grignard-schlenk-equilibrium-speciation-moisture-quench-turbo-licl-ledger/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/grignard-schlenk-equilibrium-speciation-moisture-quench-turbo-licl-ledger/"
-   ],
+   "errors": [],
    "fingerprint": "6932d438935423f6",
    "published_at": "2026-12-27T01:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Grignard reagents: Schlenk speciation, moisture quench and the lithium chloride ledger"
   },
   "grimdark-abercombie-moral-fantasy-violence": {
@@ -160976,15 +160943,12 @@
   },
   "hospital-porter-wheelchair-transfer-corridor-coordination-invisibility-sociology": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/hospital-porter-wheelchair-transfer-corridor-coordination-invisibility-sociology/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T11:37:32Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/hospital-porter-wheelchair-transfer-corridor-coordination-invisibility-sociology/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/hospital-porter-wheelchair-transfer-corridor-coordination-invisibility-sociology/"
-   ],
+   "errors": [],
    "fingerprint": "a6409ed772fcc720",
    "published_at": "2026-12-27T00:59:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Carrying the hospital: porters, wheelchair transfers and corridor coordination"
   },
   "hospital-porters-moving-patients-through-back-corridors": {
@@ -162215,15 +162179,12 @@
   },
   "hub-dynamo-low-speed-led-flicker-drag-power-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/hub-dynamo-low-speed-led-flicker-drag-power-audit/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T11:37:32Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/hub-dynamo-low-speed-led-flicker-drag-power-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/hub-dynamo-low-speed-led-flicker-drag-power-audit/"
-   ],
+   "errors": [],
    "fingerprint": "e52504f9d4f1b257",
    "published_at": "2026-12-27T01:03:27Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Pulses at Walking Pace: Low-Speed Flicker, Smoothing and Drag in a Hub Dynamo LED Lamp Audit"
   },
   "hub-labelling-answering-distance-queries-on-a-bus-interchange-graph": {
@@ -164977,15 +164938,12 @@
   },
   "ice-cream-sales-drowning-correlation-heatwave-lag-weekend-exposure-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/ice-cream-sales-drowning-correlation-heatwave-lag-weekend-exposure-audit/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T11:37:32Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/ice-cream-sales-drowning-correlation-heatwave-lag-weekend-exposure-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/ice-cream-sales-drowning-correlation-heatwave-lag-weekend-exposure-audit/"
-   ],
+   "errors": [],
    "fingerprint": "6af99ac3f0d44ad4",
    "published_at": "2026-12-27T01:05:34Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Two Lines Rising Together: Ice-Cream Sales, Drowning Incidents, Heatwave Lag and Weekend Exposure"
   },
   "ice-cream-sales-drowning-summer-correlation-confounding-refusal": {
@@ -174696,15 +174654,12 @@
   },
   "joan-of-arc-rouen-trial-abjuration-rehabilitation-1431": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/joan-of-arc-rouen-trial-abjuration-rehabilitation-1431/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T11:37:32Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/joan-of-arc-rouen-trial-abjuration-rehabilitation-1431/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/joan-of-arc-rouen-trial-abjuration-rehabilitation-1431/"
-   ],
+   "errors": [],
    "fingerprint": "cc6e97ea93064a62",
    "published_at": "2026-12-27T01:06:48Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Voices before Judges: Joan of Arc, the Rouen Trial and Rehabilitation"
   },
   "joao-cabral-dog-without-feathers-river-poverty-poem-review": {
@@ -175473,15 +175428,12 @@
   },
   "journalist-militia-death-threat-publication-courage-source-protection-audit-philosophy": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/journalist-militia-death-threat-publication-courage-source-protection-audit-philosophy/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T11:37:32Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/journalist-militia-death-threat-publication-courage-source-protection-audit-philosophy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/journalist-militia-death-threat-publication-courage-source-protection-audit-philosophy/"
-   ],
+   "errors": [],
    "fingerprint": "c48166040a3d3f35",
    "published_at": "2026-12-27T01:05:12Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Threat That Edits the News: Militia Intimidation, Courage, and Source Protection"
   },
   "journalist-threatened-militia-neighbourhood-press-freedom-philosophy-review": {
@@ -191988,15 +191940,12 @@
   },
   "lock-on-target-switching-hysteresis-score-margin-action-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/lock-on-target-switching-hysteresis-score-margin-action-design/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T11:37:32Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/lock-on-target-switching-hysteresis-score-margin-action-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/lock-on-target-switching-hysteresis-score-margin-action-design/"
-   ],
+   "errors": [],
    "fingerprint": "8c3a4af182ff0d8a",
    "published_at": "2026-12-27T01:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Lock-on target switching with hysteresis: score margins against flicker in action games"
   },
   "locke-and-property-beside-a-gardener-enclosing-a-common-plot-with-hedges": {
@@ -194405,15 +194354,12 @@
   },
   "lungfish-giant-genomes-transposable-expansion-tetrapod-transition-synteny": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/lungfish-giant-genomes-transposable-expansion-tetrapod-transition-synteny/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T11:37:32Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/lungfish-giant-genomes-transposable-expansion-tetrapod-transition-synteny/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/lungfish-giant-genomes-transposable-expansion-tetrapod-transition-synteny/"
-   ],
+   "errors": [],
    "fingerprint": "3577f49bf0552a85",
    "published_at": "2026-12-27T01:06:44Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Giant Lungfish Genomes Link Transposable Expansion to the Tetrapod Transition and Conserved Synteny"
   },
   "lungless-salamanders-breathe-entirely-through-moist-skin-and-mouth-lining": {
@@ -199262,15 +199208,12 @@
   },
   "marcus-electron-transfer-reorganization-energy-inverted-region-coupling-ledger": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/marcus-electron-transfer-reorganization-energy-inverted-region-coupling-ledger/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T11:37:32Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/marcus-electron-transfer-reorganization-energy-inverted-region-coupling-ledger/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/marcus-electron-transfer-reorganization-energy-inverted-region-coupling-ledger/"
-   ],
+   "errors": [],
    "fingerprint": "bb3dd672fdafbf4f",
    "published_at": "2026-12-27T01:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Marcus electron transfer: reorganization energy, inverted region and coupling ledger"
   },
   "margaret-hale-mill-smoke-and-thornton-strike-in-north-and-south": {
@@ -206607,15 +206550,12 @@
   },
   "mia-couto-sleepwalking-land-oral-storytelling-neologism-burned-bus-portuguese": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/mia-couto-sleepwalking-land-oral-storytelling-neologism-burned-bus-portuguese/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T11:37:32Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/mia-couto-sleepwalking-land-oral-storytelling-neologism-burned-bus-portuguese/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/mia-couto-sleepwalking-land-oral-storytelling-neologism-burned-bus-portuguese/"
-   ],
+   "errors": [],
    "fingerprint": "7163c08b4c18d2ad",
    "published_at": "2026-12-27T01:04:13Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Oral storytelling, neologism and the burned bus in Mia Couto and Sleepwalking Land"
   },
   "michael-field-sight-and-song-ekphrasis-collaborative-gaze": {
@@ -231674,15 +231614,12 @@
   },
   "overheal-shield-conversion-cap-decay-healer-economy-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/overheal-shield-conversion-cap-decay-healer-economy-design/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T11:37:32Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/overheal-shield-conversion-cap-decay-healer-economy-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/overheal-shield-conversion-cap-decay-healer-economy-design/"
-   ],
+   "errors": [],
    "fingerprint": "5c6fb8a8653c0aea",
    "published_at": "2026-12-27T01:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Overheal converted to shields: conversion rate, cap and decay in healer economy design"
   },
   "overheard-white-hart-listening-constancy-second-chance-persuasion-austen": {
@@ -253384,15 +253321,12 @@
   },
   "prime-gaps-maximal-records-merit-census-fifty-million": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/prime-gaps-maximal-records-merit-census-fifty-million/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T11:37:32Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/prime-gaps-maximal-records-merit-census-fifty-million/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/prime-gaps-maximal-records-merit-census-fifty-million/"
-   ],
+   "errors": [],
    "fingerprint": "fbf9b87becaf7791",
    "published_at": "2026-12-27T01:04:50Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Maximal prime gaps to fifty million: records, merit and the Cramér scale census"
   },
   "prime-numbers-and-the-mathematics-of-public-key-cryptography": {
@@ -261545,15 +261479,12 @@
   },
   "rain-on-snow-cold-content-holding-capacity-runoff-delay-geography": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/rain-on-snow-cold-content-holding-capacity-runoff-delay-geography/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T11:37:32Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/rain-on-snow-cold-content-holding-capacity-runoff-delay-geography/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/rain-on-snow-cold-content-holding-capacity-runoff-delay-geography/"
-   ],
+   "errors": [],
    "fingerprint": "d25c644235b89320",
    "published_at": "2026-12-27T00:59:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cold snowpack as a rain buffer: cold content, liquid holding capacity and runoff delay"
   },
   "rain-on-snow-flood-generation": {
@@ -283620,15 +283551,12 @@
   },
   "scincus-scincus-sandfish-granular-swimming-resistive-force-neuromechanics": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/scincus-scincus-sandfish-granular-swimming-resistive-force-neuromechanics/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T11:37:32Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/scincus-scincus-sandfish-granular-swimming-resistive-force-neuromechanics/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/scincus-scincus-sandfish-granular-swimming-resistive-force-neuromechanics/"
-   ],
+   "errors": [],
    "fingerprint": "778dd6b2768095a1",
    "published_at": "2026-12-27T01:06:44Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sandfish Lizard Granular Swimming Links Resistive Forces to Neuromechanical Phase and Body Shape"
   },
   "scintillation-detector-medical-imaging": {
@@ -329767,15 +329695,12 @@
   },
   "tutankhamun-kv62-carter-carnarvon-archive-1922": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/tutankhamun-kv62-carter-carnarvon-archive-1922/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T11:37:32Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/tutankhamun-kv62-carter-carnarvon-archive-1922/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/tutankhamun-kv62-carter-carnarvon-archive-1922/"
-   ],
+   "errors": [],
    "fingerprint": "34a518dc01046995",
    "published_at": "2026-12-27T01:06:48Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Wonderful Things in KV62: Carter, Carnarvon and the Archive of Tutankhamun"
   },
   "tutorial-design-teaching-without-text-walls": {
