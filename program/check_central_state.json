@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 27157,
+  "catalog_total": 27171,
   "checked_total": 24472,
-  "failed": 16726,
-  "passed": 7746,
-  "remaining_never_checked": 2685,
-  "updated_at": "2026-12-31T06:13:30Z"
+  "failed": 16701,
+  "passed": 7771,
+  "remaining_never_checked": 2699,
+  "updated_at": "2026-12-31T06:48:28Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -3529,15 +3529,12 @@
   },
   "a-taste-of-honey-and-a-sailor-promise-fading-in-a-salford-room-in-delaney": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/a-taste-of-honey-and-a-sailor-promise-fading-in-a-salford-room-in-delaney/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T06:48:28Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/a-taste-of-honey-and-a-sailor-promise-fading-in-a-salford-room-in-delaney/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/a-taste-of-honey-and-a-sailor-promise-fading-in-a-salford-room-in-delaney/"
-   ],
+   "errors": [],
    "fingerprint": "c05a025f8828f137",
    "published_at": "2026-12-23T12:57:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A Taste of Honey and a sailor promise fading in a Salford room in Delaney"
   },
   "a-tattoo-artist-refusing-to-ink-a-name-a-client-may-regret": {
@@ -14576,15 +14573,12 @@
   },
   "anaerobic-digestion-of-food-waste-with-volatile-fatty-acid-accumulation-and-recovery": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/anaerobic-digestion-of-food-waste-with-volatile-fatty-acid-accumulation-and-recovery/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T06:48:28Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/anaerobic-digestion-of-food-waste-with-volatile-fatty-acid-accumulation-and-recovery/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/anaerobic-digestion-of-food-waste-with-volatile-fatty-acid-accumulation-and-recovery/"
-   ],
+   "errors": [],
    "fingerprint": "51596bda87b2794a",
    "published_at": "2026-12-23T12:55:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Anaerobic digestion of food waste with volatile fatty acid accumulation and recovery"
   },
   "anaesthetic-depth-perturbational-complexity-index": {
@@ -17022,15 +17016,12 @@
   },
   "anticoagulant-clinic-english-warfarin-inr-bleeding-advice": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/anticoagulant-clinic-english-warfarin-inr-bleeding-advice/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T06:48:28Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/anticoagulant-clinic-english-warfarin-inr-bleeding-advice/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/anticoagulant-clinic-english-warfarin-inr-bleeding-advice/"
-   ],
+   "errors": [],
    "fingerprint": "29e11d676fbda20c",
    "published_at": "2026-12-23T12:58:52Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Anticoagulant Clinic English: Warfarin, INR Results and Bleeding Advice"
   },
   "antiferromagnetic-resonance-modes-in-hematite-crystals-near-the-morin-transition": {
@@ -26280,15 +26271,12 @@
   },
   "azores-caldera-lakes-and-pasture-runoff-on-flores-island": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/azores-caldera-lakes-and-pasture-runoff-on-flores-island/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T06:48:28Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/azores-caldera-lakes-and-pasture-runoff-on-flores-island/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/azores-caldera-lakes-and-pasture-runoff-on-flores-island/"
-   ],
+   "errors": [],
    "fingerprint": "f6429b38d9eb6545",
    "published_at": "2026-12-23T12:56:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Azores caldera lakes and pasture runoff on Flores island"
   },
   "azores-laurisilva-cloud-forest-invasives": {
@@ -26433,15 +26421,12 @@
   },
   "azuma-martingale-concentration-and-bounded-increment-tail-estimates": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/azuma-martingale-concentration-and-bounded-increment-tail-estimates/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T06:48:28Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/azuma-martingale-concentration-and-bounded-increment-tail-estimates/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/azuma-martingale-concentration-and-bounded-increment-tail-estimates/"
-   ],
+   "errors": [],
    "fingerprint": "5d763a6649038406",
    "published_at": "2026-12-23T12:58:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Azuma martingale concentration and bounded increment tail estimates"
   },
   "b-plus-trees-paging-enrolment-records-on-a-school-district-server": {
@@ -33062,15 +33047,12 @@
   },
   "benjamini-hochberg-false-discovery-control-under-dependent-test-statistics": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/benjamini-hochberg-false-discovery-control-under-dependent-test-statistics/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T06:48:28Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/benjamini-hochberg-false-discovery-control-under-dependent-test-statistics/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/benjamini-hochberg-false-discovery-control-under-dependent-test-statistics/"
-   ],
+   "errors": [],
    "fingerprint": "0f96cceba50223fd",
    "published_at": "2026-12-23T12:55:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Benjamini Hochberg false discovery control under dependent test statistics"
   },
   "benjy-pasture-fence-and-quentin-watch-in-the-sound-and-the-fury": {
@@ -69056,15 +69038,12 @@
   },
   "composting-of-green-waste-and-ammonia-emission-losses-during-thermophilic-decomposition-phases": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/composting-of-green-waste-and-ammonia-emission-losses-during-thermophilic-decomposition-phases/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T06:48:28Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/composting-of-green-waste-and-ammonia-emission-losses-during-thermophilic-decomposition-phases/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/composting-of-green-waste-and-ammonia-emission-losses-during-thermophilic-decomposition-phases/"
-   ],
+   "errors": [],
    "fingerprint": "5833c8415e461da3",
    "published_at": "2026-12-23T12:56:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Composting of green waste and ammonia emission losses during thermophilic decomposition phases"
   },
   "compound-eyes-and-ommatidia-sampling-in-aerial-predator-vision": {
@@ -105035,15 +105014,12 @@
   },
   "exam-invigilators-patrolling-rows-inside-a-silent-sports-hall": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/exam-invigilators-patrolling-rows-inside-a-silent-sports-hall/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T06:48:28Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/exam-invigilators-patrolling-rows-inside-a-silent-sports-hall/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/exam-invigilators-patrolling-rows-inside-a-silent-sports-hall/"
-   ],
+   "errors": [],
    "fingerprint": "ce705d41e8f2156a",
    "published_at": "2026-12-23T12:53:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Exam invigilators patrolling rows inside a silent sports hall"
   },
   "exam-room-seating-program-spacing-access-needs-invigilators": {
@@ -105933,15 +105909,12 @@
   },
   "exponential-tilting-bounds-and-rate-functions-for-sums-of-bounded-variables": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/exponential-tilting-bounds-and-rate-functions-for-sums-of-bounded-variables/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T06:48:28Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/exponential-tilting-bounds-and-rate-functions-for-sums-of-bounded-variables/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/exponential-tilting-bounds-and-rate-functions-for-sums-of-bounded-variables/"
-   ],
+   "errors": [],
    "fingerprint": "d6773d50d2547c6a",
    "published_at": "2026-12-23T12:56:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Exponential tilting bounds and rate functions for sums of bounded variables"
   },
   "export-traders-port-delays-credit-stretched-oceans": {
@@ -142764,15 +142737,12 @@
   },
   "importance-sampling-weight-degeneracy-and-proposal-tail-heaviness-diagnostics": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/importance-sampling-weight-degeneracy-and-proposal-tail-heaviness-diagnostics/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T06:48:28Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/importance-sampling-weight-degeneracy-and-proposal-tail-heaviness-diagnostics/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/importance-sampling-weight-degeneracy-and-proposal-tail-heaviness-diagnostics/"
-   ],
+   "errors": [],
    "fingerprint": "b3713c5870b53e52",
    "published_at": "2026-12-23T12:52:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Importance sampling weight degeneracy and proposal tail heaviness diagnostics"
   },
   "imported-cereal-box-english-label-allergen-claim-audit": {
@@ -142902,15 +142872,12 @@
   },
   "in-game-purchases-english-virtual-currency-parental-controls-refunds": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/in-game-purchases-english-virtual-currency-parental-controls-refunds/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T06:48:28Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/in-game-purchases-english-virtual-currency-parental-controls-refunds/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/in-game-purchases-english-virtual-currency-parental-controls-refunds/"
-   ],
+   "errors": [],
    "fingerprint": "b98b0e8aa02ac9c3",
    "published_at": "2026-12-23T12:57:11Z",
-   "status": "fail",
+   "status": "pass",
    "title": "In-Game Purchases in English: Virtual Currency, Parental Controls and Refunds"
   },
   "in-game-wedding-ceremony-capacity-gift-registries-design": {
@@ -160219,15 +160186,12 @@
   },
   "lighting-a-wood-stove-with-a-top-down-kindling-stack": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/lighting-a-wood-stove-with-a-top-down-kindling-stack/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T06:48:28Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/lighting-a-wood-stove-with-a-top-down-kindling-stack/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/lighting-a-wood-stove-with-a-top-down-kindling-stack/"
-   ],
+   "errors": [],
    "fingerprint": "e841b39aa1e78d76",
    "published_at": "2026-12-23T12:57:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Lighting a wood stove with a top down kindling stack"
   },
   "lightning-flash-density-elevation-orographic-lifting-settlement-exposure-geography": {
@@ -161018,15 +160982,12 @@
   },
   "lipid-oxidation-in-linoleic-seed-oil-during-repeated-heating-and-antioxidant-depletion": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/lipid-oxidation-in-linoleic-seed-oil-during-repeated-heating-and-antioxidant-depletion/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T06:48:28Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/lipid-oxidation-in-linoleic-seed-oil-during-repeated-heating-and-antioxidant-depletion/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/lipid-oxidation-in-linoleic-seed-oil-during-repeated-heating-and-antioxidant-depletion/"
-   ],
+   "errors": [],
    "fingerprint": "6132d0a9245fd5d8",
    "published_at": "2026-12-23T12:58:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Lipid oxidation in linoleic seed oil during repeated heating and antioxidant depletion"
   },
   "lipids-membranes-energy-storage-signals-and-health": {
@@ -162636,15 +162597,12 @@
   },
   "log-structured-merge-tiering-for-air-quality-sensors-writing-minute-readings": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/log-structured-merge-tiering-for-air-quality-sensors-writing-minute-readings/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T06:48:28Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/log-structured-merge-tiering-for-air-quality-sensors-writing-minute-readings/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/log-structured-merge-tiering-for-air-quality-sensors-writing-minute-readings/"
-   ],
+   "errors": [],
    "fingerprint": "a2220699385cef25",
    "published_at": "2026-12-23T12:54:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Log structured merge tiering for air quality sensors writing minute readings"
   },
   "log-structured-merge-trees-compacting-telemetry-on-a-bus-depot-server": {
@@ -163133,15 +163091,12 @@
   },
   "look-back-in-anger-and-an-ironing-board-dominating-a-cramped-attic-in-osborne": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/look-back-in-anger-and-an-ironing-board-dominating-a-cramped-attic-in-osborne/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T06:48:28Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/look-back-in-anger-and-an-ironing-board-dominating-a-cramped-attic-in-osborne/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/look-back-in-anger-and-an-ironing-board-dominating-a-cramped-attic-in-osborne/"
-   ],
+   "errors": [],
    "fingerprint": "533c8121fa16026a",
    "published_at": "2026-12-23T12:56:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Look Back in Anger and an ironing board dominating a cramped attic in Osborne"
   },
   "looking-forward-to-seeing-you-in-postcards-from-a-seaside-guesthouse": {
@@ -165777,15 +165732,12 @@
   },
   "maillard-browning-in-baked-bread-crusts-from-reducing-sugars-and-amino-compounds": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/maillard-browning-in-baked-bread-crusts-from-reducing-sugars-and-amino-compounds/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T06:48:28Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/maillard-browning-in-baked-bread-crusts-from-reducing-sugars-and-amino-compounds/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/maillard-browning-in-baked-bread-crusts-from-reducing-sugars-and-amino-compounds/"
-   ],
+   "errors": [],
    "fingerprint": "4c353ba33de3ef11",
    "published_at": "2026-12-23T12:57:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Maillard browning in baked bread crusts from reducing sugars and amino compounds"
   },
   "maillard-reaction-bread-crust-browning-hot-oven-chemistry-review": {
@@ -170490,15 +170442,12 @@
   },
   "mcdiarmid-bounded-changes-concentration-for-functions-of-independent-inputs": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/mcdiarmid-bounded-changes-concentration-for-functions-of-independent-inputs/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T06:48:28Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/mcdiarmid-bounded-changes-concentration-for-functions-of-independent-inputs/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/mcdiarmid-bounded-changes-concentration-for-functions-of-independent-inputs/"
-   ],
+   "errors": [],
    "fingerprint": "730c9957e4f3d783",
    "published_at": "2026-12-23T12:57:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "McDiarmid bounded changes concentration for functions of independent inputs"
   },
   "mcgurk-fusion-visual-capture-noise-blur-english-audiovisual-speech": {
@@ -198800,15 +198749,12 @@
   },
   "peer-gynt-and-an-onion-peeled-layer-by-layer-on-the-moor-in-ibsen": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/peer-gynt-and-an-onion-peeled-layer-by-layer-on-the-moor-in-ibsen/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T06:48:28Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/peer-gynt-and-an-onion-peeled-layer-by-layer-on-the-moor-in-ibsen/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/peer-gynt-and-an-onion-peeled-layer-by-layer-on-the-moor-in-ibsen/"
-   ],
+   "errors": [],
    "fingerprint": "e36c1695a252fc26",
    "published_at": "2026-12-23T12:54:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Peer Gynt and an onion peeled layer by layer on the moor in Ibsen"
   },
   "peer-orthographic-review-spelling-editing-partners": {
@@ -210747,15 +210693,12 @@
   },
   "predicativo-and-the-quality-pinned-to-the-subject-after-the-verb": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/predicativo-and-the-quality-pinned-to-the-subject-after-the-verb/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T06:48:28Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/predicativo-and-the-quality-pinned-to-the-subject-after-the-verb/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/predicativo-and-the-quality-pinned-to-the-subject-after-the-verb/"
-   ],
+   "errors": [],
    "fingerprint": "f4d76ff4ab3553a1",
    "published_at": "2026-12-23T12:57:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Predicativo and the quality pinned to the subject after the verb"
   },
   "prediction-markets-collective-knowledge-limits": {
@@ -256631,15 +256574,12 @@
   },
   "steaming-dumplings-in-bamboo-baskets-over-simmering-water": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/steaming-dumplings-in-bamboo-baskets-over-simmering-water/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T06:48:28Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/steaming-dumplings-in-bamboo-baskets-over-simmering-water/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/steaming-dumplings-in-bamboo-baskets-over-simmering-water/"
-   ],
+   "errors": [],
    "fingerprint": "f5e49c92cca428df",
    "published_at": "2026-12-23T12:53:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Steaming dumplings in bamboo baskets over simmering water"
   },
   "steel-beam-flexing-structural-test": {
@@ -259737,15 +259677,12 @@
   },
   "studentised-bootstrap-pivots-and-coverage-order-improvements-for-interval-estimation": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/studentised-bootstrap-pivots-and-coverage-order-improvements-for-interval-estimation/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T06:48:28Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/studentised-bootstrap-pivots-and-coverage-order-improvements-for-interval-estimation/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/studentised-bootstrap-pivots-and-coverage-order-improvements-for-interval-estimation/"
-   ],
+   "errors": [],
    "fingerprint": "bf6faaf47654e27e",
    "published_at": "2026-12-23T12:53:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Studentised bootstrap pivots and coverage order improvements for interval estimation"
   },
   "students-bind-a-chapbook-of-poems-printed-on-recycled-examination-paper": {
@@ -267930,15 +267867,12 @@
   },
   "the-birthday-party-and-two-strangers-arriving-at-a-seaside-boarding-house-in-pinter": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/the-birthday-party-and-two-strangers-arriving-at-a-seaside-boarding-house-in-pinter/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T06:48:28Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/the-birthday-party-and-two-strangers-arriving-at-a-seaside-boarding-house-in-pinter/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/the-birthday-party-and-two-strangers-arriving-at-a-seaside-boarding-house-in-pinter/"
-   ],
+   "errors": [],
    "fingerprint": "04670f2f21419043",
    "published_at": "2026-12-23T12:55:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Birthday Party and two strangers arriving at a seaside boarding house in Pinter"
   },
   "the-bluest-eye-and-marigold-seeds-that-refuse-to-grow-in-morrison": {
@@ -268028,15 +267962,12 @@
   },
   "the-caretaker-and-a-tramp-given-a-room-crowded-with-junk-in-pinter": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/the-caretaker-and-a-tramp-given-a-room-crowded-with-junk-in-pinter/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T06:48:28Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/the-caretaker-and-a-tramp-given-a-room-crowded-with-junk-in-pinter/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/the-caretaker-and-a-tramp-given-a-room-crowded-with-junk-in-pinter/"
-   ],
+   "errors": [],
    "fingerprint": "cac65c011e8b8b50",
    "published_at": "2026-12-23T12:58:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Caretaker and a tramp given a room crowded with junk in Pinter"
   },
   "the-castle-and-k-waiting-for-a-permission-that-never-arrives-in-kafka": {
@@ -269542,15 +269473,12 @@
   },
   "the-wild-duck-and-an-attic-loft-where-a-wounded-bird-hides-in-ibsen": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/the-wild-duck-and-an-attic-loft-where-a-wounded-bird-hides-in-ibsen/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T06:48:28Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/the-wild-duck-and-an-attic-loft-where-a-wounded-bird-hides-in-ibsen/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/the-wild-duck-and-an-attic-loft-where-a-wounded-bird-hides-in-ibsen/"
-   ],
+   "errors": [],
    "fingerprint": "78db6f90d11bcf55",
    "published_at": "2026-12-23T12:53:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Wild Duck and an attic loft where a wounded bird hides in Ibsen"
   },
   "the-witcher-3-wild-hunt-monster-contracts-investigated-through-tracks-signs-and-preparation": {
@@ -284712,15 +284640,12 @@
   },
   "vocativo-and-the-name-called-across-a-noisy-playground": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/vocativo-and-the-name-called-across-a-noisy-playground/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T06:48:28Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/vocativo-and-the-name-called-across-a-noisy-playground/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/vocativo-and-the-name-called-across-a-noisy-playground/"
-   ],
+   "errors": [],
    "fingerprint": "a5696f914c6a041f",
    "published_at": "2026-12-23T12:54:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Vocativo and the name called across a noisy playground"
   },
   "voce-grammaticalization-null-subject-brazilian-review": {

@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-31 03:13:30 -03",
+  "gerado_em": "2026-12-31 03:48:28 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 27157,
+    "catalogo_total": 27171,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,19 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 19423
+    "restantes": 19412
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 19423",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 19412",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "mussel-byssus-thread-adhesion-on-wet-rock-in-wave-surge",
-      "title": "Mussel byssus thread adhesion on wet rock in wave surge",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/mussel-byssus-thread-adhesion-on-wet-rock-in-wave-surge/",
+      "slug": "anticoagulant-clinic-english-warfarin-inr-bleeding-advice",
+      "title": "Anticoagulant Clinic English: Warfarin, INR Results and Bleeding Advice",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/anticoagulant-clinic-english-warfarin-inr-bleeding-advice/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -38,325 +38,10 @@
       "erros": []
     },
     {
-      "slug": "natal-stream-odour-memory-guiding-adult-salmon-spawning-returns",
-      "title": "Natal stream odour memory guiding adult salmon spawning returns",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/natal-stream-odour-memory-guiding-adult-salmon-spawning-returns/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "noctiluca-bioluminescence-triggered-by-shear-stress-in-seawater",
-      "title": "Noctiluca bioluminescence triggered by shear stress in seawater",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/noctiluca-bioluminescence-triggered-by-shear-stress-in-seawater/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "octopus-sucker-chemotactile-sensing-and-arm-autonomy-in-prey-handling",
-      "title": "Octopus sucker chemotactile sensing and arm autonomy in prey handling",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/octopus-sucker-chemotactile-sensing-and-arm-autonomy-in-prey-handling/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "parent-marked-methylation-dosage-control-at-imprinted-loci",
-      "title": "Parent marked methylation dosage control at imprinted loci",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/parent-marked-methylation-dosage-control-at-imprinted-loci/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "peacock-mantis-dactyl-club-mineral-armour-and-impact-cavitation",
-      "title": "Peacock mantis dactyl club mineral armour and impact cavitation",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/peacock-mantis-dactyl-club-mineral-armour-and-impact-cavitation/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "physarum-plasmodium-network-growth-toward-oat-nutrient-sources",
-      "title": "Physarum plasmodium network growth toward oat nutrient sources",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/physarum-plasmodium-network-growth-toward-oat-nutrient-sources/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "pink1-parkin-mitophagy-tagging-depolarized-mitochondria-for-removal",
-      "title": "PINK1 Parkin mitophagy tagging depolarized mitochondria for removal",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/pink1-parkin-mitophagy-tagging-depolarized-mitochondria-for-removal/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "pitcher-plant-digestive-enzyme-secretion-and-insect-nutrient-capture",
-      "title": "Pitcher plant digestive enzyme secretion and insect nutrient capture",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/pitcher-plant-digestive-enzyme-secretion-and-insect-nutrient-capture/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "restriction-endonuclease-defence-systems-guarding-bacterial-genomes",
-      "title": "Restriction endonuclease defence systems guarding bacterial genomes",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/restriction-endonuclease-defence-systems-guarding-bacterial-genomes/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "spider-dragline-silk-toughness-from-aligned-protein-nanocrystals",
-      "title": "Spider dragline silk toughness from aligned protein nanocrystals",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/spider-dragline-silk-toughness-from-aligned-protein-nanocrystals/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "synaptic-vesicle-recycling-at-presynaptic-boutons-during-sustained-activity",
-      "title": "Synaptic vesicle recycling at presynaptic boutons during sustained activity",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/synaptic-vesicle-recycling-at-presynaptic-boutons-during-sustained-activity/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "termite-mound-chimney-convection-and-nest-temperature-regulation",
-      "title": "Termite mound chimney convection and nest temperature regulation",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/termite-mound-chimney-convection-and-nest-temperature-regulation/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "thymic-selection-shaping-the-t-cell-receptor-repertoire",
-      "title": "Thymic selection shaping the T cell receptor repertoire",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/thymic-selection-shaping-the-t-cell-receptor-repertoire/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "woodpecker-hyoid-tongue-wrapping-and-skull-shock-absorption",
-      "title": "Woodpecker hyoid tongue wrapping and skull shock absorption",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/woodpecker-hyoid-tongue-wrapping-and-skull-shock-absorption/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "yeast-sup35-prion-inheritance-and-protein-conformation-memory",
-      "title": "Yeast Sup35 prion inheritance and protein conformation memory",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/yeast-sup35-prion-inheritance-and-protein-conformation-memory/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "venustrap-snap-closure-and-trigger-hair-mechanosensing",
-      "title": "Venustrap snap closure and trigger hair mechanosensing",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/venustrap-snap-closure-and-trigger-hair-mechanosensing/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "gecko-toe-setae-adhesion-through-van-der-waals-contact",
-      "title": "Gecko toe setae adhesion through van der Waals contact",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/gecko-toe-setae-adhesion-through-van-der-waals-contact/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "arbuscular-mycorrhizal-hyphae-trading-phosphorus-for-plant-carbon",
-      "title": "Arbuscular mycorrhizal hyphae trading phosphorus for plant carbon",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/arbuscular-mycorrhizal-hyphae-trading-phosphorus-for-plant-carbon/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "emperor-penguin-huddling-waves-and-heat-conservation-in-antarctic-winter",
-      "title": "Emperor penguin huddling waves and heat conservation in Antarctic winter",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/emperor-penguin-huddling-waves-and-heat-conservation-in-antarctic-winter/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "vegf-driven-angiogenesis-sprouting-and-tip-cell-guidance",
-      "title": "VEGF driven angiogenesis sprouting and tip cell guidance",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/vegf-driven-angiogenesis-sprouting-and-tip-cell-guidance/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "axolotl-limb-regeneration-and-blastema-pattern-memory-in-amputated-arms",
-      "title": "Axolotl limb regeneration and blastema pattern memory in amputated arms",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/axolotl-limb-regeneration-and-blastema-pattern-memory-in-amputated-arms/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "central-limit-theorem-berry-esseen-rates-and-third-moment-corrections",
-      "title": "Central limit theorem Berry Esseen rates and third moment corrections",
+      "slug": "azuma-martingale-concentration-and-bounded-increment-tail-estimates",
+      "title": "Azuma martingale concentration and bounded increment tail estimates",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/central-limit-theorem-berry-esseen-rates-and-third-moment-corrections/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/azuma-martingale-concentration-and-bounded-increment-tail-estimates/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +53,10 @@
       "erros": []
     },
     {
-      "slug": "methylxanthine-extraction-from-tea-leaves-with-hot-water-and-solvent-partitioning-steps",
-      "title": "Methylxanthine extraction from tea leaves with hot water and solvent partitioning steps",
+      "slug": "lipid-oxidation-in-linoleic-seed-oil-during-repeated-heating-and-antioxidant-depletion",
+      "title": "Lipid oxidation in linoleic seed oil during repeated heating and antioxidant depletion",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/methylxanthine-extraction-from-tea-leaves-with-hot-water-and-solvent-partitioning-steps/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/lipid-oxidation-in-linoleic-seed-oil-during-repeated-heating-and-antioxidant-depletion/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +68,325 @@
       "erros": []
     },
     {
-      "slug": "arcadia-and-garden-plans-argued-across-two-centuries-at-sidley-park-in-stoppard",
-      "title": "Arcadia and garden plans argued across two centuries at Sidley Park in Stoppard",
+      "slug": "the-caretaker-and-a-tramp-given-a-room-crowded-with-junk-in-pinter",
+      "title": "The Caretaker and a tramp given a room crowded with junk in Pinter",
       "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/arcadia-and-garden-plans-argued-across-two-centuries-at-sidley-park-in-stoppard/",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/the-caretaker-and-a-tramp-given-a-room-crowded-with-junk-in-pinter/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "in-game-purchases-english-virtual-currency-parental-controls-refunds",
+      "title": "In-Game Purchases in English: Virtual Currency, Parental Controls and Refunds",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/in-game-purchases-english-virtual-currency-parental-controls-refunds/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "mcdiarmid-bounded-changes-concentration-for-functions-of-independent-inputs",
+      "title": "McDiarmid bounded changes concentration for functions of independent inputs",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/mcdiarmid-bounded-changes-concentration-for-functions-of-independent-inputs/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "predicativo-and-the-quality-pinned-to-the-subject-after-the-verb",
+      "title": "Predicativo and the quality pinned to the subject after the verb",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/predicativo-and-the-quality-pinned-to-the-subject-after-the-verb/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "maillard-browning-in-baked-bread-crusts-from-reducing-sugars-and-amino-compounds",
+      "title": "Maillard browning in baked bread crusts from reducing sugars and amino compounds",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/maillard-browning-in-baked-bread-crusts-from-reducing-sugars-and-amino-compounds/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "a-taste-of-honey-and-a-sailor-promise-fading-in-a-salford-room-in-delaney",
+      "title": "A Taste of Honey and a sailor promise fading in a Salford room in Delaney",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/a-taste-of-honey-and-a-sailor-promise-fading-in-a-salford-room-in-delaney/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "lighting-a-wood-stove-with-a-top-down-kindling-stack",
+      "title": "Lighting a wood stove with a top down kindling stack",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/lighting-a-wood-stove-with-a-top-down-kindling-stack/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "exponential-tilting-bounds-and-rate-functions-for-sums-of-bounded-variables",
+      "title": "Exponential tilting bounds and rate functions for sums of bounded variables",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/exponential-tilting-bounds-and-rate-functions-for-sums-of-bounded-variables/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "composting-of-green-waste-and-ammonia-emission-losses-during-thermophilic-decomposition-phases",
+      "title": "Composting of green waste and ammonia emission losses during thermophilic decomposition phases",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/composting-of-green-waste-and-ammonia-emission-losses-during-thermophilic-decomposition-phases/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "azores-caldera-lakes-and-pasture-runoff-on-flores-island",
+      "title": "Azores caldera lakes and pasture runoff on Flores island",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/azores-caldera-lakes-and-pasture-runoff-on-flores-island/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "look-back-in-anger-and-an-ironing-board-dominating-a-cramped-attic-in-osborne",
+      "title": "Look Back in Anger and an ironing board dominating a cramped attic in Osborne",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/look-back-in-anger-and-an-ironing-board-dominating-a-cramped-attic-in-osborne/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "benjamini-hochberg-false-discovery-control-under-dependent-test-statistics",
+      "title": "Benjamini Hochberg false discovery control under dependent test statistics",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/benjamini-hochberg-false-discovery-control-under-dependent-test-statistics/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "anaerobic-digestion-of-food-waste-with-volatile-fatty-acid-accumulation-and-recovery",
+      "title": "Anaerobic digestion of food waste with volatile fatty acid accumulation and recovery",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/anaerobic-digestion-of-food-waste-with-volatile-fatty-acid-accumulation-and-recovery/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "the-birthday-party-and-two-strangers-arriving-at-a-seaside-boarding-house-in-pinter",
+      "title": "The Birthday Party and two strangers arriving at a seaside boarding house in Pinter",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/the-birthday-party-and-two-strangers-arriving-at-a-seaside-boarding-house-in-pinter/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "vocativo-and-the-name-called-across-a-noisy-playground",
+      "title": "Vocativo and the name called across a noisy playground",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/vocativo-and-the-name-called-across-a-noisy-playground/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "peer-gynt-and-an-onion-peeled-layer-by-layer-on-the-moor-in-ibsen",
+      "title": "Peer Gynt and an onion peeled layer by layer on the moor in Ibsen",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/peer-gynt-and-an-onion-peeled-layer-by-layer-on-the-moor-in-ibsen/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "log-structured-merge-tiering-for-air-quality-sensors-writing-minute-readings",
+      "title": "Log structured merge tiering for air quality sensors writing minute readings",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/log-structured-merge-tiering-for-air-quality-sensors-writing-minute-readings/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "studentised-bootstrap-pivots-and-coverage-order-improvements-for-interval-estimation",
+      "title": "Studentised bootstrap pivots and coverage order improvements for interval estimation",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/studentised-bootstrap-pivots-and-coverage-order-improvements-for-interval-estimation/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "exam-invigilators-patrolling-rows-inside-a-silent-sports-hall",
+      "title": "Exam invigilators patrolling rows inside a silent sports hall",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/exam-invigilators-patrolling-rows-inside-a-silent-sports-hall/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "the-wild-duck-and-an-attic-loft-where-a-wounded-bird-hides-in-ibsen",
+      "title": "The Wild Duck and an attic loft where a wounded bird hides in Ibsen",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/the-wild-duck-and-an-attic-loft-where-a-wounded-bird-hides-in-ibsen/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "steaming-dumplings-in-bamboo-baskets-over-simmering-water",
+      "title": "Steaming dumplings in bamboo baskets over simmering water",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/steaming-dumplings-in-bamboo-baskets-over-simmering-water/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "importance-sampling-weight-degeneracy-and-proposal-tail-heaviness-diagnostics",
+      "title": "Importance sampling weight degeneracy and proposal tail heaviness diagnostics",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/importance-sampling-weight-degeneracy-and-proposal-tail-heaviness-diagnostics/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
