@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-30 23:30:01 -03",
+  "gerado_em": "2026-12-30 23:41:37 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 27076,
+    "catalogo_total": 27077,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,19 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 19642
+    "restantes": 19618
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 19642",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 19618",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "english-for-food-security-assessments-household-stocks-dietary-diversity-and-coping-questions",
-      "title": "English for Food Security Assessments: Household Stocks, Dietary Diversity and Coping Questions",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/english-for-food-security-assessments-household-stocks-dietary-diversity-and-coping-questions/",
+      "slug": "great-slave-lake-ice-breakup-and-barge-landings-at-hay-river",
+      "title": "Great Slave Lake ice breakup and barge landings at Hay River",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/great-slave-lake-ice-breakup-and-barge-landings-at-hay-river/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -38,340 +38,10 @@
       "erros": []
     },
     {
-      "slug": "english-for-goat-herding-decisions-browsing-routes-kidding-seasons-and-deworming-records",
-      "title": "English for Goat Herding Decisions: Browsing Routes, Kidding Seasons and Deworming Records",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/english-for-goat-herding-decisions-browsing-routes-kidding-seasons-and-deworming-records/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "english-for-harvest-safety-briefings-machinery-heat-ladders-and-emergency-calls",
-      "title": "English for Harvest Safety Briefings: Machinery, Heat, Ladders and Emergency Calls",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/english-for-harvest-safety-briefings-machinery-heat-ladders-and-emergency-calls/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "english-for-seed-selection-advice-germination-varieties-sowing-dates-and-storage",
-      "title": "English for Seed Selection Advice: Germination, Varieties, Sowing Dates and Storage",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/english-for-seed-selection-advice-germination-varieties-sowing-dates-and-storage/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "bilingual-classroom-assistants-english-visual-timetables-buddy-talk-family-notes",
-      "title": "Bilingual Classroom Assistants in English: Visual Timetables, Buddy Talk and Family Notes",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/bilingual-classroom-assistants-english-visual-timetables-buddy-talk-family-notes/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "hoover-dam-colorado-river-compact-water-politics-1922-1947",
-      "title": "Concrete on the Colorado: Hoover Dam, the River Compact and Western Water Politics, 1922-1947",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/hoover-dam-colorado-river-compact-water-politics-1922-1947/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "christie-question-brazil-britain-rupture-1862-1865",
-      "title": "A Rupture over Wrecks and Arrests: The Christie Question between Brazil and Britain, 1862-1865",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/christie-question-brazil-britain-rupture-1862-1865/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "funeral-societies-burial-costs-workers-brazil-1890-1940",
-      "title": "Funeral Societies and Burial Costs among Workers in Brazil, 1890-1940",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/funeral-societies-burial-costs-workers-brazil-1890-1940/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "cardiac-rehabilitation-nurses-english-exercise-chest-pain-medicines",
-      "title": "Cardiac Rehabilitation Nurses in English: Exercise Classes, Chest Pain Plans and Medicine Adherence",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/cardiac-rehabilitation-nurses-english-exercise-chest-pain-medicines/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "platine-war-caseros-rosas-brazil-river-plate-1851-1852",
-      "title": "Caseros and the River Plate: Brazil, Rosas and the Platine War Settlement, 1851-1852",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/platine-war-caseros-rosas-brazil-river-plate-1851-1852/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "namibia-independence-1990-untag-south-africa-occupation-decolonization",
-      "title": "Namibia Independence in 1990: UNTAG, South African Occupation and Decolonization",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/namibia-independence-1990-untag-south-africa-occupation-decolonization/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "falklands-war-1982-argentina-britain-south-atlantic-sovereignty-memory",
-      "title": "The Falklands War of 1982: Argentina, Britain and South Atlantic Sovereignty",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/falklands-war-1982-argentina-britain-south-atlantic-sovereignty-memory/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "human-genome-project-1990-2003-public-private-sequencing-race-ethics",
-      "title": "The Human Genome Project, 1990-2003: Public-Private Sequencing Race and Ethics",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/human-genome-project-1990-2003-public-private-sequencing-race-ethics/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "stockholm-conference-1972-human-environment-unep-global-governance",
-      "title": "The Stockholm Conference of 1972: Human Environment, UNEP and Global Governance",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/stockholm-conference-1972-human-environment-unep-global-governance/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "bank-of-england-war-finance-note-issue-london-1694-1714",
-      "title": "The Bank of England, War Finance and Note Issue in London, 1694-1714",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/bank-of-england-war-finance-note-issue-london-1694-1714/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "bardi-peruzzi-florentine-banking-collapse-sovereign-default-1343-1346",
-      "title": "Bardi and Peruzzi in Florence: Banking Collapse and Sovereign Default, 1343-1346",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/bardi-peruzzi-florentine-banking-collapse-sovereign-default-1343-1346/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "baring-crisis-argentine-bonds-london-credit-1890",
-      "title": "The Baring Crisis, Argentine Bonds and London Credit Networks, 1890",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/baring-crisis-argentine-bonds-london-credit-1890/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "creditanstalt-collapse-vienna-banking-contagion-europe-1931",
-      "title": "The Creditanstalt Collapse, Vienna Banking and European Contagion, 1931",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/creditanstalt-collapse-vienna-banking-contagion-europe-1931/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "maua-bank-credit-railways-uruguay-brazil-1851-1878",
-      "title": "The Maua Bank, Credit, Railways and Uruguay Connections in Brazil, 1851-1878",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/maua-bank-credit-railways-uruguay-brazil-1851-1878/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "palmstruch-stockholms-banco-riksbank-paper-notes-sweden-1656-1668",
-      "title": "Palmstruch, Stockholms Banco and Riksbank Paper Notes in Sweden, 1656-1668",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/palmstruch-stockholms-banco-riksbank-paper-notes-sweden-1656-1668/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "raiffeisen-rural-cooperative-credit-german-villages-1864-1888",
-      "title": "Raiffeisen Rural Cooperative Credit in German Villages, 1864-1888",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/raiffeisen-rural-cooperative-credit-german-villages-1864-1888/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "scottish-free-banking-note-competition-clearing-1695-1845",
-      "title": "Scottish Free Banking, Note Competition and Clearing Houses, 1695-1845",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/scottish-free-banking-note-competition-clearing-1695-1845/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "souto-banking-house-crisis-rio-de-janeiro-credit-1864",
-      "title": "The Souto Banking House Crisis and Commercial Credit in Rio de Janeiro, 1864",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/souto-banking-house-crisis-rio-de-janeiro-credit-1864/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "e-values-and-anytime-valid-inference-under-optional-stopping",
-      "title": "E values and anytime valid inference under optional stopping",
+      "slug": "lasry-lions-master-equation-and-large-population-game-equilibria",
+      "title": "Lasry Lions master equation and large population game equilibria",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/e-values-and-anytime-valid-inference-under-optional-stopping/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/lasry-lions-master-equation-and-large-population-game-equilibria/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +53,340 @@
       "erros": []
     },
     {
-      "slug": "asteroid-regolith-thermal-inertia-from-diurnal-infrared-brightness-curves",
-      "title": "Asteroid regolith thermal inertia from diurnal infrared brightness curves",
+      "slug": "working-at-height-permits-english-harness-inspections-anchor-points",
+      "title": "Working at Height Permits in English: Harness Inspections and Anchor Points",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/working-at-height-permits-english-harness-inspections-anchor-points/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "comet-coma-water-production-rate-from-hydroxyl-radio-emission-mapping",
+      "title": "Comet coma water production rate from hydroxyl radio emission mapping",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/asteroid-regolith-thermal-inertia-from-diurnal-infrared-brightness-curves/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/comet-coma-water-production-rate-from-hydroxyl-radio-emission-mapping/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "partial-regularity-criteria-for-suitable-navier-stokes-solutions",
+      "title": "Partial regularity criteria for suitable Navier Stokes solutions",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/partial-regularity-criteria-for-suitable-navier-stokes-solutions/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "plastic-tree-shelter-collection-teams-in-english-guard-removal-and-recycling-bundles",
+      "title": "Plastic Tree Shelter Collection Teams in English: Guard Removal and Recycling Bundles",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/plastic-tree-shelter-collection-teams-in-english-guard-removal-and-recycling-bundles/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "diamond-magnetometry-sensitivity-under-green-pump-power-saturation",
+      "title": "Diamond magnetometry sensitivity under green pump power saturation",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/diamond-magnetometry-sensitivity-under-green-pump-power-saturation/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "zero-shot-retrieval-of-oral-history-clips-by-spoken-place-names-in-dialect",
+      "title": "Zero shot retrieval of oral history clips by spoken place names in dialect",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/zero-shot-retrieval-of-oral-history-clips-by-spoken-place-names-in-dialect/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "onsager-conjecture-and-convex-integration-for-euler-equations",
+      "title": "Onsager conjecture and convex integration for Euler equations",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/onsager-conjecture-and-convex-integration-for-euler-equations/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "circular-hydraulic-jump-kitchen-sink-surface-tension-gravity",
+      "title": "The ring in the kitchen sink: circular hydraulic jump, surface tension and the limits of gravity",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/circular-hydraulic-jump-kitchen-sink-surface-tension-gravity/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "transcribing-breath-punctuation-pause-and-the-remaking-of-oral",
+      "title": "Transcribing Breath: Punctuation, Pause, and the Remaking of Oral Narrative on the Printed Page",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/transcribing-breath-punctuation-pause-and-the-remaking-of-oral/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "silent-failures-in-executable-heritage-emulation-fidelity-bit-rot-and",
+      "title": "Silent Failures in Executable Heritage: Emulation Fidelity, Bit Rot, and Evidentiary Standards for Software Preservation",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/silent-failures-in-executable-heritage-emulation-fidelity-bit-rot-and/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "reading-the-patch-notes-version-histories-as-primary-sources-for-the",
+      "title": "Reading the Patch Notes: Version Histories as Primary Sources for the Historiography of Digital Games",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/reading-the-patch-notes-version-histories-as-primary-sources-for-the/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "rasmussen-s-invariant-and-slice-genus-bounds-for-knots",
+      "title": "Rasmussen s invariant and slice genus bounds for knots",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/rasmussen-s-invariant-and-slice-genus-bounds-for-knots/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "quantum-anomalous-hall-quantization-in-magnetically-doped-bismuth-telluride-layers",
+      "title": "Quantum anomalous Hall quantization in magnetically doped bismuth telluride layers",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/quantum-anomalous-hall-quantization-in-magnetically-doped-bismuth-telluride-layers/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "close-reading-poetry-english-syntax-imagery-line-breaks-advanced-learners",
+      "title": "Close Reading Poetry in English: Syntax, Imagery and Line Breaks for Advanced Learners",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/close-reading-poetry-english-syntax-imagery-line-breaks-advanced-learners/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "heegaard-homology-and-knot-genus-detection-through-grid-diagrams",
+      "title": "Heegaard homology and knot genus detection through grid diagrams",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/heegaard-homology-and-knot-genus-detection-through-grid-diagrams/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "mouthwash-chlorhexidine-cetylpyridinium-essential-oils-biofilm-staining",
+      "title": "Mouthwash Chemistry: Chlorhexidine Substantivity, Cetylpyridinium, Essential Oils and Biofilm Control",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/mouthwash-chlorhexidine-cetylpyridinium-essential-oils-biofilm-staining/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "skyrmion-lattice-breathing-mode-resonance-in-copper-selenide-plates",
+      "title": "Skyrmion lattice breathing mode resonance in copper selenide plates",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/skyrmion-lattice-breathing-mode-resonance-in-copper-selenide-plates/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "fukaya-categories-and-lagrangian-intersection-cohomology-rings",
+      "title": "Fukaya categories and Lagrangian intersection cohomology rings",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/fukaya-categories-and-lagrangian-intersection-cohomology-rings/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "altermagnetic-spin-splitting-torque-in-ruthenium-dioxide-heterostructures",
+      "title": "Altermagnetic spin splitting torque in ruthenium dioxide heterostructures",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/altermagnetic-spin-splitting-torque-in-ruthenium-dioxide-heterostructures/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "sleeper-train-english-berths-conductor-wake-up-breakfast",
+      "title": "Sleeper Trains in English: Berths, Conductors and Wake-Up Breakfast",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/sleeper-train-english-berths-conductor-wake-up-breakfast/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "tourist-information-english-maps-opening-hours-accessible-routes",
+      "title": "Tourist Information in English: Maps, Opening Hours and Accessible Routes",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/tourist-information-english-maps-opening-hours-accessible-routes/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "post-office-english-parcels-customs-forms-tracking-numbers",
+      "title": "Post Offices in English: Parcels, Customs Forms and Tracking Numbers",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/post-office-english-parcels-customs-forms-tracking-numbers/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "mountain-hut-english-bunk-booking-meals-weather-checks",
+      "title": "Mountain Huts in English: Bunk Booking, Meals and Weather Checks",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/mountain-hut-english-bunk-booking-meals-weather-checks/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
