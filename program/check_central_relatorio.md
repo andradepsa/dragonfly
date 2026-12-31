@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-31 08:50:04 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-31 09:14:24 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 27250
+- catalogo_total: 27263
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-31 08:50:04 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 26026
+- restantes: 26014
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 26026
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 26014
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS benford-leading-digit-census-powers-fibonacci-factorials-primes-controls
-- titulo: Benford leading digits across powers, Fibonacci numbers, factorials and primes: a reproducible census
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/benford-leading-digit-census-powers-fibonacci-factorials-primes-controls/
-- erro: nenhum
-
-### PASS multiplication-table-distinct-products-ford-scale-divisor-window-census
-- titulo: Distinct products in the multiplication table: exact census, Ford scale and the divisor window
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/multiplication-table-distinct-products-ford-scale-divisor-window-census/
-- erro: nenhum
-
-### PASS family-group-rumor-correction-race-branching-lag-audit-game
-- titulo: The Correction Arrived After the Rumor Had Won: Branching, Lag and Seeding in the Family-Group Correction Race Audit
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/family-group-rumor-correction-race-branching-lag-audit-game/
-- erro: nenhum
-
-### PASS basketball-team-height-histogram-bin-width-rounding-position-audit-mathematics
-- titulo: One Squad, Several Silhouettes: Bin Width, Bin Origin and Rounding in a Basketball Height Histogram
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/basketball-team-height-histogram-bin-width-rounding-position-audit-mathematics/
-- erro: nenhum
-
-### PASS gasterosteus-aculeatus-stickleback-eda-armor-pitx1-pelvic-reduction-parallel-evolution
-- titulo: Threespine Stickleback Parallel Evolution Reuses Eda Armor and Pitx1 Pelvic Regulatory Alleles
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/gasterosteus-aculeatus-stickleback-eda-armor-pitx1-pelvic-reduction-parallel-evolution/
-- erro: nenhum
-
-### PASS school-photograph-day-portrait-package-sibling-uniform-sociology
-- titulo: Say cheese in uniform: school photograph day, sibling poses and the proof sheet
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/school-photograph-day-portrait-package-sibling-uniform-sociology/
-- erro: nenhum
-
-### PASS english-prepositional-passive-pseudopassive-affectedness-stranding
-- titulo: This bed was slept in: affectedness, stranding and selection in the English prepositional passive
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/english-prepositional-passive-pseudopassive-affectedness-stranding/
-- erro: nenhum
-
-### PASS positive-anymore-nonpolarity-midland-english-presupposition-affect
-- titulo: I write letters anymore: positive anymore, presupposition reversal and Midland English identity
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/positive-anymore-nonpolarity-midland-english-presupposition-affect/
-- erro: nenhum
-
-### PASS wittig-olefination-ylide-stabilisation-z-e-selectivity-phosphine-oxide-waste-ledger
-- titulo: Wittig olefination: ylide stabilisation, Z/E selectivity and the phosphine oxide waste ledger
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/wittig-olefination-ylide-stabilisation-z-e-selectivity-phosphine-oxide-waste-ledger/
-- erro: nenhum
-
-### PASS hammett-equation-sigma-rho-charge-development-resonance-demand-mechanism-ledger
-- titulo: The Hammett equation: sigma, rho, charge development and resonance demand in mechanism diagnosis
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/hammett-equation-sigma-rho-charge-development-resonance-demand-mechanism-ledger/
-- erro: nenhum
-
-### PASS stern-volmer-fluorescence-quenching-dynamic-static-lifetime-inner-filter-ledger
-- titulo: Stern-Volmer fluorescence quenching: dynamic and static mechanisms, lifetimes and inner-filter artefacts
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/stern-volmer-fluorescence-quenching-dynamic-static-lifetime-inner-filter-ledger/
-- erro: nenhum
-
-### PASS weapon-overheat-barrel-heat-cook-off-sustained-fire-burst-discipline-design
-- titulo: Weapon overheating and burst discipline: barrel heat as time-shaped ammunition
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/weapon-overheat-barrel-heat-cook-off-sustained-fire-burst-discipline-design/
-- erro: nenhum
-
-### PASS wiedemann-franz-law-lorenz-number-elastic-inelastic-scattering-temperature-regimes
-- titulo: Wiedemann-Franz law and the Lorenz number: elastic and inelastic scattering across temperature regimes
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/wiedemann-franz-law-lorenz-number-elastic-inelastic-scattering-temperature-regimes/
-- erro: nenhum
-
-### PASS debye-waller-factor-bragg-intensity-atomic-displacement-scattering-vector-temperature
-- titulo: Debye-Waller factor and Bragg intensity: atomic displacement, scattering vector and temperature dependence
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/debye-waller-factor-bragg-intensity-atomic-displacement-scattering-vector-temperature/
-- erro: nenhum
-
-### PASS luck-egalitarianism-brute-option-luck-graded-responsibility-philosophy
-- titulo: Luck egalitarianism beyond the binary: brute luck, option luck and graded responsibility
+### PASS leisure-idleness-right-unproductive-time-philosophy
+- titulo: Leisure, idleness and the right to unproductive time
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/luck-egalitarianism-brute-option-luck-graded-responsibility-philosophy/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/leisure-idleness-right-unproductive-time-philosophy/
 - erro: nenhum
 
-### PASS elder-futhark-twenty-four-runes-three-aettir-reconstructed-names-census
-- titulo: The Elder Futhark: twenty-four runes, three groups of eight and reconstructed names
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/elder-futhark-twenty-four-runes-three-aettir-reconstructed-names-census/
+### PASS renaming-public-places-honour-memory-democratic-revision-philosophy
+- titulo: Renaming public places: honour, memory and democratic revision
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/renaming-public-places-honour-memory-democratic-revision-philosophy/
 - erro: nenhum
 
-### PASS global-solar-uv-index-levels-categories-erythemal-dose-rate-census
-- titulo: The Global Solar UV Index: levels, five categories and erythemal dose rates
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/global-solar-uv-index-levels-categories-erythemal-dose-rate-census/
+### PASS haitian-remittance-fee-exchange-school-classroom-cost-audit-geography
+- titulo: What Arrives at the Classroom: Haitian Remittance Fees, Exchange Margins and School Cost
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/haitian-remittance-fee-exchange-school-classroom-cost-audit-geography/
 - erro: nenhum
 
-### PASS dinic-blocking-flow-phase-count-unit-capacity-layered-network-census
-- titulo: Dinic blocking flows versus shortest augmentations: a phase and edge-visit census
+### PASS playlist-repetition-recommendation-loop-taste-narrowing-audit-sociology
+- titulo: Playlist Repetition and the Recommendation Loop: How Streaming Narrows Cultural Taste
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/playlist-repetition-recommendation-loop-taste-narrowing-audit-sociology/
+- erro: nenhum
+
+### PASS flashlight-app-location-permission-consent-fatigue-game-audit
+- titulo: The Flashlight That Asked for a Map: Location Permission, Consent Fatigue and the Consent Game Audit
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/flashlight-app-location-permission-consent-fatigue-game-audit/
+- erro: nenhum
+
+### PASS unclosed-parenthesis-bracket-depth-stack-trace-recovery-audit
+- titulo: The Unclosed Parenthesis: Bracket-Depth Stack Traces and Ranked Recovery Points
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/dinic-blocking-flow-phase-count-unit-capacity-layered-network-census/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/unclosed-parenthesis-bracket-depth-stack-trace-recovery-audit/
 - erro: nenhum
 
-### PASS galveston-hurricane-1900-storm-surge-seawall-grade-raising
-- titulo: The Night the Sea Took Galveston: Storm Surge, the 1900 Hurricane and the Raising of a City
+### PASS steel-wool-burn-mass-gain-magnetite-hematite-spark-loss-audit-chemistry
+- titulo: Heavier Ash, Uncertain Oxide: Auditing Steel Wool Mass Gain Against Magnetite, Hematite and Spark Loss
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/steel-wool-burn-mass-gain-magnetite-hematite-spark-loss-audit-chemistry/
+- erro: nenhum
+
+### PASS manacher-mirror-reuse-separator-baseline-repetitiveness-comparison-census
+- titulo: Manacher mirror reuse and the separator baseline: a comparison census by repetitiveness
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/manacher-mirror-reuse-separator-baseline-repetitiveness-comparison-census/
+- erro: nenhum
+
+### PASS superparamagnetic-neel-relaxation-blocking-temperature-particle-volume-anisotropy
+- titulo: Superparamagnetic Néel relaxation and blocking temperature: particle volume, anisotropy and measurement-time scaling
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/superparamagnetic-neel-relaxation-blocking-temperature-particle-volume-anisotropy/
+- erro: nenhum
+
+### PASS forster-resonance-energy-transfer-distance-sixth-power-orientation-factor-uncertainty
+- titulo: Förster resonance energy transfer as a nanometre ruler: sixth-power distance sensitivity, orientation factor and uncertainty
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/forster-resonance-energy-transfer-distance-sixth-power-orientation-factor-uncertainty/
+- erro: nenhum
+
+### PASS henri-dunant-solferino-geneva-convention-red-cross-1859-1864
+- titulo: From Solferino to Geneva: Henri Dunant, Neutral Relief and the First Geneva Convention
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/galveston-hurricane-1900-storm-surge-seawall-grade-raising/
+- url: https://andradepsa.github.io/dragonfly-history/articles/henri-dunant-solferino-geneva-convention-red-cross-1859-1864/
 - erro: nenhum
 
-### PASS transcontinental-railroad-promontory-summit-chinese-labour-1869
-- titulo: Joining a Continent by Rail: Promontory Summit, Chinese Labour and the Transcontinental Railroad of 1869
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/transcontinental-railroad-promontory-summit-chinese-labour-1869/
+### PASS eighty-eight-constellations-iau-boundaries-area-figure-types-census
+- titulo: The eighty-eight constellations: a census of IAU boundaries, areas and figure types
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/eighty-eight-constellations-iau-boundaries-area-figure-types-census/
 - erro: nenhum
 
-### PASS sling-library-carrier-fitting-embodied-expertise-parenting-sociology
-- titulo: Trying the carrier in the church hall: sling library fittings, embodied expertise and good parenting
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/sling-library-carrier-fitting-embodied-expertise-parenting-sociology/
+### PASS mohs-hardness-scale-ten-minerals-scratch-test-ordinal-ranking-census
+- titulo: The Mohs hardness scale: a census of ten minerals, scratch tests and ordinal ranking
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/mohs-hardness-scale-ten-minerals-scratch-test-ordinal-ranking-census/
 - erro: nenhum
 
-### PASS piano-tuner-front-room-visit-household-silence-musical-value-sociology
-- titulo: The tuner in the front room: piano tuning visits, household silence and the maintenance of musical value
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/piano-tuner-front-room-visit-household-silence-musical-value-sociology/
+### PASS e164-country-calling-codes-nine-zones-fifteen-digit-ceiling-census
+- titulo: E.164 country calling codes: a census of nine zones and the fifteen-digit ceiling
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/e164-country-calling-codes-nine-zones-fifteen-digit-ceiling-census/
 - erro: nenhum
 
-### PASS entao-sequencing-conclusion-repair-discourse-marker-brazilian-portuguese
-- titulo: Then, So and Well Then: Então as Sequencing, Inference and Repair in Brazilian Portuguese
+### PASS graceful-permutations-paths-exact-census-symmetry-endpoints-fifteen
+- titulo: Graceful permutations of paths: exact census, symmetry orbits and endpoint laws to fifteen vertices
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/graceful-permutations-paths-exact-census-symmetry-endpoints-fifteen/
+- erro: nenhum
+
+### PASS binary-irreducible-primitive-polynomials-census-weights-trinomials-sixty
+- titulo: Binary irreducible and primitive polynomials: exact census, weights and trinomial degrees to sixty
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/binary-irreducible-primitive-polynomials-census-weights-trinomials-sixty/
+- erro: nenhum
+
+### PASS van-deemter-plate-height-optimum-velocity-particle-size-pressure-ledger
+- titulo: Van Deemter plate height and optimum velocity: particle size, pressure and the real cost of faster chromatography
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/van-deemter-plate-height-optimum-velocity-particle-size-pressure-ledger/
+- erro: nenhum
+
+### PASS critical-micelle-concentration-surfactant-chain-length-salt-krafft-ledger
+- titulo: Critical micelle concentration of surfactants: chain length, salt, Krafft temperature and measurement method
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/critical-micelle-concentration-surfactant-chain-length-salt-krafft-ledger/
+- erro: nenhum
+
+### PASS andean-rain-shadow-orographic-lifting-moisture-depletion-leeward-descent
+- titulo: Andean rain shadow formation through orographic lifting, moisture depletion and leeward descent
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/andean-rain-shadow-orographic-lifting-moisture-depletion-leeward-descent/
+- erro: nenhum
+
+### PASS no-brasil-em-portugal-definite-article-toponyms-contraction-portuguese
+- titulo: No Brasil, em Portugal: the definite article with toponyms and the contraction cascade in Portuguese
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/entao-sequencing-conclusion-repair-discourse-marker-brazilian-portuguese/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/no-brasil-em-portugal-definite-article-toponyms-contraction-portuguese/
 - erro: nenhum
 
-### PASS tudo-todos-todas-whole-everything-everyone-quantification-brazilian-portuguese
-- titulo: Tudo, Todos and the Whole: Quantification, Agreement and Definiteness in Brazilian Portuguese
+### PASS lavei-as-maos-definite-article-body-parts-inalienable-possession-portuguese
+- titulo: Lavei as mãos, quebrei o braço: the definite article, body parts and inalienable possession in Portuguese
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/tudo-todos-todas-whole-everything-everyone-quantification-brazilian-portuguese/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/lavei-as-maos-definite-article-body-parts-inalienable-possession-portuguese/
 - erro: nenhum
 
-### PASS compassion-without-empathic-distress-sustainable-care-philosophy
-- titulo: Compassion without empathic distress: sustainable care and moral attention
+### PASS neutron-lifetime-bottle-beam-discrepancy-ultracold-storage-proton-counting
+- titulo: Neutron lifetime bottle and beam discrepancy from ultracold storage and proton counting
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/neutron-lifetime-bottle-beam-discrepancy-ultracold-storage-proton-counting/
+- erro: nenhum
+
+### PASS strassen-recursion-depth-leaf-size-addition-cost-crossover
+- titulo: Strassen recursion depth and leaf size: addition cost and the practical crossover
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/strassen-recursion-depth-leaf-size-addition-cost-crossover/
+- erro: nenhum
+
+### PASS nudging-libertarian-paternalism-autonomy-manipulation-transparency-philosophy
+- titulo: Nudging and libertarian paternalism: autonomy, manipulation and transparency in choice architecture
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/compassion-without-empathic-distress-sustainable-care-philosophy/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/nudging-libertarian-paternalism-autonomy-manipulation-transparency-philosophy/
+- erro: nenhum
+
+### PASS meaningful-work-pointless-jobs-dignity-social-contribution-philosophy
+- titulo: Meaningful work and pointless jobs: dignity, autonomy and social contribution
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/meaningful-work-pointless-jobs-dignity-social-contribution-philosophy/
 - erro: nenhum

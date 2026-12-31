@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 27250,
+  "catalog_total": 27263,
   "checked_total": 27257,
-  "failed": 26021,
-  "passed": 1236,
-  "remaining_never_checked": 0,
-  "updated_at": "2026-12-31T11:50:04Z"
+  "failed": 25996,
+  "passed": 1261,
+  "remaining_never_checked": 6,
+  "updated_at": "2026-12-31T12:14:24Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -17301,15 +17301,12 @@
   },
   "andean-rain-shadow-orographic-lifting-moisture-depletion-leeward-descent": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/andean-rain-shadow-orographic-lifting-moisture-depletion-leeward-descent/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T12:14:24Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/andean-rain-shadow-orographic-lifting-moisture-depletion-leeward-descent/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/andean-rain-shadow-orographic-lifting-moisture-depletion-leeward-descent/"
-   ],
+   "errors": [],
    "fingerprint": "e0c705fa13e47cb7",
    "published_at": "2026-12-27T00:33:14Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Andean rain shadow formation through orographic lifting, moisture depletion and leeward descent"
   },
   "andean-silver-potosi-global-economy": {
@@ -39575,15 +39572,12 @@
   },
   "binary-irreducible-primitive-polynomials-census-weights-trinomials-sixty": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/binary-irreducible-primitive-polynomials-census-weights-trinomials-sixty/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T12:14:24Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/binary-irreducible-primitive-polynomials-census-weights-trinomials-sixty/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/binary-irreducible-primitive-polynomials-census-weights-trinomials-sixty/"
-   ],
+   "errors": [],
    "fingerprint": "e2064464e3f2469b",
    "published_at": "2026-12-27T00:37:19Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Binary irreducible and primitive polynomials: exact census, weights and trinomial degrees to sixty"
   },
   "binary-merger-gravitational-memory-displacement-extraction-amid-detector-noise-transients": {
@@ -87677,15 +87671,12 @@
   },
   "critical-micelle-concentration-surfactant-chain-length-salt-krafft-ledger": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/critical-micelle-concentration-surfactant-chain-length-salt-krafft-ledger/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T12:14:24Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/critical-micelle-concentration-surfactant-chain-length-salt-krafft-ledger/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/critical-micelle-concentration-surfactant-chain-length-salt-krafft-ledger/"
-   ],
+   "errors": [],
    "fingerprint": "5923ee5d486945dc",
    "published_at": "2026-12-27T00:35:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Critical micelle concentration of surfactants: chain length, salt, Krafft temperature and measurement method"
   },
   "critical-period-age-english-acquisition": {
@@ -106533,15 +106524,12 @@
   },
   "e164-country-calling-codes-nine-zones-fifteen-digit-ceiling-census": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/e164-country-calling-codes-nine-zones-fifteen-digit-ceiling-census/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T12:14:24Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/e164-country-calling-codes-nine-zones-fifteen-digit-ceiling-census/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/e164-country-calling-codes-nine-zones-fifteen-digit-ceiling-census/"
-   ],
+   "errors": [],
    "fingerprint": "1527f8b5370e9c67",
    "published_at": "2026-12-27T00:39:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "E.164 country calling codes: a census of nine zones and the fifteen-digit ceiling"
   },
   "each-other-and-one-another-in-wedding-speeches-by-lifelong-friends": {
@@ -108705,15 +108693,12 @@
   },
   "eighty-eight-constellations-iau-boundaries-area-figure-types-census": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/eighty-eight-constellations-iau-boundaries-area-figure-types-census/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T12:14:24Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/eighty-eight-constellations-iau-boundaries-area-figure-types-census/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/eighty-eight-constellations-iau-boundaries-area-figure-types-census/"
-   ],
+   "errors": [],
    "fingerprint": "cd0f4390ab2f9054",
    "published_at": "2026-12-27T00:39:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The eighty-eight constellations: a census of IAU boundaries, areas and figure types"
   },
   "eilenberg-moore-spectral-sequence-and-tor-terms-over-graded-algebras": {
@@ -129434,15 +129419,12 @@
   },
   "flashlight-app-location-permission-consent-fatigue-game-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/flashlight-app-location-permission-consent-fatigue-game-audit/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T12:14:24Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/flashlight-app-location-permission-consent-fatigue-game-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/flashlight-app-location-permission-consent-fatigue-game-audit/"
-   ],
+   "errors": [],
    "fingerprint": "3d05d81f33f59df2",
    "published_at": "2026-12-27T00:42:56Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Flashlight That Asked for a Map: Location Permission, Consent Fatigue and the Consent Game Audit"
   },
   "flashlight-app-location-permission-privacy-review": {
@@ -133163,15 +133145,12 @@
   },
   "forster-resonance-energy-transfer-distance-sixth-power-orientation-factor-uncertainty": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/forster-resonance-energy-transfer-distance-sixth-power-orientation-factor-uncertainty/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T12:14:24Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/forster-resonance-energy-transfer-distance-sixth-power-orientation-factor-uncertainty/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/forster-resonance-energy-transfer-distance-sixth-power-orientation-factor-uncertainty/"
-   ],
+   "errors": [],
    "fingerprint": "d3e90700b898a4cb",
    "published_at": "2026-12-27T00:39:01Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Förster resonance energy transfer as a nanometre ruler: sixth-power distance sensitivity, orientation factor and uncertainty"
   },
   "fort-mose-free-black-militia-florida": {
@@ -145951,15 +145930,12 @@
   },
   "graceful-permutations-paths-exact-census-symmetry-endpoints-fifteen": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/graceful-permutations-paths-exact-census-symmetry-endpoints-fifteen/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T12:14:24Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/graceful-permutations-paths-exact-census-symmetry-endpoints-fifteen/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/graceful-permutations-paths-exact-census-symmetry-endpoints-fifteen/"
-   ],
+   "errors": [],
    "fingerprint": "c2076a0bfe0981a2",
    "published_at": "2026-12-27T00:37:19Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Graceful permutations of paths: exact census, symmetry orbits and endpoint laws to fifteen vertices"
   },
   "gradable-adjectives-degree-semantics": {
@@ -151954,15 +151930,12 @@
   },
   "haitian-remittance-fee-exchange-school-classroom-cost-audit-geography": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/haitian-remittance-fee-exchange-school-classroom-cost-audit-geography/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T12:14:24Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/haitian-remittance-fee-exchange-school-classroom-cost-audit-geography/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/haitian-remittance-fee-exchange-school-classroom-cost-audit-geography/"
-   ],
+   "errors": [],
    "fingerprint": "c3e20bb74c889677",
    "published_at": "2026-12-27T00:43:24Z",
-   "status": "fail",
+   "status": "pass",
    "title": "What Arrives at the Classroom: Haitian Remittance Fees, Exchange Margins and School Cost"
   },
   "haitian-remittances-brazil-hometown-school-transfer-software-cost-ledger": {
@@ -156338,15 +156311,12 @@
   },
   "henri-dunant-solferino-geneva-convention-red-cross-1859-1864": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/henri-dunant-solferino-geneva-convention-red-cross-1859-1864/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T12:14:24Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/henri-dunant-solferino-geneva-convention-red-cross-1859-1864/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/henri-dunant-solferino-geneva-convention-red-cross-1859-1864/"
-   ],
+   "errors": [],
    "fingerprint": "931f68becf2cb07f",
    "published_at": "2026-12-27T00:39:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "From Solferino to Geneva: Henri Dunant, Neutral Relief and the First Geneva Convention"
   },
   "henrik-ibsen-doll-house-door-ending-gender-drama-review": {
@@ -184310,15 +184280,12 @@
   },
   "lavei-as-maos-definite-article-body-parts-inalienable-possession-portuguese": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/lavei-as-maos-definite-article-body-parts-inalienable-possession-portuguese/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T12:14:24Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/lavei-as-maos-definite-article-body-parts-inalienable-possession-portuguese/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/lavei-as-maos-definite-article-body-parts-inalienable-possession-portuguese/"
-   ],
+   "errors": [],
    "fingerprint": "257e51074f5e0540",
    "published_at": "2026-12-27T00:33:08Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Lavei as mãos, quebrei o braço: the definite article, body parts and inalienable possession in Portuguese"
   },
   "lavender-sellers-herb-bundles-and-the-remedies-sold-from-market-baskets": {
@@ -186440,15 +186407,12 @@
   },
   "leisure-idleness-right-unproductive-time-philosophy": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/leisure-idleness-right-unproductive-time-philosophy/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T12:14:24Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/leisure-idleness-right-unproductive-time-philosophy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/leisure-idleness-right-unproductive-time-philosophy/"
-   ],
+   "errors": [],
    "fingerprint": "346761599ada436f",
    "published_at": "2026-12-27T00:43:45Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Leisure, idleness and the right to unproductive time"
   },
   "lek-mating-male-aggregation-female-choice": {
@@ -197184,15 +197148,12 @@
   },
   "manacher-mirror-reuse-separator-baseline-repetitiveness-comparison-census": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/manacher-mirror-reuse-separator-baseline-repetitiveness-comparison-census/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T12:14:24Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/manacher-mirror-reuse-separator-baseline-repetitiveness-comparison-census/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/manacher-mirror-reuse-separator-baseline-repetitiveness-comparison-census/"
-   ],
+   "errors": [],
    "fingerprint": "d400bd7dd2271823",
    "published_at": "2026-12-27T00:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Manacher mirror reuse and the separator baseline: a comparison census by repetitiveness"
   },
   "manacher-radii-finding-palindromic-repeats-in-dna-barcode-reads": {
@@ -202404,15 +202365,12 @@
   },
   "meaningful-work-pointless-jobs-dignity-social-contribution-philosophy": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/meaningful-work-pointless-jobs-dignity-social-contribution-philosophy/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T12:14:24Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/meaningful-work-pointless-jobs-dignity-social-contribution-philosophy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/meaningful-work-pointless-jobs-dignity-social-contribution-philosophy/"
-   ],
+   "errors": [],
    "fingerprint": "1780e71b7676ba99",
    "published_at": "2026-12-27T00:32:53Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Meaningful work and pointless jobs: dignity, autonomy and social contribution"
   },
   "measles-exposure-letters-english-schools-immunity-records-exclusion-periods": {
@@ -210337,15 +210295,12 @@
   },
   "mohs-hardness-scale-ten-minerals-scratch-test-ordinal-ranking-census": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/mohs-hardness-scale-ten-minerals-scratch-test-ordinal-ranking-census/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T12:14:24Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/mohs-hardness-scale-ten-minerals-scratch-test-ordinal-ranking-census/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/mohs-hardness-scale-ten-minerals-scratch-test-ordinal-ranking-census/"
-   ],
+   "errors": [],
    "fingerprint": "655f7f2889267f48",
    "published_at": "2026-12-27T00:39:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Mohs hardness scale: a census of ten minerals, scratch tests and ordinal ranking"
   },
   "mohun-biswas-chasing-a-house-through-borrowed-rooms-in-a-novel-by-v-s-naipaul": {
@@ -219546,15 +219501,12 @@
   },
   "neutron-lifetime-bottle-beam-discrepancy-ultracold-storage-proton-counting": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/neutron-lifetime-bottle-beam-discrepancy-ultracold-storage-proton-counting/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T12:14:24Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/neutron-lifetime-bottle-beam-discrepancy-ultracold-storage-proton-counting/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/neutron-lifetime-bottle-beam-discrepancy-ultracold-storage-proton-counting/"
-   ],
+   "errors": [],
    "fingerprint": "a3a153b6bac1e127",
    "published_at": "2026-12-27T00:32:59Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Neutron lifetime bottle and beam discrepancy from ultracold storage and proton counting"
   },
   "neutron-moderation-in-wax-blocks-and-thermal-capture-cross-section-balance": {
@@ -221917,15 +221869,12 @@
   },
   "no-brasil-em-portugal-definite-article-toponyms-contraction-portuguese": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/no-brasil-em-portugal-definite-article-toponyms-contraction-portuguese/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T12:14:24Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/no-brasil-em-portugal-definite-article-toponyms-contraction-portuguese/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/no-brasil-em-portugal-definite-article-toponyms-contraction-portuguese/"
-   ],
+   "errors": [],
    "fingerprint": "b1aceafb75ab294f",
    "published_at": "2026-12-27T00:33:08Z",
-   "status": "fail",
+   "status": "pass",
    "title": "No Brasil, em Portugal: the definite article with toponyms and the contraction cascade in Portuguese"
   },
   "no-entanto-and-the-turn-that-resists-an-easy-conclusion": {
@@ -224076,15 +224025,12 @@
   },
   "nudging-libertarian-paternalism-autonomy-manipulation-transparency-philosophy": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/nudging-libertarian-paternalism-autonomy-manipulation-transparency-philosophy/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T12:14:24Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/nudging-libertarian-paternalism-autonomy-manipulation-transparency-philosophy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/nudging-libertarian-paternalism-autonomy-manipulation-transparency-philosophy/"
-   ],
+   "errors": [],
    "fingerprint": "25178313fe0295be",
    "published_at": "2026-12-27T00:32:53Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Nudging and libertarian paternalism: autonomy, manipulation and transparency in choice architecture"
   },
   "nudibranch-cerata-storing-stinging-nematocysts-stolen-from-prey": {
@@ -246669,15 +246615,12 @@
   },
   "playlist-repetition-recommendation-loop-taste-narrowing-audit-sociology": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/playlist-repetition-recommendation-loop-taste-narrowing-audit-sociology/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T12:14:24Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/playlist-repetition-recommendation-loop-taste-narrowing-audit-sociology/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/playlist-repetition-recommendation-loop-taste-narrowing-audit-sociology/"
-   ],
+   "errors": [],
    "fingerprint": "8ae347357c937902",
    "published_at": "2026-12-27T00:43:14Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Playlist Repetition and the Recommendation Loop: How Streaming Narrows Cultural Taste"
   },
   "playlist-shuffle-without-repeats-list-removal-random-index": {
@@ -266743,15 +266686,12 @@
   },
   "renaming-public-places-honour-memory-democratic-revision-philosophy": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/renaming-public-places-honour-memory-democratic-revision-philosophy/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T12:14:24Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/renaming-public-places-honour-memory-democratic-revision-philosophy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/renaming-public-places-honour-memory-democratic-revision-philosophy/"
-   ],
+   "errors": [],
    "fingerprint": "5c2bbcdaea1831e8",
    "published_at": "2026-12-27T00:43:45Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Renaming public places: honour, memory and democratic revision"
   },
   "renaming-streets-colonial-names": {
@@ -305203,15 +305143,12 @@
   },
   "steel-wool-burn-mass-gain-magnetite-hematite-spark-loss-audit-chemistry": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/steel-wool-burn-mass-gain-magnetite-hematite-spark-loss-audit-chemistry/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T12:14:24Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/steel-wool-burn-mass-gain-magnetite-hematite-spark-loss-audit-chemistry/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/steel-wool-burn-mass-gain-magnetite-hematite-spark-loss-audit-chemistry/"
-   ],
+   "errors": [],
    "fingerprint": "1d87e3b2fa74898f",
    "published_at": "2026-12-27T00:41:26Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Heavier Ash, Uncertain Oxide: Auditing Steel Wool Mass Gain Against Magnetite, Hematite and Spark Loss"
   },
   "steel-wool-burning-mass-gain-oxygen-uptake-software-refusal": {
@@ -306696,15 +306633,12 @@
   },
   "strassen-recursion-depth-leaf-size-addition-cost-crossover": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/strassen-recursion-depth-leaf-size-addition-cost-crossover/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T12:14:24Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/strassen-recursion-depth-leaf-size-addition-cost-crossover/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/strassen-recursion-depth-leaf-size-addition-cost-crossover/"
-   ],
+   "errors": [],
    "fingerprint": "aa32ca6c04fb6678",
    "published_at": "2026-12-27T00:32:59Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Strassen recursion depth and leaf size: addition cost and the practical crossover"
   },
   "strategic-ignorance-information-avoidance": {
@@ -311276,15 +311210,12 @@
   },
   "superparamagnetic-neel-relaxation-blocking-temperature-particle-volume-anisotropy": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/superparamagnetic-neel-relaxation-blocking-temperature-particle-volume-anisotropy/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T12:14:24Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/superparamagnetic-neel-relaxation-blocking-temperature-particle-volume-anisotropy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/superparamagnetic-neel-relaxation-blocking-temperature-particle-volume-anisotropy/"
-   ],
+   "errors": [],
    "fingerprint": "df2eb13eb392bab3",
    "published_at": "2026-12-27T00:39:03Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Superparamagnetic Néel relaxation and blocking temperature: particle volume, anisotropy and measurement-time scaling"
   },
   "superphosphate-curing-through-acidulation-of-phosphate-rock-toward-granules": {
@@ -331361,15 +331292,12 @@
   },
   "unclosed-parenthesis-bracket-depth-stack-trace-recovery-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/unclosed-parenthesis-bracket-depth-stack-trace-recovery-audit/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T12:14:24Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/unclosed-parenthesis-bracket-depth-stack-trace-recovery-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/unclosed-parenthesis-bracket-depth-stack-trace-recovery-audit/"
-   ],
+   "errors": [],
    "fingerprint": "2863bb09534e2503",
    "published_at": "2026-12-27T00:42:34Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Unclosed Parenthesis: Bracket-Depth Stack Traces and Ranked Recovery Points"
   },
   "unconditional-basic-income-freedom-security-and-reciprocity": {
@@ -334398,15 +334326,12 @@
   },
   "van-deemter-plate-height-optimum-velocity-particle-size-pressure-ledger": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/van-deemter-plate-height-optimum-velocity-particle-size-pressure-ledger/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T12:14:24Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/van-deemter-plate-height-optimum-velocity-particle-size-pressure-ledger/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/van-deemter-plate-height-optimum-velocity-particle-size-pressure-ledger/"
-   ],
+   "errors": [],
    "fingerprint": "f5ebe7dc988a925d",
    "published_at": "2026-12-27T00:35:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Van Deemter plate height and optimum velocity: particle size, pressure and the real cost of faster chromatography"
   },
   "van-der-waerden-colourings-and-long-monochromatic-arithmetic-progressions": {
