@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 27285,
+  "catalog_total": 27289,
   "checked_total": 27257,
-  "failed": 25921,
-  "passed": 1336,
-  "remaining_never_checked": 28,
-  "updated_at": "2026-12-31T14:01:55Z"
+  "failed": 25896,
+  "passed": 1361,
+  "remaining_never_checked": 32,
+  "updated_at": "2026-12-31T14:16:33Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -20587,15 +20587,12 @@
   },
   "apesar-de-embora-concessive-packaging-factivity-brazilian-portuguese": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/apesar-de-embora-concessive-packaging-factivity-brazilian-portuguese/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T14:16:33Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/apesar-de-embora-concessive-packaging-factivity-brazilian-portuguese/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/apesar-de-embora-concessive-packaging-factivity-brazilian-portuguese/"
-   ],
+   "errors": [],
    "fingerprint": "8587dba2452c5bf9",
    "published_at": "2026-12-26T23:51:19Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Apesar de or embora: concessive packaging, factivity and the denied expectation in Portuguese"
   },
   "apesar-de-que-concessive-clause-portuguese": {
@@ -33127,15 +33124,12 @@
   },
   "bare-plural-definite-generic-kind-reference-english": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/bare-plural-definite-generic-kind-reference-english/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T14:16:33Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/bare-plural-definite-generic-kind-reference-english/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/bare-plural-definite-generic-kind-reference-english/"
-   ],
+   "errors": [],
    "fingerprint": "895ede55128cb51e",
    "published_at": "2026-12-26T23:44:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Tigers, the tiger, a tiger: bare plural and definite generics and kind reference in English"
   },
   "bare-singular-generics-kind-reference-cachorro-mamifero-brazilian-portuguese": {
@@ -54895,15 +54889,12 @@
   },
   "canal-lock-paddle-sluice-equalisation-surge-risk-water-sharing-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/canal-lock-paddle-sluice-equalisation-surge-risk-water-sharing-game-design/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T14:16:33Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/canal-lock-paddle-sluice-equalisation-surge-risk-water-sharing-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/canal-lock-paddle-sluice-equalisation-surge-risk-water-sharing-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "5f3a43a2f7867f95",
    "published_at": "2026-12-26T23:48:06Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Paddle, Level, and Courtesy: Pricing Water, Time, and Surge Risk in Canal Lock Game Design"
   },
   "canal-narrowboat-turning-winding-hole-geometry-and-stern-swing": {
@@ -73975,15 +73966,12 @@
   },
   "cold-star-habitable-zone-orbital-period-tidal-locking-flare-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/cold-star-habitable-zone-orbital-period-tidal-locking-flare-audit/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T14:16:33Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/cold-star-habitable-zone-orbital-period-tidal-locking-flare-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/cold-star-habitable-zone-orbital-period-tidal-locking-flare-audit/"
-   ],
+   "errors": [],
    "fingerprint": "b490f585dd80f6aa",
    "published_at": "2026-12-26T23:51:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Close Enough for Liquid Water, Close Enough for Tides: A Cold-Star Habitable-Zone Audit"
   },
   "cold-start-recommendations-on-a-seed-library-shelf-with-sparse-borrowing": {
@@ -103878,15 +103866,12 @@
   },
   "dreyfus-bordereau-handwriting-esterhazy-zola-rennes-1894-1906": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/dreyfus-bordereau-handwriting-esterhazy-zola-rennes-1894-1906/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T14:16:33Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/dreyfus-bordereau-handwriting-esterhazy-zola-rennes-1894-1906/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/dreyfus-bordereau-handwriting-esterhazy-zola-rennes-1894-1906/"
-   ],
+   "errors": [],
    "fingerprint": "d81cecd8d409ad88",
    "published_at": "2026-12-26T23:50:19Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Bordereau on Trial: Handwriting, Secrecy and the Dreyfus Affair, 1894-1906"
   },
   "dried-bean-soaking-water-and-the-compounds-that-cause-digestive-gas": {
@@ -113526,15 +113511,12 @@
   },
   "english-exclamatives-what-how-degree-factivity-mirativity": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/english-exclamatives-what-how-degree-factivity-mirativity/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T14:16:33Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/english-exclamatives-what-how-degree-factivity-mirativity/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/english-exclamatives-what-how-degree-factivity-mirativity/"
-   ],
+   "errors": [],
    "fingerprint": "2df405697b6336ea",
    "published_at": "2026-12-26T23:44:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "What a construction: degree, factivity and mirative stance in English exclamatives"
   },
   "english-exposure-immersion-science-fairs-assessment-and-feedback-12000594": {
@@ -154330,15 +154312,12 @@
   },
   "hazard-pointer-epoch-reclamation-retired-list-scan-cost-thread-count": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/hazard-pointer-epoch-reclamation-retired-list-scan-cost-thread-count/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T14:16:33Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/hazard-pointer-epoch-reclamation-retired-list-scan-cost-thread-count/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/hazard-pointer-epoch-reclamation-retired-list-scan-cost-thread-count/"
-   ],
+   "errors": [],
    "fingerprint": "bbcb563611e37373",
    "published_at": "2026-12-26T23:53:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bounded scans against unbounded retention: hazard pointers and epoch reclamation as thread count grows"
   },
   "hazard-symbol-bottle-new-employee-ninety-safe-actions-claim-game": {
@@ -172607,15 +172586,12 @@
   },
   "iso-4217-currency-codes-alpha-numeric-x-funds-census": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/iso-4217-currency-codes-alpha-numeric-x-funds-census/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T14:16:33Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/iso-4217-currency-codes-alpha-numeric-x-funds-census/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/iso-4217-currency-codes-alpha-numeric-x-funds-census/"
-   ],
+   "errors": [],
    "fingerprint": "ebf6cbf721cc5ca6",
    "published_at": "2026-12-26T23:49:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "ISO 4217 Currency Codes: Alphabetic, Numeric, X-Codes and Fund Units as Monetary Infrastructure"
   },
   "iso-container-standardisation-intermodal-freight-1956-1972": {
@@ -185786,15 +185762,12 @@
   },
   "left-handedness-school-correction-tool-design-recognition-sociology": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/left-handedness-school-correction-tool-design-recognition-sociology/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T14:16:33Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/left-handedness-school-correction-tool-design-recognition-sociology/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/left-handedness-school-correction-tool-design-recognition-sociology/"
-   ],
+   "errors": [],
    "fingerprint": "d8b001ffd7c22d0a",
    "published_at": "2026-12-26T23:50:06Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Left-Handedness, School Correction and the Design of Ordinary Difference"
   },
   "left-right-asymmetry-nodal-cilia-flow": {
@@ -205003,15 +204976,12 @@
   },
   "mersenne-primes-lucas-lehmer-test-census-exponents-below-600": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/mersenne-primes-lucas-lehmer-test-census-exponents-below-600/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T14:16:33Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/mersenne-primes-lucas-lehmer-test-census-exponents-below-600/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/mersenne-primes-lucas-lehmer-test-census-exponents-below-600/"
-   ],
+   "errors": [],
    "fingerprint": "c090d719ba251993",
    "published_at": "2026-12-26T23:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Mersenne primes and the Lucas-Lehmer test: a census of prime exponents below 600"
   },
   "mertens-function-sign-census-ten-million-mobius-summatory": {
@@ -205533,15 +205503,12 @@
   },
   "metaphor-cognitive-value-paraphrase-insight-philosophy": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/metaphor-cognitive-value-paraphrase-insight-philosophy/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T14:16:33Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/metaphor-cognitive-value-paraphrase-insight-philosophy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/metaphor-cognitive-value-paraphrase-insight-philosophy/"
-   ],
+   "errors": [],
    "fingerprint": "ee5d2f06cfd9bbd9",
    "published_at": "2026-12-26T23:49:51Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Metaphor and cognitive value: paraphrase, insight and the work of seeing-as"
   },
   "metaphor-detection-portuguese-financial-news": {
@@ -217006,15 +216973,12 @@
   },
   "national-anthems-wordless-verses-official-adoption-census": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/national-anthems-wordless-verses-official-adoption-census/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T14:16:33Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/national-anthems-wordless-verses-official-adoption-census/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/national-anthems-wordless-verses-official-adoption-census/"
-   ],
+   "errors": [],
    "fingerprint": "f46fcf39afe53511",
    "published_at": "2026-12-26T23:49:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "National Anthems Without Words: Adoption, Verses, Languages and the Politics of a Minute of Music"
   },
   "national-archives-history-general-knowledge": {
@@ -234334,15 +234298,12 @@
   },
   "parasitic-gap-licensing-adjunct-island-english-extraction": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/parasitic-gap-licensing-adjunct-island-english-extraction/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T14:16:33Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/parasitic-gap-licensing-adjunct-island-english-extraction/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/parasitic-gap-licensing-adjunct-island-english-extraction/"
-   ],
+   "errors": [],
    "fingerprint": "176af742ababe6ad",
    "published_at": "2026-12-26T23:44:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Parasitic gaps in English: adjunct islands, real gaps and the limits of shared extraction"
   },
   "parasitic-plant-haustorium-host-xylem-tapping": {
@@ -238056,15 +238017,12 @@
   },
   "pencil-hardness-grades-9h-to-9b-graphite-clay-mark-darkness-census": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/pencil-hardness-grades-9h-to-9b-graphite-clay-mark-darkness-census/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T14:16:33Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/pencil-hardness-grades-9h-to-9b-graphite-clay-mark-darkness-census/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/pencil-hardness-grades-9h-to-9b-graphite-clay-mark-darkness-census/"
-   ],
+   "errors": [],
    "fingerprint": "e90e52210ca50a0c",
    "published_at": "2026-12-26T23:53:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "From 9H to 9B: pencil hardness grades, graphite and clay, mark darkness and wear"
   },
   "pendleton-act-1883-merit-civil-service-united-states": {
@@ -262292,15 +262250,12 @@
   },
   "rate-monotonic-earliest-deadline-first-utilisation-task-count-schedulability": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/rate-monotonic-earliest-deadline-first-utilisation-task-count-schedulability/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T14:16:33Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/rate-monotonic-earliest-deadline-first-utilisation-task-count-schedulability/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/rate-monotonic-earliest-deadline-first-utilisation-task-count-schedulability/"
-   ],
+   "errors": [],
    "fingerprint": "5039c89d1ec04add",
    "published_at": "2026-12-26T23:53:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The cliff after the plateau: rate-monotonic acceptance against earliest-deadline-first as task count and utilisation grow"
   },
   "rate-of-temporal-passage-one-second-per-second": {
@@ -269766,15 +269721,12 @@
   },
   "retirement-transition-role-exit-bridge-work-household-sociology": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/retirement-transition-role-exit-bridge-work-household-sociology/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T14:16:33Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/retirement-transition-role-exit-bridge-work-household-sociology/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/retirement-transition-role-exit-bridge-work-household-sociology/"
-   ],
+   "errors": [],
    "fingerprint": "aa8663032d377b7a",
    "published_at": "2026-12-26T23:50:06Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Retirement as Governed Role Exit: Timing, Continuity and the Household"
   },
   "retiring-from-a-craft-your-hands-can-no-longer-perform": {
@@ -274225,15 +274177,12 @@
   },
   "ropewalk-lay-length-twist-angle-fibre-take-up-strength-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/ropewalk-lay-length-twist-angle-fibre-take-up-strength-game-design/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T14:16:33Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/ropewalk-lay-length-twist-angle-fibre-take-up-strength-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/ropewalk-lay-length-twist-angle-fibre-take-up-strength-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "5d1d0d20e8897c00",
    "published_at": "2026-12-26T23:53:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Twist Against Length: Pricing Lay, Take-Up, and Cohesion in Ropewalk Game Design"
   },
   "roquentin-staring-at-a-chestnut-root-in-nausea-by-jean-paul-sartre": {
@@ -279111,15 +279060,12 @@
   },
   "sandpaper-grit-grades-fepa-p-cami-particle-size-conversion-census": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/sandpaper-grit-grades-fepa-p-cami-particle-size-conversion-census/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T14:16:33Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/sandpaper-grit-grades-fepa-p-cami-particle-size-conversion-census/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/sandpaper-grit-grades-fepa-p-cami-particle-size-conversion-census/"
-   ],
+   "errors": [],
    "fingerprint": "7950d2ca67435623",
    "published_at": "2026-12-26T23:53:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Grit is not a unit: sandpaper FEPA P and CAMI grades, particle size and scratch progression"
   },
   "sandpile-chips-toppling-on-a-square-grid-until-every-pile-is-stable": {
@@ -288916,15 +288862,12 @@
   },
   "sextant-noon-sight-dip-refraction-index-error-latitude-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/sextant-noon-sight-dip-refraction-index-error-latitude-game-design/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T14:16:33Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/sextant-noon-sight-dip-refraction-index-error-latitude-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/sextant-noon-sight-dip-refraction-index-error-latitude-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "04b165c703c80528",
    "published_at": "2026-12-26T23:53:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bringing the Sun Down: Pricing Dip, Refraction, and Index Error in Sextant Noon-Sight Game Design"
   },
   "sextou-friday-arrival-verb-brazilian-portuguese": {
@@ -296903,15 +296846,12 @@
   },
   "social-partner-dance-class-rotation-consent-touch-belonging-sociology": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/social-partner-dance-class-rotation-consent-touch-belonging-sociology/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T14:16:33Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/social-partner-dance-class-rotation-consent-touch-belonging-sociology/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/social-partner-dance-class-rotation-consent-touch-belonging-sociology/"
-   ],
+   "errors": [],
    "fingerprint": "b00b60f02679f5a7",
    "published_at": "2026-12-26T23:53:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Social Partner Dance Classes: Rotation, Consent, Touch and Belonging"
   },
   "social-prescribing-link-worker-threshold-trust-belonging-sociology": {
@@ -326120,15 +326060,12 @@
   },
   "translation-untranslatability-fidelity-foreignness-philosophy": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/translation-untranslatability-fidelity-foreignness-philosophy/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T14:16:33Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/translation-untranslatability-fidelity-foreignness-philosophy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/translation-untranslatability-fidelity-foreignness-philosophy/"
-   ],
+   "errors": [],
    "fingerprint": "88bee39909f7002e",
    "published_at": "2026-12-26T23:49:51Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Translation and untranslatability: fidelity, foreignness and carrying meaning across"
   },
   "translator-footnote-argues-poem-serve": {
@@ -329783,15 +329720,12 @@
   },
   "tycho-brahe-uraniborg-precision-astronomy-kepler-inheritance-1576-1601": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/tycho-brahe-uraniborg-precision-astronomy-kepler-inheritance-1576-1601/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T14:16:33Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/tycho-brahe-uraniborg-precision-astronomy-kepler-inheritance-1576-1601/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/tycho-brahe-uraniborg-precision-astronomy-kepler-inheritance-1576-1601/"
-   ],
+   "errors": [],
    "fingerprint": "e331d27fdcc76b06",
    "published_at": "2026-12-26T23:50:19Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Precision on an Island: Tycho Brahe, Uraniborg and the Data Kepler Inherited, 1576-1601"
   },
   "tycoon-bankruptcy-debt-restructuring-comeback-recovery-design": {
@@ -332244,15 +332178,12 @@
   },
   "upwind-sailing-tacking-angle-velocity-made-good-wind-shift-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/upwind-sailing-tacking-angle-velocity-made-good-wind-shift-game-design/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T14:16:33Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/upwind-sailing-tacking-angle-velocity-made-good-wind-shift-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/upwind-sailing-tacking-angle-velocity-made-good-wind-shift-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "0923105e5fc394c8",
    "published_at": "2026-12-26T23:48:06Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Zigzag Is the Game: Tacking Angle, Velocity Made Good, and Wind Shifts in Sailing Design"
   },
   "ur-iii-cuneiform-ration-tablets-and-brewery-workers-in-sumerian-cities": {
@@ -338443,15 +338374,12 @@
   },
   "volunteer-litter-picking-group-route-visible-care-commons-sociology": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/volunteer-litter-picking-group-route-visible-care-commons-sociology/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T14:16:33Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/volunteer-litter-picking-group-route-visible-care-commons-sociology/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/volunteer-litter-picking-group-route-visible-care-commons-sociology/"
-   ],
+   "errors": [],
    "fingerprint": "fd4e3b92cdcafb7b",
    "published_at": "2026-12-26T23:53:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Volunteer Litter Picking, Visible Care and the Governance of Shared Places"
   },
   "volunteer-marshal-english-directions-wheelchair-racers-start-pens": {
@@ -346877,15 +346805,12 @@
   },
   "workplace-lottery-syndicate-list-organiser-regret-insurance-sociology": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/workplace-lottery-syndicate-list-organiser-regret-insurance-sociology/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T14:16:33Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/workplace-lottery-syndicate-list-organiser-regret-insurance-sociology/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/workplace-lottery-syndicate-list-organiser-regret-insurance-sociology/"
-   ],
+   "errors": [],
    "fingerprint": "7db6679e24b26747",
    "published_at": "2026-12-26T23:50:06Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Workplace Lottery Syndicates, the List and Insurance against Exclusion"
   },
   "workplace-microwave-queue-lunch-peak-cleaning-norm-sociology": {
