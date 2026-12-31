@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 27240,
+  "catalog_total": 27243,
   "checked_total": 27257,
-  "failed": 26096,
-  "passed": 1161,
+  "failed": 26071,
+  "passed": 1186,
   "remaining_never_checked": 0,
-  "updated_at": "2026-12-31T11:23:12Z"
+  "updated_at": "2026-12-31T11:26:27Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -16169,15 +16169,12 @@
   },
   "amundsen-framheim-dogs-depots-south-pole-1911": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/amundsen-framheim-dogs-depots-south-pole-1911/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T11:26:27Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/amundsen-framheim-dogs-depots-south-pole-1911/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/amundsen-framheim-dogs-depots-south-pole-1911/"
-   ],
+   "errors": [],
    "fingerprint": "673e8892484d61d5",
    "published_at": "2026-12-27T01:06:48Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Dogs, Depots and Discipline: How Amundsen Reached the South Pole in 1911"
   },
   "amv-anime-music-video-editing-criticism": {
@@ -16585,15 +16582,12 @@
   },
   "anabranching-river-channel-division-stream-power-shear-stress-geography": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/anabranching-river-channel-division-stream-power-shear-stress-geography/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T11:26:27Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/anabranching-river-channel-division-stream-power-shear-stress-geography/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/anabranching-river-channel-division-stream-power-shear-stress-geography/"
-   ],
+   "errors": [],
    "fingerprint": "fa8b1cd2e2abf524",
    "published_at": "2026-12-27T01:15:59Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Why rivers divide: anabranching channels, stream power and shear stress"
   },
   "anacoluthon-in-live-interviews-and-the-abandoned-sentence-start": {
@@ -17518,15 +17512,12 @@
   },
   "andreev-reflection-barrier-strength-subgap-conductance-doubling-crossover": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/andreev-reflection-barrier-strength-subgap-conductance-doubling-crossover/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T11:26:27Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/andreev-reflection-barrier-strength-subgap-conductance-doubling-crossover/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/andreev-reflection-barrier-strength-subgap-conductance-doubling-crossover/"
-   ],
+   "errors": [],
    "fingerprint": "9b8426b9cdd5b8fe",
    "published_at": "2026-12-27T01:15:46Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Andreev reflection and barrier strength: subgap conductance doubling, crossover and gap-edge recovery"
   },
   "andreev-reflection-spectra-at-superconductor-semiconductor-nanowire-interfaces": {
@@ -21085,15 +21076,12 @@
   },
   "apostichopus-japonicus-mutable-collagenous-tissue-tensilin-evisceration-regeneration": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/apostichopus-japonicus-mutable-collagenous-tissue-tensilin-evisceration-regeneration/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T11:26:27Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/apostichopus-japonicus-mutable-collagenous-tissue-tensilin-evisceration-regeneration/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/apostichopus-japonicus-mutable-collagenous-tissue-tensilin-evisceration-regeneration/"
-   ],
+   "errors": [],
    "fingerprint": "a393adac724875a8",
    "published_at": "2026-12-27T01:13:28Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Mutable Collagenous Tissue, Tensilin and Evisceration Regeneration Make Sea Cucumbers Living Smart Materials"
   },
   "apostila-difficulty-progression": {
@@ -42419,15 +42407,12 @@
   },
   "bloch-oscillations-superlattice-frequency-amplitude-wannier-stark-localization": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/bloch-oscillations-superlattice-frequency-amplitude-wannier-stark-localization/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T11:26:27Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/bloch-oscillations-superlattice-frequency-amplitude-wannier-stark-localization/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/bloch-oscillations-superlattice-frequency-amplitude-wannier-stark-localization/"
-   ],
+   "errors": [],
    "fingerprint": "ee6a1c6c512a7258",
    "published_at": "2026-12-27T01:15:46Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bloch oscillations in a semiconductor superlattice: frequency, amplitude and Wannier-Stark localization"
   },
   "bloch-principle-hope-anticipatory-consciousness-not-yet": {
@@ -62618,15 +62603,12 @@
   },
   "chamaeleo-calyptratus-ballistic-tongue-guanine-photonic-crystal-colour-change": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/chamaeleo-calyptratus-ballistic-tongue-guanine-photonic-crystal-colour-change/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T11:26:27Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/chamaeleo-calyptratus-ballistic-tongue-guanine-photonic-crystal-colour-change/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/chamaeleo-calyptratus-ballistic-tongue-guanine-photonic-crystal-colour-change/"
-   ],
+   "errors": [],
    "fingerprint": "78d79156dd3b6020",
    "published_at": "2026-12-27T01:13:28Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Ballistic Tongue Projection and Guanine Photonic Crystals Integrate Feeding and Colour Change in Chameleons"
   },
   "chamar-a-atencao-and-the-red-scarf-brightening-a-grey-platform-crowd": {
@@ -67694,15 +67676,12 @@
   },
   "christmas-without-presents-household-ledger-little-women-alcott": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/christmas-without-presents-household-ledger-little-women-alcott/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T11:26:27Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/christmas-without-presents-household-ledger-little-women-alcott/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/christmas-without-presents-household-ledger-little-women-alcott/"
-   ],
+   "errors": [],
    "fingerprint": "f35a94ad2c40402b",
    "published_at": "2026-12-27T01:15:12Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Christmas without presents: the household ledger and the price of goodness in Little Women"
   },
   "chromated-copper-arsenate-leaching-from-treated-timber-in-playgrounds": {
@@ -93761,15 +93740,12 @@
   },
   "decibel-scale-logarithmic-census-doubling-distance-source-addition": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/decibel-scale-logarithmic-census-doubling-distance-source-addition/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T11:26:27Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/decibel-scale-logarithmic-census-doubling-distance-source-addition/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/decibel-scale-logarithmic-census-doubling-distance-source-addition/"
-   ],
+   "errors": [],
    "fingerprint": "71bf496951f74480",
    "published_at": "2026-12-27T01:15:23Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The decibel scale as a logarithmic census: doubling, distance and adding sound sources"
   },
   "decidido-as-a-settled-outcome-in-resultative-passive-clauses": {
@@ -95248,15 +95224,12 @@
   },
   "delta-zigzag-varint-frame-of-reference-integer-sequence-encoding-census": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/delta-zigzag-varint-frame-of-reference-integer-sequence-encoding-census/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T11:26:27Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/delta-zigzag-varint-frame-of-reference-integer-sequence-encoding-census/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/delta-zigzag-varint-frame-of-reference-integer-sequence-encoding-census/"
-   ],
+   "errors": [],
    "fingerprint": "993b0489bfcb7c3c",
    "published_at": "2026-12-27T01:14:54Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Delta zigzag varint versus frame-of-reference encoding of integer sequences"
   },
   "deltora-forests-silence-gem-quest-rodda": {
@@ -96553,15 +96526,12 @@
   },
   "descartes-cogito-self-verifying-performance-doubt-audit-philosophy": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/descartes-cogito-self-verifying-performance-doubt-audit-philosophy/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T11:26:27Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/descartes-cogito-self-verifying-performance-doubt-audit-philosophy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/descartes-cogito-self-verifying-performance-doubt-audit-philosophy/"
-   ],
+   "errors": [],
    "fingerprint": "4990b677707d06e2",
    "published_at": "2026-12-27T01:15:07Z",
-   "status": "fail",
+   "status": "pass",
    "title": "What the cogito proves: self-verifying performance under systematic doubt"
   },
   "descartes-doubt-cogito-mind-and-body": {
@@ -113418,15 +113388,12 @@
   },
   "english-contrastive-reduplication-salad-salad-prototype-focus": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/english-contrastive-reduplication-salad-salad-prototype-focus/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T11:26:27Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/english-contrastive-reduplication-salad-salad-prototype-focus/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/english-contrastive-reduplication-salad-salad-prototype-focus/"
-   ],
+   "errors": [],
    "fingerprint": "f5a2c019adf3e854",
    "published_at": "2026-12-27T01:14:51Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Salad-salad and coffee-coffee: contrastive reduplication, prototype meaning and focus in English"
   },
   "english-conversational-implicature-advertising-claims-consumer-inference": {
@@ -114082,15 +114049,12 @@
   },
   "english-headlinese-article-omission-present-tense-headline-grammar": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/english-headlinese-article-omission-present-tense-headline-grammar/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T11:26:27Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/english-headlinese-article-omission-present-tense-headline-grammar/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/english-headlinese-article-omission-present-tense-headline-grammar/"
-   ],
+   "errors": [],
    "fingerprint": "cf674ae4c701edd9",
    "published_at": "2026-12-27T01:14:51Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Mayor resigns amid scandal: article omission, present tense and the grammar of English headlinese"
   },
   "english-heat-wave-news-tourist-quotes-thermometer-shade-queue-ledger": {
@@ -114430,15 +114394,12 @@
   },
   "english-middle-construction-fabric-washes-well-patient-subject-genericity": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/english-middle-construction-fabric-washes-well-patient-subject-genericity/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T11:26:27Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/english-middle-construction-fabric-washes-well-patient-subject-genericity/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/english-middle-construction-fabric-washes-well-patient-subject-genericity/"
-   ],
+   "errors": [],
    "fingerprint": "b2cdca61d0d481c0",
    "published_at": "2026-12-27T01:14:51Z",
-   "status": "fail",
+   "status": "pass",
    "title": "This fabric washes well: patient subjects, implicit agents and genericity in the English middle construction"
   },
   "english-minimal-pairs-ship-sheep-live-leave-brazilian-learners": {
@@ -120229,15 +120190,12 @@
   },
   "everest-1953-hillary-tenzing-hunt-oxygen-sherpa-logistics": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/everest-1953-hillary-tenzing-hunt-oxygen-sherpa-logistics/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T11:26:27Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/everest-1953-hillary-tenzing-hunt-oxygen-sherpa-logistics/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/everest-1953-hillary-tenzing-hunt-oxygen-sherpa-logistics/"
-   ],
+   "errors": [],
    "fingerprint": "309fa3631904f2f0",
    "published_at": "2026-12-27T01:15:02Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Oxygen, Logistics and Sherpa Skill: The First Ascent of Everest in 1953"
   },
   "everglades-sheet-flow-restoration": {
@@ -139810,15 +139768,12 @@
   },
   "gauss-kuzmin-partial-quotients-khintchine-levy-orbit-census": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/gauss-kuzmin-partial-quotients-khintchine-levy-orbit-census/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T11:26:27Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/gauss-kuzmin-partial-quotients-khintchine-levy-orbit-census/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/gauss-kuzmin-partial-quotients-khintchine-levy-orbit-census/"
-   ],
+   "errors": [],
    "fingerprint": "b65d65cfeef1d1ee",
    "published_at": "2026-12-27T01:15:11Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Gauss-Kuzmin law, Khinchin and Lévy constants: a Gauss map orbit census"
   },
   "gaussian-free-field-geometry-for-tidal-energy-site-selection-under-moderate-deviation": {
@@ -143479,15 +143434,12 @@
   },
   "glacial-kettle-buried-ice-burial-depth-infill-lake-geography": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/glacial-kettle-buried-ice-burial-depth-infill-lake-geography/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T11:26:27Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/glacial-kettle-buried-ice-burial-depth-infill-lake-geography/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/glacial-kettle-buried-ice-burial-depth-infill-lake-geography/"
-   ],
+   "errors": [],
    "fingerprint": "3fb018e010bc73b2",
    "published_at": "2026-12-27T01:15:59Z",
-   "status": "fail",
+   "status": "pass",
    "title": "From buried ice to kettle lake: burial depth, basin volume and infill time"
   },
   "glacial-lake-monitoring-peru-cordillera": {
@@ -150474,15 +150426,12 @@
   },
   "guessing-game-even-interval-midpoint-tie-break-cost-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/guessing-game-even-interval-midpoint-tie-break-cost-audit/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T11:26:27Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/guessing-game-even-interval-midpoint-tie-break-cost-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/guessing-game-even-interval-midpoint-tie-break-cost-audit/"
-   ],
+   "errors": [],
    "fingerprint": "99400ff8df964415",
    "published_at": "2026-12-27T01:20:41Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Fifty or Fifty-One: The Free Tie-Break That Decides Which Secrets Are Lucky in the Higher-or-Lower Guessing Game"
   },
   "guessing-number-higher-lower-hints-review": {
@@ -209820,15 +209769,12 @@
   },
   "mobile-library-van-village-stop-timetable-belonging-sociology": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/mobile-library-van-village-stop-timetable-belonging-sociology/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T11:26:27Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/mobile-library-van-village-stop-timetable-belonging-sociology/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/mobile-library-van-village-stop-timetable-belonging-sociology/"
-   ],
+   "errors": [],
    "fingerprint": "30312eb4ed7e34e1",
    "published_at": "2026-12-27T01:14:05Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The van that keeps the appointment: mobile library stops and village belonging"
   },
   "mobile-phone-networks-history-general-knowledge": {
@@ -210353,15 +210299,12 @@
   },
   "modern-chimney-sweep-home-visit-soot-certificate-trust-sociology": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/modern-chimney-sweep-home-visit-soot-certificate-trust-sociology/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T11:26:27Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/modern-chimney-sweep-home-visit-soot-certificate-trust-sociology/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/modern-chimney-sweep-home-visit-soot-certificate-trust-sociology/"
-   ],
+   "errors": [],
    "fingerprint": "ef67db5bb6162543",
    "published_at": "2026-12-27T01:14:05Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Soot, sheets and certificates: the modern chimney sweep as translator of domestic risk"
   },
   "modern-maize-teosinte-tiny-ear-domestication-review": {
@@ -232030,15 +231973,12 @@
   },
   "oxford-penicillin-florey-chain-heatley-production-1940-1945": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/oxford-penicillin-florey-chain-heatley-production-1940-1945/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T11:26:27Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/oxford-penicillin-florey-chain-heatley-production-1940-1945/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/oxford-penicillin-florey-chain-heatley-production-1940-1945/"
-   ],
+   "errors": [],
    "fingerprint": "7d6a3b85834f10c8",
    "published_at": "2026-12-27T01:15:02Z",
-   "status": "fail",
+   "status": "pass",
    "title": "From Mould Juice to Medicine: Oxford Penicillin and Wartime Production, 1940-1945"
   },
   "oxidation-chemistry-drinking-water-spatial-heterogeneity": {
@@ -260336,15 +260276,12 @@
   },
   "rabi-oscillations-detuning-pulse-area-error-transfer-fidelity-calibration": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/rabi-oscillations-detuning-pulse-area-error-transfer-fidelity-calibration/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T11:26:27Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/rabi-oscillations-detuning-pulse-area-error-transfer-fidelity-calibration/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/rabi-oscillations-detuning-pulse-area-error-transfer-fidelity-calibration/"
-   ],
+   "errors": [],
    "fingerprint": "d774fa38febf27b4",
    "published_at": "2026-12-27T01:15:46Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Rabi oscillations under detuning and pulse-area error: transfer probability and calibration tolerances"
   },
   "rabies-lyssavirus-neuroinvasion-salivary-transmission": {
@@ -274080,15 +274017,12 @@
   },
   "roman-numerals-length-symbol-census-one-to-3999-subtractive-saving": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/roman-numerals-length-symbol-census-one-to-3999-subtractive-saving/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T11:26:27Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/roman-numerals-length-symbol-census-one-to-3999-subtractive-saving/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/roman-numerals-length-symbol-census-one-to-3999-subtractive-saving/"
-   ],
+   "errors": [],
    "fingerprint": "1fb47ef2e225ae7a",
    "published_at": "2026-12-27T01:15:23Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Roman numerals from one to 3999: a census of length, symbols and subtractive saving"
   },
   "roman-roads-empire-mobility-milestones-stations": {
@@ -303464,15 +303398,12 @@
   },
   "sputnik-1-1957-korolev-r7-beep-shock-nasa-creation": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/sputnik-1-1957-korolev-r7-beep-shock-nasa-creation/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T11:26:27Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/sputnik-1-1957-korolev-r7-beep-shock-nasa-creation/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/sputnik-1-1957-korolev-r7-beep-shock-nasa-creation/"
-   ],
+   "errors": [],
    "fingerprint": "6c3238f8b7126294",
    "published_at": "2026-12-27T01:15:02Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Beep Heard Round the World: Sputnik 1 and the Shock of 1957"
   },
   "sputnik-1957-space-race-science-education-cold-war": {
@@ -333832,15 +333763,12 @@
   },
   "vacant-tower-occupation-collective-kitchen-water-load-egress-audit-geography": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/vacant-tower-occupation-collective-kitchen-water-load-egress-audit-geography/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T11:26:27Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/vacant-tower-occupation-collective-kitchen-water-load-egress-audit-geography/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/vacant-tower-occupation-collective-kitchen-water-load-egress-audit-geography/"
-   ],
+   "errors": [],
    "fingerprint": "0856a5b0dbb7485e",
    "published_at": "2026-12-27T01:07:03Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Kitchen on the Ground Floor: Water, Escape and Centrality in an Occupied Vacant Tower"
   },
   "vaccination-campaigns-mechanisms-general-knowledge": {
@@ -339132,15 +339060,12 @@
   },
   "vombatus-ursinus-cubic-faeces-intestinal-stiffness-burrow-mange-ecology": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/vombatus-ursinus-cubic-faeces-intestinal-stiffness-burrow-mange-ecology/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T11:26:27Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/vombatus-ursinus-cubic-faeces-intestinal-stiffness-burrow-mange-ecology/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/vombatus-ursinus-cubic-faeces-intestinal-stiffness-burrow-mange-ecology/"
-   ],
+   "errors": [],
    "fingerprint": "362b447a98460e5f",
    "published_at": "2026-12-27T01:13:28Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cubic Faeces, Burrow Sharing and Sarcoptic Mange Reveal the Gut and Landscape Ecology of the Bare-Nosed Wombat"
   },
   "vomeronasal-pheromone-detection-terrestrial-vertebrates": {
