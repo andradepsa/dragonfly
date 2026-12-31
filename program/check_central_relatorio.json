@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-31 06:04:14 -03",
+  "gerado_em": "2026-12-31 06:43:20 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 27212,
+    "catalogo_total": 27219,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,19 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 19303
+    "restantes": 19285
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 19303",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 19285",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "mato-grosso-paraguay-border-river-forts-1775-1870",
-      "title": "River Forts, Indigenous Diplomacy and the Mato Grosso-Paraguay Borderland, 1775-1870",
+      "slug": "japanese-shoen-estates-tax-exemption-medieval-land",
+      "title": "Estates beyond the Tax Register: Shoen, Tax Exemption and Layered Land Rights in Medieval Japan",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/mato-grosso-paraguay-border-river-forts-1775-1870/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/japanese-shoen-estates-tax-exemption-medieval-land/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -38,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "de-giorgi-nash-moser-iteration-and-holder-bounds-from-energy-estimates",
-      "title": "De Giorgi Nash Moser iteration and Holder bounds from energy estimates",
+      "slug": "kam-torus-persistence-under-small-hamiltonian-perturbations-and-resonance-zones",
+      "title": "KAM torus persistence under small Hamiltonian perturbations and resonance zones",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/de-giorgi-nash-moser-iteration-and-holder-bounds-from-energy-estimates/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/kam-torus-persistence-under-small-hamiltonian-perturbations-and-resonance-zones/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -53,145 +53,10 @@
       "erros": []
     },
     {
-      "slug": "reduced-relative-clauses-in-property-listings-describing-converted-barns-near-market-towns",
-      "title": "Reduced relative clauses in property listings describing converted barns near market towns",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/reduced-relative-clauses-in-property-listings-describing-converted-barns-near-market-towns/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "vanadium-redox-battery-membrane-crossover-and-capacity-imbalance-during-long-cycling",
-      "title": "Vanadium redox battery membrane crossover and capacity imbalance during long cycling",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/vanadium-redox-battery-membrane-crossover-and-capacity-imbalance-during-long-cycling/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "volunteers-checking-dates-inside-a-neighbourhood-food-fridge",
-      "title": "Volunteers checking dates inside a neighbourhood food fridge",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/volunteers-checking-dates-inside-a-neighbourhood-food-fridge/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "litter-training-a-kitten-in-a-quiet-corner",
-      "title": "Litter training a kitten in a quiet corner",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/litter-training-a-kitten-in-a-quiet-corner/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "roraima-guyana-border-rupununi-cattle-1904-1966",
-      "title": "Cattle, Indigenous Diplomacy and the Roraima-Guyana Borderland of the Rupununi Savannas, 1904-1966",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/roraima-guyana-border-rupununi-cattle-1904-1966/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "triple-frontier-iguazu-smuggling-river-trade-1900-1982",
-      "title": "Smuggling and River Trade at the Iguazu Triple Frontier of Brazil, Paraguay and Argentina, 1900-1982",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/triple-frontier-iguazu-smuggling-river-trade-1900-1982/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "coastal-fortresses-artillery-ports-brazil-1530-1822",
-      "title": "Coastal Fortresses, Artillery and Port Towns in Portuguese Brazil, 1530-1822",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/coastal-fortresses-artillery-ports-brazil-1530-1822/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "cerrado-soy-frontier-land-speculation-1970-2000",
-      "title": "The Cerrado Soy Frontier: Land Speculation, State Credit and Agronomic Science in Brazil, 1970-2000",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/cerrado-soy-frontier-land-speculation-1970-2000/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "dirichlet-boundary-layers-and-barrier-constructions-for-harmonic-extension",
-      "title": "Dirichlet boundary layers and barrier constructions for harmonic extension",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/dirichlet-boundary-layers-and-barrier-constructions-for-harmonic-extension/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "outra-vez-and-the-song-requested-again-at-a-family-party",
-      "title": "Outra vez and the song requested again at a family party",
+      "slug": "nem-um-nem-outro-and-the-two-doors-closed-in-a-single-refusal",
+      "title": "Nem um nem outro and the two doors closed in a single refusal",
       "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/outra-vez-and-the-song-requested-again-at-a-family-party/",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/nem-um-nem-outro-and-the-two-doors-closed-in-a-single-refusal/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -203,10 +68,10 @@
       "erros": []
     },
     {
-      "slug": "subject-auxiliary-inversion-in-quiz-show-questions-posed-under-studio-lights",
-      "title": "Subject auxiliary inversion in quiz show questions posed under studio lights",
+      "slug": "hypothetical-conditionals-in-insurance-adverts-promising-cover-after-burglary",
+      "title": "Hypothetical conditionals in insurance adverts promising cover after burglary",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/subject-auxiliary-inversion-in-quiz-show-questions-posed-under-studio-lights/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/hypothetical-conditionals-in-insurance-adverts-promising-cover-after-burglary/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -218,160 +83,10 @@
       "erros": []
     },
     {
-      "slug": "pampas-gaucho-estancia-cattle-borderlands-1777-1889",
-      "title": "Gauchos, Estancias and Cattle Borderlands in the Pampas of Brazil, Uruguay and Argentina, 1777-1889",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/pampas-gaucho-estancia-cattle-borderlands-1777-1889/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "sertao-drought-migration-retirantes-roads-1877-1932",
-      "title": "Drought Migration and Retirantes on the Roads of the Brazilian Sertao, 1877-1932",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/sertao-drought-migration-retirantes-roads-1877-1932/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "legal-amazon-boundary-state-planning-frontier-1953-1988",
-      "title": "The Legal Amazon Boundary and State Planning as a Frontier Licence in Brazil, 1953-1988",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/legal-amazon-boundary-state-planning-frontier-1953-1988/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "duhamel-integral-formulas-and-source-term-superposition-for-parabolic-equations",
-      "title": "Duhamel integral formulas and source term superposition for parabolic equations",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/duhamel-integral-formulas-and-source-term-superposition-for-parabolic-equations/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "obligatory-control-verbs-in-recipe-steps-telling-cooks-to-rest-dough",
-      "title": "Obligatory control verbs in recipe steps telling cooks to rest dough",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/obligatory-control-verbs-in-recipe-steps-telling-cooks-to-rest-dough/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "magdeburg-law-town-charters-eastern-europe-1188-1400",
-      "title": "Charters that Travelled: Magdeburg Law, Town Foundations and Urban Autonomy in Eastern Europe",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/magdeburg-law-town-charters-eastern-europe-1188-1400/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "novgorod-birch-bark-letters-veche-fur-trade",
-      "title": "Writing on Birch Bark: Novgorod, the Veche and Fur Trade in Medieval Rus",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/novgorod-birch-bark-letters-veche-fur-trade/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "sasanian-fire-temples-zoroastrian-priests-land",
-      "title": "Keeping the Fire: Sasanian Fire Temples, Zoroastrian Priests and Landed Endowment in Iran",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/sasanian-fire-temples-zoroastrian-priests-land/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "melnikov-integrals-and-homoclinic-tangency-detection-in-perturbed-pendulums",
-      "title": "Melnikov integrals and homoclinic tangency detection in perturbed pendulums",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/melnikov-integrals-and-homoclinic-tangency-detection-in-perturbed-pendulums/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "counterfactual-wishes-in-reunion-speeches-by-retired-trawler-crews",
-      "title": "Counterfactual wishes in reunion speeches by retired trawler crews",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/counterfactual-wishes-in-reunion-speeches-by-retired-trawler-crews/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "manganese-dissolution-from-spinel-cathodes-during-warm-storage-in-carbonate-electrolyte-cells",
-      "title": "Manganese dissolution from spinel cathodes during warm storage in carbonate electrolyte cells",
+      "slug": "oxygen-evolution-on-nickel-iron-oxyhydroxide-anodes-in-alkaline-water-electrolysis",
+      "title": "Oxygen evolution on nickel iron oxyhydroxide anodes in alkaline water electrolysis",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/manganese-dissolution-from-spinel-cathodes-during-warm-storage-in-carbonate-electrolyte-cells/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/oxygen-evolution-on-nickel-iron-oxyhydroxide-anodes-in-alkaline-water-electrolysis/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +98,295 @@
       "erros": []
     },
     {
-      "slug": "servicing-a-petrol-mower-blade-and-air-filter-in-spring",
-      "title": "Servicing a petrol mower blade and air sieve in spring",
+      "slug": "yenisei-ice-road-crossings-and-winter-fuel-depots-near-dudinka",
+      "title": "Yenisei ice road crossings and winter fuel depots near Dudinka",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/yenisei-ice-road-crossings-and-winter-fuel-depots-near-dudinka/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "smale-horseshoe-stretching-and-symbolic-dynamics-on-invariant-cantor-sets",
+      "title": "Smale horseshoe stretching and symbolic dynamics on invariant Cantor sets",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/smale-horseshoe-stretching-and-symbolic-dynamics-on-invariant-cantor-sets/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "parenthetical-asides-in-obituaries-honouring-local-schoolteachers",
+      "title": "Parenthetical asides in obituaries honouring local schoolteachers",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/parenthetical-asides-in-obituaries-honouring-local-schoolteachers/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "electrochemical-reduction-of-carbon-dioxide-to-formate-on-tin-oxide-electrodes",
+      "title": "Electrochemical reduction of carbon dioxide to formate on tin oxide electrodes",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/electrochemical-reduction-of-carbon-dioxide-to-formate-on-tin-oxide-electrodes/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "interjections-in-comic-strip-dialogue-balloons-during-a-pie-throwing-contest",
+      "title": "Interjections in comic strip dialogue balloons during a pie throwing contest",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/interjections-in-comic-strip-dialogue-balloons-during-a-pie-throwing-contest/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "photocatalytic-hydrogen-evolution-over-platinum-loaded-titanium-dioxide-in-methanol-water",
+      "title": "Photocatalytic hydrogen evolution over platinum loaded titanium dioxide in methanol water mixtures",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/photocatalytic-hydrogen-evolution-over-platinum-loaded-titanium-dioxide-in-methanol-water/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "bayesian-optimisation-of-kiln-firing-schedules-from-sparse-temperature-probes",
+      "title": "Bayesian optimisation of kiln burning schedules from sparse temperature probes",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/bayesian-optimisation-of-kiln-firing-schedules-from-sparse-temperature-probes/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "center-manifold-reduction-and-slaving-of-stable-modes-in-nonlinear-systems",
+      "title": "Center manifold reduction and slaving of stable modes in nonlinear systems",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/center-manifold-reduction-and-slaving-of-stable-modes-in-nonlinear-systems/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "voz-passiva-sintetica-and-the-houses-sold-without-a-seller",
+      "title": "Voz passiva sintetica and the houses sold without a seller",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/voz-passiva-sintetica-and-the-houses-sold-without-a-seller/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "a-ponto-de-and-the-riverbank-about-to-give-way-under-floodwater",
+      "title": "A ponto de and the riverbank about to give way under floodwater",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/a-ponto-de-and-the-riverbank-about-to-give-way-under-floodwater/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "vocative-names-in-bus-driver-announcements-calming-a-crowded-night-route",
+      "title": "Vocative names in bus driver announcements calming a crowded night route",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/vocative-names-in-bus-driver-announcements-calming-a-crowded-night-route/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "asymmetric-hydrogenation-of-dehydroamino-esters-with-rhodium-diphosphine-complexes",
+      "title": "Asymmetric hydrogenation of dehydroamino esters with rhodium diphosphine complexes",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/asymmetric-hydrogenation-of-dehydroamino-esters-with-rhodium-diphosphine-complexes/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "chicago-board-of-trade-grain-futures-standardised-grades-1848-1914",
+      "title": "Chicago Board of Trade: Grain Futures and Standardised Grades, 1848-1914",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/chicago-board-of-trade-grain-futures-standardised-grades-1848-1914/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "buskers-sharing-loudspeaker-pitches-beside-a-shopping-arcade",
+      "title": "Buskers sharing loudspeaker pitches beside a shopping arcade",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/buskers-sharing-loudspeaker-pitches-beside-a-shopping-arcade/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "splitting-seasoned-logs-with-a-maul-on-a-chopping-block",
+      "title": "Splitting seasoned logs with a maul on a chopping block",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/servicing-a-petrol-mower-blade-and-air-filter-in-spring/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/splitting-seasoned-logs-with-a-maul-on-a-chopping-block/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "hopf-bifurcation-normal-forms-and-limit-cycle-amplitude-scaling-near-onset",
+      "title": "Hopf bifurcation normal forms and limit cycle amplitude scaling near onset",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/hopf-bifurcation-normal-forms-and-limit-cycle-amplitude-scaling-near-onset/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "deictic-expressions-in-guided-tours-through-a-reconstructed-roman-villa",
+      "title": "Deictic expressions in guided tours through a reconstructed Roman villa",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/deictic-expressions-in-guided-tours-through-a-reconstructed-roman-villa/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "ring-closing-metathesis-of-diene-esters-with-ruthenium-carbene-catalysts-in-dichloromethane",
+      "title": "Ring closing metathesis of diene esters with ruthenium carbene catalysts in dichloromethane",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/ring-closing-metathesis-of-diene-esters-with-ruthenium-carbene-catalysts-in-dichloromethane/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "zollverein-customs-union-german-tariffs-market-integration-1834-1871",
+      "title": "Zollverein Customs Union: German Tariffs and Market Integration, 1834-1871",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/zollverein-customs-union-german-tariffs-market-integration-1834-1871/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "oseledets-splitting-theorem-and-measurable-invariant-subspaces-along-trajectories",
+      "title": "Oseledets splitting theorem and measurable invariant subspaces along trajectories",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/oseledets-splitting-theorem-and-measurable-invariant-subspaces-along-trajectories/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

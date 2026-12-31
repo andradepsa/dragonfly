@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 27212,
+  "catalog_total": 27219,
   "checked_total": 24472,
-  "failed": 16551,
-  "passed": 7921,
-  "remaining_never_checked": 2740,
-  "updated_at": "2026-12-31T09:04:14Z"
+  "failed": 16526,
+  "passed": 7946,
+  "remaining_never_checked": 2747,
+  "updated_at": "2026-12-31T09:43:20Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -2609,15 +2609,12 @@
   },
   "a-ponto-de-and-the-riverbank-about-to-give-way-under-floodwater": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/a-ponto-de-and-the-riverbank-about-to-give-way-under-floodwater/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T09:43:20Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/a-ponto-de-and-the-riverbank-about-to-give-way-under-floodwater/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/a-ponto-de-and-the-riverbank-about-to-give-way-under-floodwater/"
-   ],
+   "errors": [],
    "fingerprint": "7de8f368320ee14d",
    "published_at": "2026-12-23T12:18:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A ponto de and the riverbank about to give way under floodwater"
   },
   "a-poor-living-donor-sells-a-kidney-to-a-rich-family-from-abroad": {
@@ -23155,15 +23152,12 @@
   },
   "asymmetric-hydrogenation-of-dehydroamino-esters-with-rhodium-diphosphine-complexes": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/asymmetric-hydrogenation-of-dehydroamino-esters-with-rhodium-diphosphine-complexes/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T09:43:20Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/asymmetric-hydrogenation-of-dehydroamino-esters-with-rhodium-diphosphine-complexes/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/asymmetric-hydrogenation-of-dehydroamino-esters-with-rhodium-diphosphine-complexes/"
-   ],
+   "errors": [],
    "fingerprint": "4f339015ddcca651",
    "published_at": "2026-12-23T12:18:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Asymmetric hydrogenation of dehydroamino esters with rhodium diphosphine complexes"
   },
   "asymptotic-freedom-strong-coupling": {
@@ -30894,15 +30888,12 @@
   },
   "bayesian-optimisation-of-kiln-firing-schedules-from-sparse-temperature-probes": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/bayesian-optimisation-of-kiln-firing-schedules-from-sparse-temperature-probes/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T09:43:20Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/bayesian-optimisation-of-kiln-firing-schedules-from-sparse-temperature-probes/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/bayesian-optimisation-of-kiln-firing-schedules-from-sparse-temperature-probes/"
-   ],
+   "errors": [],
    "fingerprint": "eb58b5b15b8fb88c",
    "published_at": "2026-12-23T12:19:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bayesian optimisation of kiln burning schedules from sparse temperature probes"
   },
   "bayesian-spam-scoring-for-a-neighbourhood-association-mailing-list": {
@@ -45342,15 +45333,12 @@
   },
   "buskers-sharing-loudspeaker-pitches-beside-a-shopping-arcade": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/buskers-sharing-loudspeaker-pitches-beside-a-shopping-arcade/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T09:43:20Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/buskers-sharing-loudspeaker-pitches-beside-a-shopping-arcade/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/buskers-sharing-loudspeaker-pitches-beside-a-shopping-arcade/"
-   ],
+   "errors": [],
    "fingerprint": "d33d09fb134154ad",
    "published_at": "2026-12-23T12:18:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Buskers sharing loudspeaker pitches beside a shopping arcade"
   },
   "busking-licences-and-who-may-fill-a-pedestrian-precinct": {
@@ -53959,15 +53947,12 @@
   },
   "center-manifold-reduction-and-slaving-of-stable-modes-in-nonlinear-systems": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/center-manifold-reduction-and-slaving-of-stable-modes-in-nonlinear-systems/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T09:43:20Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/center-manifold-reduction-and-slaving-of-stable-modes-in-nonlinear-systems/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/center-manifold-reduction-and-slaving-of-stable-modes-in-nonlinear-systems/"
-   ],
+   "errors": [],
    "fingerprint": "517268d5f6947ff3",
    "published_at": "2026-12-23T12:18:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Center manifold reduction and slaving of stable modes in nonlinear systems"
   },
   "center-pivot-corner-arm-reach-dry-wedge-land-use-geography": {
@@ -57558,15 +57543,12 @@
   },
   "chicago-board-of-trade-grain-futures-standardised-grades-1848-1914": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/chicago-board-of-trade-grain-futures-standardised-grades-1848-1914/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T09:43:20Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/chicago-board-of-trade-grain-futures-standardised-grades-1848-1914/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/chicago-board-of-trade-grain-futures-standardised-grades-1848-1914/"
-   ],
+   "errors": [],
    "fingerprint": "cd65056fb8f49f2d",
    "published_at": "2026-12-23T12:18:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Chicago Board of Trade: Grain Futures and Standardised Grades, 1848-1914"
   },
   "chicago-convention-icao-civil-aviation-order-1944-1947": {
@@ -82683,15 +82665,12 @@
   },
   "deictic-expressions-in-guided-tours-through-a-reconstructed-roman-villa": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/deictic-expressions-in-guided-tours-through-a-reconstructed-roman-villa/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T09:43:20Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/deictic-expressions-in-guided-tours-through-a-reconstructed-roman-villa/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/deictic-expressions-in-guided-tours-through-a-reconstructed-roman-villa/"
-   ],
+   "errors": [],
    "fingerprint": "d4f777199b8eba07",
    "published_at": "2026-12-23T12:17:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Deictic expressions in guided tours through a reconstructed Roman villa"
   },
   "deinococcus-genome-reassembly-after-radiation-shattering-dna-strands": {
@@ -95885,15 +95864,12 @@
   },
   "electrochemical-reduction-of-carbon-dioxide-to-formate-on-tin-oxide-electrodes": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/electrochemical-reduction-of-carbon-dioxide-to-formate-on-tin-oxide-electrodes/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T09:43:20Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/electrochemical-reduction-of-carbon-dioxide-to-formate-on-tin-oxide-electrodes/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/electrochemical-reduction-of-carbon-dioxide-to-formate-on-tin-oxide-electrodes/"
-   ],
+   "errors": [],
    "fingerprint": "8bff60a129a54205",
    "published_at": "2026-12-23T12:20:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Electrochemical reduction of carbon dioxide to formate on tin oxide electrodes"
   },
   "electrocoagulation-removing-turbidity-from-clay-laden-river-water-intakes": {
@@ -137568,15 +137544,12 @@
   },
   "hopf-bifurcation-normal-forms-and-limit-cycle-amplitude-scaling-near-onset": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/hopf-bifurcation-normal-forms-and-limit-cycle-amplitude-scaling-near-onset/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T09:43:20Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/hopf-bifurcation-normal-forms-and-limit-cycle-amplitude-scaling-near-onset/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/hopf-bifurcation-normal-forms-and-limit-cycle-amplitude-scaling-near-onset/"
-   ],
+   "errors": [],
    "fingerprint": "8436e84e1cc17c5f",
    "published_at": "2026-12-23T12:17:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Hopf bifurcation normal forms and limit cycle amplitude scaling near onset"
   },
   "hopf-rinow-theorem-and-geodesic-completeness-in-riemannian-geometry": {
@@ -141113,15 +141086,12 @@
   },
   "hypothetical-conditionals-in-insurance-adverts-promising-cover-after-burglary": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/hypothetical-conditionals-in-insurance-adverts-promising-cover-after-burglary/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T09:43:20Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/hypothetical-conditionals-in-insurance-adverts-promising-cover-after-burglary/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/hypothetical-conditionals-in-insurance-adverts-promising-cover-after-burglary/"
-   ],
+   "errors": [],
    "fingerprint": "b52af839d0d4a8e1",
    "published_at": "2026-12-23T12:21:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Hypothetical conditionals in insurance adverts promising cover after burglary"
   },
   "hypoxia-tolerance-fish-gill-remodelling-plasticity": {
@@ -145453,15 +145423,12 @@
   },
   "interjections-in-comic-strip-dialogue-balloons-during-a-pie-throwing-contest": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/interjections-in-comic-strip-dialogue-balloons-during-a-pie-throwing-contest/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T09:43:20Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/interjections-in-comic-strip-dialogue-balloons-during-a-pie-throwing-contest/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/interjections-in-comic-strip-dialogue-balloons-during-a-pie-throwing-contest/"
-   ],
+   "errors": [],
    "fingerprint": "003955549c6f91e4",
    "published_at": "2026-12-23T12:19:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Interjections in comic strip dialogue balloons during a pie throwing contest"
   },
   "interlagos-mil-milhas-motor-racing-brazil-1940-1970": {
@@ -148508,15 +148475,12 @@
   },
   "japanese-shoen-estates-tax-exemption-medieval-land": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/japanese-shoen-estates-tax-exemption-medieval-land/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T09:43:20Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/japanese-shoen-estates-tax-exemption-medieval-land/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/japanese-shoen-estates-tax-exemption-medieval-land/"
-   ],
+   "errors": [],
    "fingerprint": "b3aba82b4a85e809",
    "published_at": "2026-12-23T12:21:58Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Estates beyond the Tax Register: Shoen, Tax Exemption and Layered Land Rights in Medieval Japan"
   },
   "japanese-tea-house-registers-and-merchant-credit-in-edo-pleasure-quarters": {
@@ -150285,15 +150249,12 @@
   },
   "kam-torus-persistence-under-small-hamiltonian-perturbations-and-resonance-zones": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/kam-torus-persistence-under-small-hamiltonian-perturbations-and-resonance-zones/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T09:43:20Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/kam-torus-persistence-under-small-hamiltonian-perturbations-and-resonance-zones/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/kam-torus-persistence-under-small-hamiltonian-perturbations-and-resonance-zones/"
-   ],
+   "errors": [],
    "fingerprint": "b695ef8fa4b63583",
    "published_at": "2026-12-23T12:21:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "KAM torus persistence under small Hamiltonian perturbations and resonance zones"
   },
   "kamchatka-volcanic-ash-fall-and-salmon-river-turbidity-near-petropavlovsk": {
@@ -183345,15 +183306,12 @@
   },
   "nem-um-nem-outro-and-the-two-doors-closed-in-a-single-refusal": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/nem-um-nem-outro-and-the-two-doors-closed-in-a-single-refusal/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T09:43:20Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/nem-um-nem-outro-and-the-two-doors-closed-in-a-single-refusal/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/nem-um-nem-outro-and-the-two-doors-closed-in-a-single-refusal/"
-   ],
+   "errors": [],
    "fingerprint": "f59a879d9f4289fb",
    "published_at": "2026-12-23T12:21:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Nem um nem outro and the two doors closed in a single refusal"
   },
   "nematic-susceptibility-anisotropy-in-barium-iron-arsenide-pnictide-crystals": {
@@ -192731,15 +192689,12 @@
   },
   "oseledets-splitting-theorem-and-measurable-invariant-subspaces-along-trajectories": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/oseledets-splitting-theorem-and-measurable-invariant-subspaces-along-trajectories/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T09:43:20Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/oseledets-splitting-theorem-and-measurable-invariant-subspaces-along-trajectories/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/oseledets-splitting-theorem-and-measurable-invariant-subspaces-along-trajectories/"
-   ],
+   "errors": [],
    "fingerprint": "96358dfcbf6140c4",
    "published_at": "2026-12-23T12:16:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Oseledets splitting theorem and measurable invariant subspaces along trajectories"
   },
   "oslo-accords-1993-israeli-palestinian-recognition-interim-self-government": {
@@ -193702,15 +193657,12 @@
   },
   "oxygen-evolution-on-nickel-iron-oxyhydroxide-anodes-in-alkaline-water-electrolysis": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/oxygen-evolution-on-nickel-iron-oxyhydroxide-anodes-in-alkaline-water-electrolysis/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T09:43:20Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/oxygen-evolution-on-nickel-iron-oxyhydroxide-anodes-in-alkaline-water-electrolysis/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/oxygen-evolution-on-nickel-iron-oxyhydroxide-anodes-in-alkaline-water-electrolysis/"
-   ],
+   "errors": [],
    "fingerprint": "1a966d3110e626b7",
    "published_at": "2026-12-23T12:21:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Oxygen evolution on nickel iron oxyhydroxide anodes in alkaline water electrolysis"
   },
   "oxygen-generation-carbon-dioxide-scrubbing-balance-orbital-habitat-design": {
@@ -196116,15 +196068,12 @@
   },
   "parenthetical-asides-in-obituaries-honouring-local-schoolteachers": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/parenthetical-asides-in-obituaries-honouring-local-schoolteachers/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T09:43:20Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/parenthetical-asides-in-obituaries-honouring-local-schoolteachers/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/parenthetical-asides-in-obituaries-honouring-local-schoolteachers/"
-   ],
+   "errors": [],
    "fingerprint": "52f4d5476f33264e",
    "published_at": "2026-12-23T12:20:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Parenthetical asides in obituaries honouring local schoolteachers"
   },
   "parents-arguing-shade-trees-schoolyard-municipal-hearing": {
@@ -202044,15 +201993,12 @@
   },
   "photocatalytic-hydrogen-evolution-over-platinum-loaded-titanium-dioxide-in-methanol-water": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/photocatalytic-hydrogen-evolution-over-platinum-loaded-titanium-dioxide-in-methanol-water/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T09:43:20Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/photocatalytic-hydrogen-evolution-over-platinum-loaded-titanium-dioxide-in-methanol-water/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/photocatalytic-hydrogen-evolution-over-platinum-loaded-titanium-dioxide-in-methanol-water/"
-   ],
+   "errors": [],
    "fingerprint": "f84f4a879fcbdfbc",
    "published_at": "2026-12-23T12:19:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Photocatalytic hydrogen evolution over platinum loaded titanium dioxide in methanol water mixtures"
   },
   "photochemical-smog-nox-voc-ozone": {
@@ -227597,15 +227543,12 @@
   },
   "ring-closing-metathesis-of-diene-esters-with-ruthenium-carbene-catalysts-in-dichloromethane": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/ring-closing-metathesis-of-diene-esters-with-ruthenium-carbene-catalysts-in-dichloromethane/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T09:43:20Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/ring-closing-metathesis-of-diene-esters-with-ruthenium-carbene-catalysts-in-dichloromethane/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/ring-closing-metathesis-of-diene-esters-with-ruthenium-carbene-catalysts-in-dichloromethane/"
-   ],
+   "errors": [],
    "fingerprint": "d9fcf9b422b18d07",
    "published_at": "2026-12-23T12:17:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Ring closing metathesis of diene esters with ruthenium carbene catalysts in dichloromethane"
   },
   "ring-fit-adventure-squeezing-a-resistance-ring-to-attack-and-jogging-to-travel": {
@@ -247801,15 +247744,12 @@
   },
   "smale-horseshoe-stretching-and-symbolic-dynamics-on-invariant-cantor-sets": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/smale-horseshoe-stretching-and-symbolic-dynamics-on-invariant-cantor-sets/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T09:43:20Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/smale-horseshoe-stretching-and-symbolic-dynamics-on-invariant-cantor-sets/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/smale-horseshoe-stretching-and-symbolic-dynamics-on-invariant-cantor-sets/"
-   ],
+   "errors": [],
    "fingerprint": "4751f1dd625efa99",
    "published_at": "2026-12-23T12:20:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Smale horseshoe stretching and symbolic dynamics on invariant Cantor sets"
   },
   "small-business-loans-future-general-knowledge": {
@@ -254006,15 +253946,12 @@
   },
   "splitting-seasoned-logs-with-a-maul-on-a-chopping-block": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/splitting-seasoned-logs-with-a-maul-on-a-chopping-block/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T09:43:20Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/splitting-seasoned-logs-with-a-maul-on-a-chopping-block/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/splitting-seasoned-logs-with-a-maul-on-a-chopping-block/"
-   ],
+   "errors": [],
    "fingerprint": "24d73fa8d7988891",
    "published_at": "2026-12-23T12:18:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Splitting seasoned logs with a maul on a chopping block"
   },
   "spoiler-tags-content-warnings-english-online-communities": {
@@ -284198,15 +284135,12 @@
   },
   "vocative-names-in-bus-driver-announcements-calming-a-crowded-night-route": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/vocative-names-in-bus-driver-announcements-calming-a-crowded-night-route/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T09:43:20Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/vocative-names-in-bus-driver-announcements-calming-a-crowded-night-route/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/vocative-names-in-bus-driver-announcements-calming-a-crowded-night-route/"
-   ],
+   "errors": [],
    "fingerprint": "49b2e1c307f86313",
    "published_at": "2026-12-23T12:18:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Vocative names in bus driver announcements calming a crowded night route"
   },
   "vocativo-and-the-name-called-across-a-noisy-playground": {
@@ -285236,15 +285170,12 @@
   },
   "voz-passiva-sintetica-and-the-houses-sold-without-a-seller": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/voz-passiva-sintetica-and-the-houses-sold-without-a-seller/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T09:43:20Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/voz-passiva-sintetica-and-the-houses-sold-without-a-seller/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/voz-passiva-sintetica-and-the-houses-sold-without-a-seller/"
-   ],
+   "errors": [],
    "fingerprint": "5fec67194a7e6ef2",
    "published_at": "2026-12-23T12:18:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Voz passiva sintetica and the houses sold without a seller"
   },
   "vozes-africa-speaker-voice-castro-alves-review": {
@@ -292984,15 +292915,12 @@
   },
   "yenisei-ice-road-crossings-and-winter-fuel-depots-near-dudinka": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/yenisei-ice-road-crossings-and-winter-fuel-depots-near-dudinka/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T09:43:20Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/yenisei-ice-road-crossings-and-winter-fuel-depots-near-dudinka/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/yenisei-ice-road-crossings-and-winter-fuel-depots-near-dudinka/"
-   ],
+   "errors": [],
    "fingerprint": "bf57a74109cf7a1f",
    "published_at": "2026-12-23T12:21:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Yenisei ice road crossings and winter fuel depots near Dudinka"
   },
   "yerba-mate-workers-forest-harvests-river-trade-brazil-1850-1940": {
@@ -294188,15 +294116,12 @@
   },
   "zollverein-customs-union-german-tariffs-market-integration-1834-1871": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/zollverein-customs-union-german-tariffs-market-integration-1834-1871/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T09:43:20Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/zollverein-customs-union-german-tariffs-market-integration-1834-1871/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/zollverein-customs-union-german-tariffs-market-integration-1834-1871/"
-   ],
+   "errors": [],
    "fingerprint": "1e47bd13b9a54959",
    "published_at": "2026-12-23T12:17:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Zollverein Customs Union: German Tariffs and Market Integration, 1834-1871"
   },
   "zombie-ant-fungus-ophiocordyceps-leaf-biting": {
