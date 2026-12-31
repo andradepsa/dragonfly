@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 27098,
+  "catalog_total": 27101,
   "checked_total": 24472,
-  "failed": 16976,
-  "passed": 7496,
-  "remaining_never_checked": 2626,
-  "updated_at": "2026-12-31T03:25:21Z"
+  "failed": 16951,
+  "passed": 7521,
+  "remaining_never_checked": 2629,
+  "updated_at": "2026-12-31T03:41:06Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -16113,15 +16113,12 @@
   },
   "anna-nery-nursing-school-rio-professional-training-1923-1949": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/anna-nery-nursing-school-rio-professional-training-1923-1949/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T03:41:06Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/anna-nery-nursing-school-rio-professional-training-1923-1949/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/anna-nery-nursing-school-rio-professional-training-1923-1949/"
-   ],
+   "errors": [],
    "fingerprint": "7517b065bd1e6cc2",
    "published_at": "2026-12-23T13:47:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A School for Nurses: Anna Nery, Professional Training and Hospital Wards, 1923-1949"
   },
   "anna-wulf-sorting-a-life-among-four-coloured-notebooks": {
@@ -21282,15 +21279,12 @@
   },
   "arquivo-publico-mineiro-provincial-paper-minas-1895-1970": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/arquivo-publico-mineiro-provincial-paper-minas-1895-1970/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T03:41:06Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/arquivo-publico-mineiro-provincial-paper-minas-1895-1970/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/arquivo-publico-mineiro-provincial-paper-minas-1895-1970/"
-   ],
+   "errors": [],
    "fingerprint": "566bf13741e5749e",
    "published_at": "2026-12-23T13:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Arquivo Publico Mineiro and Provincial Paper in Minas Gerais, 1895-1970"
   },
   "arranging-a-chimney-sweep-visit-before-winter-heating-in-english": {
@@ -50977,15 +50971,12 @@
   },
   "carnegie-public-library-buildings-britain-america-1883-1929": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/carnegie-public-library-buildings-britain-america-1883-1929/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T03:41:06Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/carnegie-public-library-buildings-britain-america-1883-1929/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/carnegie-public-library-buildings-britain-america-1883-1929/"
-   ],
+   "errors": [],
    "fingerprint": "0887d2847606b0f0",
    "published_at": "2026-12-23T13:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Carnegie Public Library Buildings in Britain and America, 1883-1929"
   },
   "carnival-bloco-banners-and-the-slogans-a-street-can-sing-back": {
@@ -52101,15 +52092,12 @@
   },
   "cassini-carte-de-france-triangulation-state-mapping-1669-1793": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/cassini-carte-de-france-triangulation-state-mapping-1669-1793/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T03:41:06Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/cassini-carte-de-france-triangulation-state-mapping-1669-1793/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/cassini-carte-de-france-triangulation-state-mapping-1669-1793/"
-   ],
+   "errors": [],
    "fingerprint": "9d155d3a156e0eda",
    "published_at": "2026-12-23T13:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Carte de Cassini: Triangulation, Field Surveyors and the Mapping of France, 1669-1793"
   },
   "cassiopea-upside-down-jellyfish-mangroves": {
@@ -77723,15 +77711,12 @@
   },
   "cryogenic-heat-load-from-multilayer-insulation-blanket-seams-in-vacuum-vessels": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/cryogenic-heat-load-from-multilayer-insulation-blanket-seams-in-vacuum-vessels/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T03:41:06Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/cryogenic-heat-load-from-multilayer-insulation-blanket-seams-in-vacuum-vessels/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/cryogenic-heat-load-from-multilayer-insulation-blanket-seams-in-vacuum-vessels/"
-   ],
+   "errors": [],
    "fingerprint": "1c5c0fe8a511dc3d",
    "published_at": "2026-12-23T13:47:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cryogenic heat load from multilayer insulation blanket seams in vacuum vessels"
   },
   "cryphonectria-parasitica-chestnut-blight-hypovirus-control": {
@@ -81375,15 +81360,12 @@
   },
   "day-centre-english-older-adults-activities-transport-lunch": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/day-centre-english-older-adults-activities-transport-lunch/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T03:41:06Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/day-centre-english-older-adults-activities-transport-lunch/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/day-centre-english-older-adults-activities-transport-lunch/"
-   ],
+   "errors": [],
    "fingerprint": "1035dbf68a6a25b8",
    "published_at": "2026-12-23T13:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Day Centre English for Older Adults: Activities, Transport and Lunch Choices"
   },
   "day-crayons-quit-letters-protest-daywalt": {
@@ -85230,15 +85212,12 @@
   },
   "detached-youth-work-english-street-outreach-trust-safeguarding": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/detached-youth-work-english-street-outreach-trust-safeguarding/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T03:41:06Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/detached-youth-work-english-street-outreach-trust-safeguarding/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/detached-youth-work-english-street-outreach-trust-safeguarding/"
-   ],
+   "errors": [],
    "fingerprint": "cb1bc415ea4ea084",
    "published_at": "2026-12-23T13:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Detached Youth Work in English: Street Outreach, Trust and Safeguarding Conversations"
   },
   "detailing-bay-labour-scheduling-upsell-inspection-rewash-car-wash-management-game-design": {
@@ -92921,15 +92900,12 @@
   },
   "dvoretzky-theorem-and-spherical-sections-of-convex-bodies": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/dvoretzky-theorem-and-spherical-sections-of-convex-bodies/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T03:41:06Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/dvoretzky-theorem-and-spherical-sections-of-convex-bodies/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/dvoretzky-theorem-and-spherical-sections-of-convex-bodies/"
-   ],
+   "errors": [],
    "fingerprint": "c9fb73dc71abe6c1",
    "published_at": "2026-12-23T13:47:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Dvoretzky theorem and spherical sections of convex bodies"
   },
   "dwarf-fortress-legends-mode-and-generated-history-world-generation-wars-and-artefacts": {
@@ -94886,15 +94862,12 @@
   },
   "edwin-chadwick-sanitary-report-boards-health-1832-1854": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/edwin-chadwick-sanitary-report-boards-health-1832-1854/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T03:41:06Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/edwin-chadwick-sanitary-report-boards-health-1832-1854/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/edwin-chadwick-sanitary-report-boards-health-1832-1854/"
-   ],
+   "errors": [],
    "fingerprint": "f480fc1010637b0d",
    "published_at": "2026-12-23T13:46:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Filth and Fever: Edwin Chadwick, the Sanitary Report and Boards of Health, 1832-1854"
   },
   "edyr-augusto-os-eguas-belem-crime-city": {
@@ -113408,15 +113381,12 @@
   },
   "florence-flood-1966-rescue-books-archives": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/florence-flood-1966-rescue-books-archives/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T03:41:06Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/florence-flood-1966-rescue-books-archives/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/florence-flood-1966-rescue-books-archives/"
-   ],
+   "errors": [],
    "fingerprint": "de6e591dc5361ca5",
    "published_at": "2026-12-23T13:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Florence Flood of 1966 and the Rescue of Books and Archives"
   },
   "florence-nightingale-scutari-sanitary-reform-1854-1856": {
@@ -121079,15 +121049,12 @@
   },
   "gaussian-isoperimetry-and-borell-sudakov-tsirelson-inequalities": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/gaussian-isoperimetry-and-borell-sudakov-tsirelson-inequalities/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T03:41:06Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/gaussian-isoperimetry-and-borell-sudakov-tsirelson-inequalities/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/gaussian-isoperimetry-and-borell-sudakov-tsirelson-inequalities/"
-   ],
+   "errors": [],
    "fingerprint": "56927b80519f8cce",
    "published_at": "2026-12-23T13:46:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Gaussian isoperimetry and Borell Sudakov Tsirelson inequalities"
   },
   "gaussian-process-kernels-and-posterior-uncertainty-bands": {
@@ -132765,15 +132732,12 @@
   },
   "harm-reduction-outreach-english-needle-exchange-referrals": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/harm-reduction-outreach-english-needle-exchange-referrals/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T03:41:06Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/harm-reduction-outreach-english-needle-exchange-referrals/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/harm-reduction-outreach-english-needle-exchange-referrals/"
-   ],
+   "errors": [],
    "fingerprint": "1ea688627282ac95",
    "published_at": "2026-12-23T13:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Harm Reduction Outreach in English: Needle Exchange, Safer Use and Referral Offers"
   },
   "harmful-algal-blooms-toxins-drinking-water-lakes": {
@@ -137274,15 +137238,12 @@
   },
   "home-care-workers-english-personal-care-meals-visit-notes": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/home-care-workers-english-personal-care-meals-visit-notes/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T03:41:06Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/home-care-workers-english-personal-care-meals-visit-notes/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/home-care-workers-english-personal-care-meals-visit-notes/"
-   ],
+   "errors": [],
    "fingerprint": "6fbc5b3999f5b6d3",
    "published_at": "2026-12-23T13:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "English for Home Care Workers: Personal Care, Meal Support and Visit Notes"
   },
   "home-care-workers-swapping-shifts-messaging-group-midnight": {
@@ -138821,15 +138782,12 @@
   },
   "hotel-bell-attendants-english-luggage-tags-lift-queues-room-orientation": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/hotel-bell-attendants-english-luggage-tags-lift-queues-room-orientation/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T03:41:06Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/hotel-bell-attendants-english-luggage-tags-lift-queues-room-orientation/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/hotel-bell-attendants-english-luggage-tags-lift-queues-room-orientation/"
-   ],
+   "errors": [],
    "fingerprint": "8b08155e09548f6c",
    "published_at": "2026-12-23T13:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Hotel Bell Attendants in English: Luggage Tags, Lift Queues and Room Orientation"
   },
   "hotel-breakfast-buffet-attendants-english-replenishment-egg-stations-closing-times": {
@@ -141376,15 +141334,12 @@
   },
   "hypercontractivity-and-bonami-beckner-bounds-on-the-boolean-cube": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/hypercontractivity-and-bonami-beckner-bounds-on-the-boolean-cube/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T03:41:06Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/hypercontractivity-and-bonami-beckner-bounds-on-the-boolean-cube/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/hypercontractivity-and-bonami-beckner-bounds-on-the-boolean-cube/"
-   ],
+   "errors": [],
    "fingerprint": "225e24e97106bc4d",
    "published_at": "2026-12-23T13:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Hypercontractivity and Bonami Beckner bounds on the Boolean cube"
   },
   "hypercorrection-between-you-and-i-pronoun-case-english-prestige-monitoring": {
@@ -142964,15 +142919,12 @@
   },
   "imperial-record-department-state-paper-india-1891-1947": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/imperial-record-department-state-paper-india-1891-1947/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T03:41:06Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/imperial-record-department-state-paper-india-1891-1947/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/imperial-record-department-state-paper-india-1891-1947/"
-   ],
+   "errors": [],
    "fingerprint": "ad523c5df0f84f05",
    "published_at": "2026-12-23T13:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Imperial Record Department and State Paper in India, 1891-1947"
   },
   "impersonal-se-hidden-agency-brazilian-news-discourse": {
@@ -158333,15 +158285,12 @@
   },
   "legal-aid-intake-interviews-english-eligibility-urgency-confidentiality": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/legal-aid-intake-interviews-english-eligibility-urgency-confidentiality/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T03:41:06Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/legal-aid-intake-interviews-english-eligibility-urgency-confidentiality/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/legal-aid-intake-interviews-english-eligibility-urgency-confidentiality/"
-   ],
+   "errors": [],
    "fingerprint": "b6e3243bc307363c",
    "published_at": "2026-12-23T13:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Legal Aid Intake Interviews in English: Eligibility, Urgency and Confidential Advice"
   },
   "legal-aid-services-history-general-knowledge": {
@@ -204834,15 +204783,12 @@
   },
   "piraja-da-silva-schistosomiasis-bahia-rivers-snails-1908-1950": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/piraja-da-silva-schistosomiasis-bahia-rivers-snails-1908-1950/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T03:41:06Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/piraja-da-silva-schistosomiasis-bahia-rivers-snails-1908-1950/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/piraja-da-silva-schistosomiasis-bahia-rivers-snails-1908-1950/"
-   ],
+   "errors": [],
    "fingerprint": "a776e75f6f196c70",
    "published_at": "2026-12-23T13:48:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Worms in the Water: Piraja da Silva, Schistosomiasis and Bahia Rivers, 1908-1950"
   },
   "pirna-pingpong-germline-transposon-silencing": {
@@ -243577,15 +243523,12 @@
   },
   "sexual-health-clinic-reception-english-confidential-testing-results": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/sexual-health-clinic-reception-english-confidential-testing-results/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T03:41:06Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/sexual-health-clinic-reception-english-confidential-testing-results/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/sexual-health-clinic-reception-english-confidential-testing-results/"
-   ],
+   "errors": [],
    "fingerprint": "7b2e21601c9e7630",
    "published_at": "2026-12-23T13:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sexual Health Clinic Reception in English: Confidential Check-In, Testing and Results"
   },
   "sexual-selection-and-speciation-in-hawaiian-picture-winged-drosophila": {
@@ -246617,15 +246560,12 @@
   },
   "silicon-strip-tracker-radiation-damage-leakage-current-after-neutron-exposure": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/silicon-strip-tracker-radiation-damage-leakage-current-after-neutron-exposure/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T03:41:06Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/silicon-strip-tracker-radiation-damage-leakage-current-after-neutron-exposure/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/silicon-strip-tracker-radiation-damage-leakage-current-after-neutron-exposure/"
-   ],
+   "errors": [],
    "fingerprint": "7440f4f34e7a56d7",
    "published_at": "2026-12-23T13:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Silicon strip tracker radiation damage leakage current after neutron exposure"
   },
   "silicon-tracking-detectors-particle-physics": {
@@ -262203,15 +262143,12 @@
   },
   "superconducting-magnet-quench-propagation-velocity-in-niobium-titanium-coils": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/superconducting-magnet-quench-propagation-velocity-in-niobium-titanium-coils/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T03:41:06Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/superconducting-magnet-quench-propagation-velocity-in-niobium-titanium-coils/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/superconducting-magnet-quench-propagation-velocity-in-niobium-titanium-coils/"
-   ],
+   "errors": [],
    "fingerprint": "e008ed246eac1884",
    "published_at": "2026-12-23T13:46:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Superconducting magnet quench propagation velocity in niobium titanium coils"
   },
   "superconducting-magnets-particle-accelerators": {
@@ -266651,15 +266588,12 @@
   },
   "telephone-interpreting-community-clinics-english-turns-privacy": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/telephone-interpreting-community-clinics-english-turns-privacy/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T03:41:06Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/telephone-interpreting-community-clinics-english-turns-privacy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/telephone-interpreting-community-clinics-english-turns-privacy/"
-   ],
+   "errors": [],
    "fingerprint": "aa34e7589d6921e6",
    "published_at": "2026-12-23T13:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Telephone Interpreting in Community Clinics: English Turn Management, Privacy and Accuracy"
   },
   "telephone-keypad-letter-mapping-t9-combination-ambiguity-census": {
@@ -286354,15 +286288,12 @@
   },
   "voter-registration-help-desks-libraries-english-forms-deadlines": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/voter-registration-help-desks-libraries-english-forms-deadlines/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T03:41:06Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/voter-registration-help-desks-libraries-english-forms-deadlines/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/voter-registration-help-desks-libraries-english-forms-deadlines/"
-   ],
+   "errors": [],
    "fingerprint": "ac50d7058685100a",
    "published_at": "2026-12-23T13:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Voter Registration Help Desks in Libraries: English Forms, Deadlines and Proof of Address"
   },
   "voting-for-a-candidate-whose-policies-one-expects-to-fail": {
@@ -289228,15 +289159,12 @@
   },
   "wedding-venue-coordinators-english-ceremony-cues-supplier-access-rain-plans": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/wedding-venue-coordinators-english-ceremony-cues-supplier-access-rain-plans/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T03:41:06Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/wedding-venue-coordinators-english-ceremony-cues-supplier-access-rain-plans/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/wedding-venue-coordinators-english-ceremony-cues-supplier-access-rain-plans/"
-   ],
+   "errors": [],
    "fingerprint": "ccfaba8ac7f3f4d5",
    "published_at": "2026-12-23T13:47:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Wedding Venue Coordinators in English: Ceremony Cues, Supplier Access and Rain Plans"
   },
   "weeding-a-gravel-path-by-hand-after-rain": {
@@ -293513,15 +293441,12 @@
   },
   "writing-to-the-ombudsman-english-timelines-evidence-remedies": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/writing-to-the-ombudsman-english-timelines-evidence-remedies/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T03:41:06Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/writing-to-the-ombudsman-english-timelines-evidence-remedies/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/writing-to-the-ombudsman-english-timelines-evidence-remedies/"
-   ],
+   "errors": [],
    "fingerprint": "448b2407fc982c2c",
    "published_at": "2026-12-23T13:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Writing to the Ombudsman in English: Timelines, Evidence Bundles and Remedy Requests"
   },
   "written-corrective-feedback-english-focused-correction-use": {
