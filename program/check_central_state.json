@@ -2,10 +2,10 @@
  "_summary": {
   "catalog_total": 27289,
   "checked_total": 27257,
-  "failed": 25896,
-  "passed": 1361,
+  "failed": 25871,
+  "passed": 1386,
   "remaining_never_checked": 32,
-  "updated_at": "2026-12-31T14:16:33Z"
+  "updated_at": "2026-12-31T14:19:49Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -10131,15 +10131,12 @@
   },
   "agricultural-fair-seduction-cliches-emma-rodolphe-madame-bovary-flaubert": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/agricultural-fair-seduction-cliches-emma-rodolphe-madame-bovary-flaubert/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T14:19:49Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/agricultural-fair-seduction-cliches-emma-rodolphe-madame-bovary-flaubert/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/agricultural-fair-seduction-cliches-emma-rodolphe-madame-bovary-flaubert/"
-   ],
+   "errors": [],
    "fingerprint": "b57ba8a0b7b0495c",
    "published_at": "2026-12-26T23:44:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Manure and moonlight at the fair: seduction, cliché and civic ceremony in Madame Bovary"
   },
   "agricultural-revolution-disease-work-student-question-history-review": {
@@ -13659,15 +13656,12 @@
   },
   "allura-red-e129-candy-label-milligrams-per-kilogram-child-budget-audit-chemistry": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/allura-red-e129-candy-label-milligrams-per-kilogram-child-budget-audit-chemistry/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T14:19:49Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/allura-red-e129-candy-label-milligrams-per-kilogram-child-budget-audit-chemistry/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/allura-red-e129-candy-label-milligrams-per-kilogram-child-budget-audit-chemistry/"
-   ],
+   "errors": [],
    "fingerprint": "cfe21e5b5e803231",
    "published_at": "2026-12-26T23:36:41Z",
-   "status": "fail",
+   "status": "pass",
    "title": "E129 Without Milligrams: Auditing a Child Daily Budget for Red Candy"
   },
   "allusive-title-literary-borrowing-expectation": {
@@ -47228,15 +47222,12 @@
   },
   "branchiostoma-amphioxus-hox-cluster-chordate-body-plan-vertebrate-genome-duplication": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/branchiostoma-amphioxus-hox-cluster-chordate-body-plan-vertebrate-genome-duplication/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T14:19:49Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/branchiostoma-amphioxus-hox-cluster-chordate-body-plan-vertebrate-genome-duplication/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/branchiostoma-amphioxus-hox-cluster-chordate-body-plan-vertebrate-genome-duplication/"
-   ],
+   "errors": [],
    "fingerprint": "cfb3750d2470d3ad",
    "published_at": "2026-12-26T23:19:05Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Amphioxus Hox Organisation and the Ancestral Chordate Genome in Branchiostoma"
   },
   "branchiuran-argulus-fish-lice-suckers": {
@@ -69117,15 +69108,12 @@
   },
   "civility-manners-respect-disagreement-public-life-philosophy": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/civility-manners-respect-disagreement-public-life-philosophy/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T14:19:49Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/civility-manners-respect-disagreement-public-life-philosophy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/civility-manners-respect-disagreement-public-life-philosophy/"
-   ],
+   "errors": [],
    "fingerprint": "ade0f5aa6c6a0fe7",
    "published_at": "2026-12-26T23:17:06Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Civility and manners: respect, disagreement and the comfort of the powerful"
   },
   "civilization-vi-founding-cities-whose-districts-occupy-tiles-on-the-map": {
@@ -81449,15 +81437,12 @@
   },
   "content-defined-chunking-boundary-shift-fixed-block-deduplication-storage": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/content-defined-chunking-boundary-shift-fixed-block-deduplication-storage/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T14:19:49Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/content-defined-chunking-boundary-shift-fixed-block-deduplication-storage/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/content-defined-chunking-boundary-shift-fixed-block-deduplication-storage/"
-   ],
+   "errors": [],
    "fingerprint": "cf6ac851695d8115",
    "published_at": "2026-12-26T23:17:16Z",
-   "status": "fail",
+   "status": "pass",
    "title": "One inserted byte, two storage bills: content-defined chunking, boundary shift and fixed block deduplication"
   },
   "content-defined-chunking-for-backup-deduplication-of-school-media-project-files": {
@@ -82734,15 +82719,12 @@
   },
   "cooling-centre-walking-distance-speed-capacity-hours-geography": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/cooling-centre-walking-distance-speed-capacity-hours-geography/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T14:19:49Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/cooling-centre-walking-distance-speed-capacity-hours-geography/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/cooling-centre-walking-distance-speed-capacity-hours-geography/"
-   ],
+   "errors": [],
    "fingerprint": "c82ac7d8005140d8",
    "published_at": "2026-12-26T23:35:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Walking distance, speed, capacity and hours in cooling centre access"
   },
   "cooling-cooked-rice-quickly-and-refrigerating-it-safely": {
@@ -93162,15 +93144,12 @@
   },
   "deaf-community-sign-language-interpreter-public-hearing-access-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/deaf-community-sign-language-interpreter-public-hearing-access-audit/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T14:19:49Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/deaf-community-sign-language-interpreter-public-hearing-access-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/deaf-community-sign-language-interpreter-public-hearing-access-audit/"
-   ],
+   "errors": [],
    "fingerprint": "ef852d4104bee111",
    "published_at": "2026-12-26T23:34:03Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Present but Not Heard: Sign Language Interpreting, Turn-Taking and Democratic Access at a Public Hearing"
   },
   "deaf-football-fans-sign-chants-from-a-stadium-terrace-corner": {
@@ -94276,15 +94255,12 @@
   },
   "degree-constructions-too-enough-excess-sufficiency-english": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/degree-constructions-too-enough-excess-sufficiency-english/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T14:19:49Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/degree-constructions-too-enough-excess-sufficiency-english/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/degree-constructions-too-enough-excess-sufficiency-english/"
-   ],
+   "errors": [],
    "fingerprint": "1937396cb153aa6e",
    "published_at": "2026-12-26T23:17:26Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Too heavy to lift, strong enough to try: degree constructions, excess and sufficiency in English"
   },
   "degree-heating-weeks-coral-bleaching-threshold-forecast-audit": {
@@ -107388,15 +107364,12 @@
   },
   "echo-questions-incredulity-focus-prosody-english-dialogue": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/echo-questions-incredulity-focus-prosody-english-dialogue/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T14:19:49Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/echo-questions-incredulity-focus-prosody-english-dialogue/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/echo-questions-incredulity-focus-prosody-english-dialogue/"
-   ],
+   "errors": [],
    "fingerprint": "3607f3b94be9bc7d",
    "published_at": "2026-12-26T23:17:26Z",
-   "status": "fail",
+   "status": "pass",
    "title": "You did what? Echo questions, incredulity, focus and prosody in English dialogue"
   },
   "echo-questions-repair-foi-onde-portuguese": {
@@ -108569,15 +108542,12 @@
   },
   "eight-temperature-scales-celsius-fahrenheit-kelvin-historical-conversion-census": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/eight-temperature-scales-celsius-fahrenheit-kelvin-historical-conversion-census/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T14:19:49Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/eight-temperature-scales-celsius-fahrenheit-kelvin-historical-conversion-census/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/eight-temperature-scales-celsius-fahrenheit-kelvin-historical-conversion-census/"
-   ],
+   "errors": [],
    "fingerprint": "d5816fd3b5345e14",
    "published_at": "2026-12-26T23:44:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Eight temperature scales: Celsius, Fahrenheit, Kelvin and historical conversion census"
   },
   "eighteen-electron-rule-organometallic": {
@@ -113635,15 +113605,12 @@
   },
   "english-food-truck-menu-allergen-price-spice-scale-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/english-food-truck-menu-allergen-price-spice-scale-audit/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T14:19:49Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/english-food-truck-menu-allergen-price-spice-scale-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/english-food-truck-menu-allergen-price-spice-scale-audit/"
-   ],
+   "errors": [],
    "fingerprint": "70e7f886e94f02b7",
    "published_at": "2026-12-26T23:33:51Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Peanuts, Price and Heat: Auditing English Food Truck Menus for Tourists"
   },
   "english-for-a-cooking-class-where-knives-and-timing-matter": {
@@ -123545,15 +123512,12 @@
   },
   "faraday-rotation-verdet-constant-wavelength-dispersion-magnetic-field-path-length": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/faraday-rotation-verdet-constant-wavelength-dispersion-magnetic-field-path-length/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T14:19:49Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/faraday-rotation-verdet-constant-wavelength-dispersion-magnetic-field-path-length/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/faraday-rotation-verdet-constant-wavelength-dispersion-magnetic-field-path-length/"
-   ],
+   "errors": [],
    "fingerprint": "585e739e1a30b52e",
    "published_at": "2026-12-26T23:44:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Faraday rotation and the Verdet constant: wavelength dispersion, magnetic field and path length"
   },
   "faraday-waves-subharmonic-threshold-wavelength-viscosity-depth": {
@@ -135948,15 +135912,12 @@
   },
   "frustrated-lewis-pair-dihydrogen-activation-imine-hydrogenation-catalyst-inventory-ledger": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/frustrated-lewis-pair-dihydrogen-activation-imine-hydrogenation-catalyst-inventory-ledger/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T14:19:49Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/frustrated-lewis-pair-dihydrogen-activation-imine-hydrogenation-catalyst-inventory-ledger/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/frustrated-lewis-pair-dihydrogen-activation-imine-hydrogenation-catalyst-inventory-ledger/"
-   ],
+   "errors": [],
    "fingerprint": "067f5e503478eab9",
    "published_at": "2026-12-26T23:44:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Frustrated Lewis pair dihydrogen activation for imine hydrogenation: pressure, turnover and catalyst inventory ledger"
   },
   "fry-bread-indigenous-food-history": {
@@ -196839,15 +196800,12 @@
   },
   "malvidin-glucoside-anthocyanin-flavylium-hydration-copigmentation-ph-colour-ledger": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/malvidin-glucoside-anthocyanin-flavylium-hydration-copigmentation-ph-colour-ledger/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T14:19:49Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/malvidin-glucoside-anthocyanin-flavylium-hydration-copigmentation-ph-colour-ledger/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/malvidin-glucoside-anthocyanin-flavylium-hydration-copigmentation-ph-colour-ledger/"
-   ],
+   "errors": [],
    "fingerprint": "0f89cb8d90657dbf",
    "published_at": "2026-12-26T23:17:19Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Malvidin glucoside anthocyanin colour: flavylium hydration equilibrium, copigmentation and pH ledger"
   },
   "mamiraua-sustainable-development-reserve-varzea-pirarucu-amazon-1990-2020": {
@@ -211460,15 +211418,12 @@
   },
   "moraine-dammed-lake-freeboard-seepage-path-breach-width-geography": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/moraine-dammed-lake-freeboard-seepage-path-breach-width-geography/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T14:19:49Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/moraine-dammed-lake-freeboard-seepage-path-breach-width-geography/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/moraine-dammed-lake-freeboard-seepage-path-breach-width-geography/"
-   ],
+   "errors": [],
    "fingerprint": "92730fd3c23c9df9",
    "published_at": "2026-12-26T23:33:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Freeboard, seepage path and breach width in moraine-dammed lake danger"
   },
   "moral-attention-distraction-smartphone-habits": {
@@ -217640,15 +217595,12 @@
   },
   "nebkha-coppice-dune-shrub-porosity-sand-trapping-equilibrium-size-geography": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/nebkha-coppice-dune-shrub-porosity-sand-trapping-equilibrium-size-geography/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T14:19:49Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/nebkha-coppice-dune-shrub-porosity-sand-trapping-equilibrium-size-geography/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/nebkha-coppice-dune-shrub-porosity-sand-trapping-equilibrium-size-geography/"
-   ],
+   "errors": [],
    "fingerprint": "3dcbd60aac9757ff",
    "published_at": "2026-12-26T23:17:54Z",
-   "status": "fail",
+   "status": "pass",
    "title": "How big can a shrub dune grow? Nebkha size, canopy porosity and sand trapping"
   },
   "necromancy-summoning-design-minion-control-corpse-economy-command-limits": {
@@ -219323,15 +219275,12 @@
   },
   "neutron-interferometry-phase-sensitivity-enclosed-area-wavelength-gravitational-tilt": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/neutron-interferometry-phase-sensitivity-enclosed-area-wavelength-gravitational-tilt/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T14:19:49Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/neutron-interferometry-phase-sensitivity-enclosed-area-wavelength-gravitational-tilt/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/neutron-interferometry-phase-sensitivity-enclosed-area-wavelength-gravitational-tilt/"
-   ],
+   "errors": [],
    "fingerprint": "a3d937d3dcc92045",
    "published_at": "2026-12-26T23:18:43Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Neutron interferometry phase sensitivity: enclosed area, wavelength and gravitational tilt"
   },
   "neutron-lifetime-bottle-beam-discrepancy-ultracold-storage-proton-counting": {
@@ -232256,15 +232205,12 @@
   },
   "paid-living-kidney-donor-economic-pressure-consent-care-philosophy": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/paid-living-kidney-donor-economic-pressure-consent-care-philosophy/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T14:19:49Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/paid-living-kidney-donor-economic-pressure-consent-care-philosophy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/paid-living-kidney-donor-economic-pressure-consent-care-philosophy/"
-   ],
+   "errors": [],
    "fingerprint": "a281c6d73740675e",
    "published_at": "2026-12-26T23:33:19Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A Signature Under a Debt Deadline: Protected Consent for the Paid Living Kidney Donor"
   },
   "paid-living-organ-donor-poverty-rich-recipient-philosophy-review": {
@@ -287118,15 +287064,12 @@
   },
   "semisynthetic-artemisinin-artemisinic-acid-singlet-oxygen-yield-fermentation-ledger": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/semisynthetic-artemisinin-artemisinic-acid-singlet-oxygen-yield-fermentation-ledger/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T14:19:49Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/semisynthetic-artemisinin-artemisinic-acid-singlet-oxygen-yield-fermentation-ledger/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/semisynthetic-artemisinin-artemisinic-acid-singlet-oxygen-yield-fermentation-ledger/"
-   ],
+   "errors": [],
    "fingerprint": "b27f0be03061289b",
    "published_at": "2026-12-26T23:17:19Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Semi-synthetic artemisinin from artemisinic acid: singlet oxygen conversion yield and fermentation inventory ledger"
   },
   "semmelweis-hand-hygiene-vienna-maternity-1847-1861": {
@@ -289337,15 +289280,12 @@
   },
   "shame-exposure-self-assessment-moral-repair-philosophy": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/shame-exposure-self-assessment-moral-repair-philosophy/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T14:19:49Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/shame-exposure-self-assessment-moral-repair-philosophy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/shame-exposure-self-assessment-moral-repair-philosophy/"
-   ],
+   "errors": [],
    "fingerprint": "4ca9d22108856c83",
    "published_at": "2026-12-26T23:17:06Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Shame, exposure and self-assessment: when moral pain supports repair"
   },
   "shame-guilt-conscience-repair-and-character": {
@@ -293283,15 +293223,12 @@
   },
   "simpson-trapezoidal-midpoint-quadrature-endpoint-singular-integrands-convergence": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/simpson-trapezoidal-midpoint-quadrature-endpoint-singular-integrands-convergence/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T14:19:49Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/simpson-trapezoidal-midpoint-quadrature-endpoint-singular-integrands-convergence/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/simpson-trapezoidal-midpoint-quadrature-endpoint-singular-integrands-convergence/"
-   ],
+   "errors": [],
    "fingerprint": "b8e35ea02dcc665f",
    "published_at": "2026-12-26T23:16:56Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Simpson, trapezoidal and midpoint quadrature for endpoint singular integrands: measured convergence orders"
   },
   "simulated-annealing-for-antenna-placement-on-hospital-rooftops": {
@@ -327241,15 +327178,12 @@
   },
   "tributary-confluence-junction-angle-momentum-ratio-scour-geography": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/tributary-confluence-junction-angle-momentum-ratio-scour-geography/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T14:19:49Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/tributary-confluence-junction-angle-momentum-ratio-scour-geography/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/tributary-confluence-junction-angle-momentum-ratio-scour-geography/"
-   ],
+   "errors": [],
    "fingerprint": "cb15d4724a369d17",
    "published_at": "2026-12-26T23:31:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Junction angle and momentum ratio in tributary confluence scour potential"
   },
   "tributyltin-legacy-residues-in-marina-sediments-and-harbour-mud": {
@@ -334487,15 +334421,12 @@
   },
   "varve-thickness-meltwater-discharge-sediment-settling-distance-ice-margin-geography": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/varve-thickness-meltwater-discharge-sediment-settling-distance-ice-margin-geography/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T14:19:49Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/varve-thickness-meltwater-discharge-sediment-settling-distance-ice-margin-geography/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/varve-thickness-meltwater-discharge-sediment-settling-distance-ice-margin-geography/"
-   ],
+   "errors": [],
    "fingerprint": "ed7f040ea40b3347",
    "published_at": "2026-12-26T23:17:54Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Why do varves thin away from the ice? Meltwater discharge, sediment settling and distance from the margin"
   },
   "vasa-warship-stockholm-1628-stability-salvage-conservation": {
@@ -346952,15 +346883,12 @@
   },
   "world-electric-plug-types-a-to-o-voltage-frequency-compatibility-census": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/world-electric-plug-types-a-to-o-voltage-frequency-compatibility-census/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T14:19:49Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/world-electric-plug-types-a-to-o-voltage-frequency-compatibility-census/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/world-electric-plug-types-a-to-o-voltage-frequency-compatibility-census/"
-   ],
+   "errors": [],
    "fingerprint": "2a49ce8ecb970584",
    "published_at": "2026-12-26T23:44:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Fifteen plug types, two voltages: world electric plugs A to O, frequency and compatibility"
   },
   "world-energy-anamorphosis-cartogram-rich-poor-geography-review": {
@@ -347658,15 +347586,12 @@
   },
   "xenopus-laevis-allotetraploid-subgenome-asymmetry-homeolog-retention-genome-evolution": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/xenopus-laevis-allotetraploid-subgenome-asymmetry-homeolog-retention-genome-evolution/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2026-12-31T14:19:49Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/xenopus-laevis-allotetraploid-subgenome-asymmetry-homeolog-retention-genome-evolution/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/xenopus-laevis-allotetraploid-subgenome-asymmetry-homeolog-retention-genome-evolution/"
-   ],
+   "errors": [],
    "fingerprint": "c0a8144d0bb42d40",
    "published_at": "2026-12-26T23:19:05Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Allotetraploid Subgenome Asymmetry and Homeolog Retention in Xenopus laevis"
   },
   "xenotransplantation-pig-organs-zoonotic-risk-contacts": {
