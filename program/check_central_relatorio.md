@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-31 15:05:53 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-31 17:58:24 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 27357
+- catalogo_total: 27398
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-31 15:05:53 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 25883
+- restantes: 25899
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 25883
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 25899
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS hypocrisy-standing-to-blame-exemption-repair-philosophy
-- titulo: Who are you to say that? Hypocrisy, standing to blame and the surrender of exemption
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/hypocrisy-standing-to-blame-exemption-repair-philosophy/
-- erro: nenhum
-
-### PASS moral-uncertainty-hedging-theories-fanaticism-threshold-philosophy
-- titulo: Insurance against being wrong: moral uncertainty, hedging between theories and the fanaticism guardrail
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/moral-uncertainty-hedging-theories-fanaticism-threshold-philosophy/
-- erro: nenhum
-
-### PASS pluralia-tantum-scissors-trousers-pair-counting-english-agreement
-- titulo: Pluralia Tantum in English: Agreement, Individuation and Pair-of Counting
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/pluralia-tantum-scissors-trousers-pair-counting-english-agreement/
-- erro: nenhum
-
-### PASS right-dislocation-tails-accessibility-stance-english-conversation
-- titulo: Right Dislocation in English Conversation: Accessibility, Tails and Stance
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/right-dislocation-tails-accessibility-stance-english-conversation/
-- erro: nenhum
-
-### PASS delta-debugging-ddmin-test-count-failure-subset-size-input-length
-- titulo: The size of the cause, not the size of the input: ddmin test counts as the failure subset grows
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/delta-debugging-ddmin-test-count-failure-subset-size-input-length/
-- erro: nenhum
-
-### PASS boston-tea-party-1773-east-india-company-taxation-representation
-- titulo: The Boston Tea Party of 1773: East India Company Tea, Taxation and Representation in the Atlantic Empire
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/boston-tea-party-1773-east-india-company-taxation-representation/
-- erro: nenhum
-
-### PASS burst-trie-threshold-container-scan-node-count-sorted-dictionary
-- titulo: The threshold that sorted insertion ignores: burst trie containers, node counts and scan cost
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/burst-trie-threshold-container-scan-node-count-sorted-dictionary/
-- erro: nenhum
-
-### PASS hastings-1066-harold-godwinson-william-normandy-shield-wall
-- titulo: The Battle of Hastings in 1066: Harold Godwinson, William of Normandy and the Broken Shield Wall
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/hastings-1066-harold-godwinson-william-normandy-shield-wall/
-- erro: nenhum
-
-### PASS english-scrabble-tile-distribution-points-vowels-blank-census
-- titulo: One hundred tiles, one hundred eighty-seven points: the English Scrabble tile census
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/english-scrabble-tile-distribution-points-vowels-blank-census/
-- erro: nenhum
-
-### PASS radix-heap-redistribution-cost-integer-weights-dijkstra-frontier
-- titulo: Redistribution is the price of monotone keys: radix heap cost as integer weights widen
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/radix-heap-redistribution-cost-integer-weights-dijkstra-frontier/
-- erro: nenhum
-
-### PASS alkali-activated-fly-ash-geopolymer-silicon-aluminium-sodium-activator-ledger
-- titulo: Alkali-activated fly ash geopolymer: silicon, aluminium, sodium and activator modulus ledger
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/alkali-activated-fly-ash-geopolymer-silicon-aluminium-sodium-activator-ledger/
-- erro: nenhum
-
-### PASS ceramic-membrane-oily-water-separation-flux-resistance-rejection-area-ledger
-- titulo: Ceramic membrane separation of oily water: flux, resistance, rejection and membrane area ledger
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/ceramic-membrane-oily-water-separation-flux-resistance-rejection-area-ledger/
-- erro: nenhum
-
-### PASS haber-bosch-ammonia-synthesis-hydrogen-nitrogen-recycle-compression-ledger
-- titulo: The Haber-Bosch synthesis loop: hydrogen, nitrogen, recycle and compression ledger per tonne of ammonia
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/haber-bosch-ammonia-synthesis-hydrogen-nitrogen-recycle-compression-ledger/
-- erro: nenhum
-
-### PASS involutions-telephone-numbers-fixed-points-sign-census-hundred
-- titulo: Involutions to one hundred elements: telephone numbers, fixed points and sign balance
+### PASS class-numbers-negative-discriminants-reduced-forms-census-five-thousand
+- titulo: Class numbers of negative discriminants: an exact reduced-form census to -5000
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/involutions-telephone-numbers-fixed-points-sign-census-hundred/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/class-numbers-negative-discriminants-reduced-forms-census-five-thousand/
 - erro: nenhum
 
-### PASS esse-livro-eu-ja-li-left-dislocation-topic-brazilian-portuguese
-- titulo: Esse livro, eu já li: left dislocation, topic and resumption in Portuguese
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/esse-livro-eu-ja-li-left-dislocation-topic-brazilian-portuguese/
+### PASS gibbs-phenomenon-square-wave-fourier-overshoot-peak-census
+- titulo: The Gibbs phenomenon for the square wave: exact peak, overshoot and smoothing census
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/gibbs-phenomenon-square-wave-fourier-overshoot-peak-census/
 - erro: nenhum
 
-### PASS desmodus-rotundus-vampire-bat-blood-sharing-reciprocity-grooming-bonds
-- titulo: Insurance in blood: Desmodus rotundus food sharing, grooming bonds and reciprocity
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/desmodus-rotundus-vampire-bat-blood-sharing-reciprocity-grooming-bonds/
+### PASS secretary-problem-optimal-stopping-threshold-exact-census-ten-thousand
+- titulo: The secretary problem at finite pool sizes: exact optimal thresholds to 10000 candidates
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/secretary-problem-optimal-stopping-threshold-exact-census-ten-thousand/
 - erro: nenhum
 
-### PASS synechococcus-elongatus-kaiabc-posttranslational-circadian-oscillator-phosphorylation
-- titulo: Three proteins measure a day: KaiABC phosphorylation order and cyanobacterial time
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/synechococcus-elongatus-kaiabc-posttranslational-circadian-oscillator-phosphorylation/
+### PASS pidgeon-magnesium-dolomite-ferrosilicon-vacuum-reduction-slag-carbon-ledger
+- titulo: The Pidgeon route to magnesium: dolomite, ferrosilicon, vacuum and the slag and carbon ledger
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/pidgeon-magnesium-dolomite-ferrosilicon-vacuum-reduction-slag-carbon-ledger/
 - erro: nenhum
 
-### PASS midwife-continuity-caseload-known-carer-trust-disclosure-sociology
-- titulo: Known by One Midwife: Caseload Continuity, Trust and Disclosure in Maternity Care
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/midwife-continuity-caseload-known-carer-trust-disclosure-sociology/
+### PASS cobalt-fischer-tropsch-chain-growth-alpha-asf-wax-diesel-hydrogen-water-ledger
+- titulo: Cobalt Fischer-Tropsch chain growth: the alpha ledger for wax, diesel, hydrogen and water
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/cobalt-fischer-tropsch-chain-growth-alpha-asf-wax-diesel-hydrogen-water-ledger/
 - erro: nenhum
 
-### PASS nightclub-door-staff-discretion-refusal-discrimination-licensing-sociology
-- titulo: Not Tonight: Door Staff Discretion, Refusal and Discrimination at the Nightclub Threshold
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/nightclub-door-staff-discretion-refusal-discrimination-licensing-sociology/
+### PASS spontaneous-parametric-down-conversion-heralded-photon-purity-spectral-correlation-filtering
+- titulo: Heralded Photon Purity in Spontaneous Parametric Down-Conversion: Spectral Correlation and Filtering
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/spontaneous-parametric-down-conversion-heralded-photon-purity-spectral-correlation-filtering/
 - erro: nenhum
 
-### PASS tool-library-borrowing-membership-maintenance-repair-sharing-sociology
-- titulo: Borrow the Drill, Keep the Street: Tool Libraries, Trust and Maintenance
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/tool-library-borrowing-membership-maintenance-repair-sharing-sociology/
+### PASS neutron-reflectometry-scattering-length-density-kiessig-fringes-critical-edge-thin-films
+- titulo: Neutron Reflectometry of Thin Films: Scattering Length Density, Kiessig Fringes and the Critical Edge
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/neutron-reflectometry-scattering-length-density-kiessig-fringes-critical-edge-thin-films/
 - erro: nenhum
 
-### PASS fibonacci-nim-doubling-quota-zeckendorf-cold-states-census
-- titulo: Fibonacci Nim and the doubling quota: Zeckendorf cold states, scarce winning takes and long optimal games
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/fibonacci-nim-doubling-quota-zeckendorf-cold-states-census/
-- erro: nenhum
-
-### PASS kayles-octal-077-period-twelve-no-cold-row-census
-- titulo: Kayles to two thousand: a period of twelve, no cold single row and the rare values three, five and six
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/kayles-octal-077-period-twelve-no-cold-row-census/
-- erro: nenhum
-
-### PASS domineering-rectangles-outcome-classes-square-boards-census
-- titulo: Domineering on rectangles: outcome classes, the second-player five-by-five board and aspect ratio as a balance dial
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/domineering-rectangles-outcome-classes-square-boards-census/
-- erro: nenhum
-
-### PASS quotient-filter-remainder-bits-load-factor-run-scan-insertion-shift
-- titulo: The run stays short, the shift grows: quotient filters at high load
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/quotient-filter-remainder-bits-load-factor-run-scan-insertion-shift/
-- erro: nenhum
-
-### PASS constructed-wetland-depth-residence-time-nitrogen-removal-geography
-- titulo: How deep should the wetland be: depth, residence time and nitrogen removal
+### PASS lake-ice-road-thickness-bearing-capacity-vehicle-crossing-geography
+- titulo: How thick must the lake be: ice road thickness, bearing capacity and vehicle crossing thresholds
 - disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/constructed-wetland-depth-residence-time-nitrogen-removal-geography/
+- url: https://andradepsa.github.io/dragonfly-geography/articles/lake-ice-road-thickness-bearing-capacity-vehicle-crossing-geography/
+- erro: nenhum
+
+### PASS pool-weir-fish-pass-drop-height-velocity-energy-dissipation-geography
+- titulo: How high should each step be: pool drop height, velocity and energy dissipation in fish passes
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/pool-weir-fish-pass-drop-height-velocity-energy-dissipation-geography/
+- erro: nenhum
+
+### PASS armillaria-genets-rhizomorph-networks-genome-stability-millennial-forest-individuals
+- titulo: One fungus across a forest: Armillaria genets, rhizomorph networks and genome stability
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/armillaria-genets-rhizomorph-networks-genome-stability-millennial-forest-individuals/
+- erro: nenhum
+
+### PASS batrachochytrium-dendrobatidis-skin-electrolyte-threshold-thermal-window-defence-race
+- titulo: Skin, salt and temperature: Batrachochytrium dendrobatidis as a threshold race in amphibians
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/batrachochytrium-dendrobatidis-skin-electrolyte-threshold-thermal-window-defence-race/
+- erro: nenhum
+
+### PASS tetrahymena-thermophila-nuclear-dimorphism-scan-rna-dna-elimination-telomerase
+- titulo: Two genomes in one cell: Tetrahymena thermophila, scan RNAs and programmed DNA elimination
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/tetrahymena-thermophila-nuclear-dimorphism-scan-rna-dna-elimination-telomerase/
+- erro: nenhum
+
+### PASS staircase-nim-odd-steps-cold-positions-winning-moves-census
+- titulo: Staircase Nim and the odd steps: exact cold-position census, winning-move scarcity and the irrelevant even piles
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/staircase-nim-odd-steps-cold-positions-winning-moves-census/
+- erro: nenhum
+
+### PASS standard-playing-card-deck-five-card-hand-category-census
+- titulo: Two million hands sorted: standard deck five card poker category census
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/standard-playing-card-deck-five-card-hand-category-census/
+- erro: nenhum
+
+### PASS telephone-keypad-letter-mapping-t9-combination-ambiguity-census
+- titulo: Good, home, gone or hood: telephone keypad letters and T9 ambiguity census
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/telephone-keypad-letter-mapping-t9-combination-ambiguity-census/
+- erro: nenhum
+
+### PASS chegou-chegava-preterite-imperfect-narrative-aspect-portuguese
+- titulo: Ele chegou, ele chegava: preterite, imperfect, and narrative aspect in Portuguese
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/chegou-chegava-preterite-imperfect-narrative-aspect-portuguese/
+- erro: nenhum
+
+### PASS deve-ter-chegado-epistemic-dever-inference-evidence-brazilian-portuguese
+- titulo: Ele deve ter chegado: epistemic dever, inference, and evidence in Brazilian Portuguese
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/deve-ter-chegado-epistemic-dever-inference-evidence-brazilian-portuguese/
+- erro: nenhum
+
+### PASS time-bank-hour-credits-reciprocity-co-production-sociology
+- titulo: An Hour for an Hour: Time Bank Credits, Reciprocity and Co-Production in Neighbourhood Exchange
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/time-bank-hour-credits-reciprocity-co-production-sociology/
+- erro: nenhum
+
+### PASS treblecross-strip-three-in-a-row-cold-lengths-period-census
+- titulo: Treblecross Strip Three in a Row: Cold Lengths, Period Thirty-Four and Winning Openings Census
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/treblecross-strip-three-in-a-row-cold-lengths-period-census/
+- erro: nenhum
+
+### PASS nem-sequer-nem-nem-negative-additive-focus-scalar-endpoint-brazilian-portuguese
+- titulo: Not Even the Director Knew: Nem, Nem Sequer, and the Denied Endpoint in Brazilian Portuguese
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/nem-sequer-nem-nem-negative-additive-focus-scalar-endpoint-brazilian-portuguese/
+- erro: nenhum
+
+### PASS alias-quer-dizer-ou-seja-melhor-dizendo-reformulation-correction-brazilian-portuguese
+- titulo: By the Way, I Mean, In Other Words, Rather: Reformulation Markers in Brazilian Portuguese
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/alias-quer-dizer-ou-seja-melhor-dizendo-reformulation-correction-brazilian-portuguese/
+- erro: nenhum
+
+### PASS donkey-anaphora-strong-weak-readings-quantifier-homogeneity-english
+- titulo: Every Farmer Who Owns a Donkey: Strong and Weak Readings in English Donkey Anaphora
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/donkey-anaphora-strong-weak-readings-quantifier-homogeneity-english/
+- erro: nenhum
+
+### PASS spray-load-alternation-affectedness-holistic-coverage-english-argument-structure
+- titulo: Spray the Wall or Spray Paint on It: Affectedness and the English Spray Load Alternation
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/spray-load-alternation-affectedness-holistic-coverage-english-argument-structure/
+- erro: nenhum
+
+### PASS propane-dehydrogenation-equilibrium-conversion-selectivity-recycle-heat-duty-ledger
+- titulo: Equilibrium Conversion, Selectivity and Recycle Heat Duty in Propane Dehydrogenation to Propylene
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/propane-dehydrogenation-equilibrium-conversion-selectivity-recycle-heat-duty-ledger/
+- erro: nenhum
+
+### PASS meals-on-wheels-doorstep-check-nutrition-loneliness-safeguarding-sociology
+- titulo: More Than the Meal: Doorstep Checks, Nutrition and Loneliness in Meals on Wheels
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/meals-on-wheels-doorstep-check-nutrition-loneliness-safeguarding-sociology/
 - erro: nenhum
