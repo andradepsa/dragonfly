@@ -1,6 +1,6 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-31 05:26:52 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-31 05:39:58 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
@@ -14,160 +14,160 @@ Data/hora: 2026-12-31 05:26:52 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 19346
+- restantes: 19321
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 19346
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 19321
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS exam-command-words-english-analyse-evaluate-compare-answer-planning
-- titulo: Exam Command Words in English: Analyse, Evaluate and Compare in Timed Answer Planning
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/exam-command-words-english-analyse-evaluate-compare-answer-planning/
+### PASS shirley-keeldar-and-mill-workers-marching-through-yorkshire-lanes-in-bronte
+- titulo: Shirley Keeldar and mill workers marching through Yorkshire lanes in Bronte
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/shirley-keeldar-and-mill-workers-marching-through-yorkshire-lanes-in-bronte/
 - erro: nenhum
 
-### PASS domain-decomposition-schwarz-iterations-and-overlap-width-in-convergence-rates
-- titulo: Domain decomposition Schwarz iterations and overlap width in convergence rates
+### PASS upwind-donor-cell-transport-and-numerical-viscosity-in-advection-schemes
+- titulo: Upwind donor cell transport and numerical viscosity in advection schemes
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/domain-decomposition-schwarz-iterations-and-overlap-width-in-convergence-rates/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/upwind-donor-cell-transport-and-numerical-viscosity-in-advection-schemes/
 - erro: nenhum
 
-### PASS polymerization-of-styrene-by-atom-transfer-radical-methods-with-copper-bromide-ligands
-- titulo: Polymerization of styrene by atom transfer radical methods with copper bromide ligands
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/polymerization-of-styrene-by-atom-transfer-radical-methods-with-copper-bromide-ligands/
+### PASS requerimento-and-the-formal-request-that-knocks-on-an-office-door
+- titulo: Requerimento and the formal request that knocks on an office door
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/requerimento-and-the-formal-request-that-knocks-on-an-office-door/
 - erro: nenhum
 
-### PASS pantanal-flood-pulse-and-cattle-refuge-mounds-near-pocone
-- titulo: Pantanal flood pulse and cattle refuge mounds near Pocone
+### PASS maggie-tulliver-and-river-water-rising-over-st-ogg-town-in-eliot
+- titulo: Maggie Tulliver and river water rising over St Ogg town in Eliot
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/maggie-tulliver-and-river-water-rising-over-st-ogg-town-in-eliot/
+- erro: nenhum
+
+### PASS western-samoa-independence-1962-matai-mau-new-zealand-trusteeship
+- titulo: Western Samoa Independence in 1962: Matai Authority, the Mau Movement and New Zealand Trusteeship
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/western-samoa-independence-1962-matai-mau-new-zealand-trusteeship/
+- erro: nenhum
+
+### PASS senegal-independence-1960-senghor-negritude-mali-federation-france
+- titulo: Senegal Independence in 1960: Senghor, Negritude, the Mali Federation and France
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/senegal-independence-1960-senghor-negritude-mali-federation-france/
+- erro: nenhum
+
+### PASS courant-number-restrictions-and-domain-dependence-in-explicit-wave-schemes
+- titulo: Courant number restrictions and domain dependence in explicit wave schemes
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/courant-number-restrictions-and-domain-dependence-in-explicit-wave-schemes/
+- erro: nenhum
+
+### PASS nominal-relative-clauses-in-proverbs-about-patience-and-neighbourly-help
+- titulo: Nominal relative clauses in proverbs about patience and neighbourly help
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/nominal-relative-clauses-in-proverbs-about-patience-and-neighbourly-help/
+- erro: nenhum
+
+### PASS scarifying-a-tired-lawn-and-overseeding-bare-patches
+- titulo: Scarifying a tired lawn and overseeding bare patches
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/scarifying-a-tired-lawn-and-overseeding-bare-patches/
+- erro: nenhum
+
+### PASS malaya-merdeka-1957-alliance-tunku-emergency-communal-bargain
+- titulo: Malaya Merdeka in 1957: The Alliance, Tunku Abdul Rahman and Emergency Communal Bargain
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/malaya-merdeka-1957-alliance-tunku-emergency-communal-bargain/
+- erro: nenhum
+
+### PASS fiji-independence-1970-mara-indigenous-indofijian-sugar-politics
+- titulo: Fiji Independence in 1970: Ratu Mara, Indigenous Paramountcy and Indo-Fijian Sugar Politics
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/fiji-independence-1970-mara-indigenous-indofijian-sugar-politics/
+- erro: nenhum
+
+### PASS lax-equivalence-theorem-linking-consistency-and-stability-in-scheme-design
+- titulo: Lax equivalence theorem linking consistency and stability in scheme design
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/lax-equivalence-theorem-linking-consistency-and-stability-in-scheme-design/
+- erro: nenhum
+
+### PASS comparative-deletion-in-advertisements-claiming-cleaner-laundry-with-less-powder
+- titulo: Comparative deletion in advertisements claiming cleaner laundry with less powder
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/comparative-deletion-in-advertisements-claiming-cleaner-laundry-with-less-powder/
+- erro: nenhum
+
+### PASS wadden-sea-salt-marsh-accretion-and-dike-forelands-near-husum
+- titulo: Wadden Sea salt marsh accretion and dike forelands near Husum
 - disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/pantanal-flood-pulse-and-cattle-refuge-mounds-near-pocone/
+- url: https://andradepsa.github.io/dragonfly-geography/articles/wadden-sea-salt-marsh-accretion-and-dike-forelands-near-husum/
 - erro: nenhum
 
-### PASS the-good-soldier-and-a-narrator-retelling-betrayals-in-spa-hotels-in-madox-ford
-- titulo: The Good Soldier and a narrator retelling betrayals in spa hotels in Madox Ford
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/the-good-soldier-and-a-narrator-retelling-betrayals-in-spa-hotels-in-madox-ford/
+### PASS kenya-independence-1963-mau-mau-land-settler-emergency
+- titulo: Kenya Independence in 1963: Mau Mau, Land Alienation and the Settler Emergency
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/kenya-independence-1963-mau-mau-land-settler-emergency/
 - erro: nenhum
 
-### PASS seminar-discussion-english-turn-taking-interruption-yielding-university
-- titulo: Seminar Discussion in English: Turn-Taking, Polite Interruption and Yielding the Floor at University
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/seminar-discussion-english-turn-taking-interruption-yielding-university/
-- erro: nenhum
-
-### PASS dictation-tests-english-spelling-punctuation-listening-school-learners
-- titulo: Dictation Tests in English Classes: Spelling, Punctuation and Listening Checks for School Learners
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/dictation-tests-english-spelling-punctuation-listening-school-learners/
-- erro: nenhum
-
-### PASS episode-recap-narration-english-previously-memory-serial-television
-- titulo: Episode Recap Narration in English: Previously On, Memory and Serial Television Storytelling
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/episode-recap-narration-english-previously-memory-serial-television/
-- erro: nenhum
-
-### PASS preconditioned-conjugate-gradients-and-clustering-of-spectra-in-elliptic-solvers
-- titulo: Preconditioned conjugate gradients and clustering of spectra in elliptic solvers
+### PASS rellich-compactness-embeddings-and-strong-convergence-of-bounded-sobolev-sequences
+- titulo: Rellich compactness embeddings and strong convergence of bounded Sobolev sequences
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/preconditioned-conjugate-gradients-and-clustering-of-spectra-in-elliptic-solvers/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/rellich-compactness-embeddings-and-strong-convergence-of-bounded-sobolev-sequences/
 - erro: nenhum
 
-### PASS alkylation-of-isobutane-with-butene-over-sulfuric-acid-in-alkylation-units
-- titulo: Alkylation of isobutane with butene over sulfuric acid in alkylation units
+### PASS anafora-textual-and-the-pronoun-that-points-backward-to-a-name
+- titulo: Anafora textual and the pronoun that points backward to a name
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/anafora-textual-and-the-pronoun-that-points-backward-to-a-name/
+- erro: nenhum
+
+### PASS article-omission-in-newspaper-headlines-reporting-storms-over-coastal-towns
+- titulo: Article omission in newspaper headlines reporting storms over coastal towns
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/article-omission-in-newspaper-headlines-reporting-storms-over-coastal-towns/
+- erro: nenhum
+
+### PASS ammonia-synthesis-over-promoted-iron-catalysts-under-high-pressure-haber-bosch-conditions
+- titulo: Ammonia synthesis over promoted iron catalysts under high pressure Haber Bosch conditions
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/alkylation-of-isobutane-with-butene-over-sulfuric-acid-in-alkylation-units/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/ammonia-synthesis-over-promoted-iron-catalysts-under-high-pressure-haber-bosch-conditions/
 - erro: nenhum
 
-### PASS creator-apology-statements-english-accountability-audiences-repair
-- titulo: Creator Apology Statements in English: Accountability, Audiences and Repair After Public Harm
+### PASS indonesia-independence-1945-1949-revolution-diplomacy-dutch-return
+- titulo: Indonesia Independence 1945-1949: Revolution, Diplomacy and the Dutch Attempted Return
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/indonesia-independence-1945-1949-revolution-diplomacy-dutch-return/
+- erro: nenhum
+
+### PASS algeria-independence-1962-fln-evian-settler-colonial-war
+- titulo: Algeria Independence in 1962: The FLN, the Evian Accords and Settler Colonial War
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/algeria-independence-1962-fln-evian-settler-colonial-war/
+- erro: nenhum
+
+### PASS verb-particle-placement-in-instructions-for-pitching-tents-on-windy-moorland
+- titulo: Verb particle placement in instructions for pitching tents on windy moorland
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/creator-apology-statements-english-accountability-audiences-repair/
+- url: https://andradepsa.github.io/dragonfly-english/articles/verb-particle-placement-in-instructions-for-pitching-tents-on-windy-moorland/
 - erro: nenhum
 
-### PASS book-club-discussion-guides-english-questions-spoilers-reading-groups
-- titulo: Book Club Discussion Guides in English: Questions, Spoilers and the Social Life of Reading
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/book-club-discussion-guides-english-questions-spoilers-reading-groups/
-- erro: nenhum
-
-### PASS brand-slogan-wordplay-english-puns-memory-trademark-risk
-- titulo: Brand Slogan Wordplay in English: Puns, Memory and the Risk Inside a Catchphrase
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/brand-slogan-wordplay-english-puns-memory-trademark-risk/
-- erro: nenhum
-
-### PASS resenha-and-the-review-that-weighs-a-book-for-new-readers
-- titulo: Resenha and the review that weighs a book for new readers
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/resenha-and-the-review-that-weighs-a-book-for-new-readers/
-- erro: nenhum
-
-### PASS implicatura-and-the-meaning-suggested-over-a-cooling-coffee
-- titulo: Implicatura and the meaning suggested over a cooling coffee
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/implicatura-and-the-meaning-suggested-over-a-cooling-coffee/
-- erro: nenhum
-
-### PASS lord-jim-and-a-jump-from-the-patna-judged-in-harbour-courts-in-conrad
-- titulo: Lord Jim and a jump from the Patna judged in harbour courts in Conrad
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/lord-jim-and-a-jump-from-the-patna-judged-in-harbour-courts-in-conrad/
-- erro: nenhum
-
-### PASS constraint-propagation-for-crossword-grid-filling-with-themed-word-lists-from-editors
-- titulo: Constraint propagation for crossword grid packing with themed word lists from editors
+### PASS flow-table-eviction-in-software-switches-carrying-campus-lecture-capture-streams
+- titulo: current table eviction in software switches carrying campus lecture capture streams
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/constraint-propagation-for-crossword-grid-filling-with-themed-word-lists-from-editors/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/flow-table-eviction-in-software-switches-carrying-campus-lecture-capture-streams/
 - erro: nenhum
 
-### PASS pop-song-chorus-repetition-english-hooks-memory-singalong
-- titulo: Pop Song Chorus Repetition in English: Hooks, Memory and the Singalong Crowd
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/pop-song-chorus-repetition-english-hooks-memory-singalong/
+### PASS sao-francisco-river-irrigation-settlements-1948-1988
+- titulo: Irrigation Settlements and Water Politics along the Sao Francisco River, 1948-1988
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/sao-francisco-river-irrigation-settlements-1948-1988/
 - erro: nenhum
 
-### PASS streaming-subtitle-condensation-english-timing-reading-speed-drama
-- titulo: Streaming Subtitle Condensation in English: Timing, Reading Speed and Dramatic Voice
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/streaming-subtitle-condensation-english-timing-reading-speed-drama/
-- erro: nenhum
-
-### PASS second-order-wave-schemes-and-dispersive-phase-lag-in-propagation-tests
-- titulo: Second order wave schemes and dispersive phase lag in propagation tests
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/second-order-wave-schemes-and-dispersive-phase-lag-in-propagation-tests/
-- erro: nenhum
-
-### PASS three-way-catalyst-oxygen-storage-in-ceria-zirconia-washcoats-during-lean-rich-cycling
-- titulo: Three way catalyst oxygen storage in ceria zirconia washcoats during lean rich cycling
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/three-way-catalyst-oxygen-storage-in-ceria-zirconia-washcoats-during-lean-rich-cycling/
-- erro: nenhum
-
-### PASS tenants-association-members-repairing-a-shared-laundry-room
-- titulo: Tenants association members repairing a shared laundry room
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/tenants-association-members-repairing-a-shared-laundry-room/
-- erro: nenhum
-
-### PASS agnes-grey-and-governess-lessons-in-houses-that-ignore-her-in-anne-bronte
-- titulo: Agnes Grey and governess lessons in houses that ignore her in Anne Bronte
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/agnes-grey-and-governess-lessons-in-houses-that-ignore-her-in-anne-bronte/
-- erro: nenhum
-
-### PASS godunov-riemann-solvers-and-entropy-conditions-for-conservation-laws
-- titulo: Godunov Riemann solvers and entropy conditions for conservation laws
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/godunov-riemann-solvers-and-entropy-conditions-for-conservation-laws/
-- erro: nenhum
-
-### PASS selective-catalytic-reduction-of-nitrogen-oxides-with-ammonia-over-vanadia-titania
-- titulo: Selective catalytic reduction of nitrogen oxides with ammonia over vanadia titania
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/selective-catalytic-reduction-of-nitrogen-oxides-with-ammonia-over-vanadia-titania/
+### PASS internal-frontiers-state-creation-tocantins-rondonia-1943-1988
+- titulo: Internal Frontiers and State Creation in Brazil: From Federal Territories to Rondonia and Tocantins, 1943-1988
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/internal-frontiers-state-creation-tocantins-rondonia-1943-1988/
 - erro: nenhum
