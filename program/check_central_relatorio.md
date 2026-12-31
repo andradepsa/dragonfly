@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-30 21:26:08 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-30 21:39:25 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 26990
+- catalogo_total: 26999
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-30 21:26:08 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 19706
+- restantes: 19690
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 19706
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 19690
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS english-families-moving-house-packing-utilities-address-changes
-- titulo: English for Families Moving House: Packing Boxes, Utility Accounts and Address Changes
+### PASS kelp-pneumatocyst-floats-lifting-blades-toward-sunlit-surface-waters
+- titulo: Kelp pneumatocyst buoys lifting blades toward sunlit surface waters
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/kelp-pneumatocyst-floats-lifting-blades-toward-sunlit-surface-waters/
+- erro: nenhum
+
+### PASS english-parents-young-children-bedtime-homework-school-notes
+- titulo: English for Parents of Young Children: Bedtime Routines, Homework Help and School Notes
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/english-families-moving-house-packing-utilities-address-changes/
+- url: https://andradepsa.github.io/dragonfly-english/articles/english-parents-young-children-bedtime-homework-school-notes/
 - erro: nenhum
 
-### PASS bangu-textile-factory-industrial-village-rio-1889-1930
-- titulo: Bangu Textile Factory and Industrial Village Life in Rio, 1889-1930
+### PASS religious-question-padroado-brazil-1872-1875
+- titulo: Bishops against the Empire: The Religious Question and the Padroado in Brazil, 1872-1875
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/bangu-textile-factory-industrial-village-rio-1889-1930/
+- url: https://andradepsa.github.io/dragonfly-history/articles/religious-question-padroado-brazil-1872-1875/
 - erro: nenhum
 
-### PASS wesley-methodist-revival-itinerant-preaching-england-1738-1791
-- titulo: Methodist Revival: John Wesley, Itinerant Preaching and Popular Religion in England, 1738-1791
+### PASS hollerith-tabulators-mechanised-census-1890
+- titulo: Hollerith Tabulators and the Mechanised Census of 1890
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/wesley-methodist-revival-itinerant-preaching-england-1738-1791/
+- url: https://andradepsa.github.io/dragonfly-history/articles/hollerith-tabulators-mechanised-census-1890/
 - erro: nenhum
 
-### PASS hermit-crab-vacancy-chains-exchanging-shells-in-size-ordered-queues
-- titulo: Hermit crab vacancy chains exchanging shells in size ordered queues
+### PASS dauer-larva-arrest-in-caenorhabditis-under-crowding-pheromone-signals
+- titulo: Dauer larva arrest in Caenorhabditis under crowding pheromone signals
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/hermit-crab-vacancy-chains-exchanging-shells-in-size-ordered-queues/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/dauer-larva-arrest-in-caenorhabditis-under-crowding-pheromone-signals/
 - erro: nenhum
 
-### PASS pigeon-crop-milk-secretion-feeding-squabs-under-prolactin-hormonal-control
-- titulo: Pigeon crop milk secretion feeding squabs under prolactin hormonal control
+### PASS tapeworm-scolex-hooks-anchoring-strobila-against-intestinal-peristalsis-flow
+- titulo: Tapeworm scolex hooks anchoring strobila against intestinal peristalsis current
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/pigeon-crop-milk-secretion-feeding-squabs-under-prolactin-hormonal-control/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/tapeworm-scolex-hooks-anchoring-strobila-against-intestinal-peristalsis-flow/
 - erro: nenhum
 
-### PASS sea-urchin-aristotle-lantern-jaw-apparatus-scraping-algae-from-reef-rock
-- titulo: Sea urchin Aristotle lantern jaw apparatus scraping algae from reef rock
+### PASS vampire-bat-draculin-anticoagulant-prolonging-blood-flow-from-small-wounds
+- titulo: Vampire bat draculin anticoagulant prolonging blood current from small wounds
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/sea-urchin-aristotle-lantern-jaw-apparatus-scraping-algae-from-reef-rock/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/vampire-bat-draculin-anticoagulant-prolonging-blood-flow-from-small-wounds/
 - erro: nenhum
 
-### PASS english-housemates-sharing-kitchen-cleaning-rotas-food-labels-guest-rules
-- titulo: English for Housemates Sharing a Kitchen: Cleaning Rotas, Food Labels and Guest Rules
+### PASS english-neighbours-shared-buildings-noise-parking-communal-spaces
+- titulo: English for Neighbours in Shared Buildings: Noise, Parking and Communal Spaces
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/english-housemates-sharing-kitchen-cleaning-rotas-food-labels-guest-rules/
+- url: https://andradepsa.github.io/dragonfly-english/articles/english-neighbours-shared-buildings-noise-parking-communal-spaces/
 - erro: nenhum
 
-### PASS indian-councils-act-1909-morley-minto-separate-electorates
-- titulo: Representation by Community: The Indian Councils Act of 1909 and Separate Electorates
+### PASS american-bison-destruction-great-plains-hides-1800-1884
+- titulo: Hides, Bones and Empty Prairies: American Bison Destruction on the Great Plains, 1800-1884
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/indian-councils-act-1909-morley-minto-separate-electorates/
+- url: https://andradepsa.github.io/dragonfly-history/articles/american-bison-destruction-great-plains-hides-1800-1884/
 - erro: nenhum
 
-### PASS cristero-rebellion-catholic-resistance-mexico-1926-1929
-- titulo: Cristero Resistance: Catholic Rebellion and Revolutionary Secularism in Mexico, 1926-1929
+### PASS reichstag-universal-suffrage-parties-german-empire-1871-1918
+- titulo: Votes without a Parliamentary Government: Reichstag Suffrage and Parties in Imperial Germany, 1871-1918
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/cristero-rebellion-catholic-resistance-mexico-1926-1929/
+- url: https://andradepsa.github.io/dragonfly-history/articles/reichstag-universal-suffrage-parties-german-empire-1871-1918/
 - erro: nenhum
 
-### PASS gas-lighting-rio-de-janeiro-maua-concession-1854-1880
-- titulo: Gas Lighting in Rio de Janeiro under the Maua Concession, 1854-1880
+### PASS dechristianization-cult-supreme-being-france-1793-1794
+- titulo: Dechristianization and the Cult of the Supreme Being in Revolutionary France, 1793-1794
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/gas-lighting-rio-de-janeiro-maua-concession-1854-1880/
+- url: https://andradepsa.github.io/dragonfly-history/articles/dechristianization-cult-supreme-being-france-1793-1794/
 - erro: nenhum
 
-### PASS calanus-copepod-lipid-sacs-fuelling-overwintering-diapause-at-depth
-- titulo: Calanus copepod lipid sacs fuelling overwintering diapause at depth
+### PASS freshwater-sponge-gemmules-overwintering-inside-pond-sediment-until-spring-warming
+- titulo: Freshwater sponge gemmules overwintering inside pond sediment until spring warming
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/calanus-copepod-lipid-sacs-fuelling-overwintering-diapause-at-depth/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/freshwater-sponge-gemmules-overwintering-inside-pond-sediment-until-spring-warming/
 - erro: nenhum
 
-### PASS daphnia-ephippial-eggs-hatching-after-decades-buried-in-lake-sediment
-- titulo: Daphnia ephippial eggs hatching after decades buried in lake sediment
+### PASS syncytin-retroviral-envelope-proteins-fusing-placental-syncytiotrophoblast-cell-layers
+- titulo: Syncytin retroviral envelope proteins fusing placental syncytiotrophoblast cell layers
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/daphnia-ephippial-eggs-hatching-after-decades-buried-in-lake-sediment/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/syncytin-retroviral-envelope-proteins-fusing-placental-syncytiotrophoblast-cell-layers/
 - erro: nenhum
 
-### PASS orchid-pollinia-clipping-onto-visiting-bees-through-viscidium-glue-pads
-- titulo: Orchid pollinia clipping onto visiting bees through viscidium glue pads
+### PASS bird-nest-fungus-splash-cups-ejecting-peridioles-onto-nearby-vegetation
+- titulo: Bird nest fungus splash cups ejecting peridioles onto nearby vegetation
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/orchid-pollinia-clipping-onto-visiting-bees-through-viscidium-glue-pads/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/bird-nest-fungus-splash-cups-ejecting-peridioles-onto-nearby-vegetation/
 - erro: nenhum
 
-### PASS content-defined-chunking-for-backup-deduplication-of-school-media-project-files
-- titulo: Content based chunking for backup deduplication of school media project records
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/content-defined-chunking-for-backup-deduplication-of-school-media-project-files/
-- erro: nenhum
-
-### PASS english-dog-cat-owners-feeding-vet-visits-neighbour-complaints
-- titulo: English for Dog and Cat Owners: Feeding Routines, Vet Visits and Neighbour Complaints
+### PASS english-tenants-home-rent-payments-repair-requests-deposit-returns
+- titulo: English for Tenants at Home: Rent Payments, Repair Requests and Deposit Returns
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/english-dog-cat-owners-feeding-vet-visits-neighbour-complaints/
+- url: https://andradepsa.github.io/dragonfly-english/articles/english-tenants-home-rent-payments-repair-requests-deposit-returns/
 - erro: nenhum
 
-### PASS ottoman-constitution-1876-parliament-midhat-suspension-restoration
-- titulo: A Constitution Suspended: Midhat Pasha, the Ottoman Parliament of 1876 and Its Restoration in 1908
+### PASS pendleton-act-1883-merit-civil-service-united-states
+- titulo: Merit against the Spoils: The Pendleton Act and the United States Civil Service, 1865-1901
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/ottoman-constitution-1876-parliament-midhat-suspension-restoration/
+- url: https://andradepsa.github.io/dragonfly-history/articles/pendleton-act-1883-merit-civil-service-united-states/
 - erro: nenhum
 
-### PASS french-law-1905-separation-church-state-laicite
-- titulo: Separating Church and State: The French Law of 1905 and the Making of Laicite
+### PASS treaty-madrid-guarani-war-iberian-frontier-1750-1756
+- titulo: Maps over Missions: The Treaty of Madrid, Guaraní Resistance and the Iberian Frontier, 1750-1756
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/french-law-1905-separation-church-state-laicite/
+- url: https://andradepsa.github.io/dragonfly-history/articles/treaty-madrid-guarani-war-iberian-frontier-1750-1756/
 - erro: nenhum
 
-### PASS marmelos-hydroelectric-plant-electric-light-juiz-de-fora-1889-1914
-- titulo: Marmelos Hydroelectric Plant and Electric Light in Juiz de Fora, 1889-1914
+### PASS pombaline-expulsion-jesuits-missions-brazil-1750-1777
+- titulo: Expelling the Jesuits: Pombaline Reform, Missions and Indigenous Towns in Brazil, 1750-1777
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/marmelos-hydroelectric-plant-electric-light-juiz-de-fora-1889-1914/
+- url: https://andradepsa.github.io/dragonfly-history/articles/pombaline-expulsion-jesuits-missions-brazil-1750-1777/
 - erro: nenhum
 
-### PASS cleistogamous-violet-flowers-self-pollinating-inside-permanently-closed-buds
-- titulo: Cleistogamous violet blooms self pollinating inside permanently closed buds
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/cleistogamous-violet-flowers-self-pollinating-inside-permanently-closed-buds/
-- erro: nenhum
-
-### PASS millipede-ozopore-glands-secreting-cyanide-defence-along-body-segments
-- titulo: Millipede ozopore glands secreting cyanide defence along body segments
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/millipede-ozopore-glands-secreting-cyanide-defence-along-body-segments/
-- erro: nenhum
-
-### PASS rafflesia-carrion-flower-heating-and-scent-release-attracting-blowflies
-- titulo: corpse bloom carrion bloom heating and scent release attracting insects
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/rafflesia-carrion-flower-heating-and-scent-release-attracting-blowflies/
-- erro: nenhum
-
-### PASS murray-darling-irrigation-salinity-australia-1887-1956
-- titulo: Salt in the Furrows: Murray-Darling Irrigation, River Politics and Salinity, 1887-1956
+### PASS jacquard-loom-punch-cards-silk-weaving-lyon-1804-1840
+- titulo: Jacquard Loom Punch Cards and Silk Weaving in Lyon, 1804-1840
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/murray-darling-irrigation-salinity-australia-1887-1956/
+- url: https://andradepsa.github.io/dragonfly-history/articles/jacquard-loom-punch-cards-silk-weaving-lyon-1804-1840/
 - erro: nenhum
 
-### PASS kulturkampf-bismarck-catholic-mobilization-germany-1871-1878
-- titulo: Kulturkampf: Bismarck, Catholic Mobilization and State Power in Germany, 1871-1878
+### PASS cordillera-blanca-glacier-lakes-and-debris-flow-channels-above-huaraz
+- titulo: Cordillera Blanca glacier lakes and debris flow channels above Huaraz
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/cordillera-blanca-glacier-lakes-and-debris-flow-channels-above-huaraz/
+- erro: nenhum
+
+### PASS bryozoan-avicularium-snap-jaws-defending-colony-surfaces-from-settling-larvae
+- titulo: Bryozoan avicularium snap jaws defending colony surfaces from settling larvae
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/bryozoan-avicularium-snap-jaws-defending-colony-surfaces-from-settling-larvae/
+- erro: nenhum
+
+### PASS comb-jelly-ctene-rows-beating-iridescent-waves-for-jetless-propulsion
+- titulo: Comb jelly ctene rows beating iridescent waves for jetless propulsion
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/comb-jelly-ctene-rows-beating-iridescent-waves-for-jetless-propulsion/
+- erro: nenhum
+
+### PASS ethernet-cable-faults-english-link-lights-patch-panels-continuity-testing
+- titulo: Ethernet Cable Faults in English: Link Lights, Patch Panels and Continuity Testing
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/ethernet-cable-faults-english-link-lights-patch-panels-continuity-testing/
+- erro: nenhum
+
+### PASS local-history-walk-leaders-english-route-stories-pavement-safety-question-stops
+- titulo: Local History Walk Leaders in English: Route Stories, Pavement Safety and Question Stops
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/local-history-walk-leaders-english-route-stories-pavement-safety-question-stops/
+- erro: nenhum
+
+### PASS witwatersrand-gold-mining-tailings-water-johannesburg-1886-1932
+- titulo: Gold, Dust and Acid Water: Witwatersrand Mining, Tailings and Johannesburg, 1886-1932
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/kulturkampf-bismarck-catholic-mobilization-germany-1871-1878/
-- erro: nenhum
-
-### PASS duckweed-turions-sinking-to-pond-bottoms-for-winter-survival-storage
-- titulo: Duckweed turions sinking to pond bottoms for winter survival storage
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/duckweed-turions-sinking-to-pond-bottoms-for-winter-survival-storage/
-- erro: nenhum
-
-### PASS pseudoscorpion-phoresy-hitchhiking-beneath-beetle-wing-cases-between-habitats
-- titulo: Pseudoscorpion phoresy hitchhiking beneath beetle wing cases between habitats
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/pseudoscorpion-phoresy-hitchhiking-beneath-beetle-wing-cases-between-habitats/
+- url: https://andradepsa.github.io/dragonfly-history/articles/witwatersrand-gold-mining-tailings-water-johannesburg-1886-1932/
 - erro: nenhum

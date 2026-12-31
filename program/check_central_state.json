@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 26990,
+  "catalog_total": 26999,
   "checked_total": 24472,
-  "failed": 17176,
-  "passed": 7296,
-  "remaining_never_checked": 2518,
-  "updated_at": "2026-12-31T00:26:08Z"
+  "failed": 17151,
+  "passed": 7321,
+  "remaining_never_checked": 2527,
+  "updated_at": "2026-12-31T00:39:25Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -13583,15 +13583,12 @@
   },
   "american-bison-destruction-great-plains-hides-1800-1884": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/american-bison-destruction-great-plains-hides-1800-1884/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T00:39:25Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/american-bison-destruction-great-plains-hides-1800-1884/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/american-bison-destruction-great-plains-hides-1800-1884/"
-   ],
+   "errors": [],
    "fingerprint": "3c6678e16b54da00",
    "published_at": "2026-12-23T14:21:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Hides, Bones and Empty Prairies: American Bison Destruction on the Great Plains, 1800-1884"
   },
   "american-bison-grazing-herds-wallows-prairie-engineering": {
@@ -36028,15 +36025,12 @@
   },
   "bird-nest-fungus-splash-cups-ejecting-peridioles-onto-nearby-vegetation": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/bird-nest-fungus-splash-cups-ejecting-peridioles-onto-nearby-vegetation/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T00:39:25Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/bird-nest-fungus-splash-cups-ejecting-peridioles-onto-nearby-vegetation/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/bird-nest-fungus-splash-cups-ejecting-peridioles-onto-nearby-vegetation/"
-   ],
+   "errors": [],
    "fingerprint": "810b2684752dfb97",
    "published_at": "2026-12-23T14:21:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bird nest fungus splash cups ejecting peridioles onto nearby vegetation"
   },
   "bird-ringers-weighing-warblers-in-a-reedbed-at-sunrise": {
@@ -43710,15 +43704,12 @@
   },
   "bryozoan-avicularium-snap-jaws-defending-colony-surfaces-from-settling-larvae": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/bryozoan-avicularium-snap-jaws-defending-colony-surfaces-from-settling-larvae/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T00:39:25Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/bryozoan-avicularium-snap-jaws-defending-colony-surfaces-from-settling-larvae/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/bryozoan-avicularium-snap-jaws-defending-colony-surfaces-from-settling-larvae/"
-   ],
+   "errors": [],
    "fingerprint": "302692c6da4e2197",
    "published_at": "2026-12-23T14:20:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bryozoan avicularium snap jaws defending colony surfaces from settling larvae"
   },
   "bryozoan-colonies-filter-feeding-encrusting": {
@@ -66668,15 +66659,12 @@
   },
   "comb-jelly-ctene-rows-beating-iridescent-waves-for-jetless-propulsion": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/comb-jelly-ctene-rows-beating-iridescent-waves-for-jetless-propulsion/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T00:39:25Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/comb-jelly-ctene-rows-beating-iridescent-waves-for-jetless-propulsion/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/comb-jelly-ctene-rows-beating-iridescent-waves-for-jetless-propulsion/"
-   ],
+   "errors": [],
    "fingerprint": "88e0a2b1efd9c2c9",
    "published_at": "2026-12-23T14:20:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Comb jelly ctene rows beating iridescent waves for jetless propulsion"
   },
   "comb-jelly-ctenophore-early-animal-evolution": {
@@ -74344,15 +74332,12 @@
   },
   "cordillera-blanca-glacier-lakes-and-debris-flow-channels-above-huaraz": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/cordillera-blanca-glacier-lakes-and-debris-flow-channels-above-huaraz/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T00:39:25Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/cordillera-blanca-glacier-lakes-and-debris-flow-channels-above-huaraz/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/cordillera-blanca-glacier-lakes-and-debris-flow-channels-above-huaraz/"
-   ],
+   "errors": [],
    "fingerprint": "ea87593479bd02c9",
    "published_at": "2026-12-23T14:20:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cordillera Blanca glacier lakes and debris flow channels above Huaraz"
   },
   "corduroy-button-store-home": {
@@ -81322,15 +81307,12 @@
   },
   "dauer-larva-arrest-in-caenorhabditis-under-crowding-pheromone-signals": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/dauer-larva-arrest-in-caenorhabditis-under-crowding-pheromone-signals/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T00:39:25Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/dauer-larva-arrest-in-caenorhabditis-under-crowding-pheromone-signals/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/dauer-larva-arrest-in-caenorhabditis-under-crowding-pheromone-signals/"
-   ],
+   "errors": [],
    "fingerprint": "68f8964989cb7448",
    "published_at": "2026-12-23T14:22:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Dauer larva arrest in Caenorhabditis under crowding pheromone signals"
   },
   "davey-stewartson-system-and-lump-solutions-in-two-spatial-dimensions": {
@@ -82486,15 +82468,12 @@
   },
   "dechristianization-cult-supreme-being-france-1793-1794": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/dechristianization-cult-supreme-being-france-1793-1794/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T00:39:25Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/dechristianization-cult-supreme-being-france-1793-1794/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/dechristianization-cult-supreme-being-france-1793-1794/"
-   ],
+   "errors": [],
    "fingerprint": "dc526add5a2f33e9",
    "published_at": "2026-12-23T14:21:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Dechristianization and the Cult of the Supreme Being in Revolutionary France, 1793-1794"
   },
   "decibel-fall-with-distance-from-a-brass-band-in-the-park": {
@@ -100528,15 +100507,12 @@
   },
   "english-neighbours-shared-buildings-noise-parking-communal-spaces": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/english-neighbours-shared-buildings-noise-parking-communal-spaces/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T00:39:25Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/english-neighbours-shared-buildings-noise-parking-communal-spaces/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/english-neighbours-shared-buildings-noise-parking-communal-spaces/"
-   ],
+   "errors": [],
    "fingerprint": "7ad800fa260dec35",
    "published_at": "2026-12-23T14:21:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "English for Neighbours in Shared Buildings: Noise, Parking and Communal Spaces"
   },
   "english-news-live-cross-anchor-reporter-questions-uncertainty": {
@@ -100607,15 +100583,12 @@
   },
   "english-parents-young-children-bedtime-homework-school-notes": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/english-parents-young-children-bedtime-homework-school-notes/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T00:39:25Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/english-parents-young-children-bedtime-homework-school-notes/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/english-parents-young-children-bedtime-homework-school-notes/"
-   ],
+   "errors": [],
    "fingerprint": "6819cb9e1dcdee83",
    "published_at": "2026-12-23T14:22:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "English for Parents of Young Children: Bedtime Routines, Homework Help and School Notes"
   },
   "english-peer-review-comments-revision-uptake-student-writers": {
@@ -101215,15 +101188,12 @@
   },
   "english-tenants-home-rent-payments-repair-requests-deposit-returns": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/english-tenants-home-rent-payments-repair-requests-deposit-returns/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T00:39:25Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/english-tenants-home-rent-payments-repair-requests-deposit-returns/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/english-tenants-home-rent-payments-repair-requests-deposit-returns/"
-   ],
+   "errors": [],
    "fingerprint": "a934c81be0683288",
    "published_at": "2026-12-23T14:20:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "English for Tenants at Home: Rent Payments, Repair Requests and Deposit Returns"
   },
   "english-text-messages-from-couriers-confirming-apartment-block-entrances-during-storms": {
@@ -104055,15 +104025,12 @@
   },
   "ethernet-cable-faults-english-link-lights-patch-panels-continuity-testing": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/ethernet-cable-faults-english-link-lights-patch-panels-continuity-testing/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T00:39:25Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/ethernet-cable-faults-english-link-lights-patch-panels-continuity-testing/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/ethernet-cable-faults-english-link-lights-patch-panels-continuity-testing/"
-   ],
+   "errors": [],
    "fingerprint": "35ef1e412552ec11",
    "published_at": "2026-12-23T14:19:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Ethernet Cable Faults in English: Link Lights, Patch Panels and Continuity Testing"
   },
   "ethical-monetisation-rewarded-time-skips-dark-patterns-idle-incremental-game-design": {
@@ -117833,15 +117800,12 @@
   },
   "freshwater-sponge-gemmules-overwintering-inside-pond-sediment-until-spring-warming": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/freshwater-sponge-gemmules-overwintering-inside-pond-sediment-until-spring-warming/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T00:39:25Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/freshwater-sponge-gemmules-overwintering-inside-pond-sediment-until-spring-warming/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/freshwater-sponge-gemmules-overwintering-inside-pond-sediment-until-spring-warming/"
-   ],
+   "errors": [],
    "fingerprint": "beeee7795088d12d",
    "published_at": "2026-12-23T14:21:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Freshwater sponge gemmules overwintering inside pond sediment until spring warming"
   },
   "fresnel-lighthouse-lens-stepped-glass-coastal-signal-1823-1907": {
@@ -137335,15 +137299,12 @@
   },
   "hollerith-tabulators-mechanised-census-1890": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/hollerith-tabulators-mechanised-census-1890/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T00:39:25Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/hollerith-tabulators-mechanised-census-1890/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/hollerith-tabulators-mechanised-census-1890/"
-   ],
+   "errors": [],
    "fingerprint": "186843e84854c64b",
    "published_at": "2026-12-23T14:22:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Hollerith Tabulators and the Mechanised Census of 1890"
   },
   "hollow-knight-exploring-hallownest-with-a-nail-charms-and-a-hand-drawn-map": {
@@ -148945,15 +148906,12 @@
   },
   "jacquard-loom-punch-cards-silk-weaving-lyon-1804-1840": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/jacquard-loom-punch-cards-silk-weaving-lyon-1804-1840/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T00:39:25Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/jacquard-loom-punch-cards-silk-weaving-lyon-1804-1840/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/jacquard-loom-punch-cards-silk-weaving-lyon-1804-1840/"
-   ],
+   "errors": [],
    "fingerprint": "d2014b9efd4d3be6",
    "published_at": "2026-12-23T14:20:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Jacquard Loom Punch Cards and Silk Weaving in Lyon, 1804-1840"
   },
   "jaguar-corridors-prey-rivers-and-forest-protection": {
@@ -152148,15 +152106,12 @@
   },
   "kelp-pneumatocyst-floats-lifting-blades-toward-sunlit-surface-waters": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/kelp-pneumatocyst-floats-lifting-blades-toward-sunlit-surface-waters/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T00:39:25Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/kelp-pneumatocyst-floats-lifting-blades-toward-sunlit-surface-waters/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/kelp-pneumatocyst-floats-lifting-blades-toward-sunlit-surface-waters/"
-   ],
+   "errors": [],
    "fingerprint": "88e3eac8ebfe4bee",
    "published_at": "2026-12-23T14:23:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Kelp pneumatocyst buoys lifting blades toward sunlit surface waters"
   },
   "kelvin-helmholtz-billow-growth-at-layered-ocean-boundaries": {
@@ -162847,15 +162802,12 @@
   },
   "local-history-walk-leaders-english-route-stories-pavement-safety-question-stops": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/local-history-walk-leaders-english-route-stories-pavement-safety-question-stops/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T00:39:25Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/local-history-walk-leaders-english-route-stories-pavement-safety-question-stops/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/local-history-walk-leaders-english-route-stories-pavement-safety-question-stops/"
-   ],
+   "errors": [],
    "fingerprint": "0d4a0bbb58dbf59c",
    "published_at": "2026-12-23T14:19:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Local History Walk Leaders in English: Route Stories, Pavement Safety and Question Stops"
   },
   "local-indicators-spatial-association-lisa-clusters": {
@@ -200023,15 +199975,12 @@
   },
   "pendleton-act-1883-merit-civil-service-united-states": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/pendleton-act-1883-merit-civil-service-united-states/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T00:39:25Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/pendleton-act-1883-merit-civil-service-united-states/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/pendleton-act-1883-merit-civil-service-united-states/"
-   ],
+   "errors": [],
    "fingerprint": "ef8e7ce06963432a",
    "published_at": "2026-12-23T14:20:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Merit against the Spoils: The Pendleton Act and the United States Civil Service, 1865-1901"
   },
   "pendulum-bob-mass-misconception-laboratory": {
@@ -209091,15 +209040,12 @@
   },
   "pombaline-expulsion-jesuits-missions-brazil-1750-1777": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/pombaline-expulsion-jesuits-missions-brazil-1750-1777/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T00:39:25Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/pombaline-expulsion-jesuits-missions-brazil-1750-1777/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/pombaline-expulsion-jesuits-missions-brazil-1750-1777/"
-   ],
+   "errors": [],
    "fingerprint": "488b95428b6de19b",
    "published_at": "2026-12-23T14:20:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Expelling the Jesuits: Pombaline Reform, Missions and Indigenous Towns in Brazil, 1750-1777"
   },
   "pombaline-schoolbooks-jesuit-expulsion-history-review": {
@@ -223977,15 +223923,12 @@
   },
   "reichstag-universal-suffrage-parties-german-empire-1871-1918": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/reichstag-universal-suffrage-parties-german-empire-1871-1918/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T00:39:25Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/reichstag-universal-suffrage-parties-german-empire-1871-1918/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/reichstag-universal-suffrage-parties-german-empire-1871-1918/"
-   ],
+   "errors": [],
    "fingerprint": "c35fe96d57e75bed",
    "published_at": "2026-12-23T14:21:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Votes without a Parliamentary Government: Reichstag Suffrage and Parties in Imperial Germany, 1871-1918"
   },
   "reimer-tiemann-formylation-of-phenol-with-chloroform-toward-salicylaldehyde": {
@@ -224385,15 +224328,12 @@
   },
   "religious-question-padroado-brazil-1872-1875": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/religious-question-padroado-brazil-1872-1875/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T00:39:25Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/religious-question-padroado-brazil-1872-1875/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/religious-question-padroado-brazil-1872-1875/"
-   ],
+   "errors": [],
    "fingerprint": "ac2389d1dc310f19",
    "published_at": "2026-12-23T14:22:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bishops against the Empire: The Religious Question and the Padroado in Brazil, 1872-1875"
   },
   "religious-schools-public-funding-pluralism": {
@@ -264397,15 +264337,12 @@
   },
   "syncytin-retroviral-envelope-proteins-fusing-placental-syncytiotrophoblast-cell-layers": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/syncytin-retroviral-envelope-proteins-fusing-placental-syncytiotrophoblast-cell-layers/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T00:39:25Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/syncytin-retroviral-envelope-proteins-fusing-placental-syncytiotrophoblast-cell-layers/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/syncytin-retroviral-envelope-proteins-fusing-placental-syncytiotrophoblast-cell-layers/"
-   ],
+   "errors": [],
    "fingerprint": "9df7a02e1d324be4",
    "published_at": "2026-12-23T14:21:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Syncytin retroviral envelope proteins fusing placental syncytiotrophoblast cell layers"
   },
   "syncytiotrophoblast-placenta-hcg-exchange": {
@@ -265568,15 +265505,12 @@
   },
   "tapeworm-scolex-hooks-anchoring-strobila-against-intestinal-peristalsis-flow": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/tapeworm-scolex-hooks-anchoring-strobila-against-intestinal-peristalsis-flow/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T00:39:25Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/tapeworm-scolex-hooks-anchoring-strobila-against-intestinal-peristalsis-flow/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/tapeworm-scolex-hooks-anchoring-strobila-against-intestinal-peristalsis-flow/"
-   ],
+   "errors": [],
    "fingerprint": "f65a54cb549e59eb",
    "published_at": "2026-12-23T14:22:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Tapeworm scolex hooks anchoring strobila against intestinal peristalsis current"
   },
   "tappolet-emotions-values-perceptual-theory-affect": {
@@ -276751,15 +276685,12 @@
   },
   "treaty-madrid-guarani-war-iberian-frontier-1750-1756": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/treaty-madrid-guarani-war-iberian-frontier-1750-1756/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T00:39:25Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/treaty-madrid-guarani-war-iberian-frontier-1750-1756/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/treaty-madrid-guarani-war-iberian-frontier-1750-1756/"
-   ],
+   "errors": [],
    "fingerprint": "98c42a475d018e01",
    "published_at": "2026-12-23T14:20:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Maps over Missions: The Treaty of Madrid, Guaraní Resistance and the Iberian Frontier, 1750-1756"
   },
   "treaty-nanking-1842-opium-war-hong-kong-treaty-ports": {
@@ -282972,15 +282903,12 @@
   },
   "vampire-bat-draculin-anticoagulant-prolonging-blood-flow-from-small-wounds": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/vampire-bat-draculin-anticoagulant-prolonging-blood-flow-from-small-wounds/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T00:39:25Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/vampire-bat-draculin-anticoagulant-prolonging-blood-flow-from-small-wounds/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/vampire-bat-draculin-anticoagulant-prolonging-blood-flow-from-small-wounds/"
-   ],
+   "errors": [],
    "fingerprint": "18256ffbb09d3fb7",
    "published_at": "2026-12-23T14:22:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Vampire bat draculin anticoagulant prolonging blood current from small wounds"
   },
   "vampire-squid-oxygen-minimum-zones-detritus": {
@@ -292906,15 +292834,12 @@
   },
   "witwatersrand-gold-mining-tailings-water-johannesburg-1886-1932": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/witwatersrand-gold-mining-tailings-water-johannesburg-1886-1932/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T00:39:25Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/witwatersrand-gold-mining-tailings-water-johannesburg-1886-1932/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/witwatersrand-gold-mining-tailings-water-johannesburg-1886-1932/"
-   ],
+   "errors": [],
    "fingerprint": "324884f718e20a14",
    "published_at": "2026-12-23T14:19:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Gold, Dust and Acid Water: Witwatersrand Mining, Tailings and Johannesburg, 1886-1932"
   },
   "woland-theatre-show-and-money-rain-in-the-master-and-margarita": {
