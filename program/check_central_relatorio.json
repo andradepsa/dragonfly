@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-31 02:42:14 -03",
+  "gerado_em": "2026-12-31 03:02:17 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 27144,
+    "catalogo_total": 27156,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,64 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 19460
+    "restantes": 19447
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 19460",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 19447",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "afonso-i-kongo-christianity-portuguese-alliance-1506-1543",
-      "title": "Letters to Lisbon: Afonso I of Kongo, Christianity and Portuguese Alliance, 1506-1543",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/afonso-i-kongo-christianity-portuguese-alliance-1506-1543/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "church-tithes-sugar-districts-ecclesiastical-finance-brazil-1550-1822",
-      "title": "Church Tithes in the Sugar Districts: Ecclesiastical Finance, Farming Contracts and Resistance in Brazil, 1550-1822",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/church-tithes-sugar-districts-ecclesiastical-finance-brazil-1550-1822/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "town-councils-camaras-municipal-government-colonial-brazil-1549-1828",
-      "title": "Town Councils and Municipal Government: Local Elites, Markets and Public Works in Colonial Brazil, 1549-1828",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/town-councils-camaras-municipal-government-colonial-brazil-1549-1828/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "dvir-polynomial-method-and-kakeya-sets-over-prime-moduli",
-      "title": "Dvir polynomial method and Kakeya sets over prime moduli",
+      "slug": "symmetric-square-lifts-and-langlands-functoriality-for-modular-forms",
+      "title": "Symmetric square lifts and Langlands functoriality for modular forms",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/dvir-polynomial-method-and-kakeya-sets-over-prime-moduli/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/symmetric-square-lifts-and-langlands-functoriality-for-modular-forms/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -83,25 +38,10 @@
       "erros": []
     },
     {
-      "slug": "reverse-logistics-english-grading-returned-goods-refurbishment-routes-resale-disposition",
-      "title": "Reverse Logistics English: Grading Returned Goods, Refurbishment Routes and Resale Disposition",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/reverse-logistics-english-grading-returned-goods-refurbishment-routes-resale-disposition/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "mpemba-effect-warm-water-freezing-sooner-supercooling-evaporation-convection",
-      "title": "The Mpemba effect: supercooling, evaporation and convection in the race to freeze",
+      "slug": "photon-antibunching-from-a-single-nitrogen-vacancy-centre-in-diamond",
+      "title": "Photon antibunching from a single nitrogen vacancy centre in diamond",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/mpemba-effect-warm-water-freezing-sooner-supercooling-evaporation-convection/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/photon-antibunching-from-a-single-nitrogen-vacancy-centre-in-diamond/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -113,10 +53,70 @@
       "erros": []
     },
     {
-      "slug": "kimberley-gorge-pools-and-dry-season-refugia-on-the-fitzroy-river",
-      "title": "Kimberley gorge pools and dry season refugia on the Fitzroy river",
+      "slug": "rochdale-pioneers-consumer-cooperative-dividend-1844-1900",
+      "title": "The Rochdale Pioneers: Consumer Cooperation, the Dividend and Working-Class Retail, 1844-1900",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/rochdale-pioneers-consumer-cooperative-dividend-1844-1900/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "superconducting-qubit-readout-resonator-purcell-decay-under-tunable-coupling",
+      "title": "Superconducting qubit readout resonator Purcell decay under tunable coupling",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/superconducting-qubit-readout-resonator-purcell-decay-under-tunable-coupling/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "galois-cohomology-and-norm-residue-symbols-in-arithmetic-geometry",
+      "title": "Galois cohomology and norm residue symbols in arithmetic geometry",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/galois-cohomology-and-norm-residue-symbols-in-arithmetic-geometry/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "josephson-diode-polarity-in-niobium-germanium-junctions-with-broken-inversion-symmetry",
+      "title": "Josephson diode polarity in niobium germanium junctions with broken inversion symmetry",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/josephson-diode-polarity-in-niobium-germanium-junctions-with-broken-inversion-symmetry/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "gobi-saxaul-stands-and-well-spacing-along-the-ongi-river",
+      "title": "Gobi saxaul stands and well spacing along the Ongi river",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/kimberley-gorge-pools-and-dry-season-refugia-on-the-fitzroy-river/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/gobi-saxaul-stands-and-well-spacing-along-the-ongi-river/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -128,25 +128,10 @@
       "erros": []
     },
     {
-      "slug": "synagogue-guards-security-rituals-jewish-belonging-threat",
-      "title": "Synagogue Guards: Security Rituals, Jewish Belonging, Threat",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/synagogue-guards-security-rituals-jewish-belonging-threat/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "freiman-ruzsa-structure-and-small-doubling-in-abelian-groups",
-      "title": "Freiman Ruzsa structure and small doubling in abelian groups",
+      "slug": "brauer-groups-and-quaternion-algebras-over-local-number-domains",
+      "title": "Brauer groups and quaternion algebras over local number domains",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/freiman-ruzsa-structure-and-small-doubling-in-abelian-groups/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/brauer-groups-and-quaternion-algebras-over-local-number-domains/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -158,40 +143,10 @@
       "erros": []
     },
     {
-      "slug": "trailer-loading-english-outbound-dispatch-pallet-stacking-load-plans-cut-off-decisions",
-      "title": "Trailer Loading English for Outbound Dispatch: Pallet Stacking, Load Plans and Cut-Off Decisions",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/trailer-loading-english-outbound-dispatch-pallet-stacking-load-plans-cut-off-decisions/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "burglar-alarm-installers-english-detectors-sirens-monitoring-contracts",
-      "title": "Burglar Alarm Installers in English: Detectors, Sirens and Monitoring Contract Explanations",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/burglar-alarm-installers-english-detectors-sirens-monitoring-contracts/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "gravitational-wave-chirp-mass-measurement-from-binary-neutron-star-inspiral-signals",
-      "title": "Gravitational wave chirp mass measurement from binary neutron star inspiral signals",
+      "slug": "quantum-hall-plateau-width-in-graphene-nanoribbons-with-edge-roughness",
+      "title": "Quantum Hall plateau width in graphene nanoribbons with edge roughness",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/gravitational-wave-chirp-mass-measurement-from-binary-neutron-star-inspiral-signals/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/quantum-hall-plateau-width-in-graphene-nanoribbons-with-edge-roughness/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -203,55 +158,10 @@
       "erros": []
     },
     {
-      "slug": "lowell-mill-women-turnouts-boardinghouses-1834-1848",
-      "title": "Turnouts at Lowell: Mill Women, Boardinghouses and the Ten-Hour Campaign, 1834-1848",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/lowell-mill-women-turnouts-boardinghouses-1834-1848/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "hollywood-hays-code-studio-censorship-1930-1948",
-      "title": "Seals of Approval: The Hays Code, Studio Self-Censorship and Classical Hollywood, 1930-1948",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/hollywood-hays-code-studio-censorship-1930-1948/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "sunday-lunches-recipe-inheritance-authority-women-cooks",
-      "title": "Sunday Lunches: Recipe Inheritance, Authority, Women Cooks",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/sunday-lunches-recipe-inheritance-authority-women-cooks/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "minor-arc-weyl-sums-and-the-circle-method-for-waring-problems",
-      "title": "Minor arc Weyl sums and the circle method for Waring problems",
+      "slug": "kubota-leopoldt-interpolation-and-bernoulli-numbers-at-negative-integers",
+      "title": "Kubota Leopoldt interpolation and Bernoulli numbers at negative integers",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/minor-arc-weyl-sums-and-the-circle-method-for-waring-problems/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/kubota-leopoldt-interpolation-and-bernoulli-numbers-at-negative-integers/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -263,115 +173,10 @@
       "erros": []
     },
     {
-      "slug": "cartonization-english-packing-bench-box-choice-void-fill-label-verification",
-      "title": "Cartonization English at the Packing Bench: Box Choice, Void Fill and Label Verification",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/cartonization-english-packing-bench-box-choice-void-fill-label-verification/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "cosmic-ray-muon-bundle-energy-estimation-with-deep-ice-cherenkov-detectors",
-      "title": "Cosmic ray muon bundle energy estimation with deep ice Cherenkov detectors",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/cosmic-ray-muon-bundle-energy-estimation-with-deep-ice-cherenkov-detectors/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "multipath-tcp-scheduling-for-ambulance-tablets-uploading-scans-from-moving-vehicles",
-      "title": "Multipath TCP scheduling for ambulance tablets uploading scans from moving vehicles",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/multipath-tcp-scheduling-for-ambulance-tablets-uploading-scans-from-moving-vehicles/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "wave-planning-english-order-picking-release-timing-pick-faces-short-pick-escalation",
-      "title": "Wave Planning English in Order Picking: Release Timing, Pick Faces and Short-Pick Escalation",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/wave-planning-english-order-picking-release-timing-pick-faces-short-pick-escalation/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "bbc-reith-public-service-broadcasting-charter-1922-1939",
-      "title": "Inform, Educate, Entertain: Reith, the BBC Charter and Public Service Broadcasting, 1922-1939",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/bbc-reith-public-service-broadcasting-charter-1922-1939/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "street-party-organisers-road-closures-neighbours-meeting-last",
-      "title": "Street Party Organisers: Road Closures, Neighbours meeting, Last",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/street-party-organisers-road-closures-neighbours-meeting-last/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "street-money-changers-exchange-rates-trust-without-written-receipts",
-      "title": "Street Money Changers: Exchange Rates, Trust without Written Receipts",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/street-money-changers-exchange-rates-trust-without-written-receipts/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "selberg-trace-formula-and-spectral-counting-on-hyperbolic-surfaces",
-      "title": "Selberg trace formula and spectral counting on hyperbolic surfaces",
+      "slug": "iwasawa-main-conjecture-and-p-adic-zeta-values-in-cyclotomic-towers",
+      "title": "Iwasawa main conjecture and p-adic zeta values in cyclotomic towers",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/selberg-trace-formula-and-spectral-counting-on-hyperbolic-surfaces/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/iwasawa-main-conjecture-and-p-adic-zeta-values-in-cyclotomic-towers/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +188,205 @@
       "erros": []
     },
     {
-      "slug": "atomic-clock-comparison-between-ytterbium-and-strontium-lattice-standards",
-      "title": "Atomic clock comparison between ytterbium and strontium lattice standards",
+      "slug": "spin-ice-monopole-density-in-dysprosium-titanate-under-angled-magnetic-bias",
+      "title": "Spin ice monopole density in dysprosium titanate under angled magnetic bias",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/atomic-clock-comparison-between-ytterbium-and-strontium-lattice-standards/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/spin-ice-monopole-density-in-dysprosium-titanate-under-angled-magnetic-bias/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "adipose-leptin-messages-tuning-hunger-circuits-in-the-hypothalamus",
+      "title": "Adipose leptin messages tuning hunger circuits in the hypothalamus",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/adipose-leptin-messages-tuning-hunger-circuits-in-the-hypothalamus/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "autoinducer-threshold-switching-in-luminous-vibrio-populations",
+      "title": "Autoinducer threshold switching in luminous Vibrio populations",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/autoinducer-threshold-switching-in-luminous-vibrio-populations/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "barnacle-cement-curing-and-adhesion-on-submerged-hull-surfaces",
+      "title": "Barnacle cement curing and adhesion on submerged hull surfaces",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/barnacle-cement-curing-and-adhesion-on-submerged-hull-surfaces/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "caspase-cascade-activation-after-mitochondrial-membrane-permeabilization",
+      "title": "Caspase cascade activation after mitochondrial membrane permeabilization",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/caspase-cascade-activation-after-mitochondrial-membrane-permeabilization/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "cnidarian-nematocyst-capsule-discharge-and-prey-capture-mechanics",
+      "title": "Cnidarian nematocyst capsule discharge and prey capture mechanics",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/cnidarian-nematocyst-capsule-discharge-and-prey-capture-mechanics/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "crispr-spacer-acquisition-by-cas1-cas2-integrase-complexes",
+      "title": "CRISPR spacer acquisition by Cas1 Cas2 integrase complexes",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/crispr-spacer-acquisition-by-cas1-cas2-integrase-complexes/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "hematopoietic-stem-cell-niche-signals-in-bone-marrow-sinusoids",
+      "title": "Hematopoietic stem cell niche signals in bone marrow sinusoids",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/hematopoietic-stem-cell-niche-signals-in-bone-marrow-sinusoids/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "honeybee-dance-calibration-through-optic-motion-and-odour-samples",
+      "title": "Honeybee dance calibration through optic motion and odour samples",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/honeybee-dance-calibration-through-optic-motion-and-odour-samples/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "honeypot-ant-replete-workers-storing-nectar-in-arid-nests",
+      "title": "Honeypot ant replete workers storing nectar in arid nests",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/honeypot-ant-replete-workers-storing-nectar-in-arid-nests/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "horseshoe-bat-doppler-compensation-during-echolocation-pursuit",
+      "title": "Horseshoe bat Doppler compensation during echolocation pursuit",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/horseshoe-bat-doppler-compensation-during-echolocation-pursuit/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "legume-root-nodule-leghemoglobin-and-nitrogenase-oxygen-protection",
+      "title": "Legume root nodule leghemoglobin and nitrogenase oxygen protection",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/legume-root-nodule-leghemoglobin-and-nitrogenase-oxygen-protection/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "mimosa-pudica-leaf-folding-through-pulvinus-turgor-changes",
+      "title": "Mimosa pudica leaf folding through pulvinus turgor changes",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/mimosa-pudica-leaf-folding-through-pulvinus-turgor-changes/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "mitochondrial-heteroplasmy-bottleneck-during-oocyte-maturation",
+      "title": "Mitochondrial heteroplasmy bottleneck during oocyte maturation",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/mitochondrial-heteroplasmy-bottleneck-during-oocyte-maturation/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

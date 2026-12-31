@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-31 02:42:14 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-31 03:02:17 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 27144
+- catalogo_total: 27156
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-31 02:42:14 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 19460
+- restantes: 19447
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 19460
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 19447
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS afonso-i-kongo-christianity-portuguese-alliance-1506-1543
-- titulo: Letters to Lisbon: Afonso I of Kongo, Christianity and Portuguese Alliance, 1506-1543
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/afonso-i-kongo-christianity-portuguese-alliance-1506-1543/
-- erro: nenhum
-
-### PASS church-tithes-sugar-districts-ecclesiastical-finance-brazil-1550-1822
-- titulo: Church Tithes in the Sugar Districts: Ecclesiastical Finance, Farming Contracts and Resistance in Brazil, 1550-1822
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/church-tithes-sugar-districts-ecclesiastical-finance-brazil-1550-1822/
-- erro: nenhum
-
-### PASS town-councils-camaras-municipal-government-colonial-brazil-1549-1828
-- titulo: Town Councils and Municipal Government: Local Elites, Markets and Public Works in Colonial Brazil, 1549-1828
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/town-councils-camaras-municipal-government-colonial-brazil-1549-1828/
-- erro: nenhum
-
-### PASS dvir-polynomial-method-and-kakeya-sets-over-prime-moduli
-- titulo: Dvir polynomial method and Kakeya sets over prime moduli
+### PASS symmetric-square-lifts-and-langlands-functoriality-for-modular-forms
+- titulo: Symmetric square lifts and Langlands functoriality for modular forms
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/dvir-polynomial-method-and-kakeya-sets-over-prime-moduli/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/symmetric-square-lifts-and-langlands-functoriality-for-modular-forms/
 - erro: nenhum
 
-### PASS reverse-logistics-english-grading-returned-goods-refurbishment-routes-resale-disposition
-- titulo: Reverse Logistics English: Grading Returned Goods, Refurbishment Routes and Resale Disposition
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/reverse-logistics-english-grading-returned-goods-refurbishment-routes-resale-disposition/
-- erro: nenhum
-
-### PASS mpemba-effect-warm-water-freezing-sooner-supercooling-evaporation-convection
-- titulo: The Mpemba effect: supercooling, evaporation and convection in the race to freeze
+### PASS photon-antibunching-from-a-single-nitrogen-vacancy-centre-in-diamond
+- titulo: Photon antibunching from a single nitrogen vacancy centre in diamond
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/mpemba-effect-warm-water-freezing-sooner-supercooling-evaporation-convection/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/photon-antibunching-from-a-single-nitrogen-vacancy-centre-in-diamond/
 - erro: nenhum
 
-### PASS kimberley-gorge-pools-and-dry-season-refugia-on-the-fitzroy-river
-- titulo: Kimberley gorge pools and dry season refugia on the Fitzroy river
+### PASS rochdale-pioneers-consumer-cooperative-dividend-1844-1900
+- titulo: The Rochdale Pioneers: Consumer Cooperation, the Dividend and Working-Class Retail, 1844-1900
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/rochdale-pioneers-consumer-cooperative-dividend-1844-1900/
+- erro: nenhum
+
+### PASS superconducting-qubit-readout-resonator-purcell-decay-under-tunable-coupling
+- titulo: Superconducting qubit readout resonator Purcell decay under tunable coupling
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/superconducting-qubit-readout-resonator-purcell-decay-under-tunable-coupling/
+- erro: nenhum
+
+### PASS galois-cohomology-and-norm-residue-symbols-in-arithmetic-geometry
+- titulo: Galois cohomology and norm residue symbols in arithmetic geometry
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/galois-cohomology-and-norm-residue-symbols-in-arithmetic-geometry/
+- erro: nenhum
+
+### PASS josephson-diode-polarity-in-niobium-germanium-junctions-with-broken-inversion-symmetry
+- titulo: Josephson diode polarity in niobium germanium junctions with broken inversion symmetry
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/josephson-diode-polarity-in-niobium-germanium-junctions-with-broken-inversion-symmetry/
+- erro: nenhum
+
+### PASS gobi-saxaul-stands-and-well-spacing-along-the-ongi-river
+- titulo: Gobi saxaul stands and well spacing along the Ongi river
 - disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/kimberley-gorge-pools-and-dry-season-refugia-on-the-fitzroy-river/
+- url: https://andradepsa.github.io/dragonfly-geography/articles/gobi-saxaul-stands-and-well-spacing-along-the-ongi-river/
 - erro: nenhum
 
-### PASS synagogue-guards-security-rituals-jewish-belonging-threat
-- titulo: Synagogue Guards: Security Rituals, Jewish Belonging, Threat
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/synagogue-guards-security-rituals-jewish-belonging-threat/
-- erro: nenhum
-
-### PASS freiman-ruzsa-structure-and-small-doubling-in-abelian-groups
-- titulo: Freiman Ruzsa structure and small doubling in abelian groups
+### PASS brauer-groups-and-quaternion-algebras-over-local-number-domains
+- titulo: Brauer groups and quaternion algebras over local number domains
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/freiman-ruzsa-structure-and-small-doubling-in-abelian-groups/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/brauer-groups-and-quaternion-algebras-over-local-number-domains/
 - erro: nenhum
 
-### PASS trailer-loading-english-outbound-dispatch-pallet-stacking-load-plans-cut-off-decisions
-- titulo: Trailer Loading English for Outbound Dispatch: Pallet Stacking, Load Plans and Cut-Off Decisions
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/trailer-loading-english-outbound-dispatch-pallet-stacking-load-plans-cut-off-decisions/
-- erro: nenhum
-
-### PASS burglar-alarm-installers-english-detectors-sirens-monitoring-contracts
-- titulo: Burglar Alarm Installers in English: Detectors, Sirens and Monitoring Contract Explanations
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/burglar-alarm-installers-english-detectors-sirens-monitoring-contracts/
-- erro: nenhum
-
-### PASS gravitational-wave-chirp-mass-measurement-from-binary-neutron-star-inspiral-signals
-- titulo: Gravitational wave chirp mass measurement from binary neutron star inspiral signals
+### PASS quantum-hall-plateau-width-in-graphene-nanoribbons-with-edge-roughness
+- titulo: Quantum Hall plateau width in graphene nanoribbons with edge roughness
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/gravitational-wave-chirp-mass-measurement-from-binary-neutron-star-inspiral-signals/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/quantum-hall-plateau-width-in-graphene-nanoribbons-with-edge-roughness/
 - erro: nenhum
 
-### PASS lowell-mill-women-turnouts-boardinghouses-1834-1848
-- titulo: Turnouts at Lowell: Mill Women, Boardinghouses and the Ten-Hour Campaign, 1834-1848
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/lowell-mill-women-turnouts-boardinghouses-1834-1848/
-- erro: nenhum
-
-### PASS hollywood-hays-code-studio-censorship-1930-1948
-- titulo: Seals of Approval: The Hays Code, Studio Self-Censorship and Classical Hollywood, 1930-1948
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/hollywood-hays-code-studio-censorship-1930-1948/
-- erro: nenhum
-
-### PASS sunday-lunches-recipe-inheritance-authority-women-cooks
-- titulo: Sunday Lunches: Recipe Inheritance, Authority, Women Cooks
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/sunday-lunches-recipe-inheritance-authority-women-cooks/
-- erro: nenhum
-
-### PASS minor-arc-weyl-sums-and-the-circle-method-for-waring-problems
-- titulo: Minor arc Weyl sums and the circle method for Waring problems
+### PASS kubota-leopoldt-interpolation-and-bernoulli-numbers-at-negative-integers
+- titulo: Kubota Leopoldt interpolation and Bernoulli numbers at negative integers
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/minor-arc-weyl-sums-and-the-circle-method-for-waring-problems/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/kubota-leopoldt-interpolation-and-bernoulli-numbers-at-negative-integers/
 - erro: nenhum
 
-### PASS cartonization-english-packing-bench-box-choice-void-fill-label-verification
-- titulo: Cartonization English at the Packing Bench: Box Choice, Void Fill and Label Verification
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/cartonization-english-packing-bench-box-choice-void-fill-label-verification/
-- erro: nenhum
-
-### PASS cosmic-ray-muon-bundle-energy-estimation-with-deep-ice-cherenkov-detectors
-- titulo: Cosmic ray muon bundle energy estimation with deep ice Cherenkov detectors
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/cosmic-ray-muon-bundle-energy-estimation-with-deep-ice-cherenkov-detectors/
-- erro: nenhum
-
-### PASS multipath-tcp-scheduling-for-ambulance-tablets-uploading-scans-from-moving-vehicles
-- titulo: Multipath TCP scheduling for ambulance tablets uploading scans from moving vehicles
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/multipath-tcp-scheduling-for-ambulance-tablets-uploading-scans-from-moving-vehicles/
-- erro: nenhum
-
-### PASS wave-planning-english-order-picking-release-timing-pick-faces-short-pick-escalation
-- titulo: Wave Planning English in Order Picking: Release Timing, Pick Faces and Short-Pick Escalation
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/wave-planning-english-order-picking-release-timing-pick-faces-short-pick-escalation/
-- erro: nenhum
-
-### PASS bbc-reith-public-service-broadcasting-charter-1922-1939
-- titulo: Inform, Educate, Entertain: Reith, the BBC Charter and Public Service Broadcasting, 1922-1939
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/bbc-reith-public-service-broadcasting-charter-1922-1939/
-- erro: nenhum
-
-### PASS street-party-organisers-road-closures-neighbours-meeting-last
-- titulo: Street Party Organisers: Road Closures, Neighbours meeting, Last
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/street-party-organisers-road-closures-neighbours-meeting-last/
-- erro: nenhum
-
-### PASS street-money-changers-exchange-rates-trust-without-written-receipts
-- titulo: Street Money Changers: Exchange Rates, Trust without Written Receipts
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/street-money-changers-exchange-rates-trust-without-written-receipts/
-- erro: nenhum
-
-### PASS selberg-trace-formula-and-spectral-counting-on-hyperbolic-surfaces
-- titulo: Selberg trace formula and spectral counting on hyperbolic surfaces
+### PASS iwasawa-main-conjecture-and-p-adic-zeta-values-in-cyclotomic-towers
+- titulo: Iwasawa main conjecture and p-adic zeta values in cyclotomic towers
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/selberg-trace-formula-and-spectral-counting-on-hyperbolic-surfaces/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/iwasawa-main-conjecture-and-p-adic-zeta-values-in-cyclotomic-towers/
 - erro: nenhum
 
-### PASS atomic-clock-comparison-between-ytterbium-and-strontium-lattice-standards
-- titulo: Atomic clock comparison between ytterbium and strontium lattice standards
+### PASS spin-ice-monopole-density-in-dysprosium-titanate-under-angled-magnetic-bias
+- titulo: Spin ice monopole density in dysprosium titanate under angled magnetic bias
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/atomic-clock-comparison-between-ytterbium-and-strontium-lattice-standards/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/spin-ice-monopole-density-in-dysprosium-titanate-under-angled-magnetic-bias/
+- erro: nenhum
+
+### PASS adipose-leptin-messages-tuning-hunger-circuits-in-the-hypothalamus
+- titulo: Adipose leptin messages tuning hunger circuits in the hypothalamus
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/adipose-leptin-messages-tuning-hunger-circuits-in-the-hypothalamus/
+- erro: nenhum
+
+### PASS autoinducer-threshold-switching-in-luminous-vibrio-populations
+- titulo: Autoinducer threshold switching in luminous Vibrio populations
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/autoinducer-threshold-switching-in-luminous-vibrio-populations/
+- erro: nenhum
+
+### PASS barnacle-cement-curing-and-adhesion-on-submerged-hull-surfaces
+- titulo: Barnacle cement curing and adhesion on submerged hull surfaces
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/barnacle-cement-curing-and-adhesion-on-submerged-hull-surfaces/
+- erro: nenhum
+
+### PASS caspase-cascade-activation-after-mitochondrial-membrane-permeabilization
+- titulo: Caspase cascade activation after mitochondrial membrane permeabilization
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/caspase-cascade-activation-after-mitochondrial-membrane-permeabilization/
+- erro: nenhum
+
+### PASS cnidarian-nematocyst-capsule-discharge-and-prey-capture-mechanics
+- titulo: Cnidarian nematocyst capsule discharge and prey capture mechanics
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/cnidarian-nematocyst-capsule-discharge-and-prey-capture-mechanics/
+- erro: nenhum
+
+### PASS crispr-spacer-acquisition-by-cas1-cas2-integrase-complexes
+- titulo: CRISPR spacer acquisition by Cas1 Cas2 integrase complexes
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/crispr-spacer-acquisition-by-cas1-cas2-integrase-complexes/
+- erro: nenhum
+
+### PASS hematopoietic-stem-cell-niche-signals-in-bone-marrow-sinusoids
+- titulo: Hematopoietic stem cell niche signals in bone marrow sinusoids
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/hematopoietic-stem-cell-niche-signals-in-bone-marrow-sinusoids/
+- erro: nenhum
+
+### PASS honeybee-dance-calibration-through-optic-motion-and-odour-samples
+- titulo: Honeybee dance calibration through optic motion and odour samples
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/honeybee-dance-calibration-through-optic-motion-and-odour-samples/
+- erro: nenhum
+
+### PASS honeypot-ant-replete-workers-storing-nectar-in-arid-nests
+- titulo: Honeypot ant replete workers storing nectar in arid nests
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/honeypot-ant-replete-workers-storing-nectar-in-arid-nests/
+- erro: nenhum
+
+### PASS horseshoe-bat-doppler-compensation-during-echolocation-pursuit
+- titulo: Horseshoe bat Doppler compensation during echolocation pursuit
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/horseshoe-bat-doppler-compensation-during-echolocation-pursuit/
+- erro: nenhum
+
+### PASS legume-root-nodule-leghemoglobin-and-nitrogenase-oxygen-protection
+- titulo: Legume root nodule leghemoglobin and nitrogenase oxygen protection
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/legume-root-nodule-leghemoglobin-and-nitrogenase-oxygen-protection/
+- erro: nenhum
+
+### PASS mimosa-pudica-leaf-folding-through-pulvinus-turgor-changes
+- titulo: Mimosa pudica leaf folding through pulvinus turgor changes
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/mimosa-pudica-leaf-folding-through-pulvinus-turgor-changes/
+- erro: nenhum
+
+### PASS mitochondrial-heteroplasmy-bottleneck-during-oocyte-maturation
+- titulo: Mitochondrial heteroplasmy bottleneck during oocyte maturation
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/mitochondrial-heteroplasmy-bottleneck-during-oocyte-maturation/
 - erro: nenhum

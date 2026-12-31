@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 27144,
+  "catalog_total": 27156,
   "checked_total": 24472,
-  "failed": 16776,
-  "passed": 7696,
-  "remaining_never_checked": 2672,
-  "updated_at": "2026-12-31T05:42:14Z"
+  "failed": 16751,
+  "passed": 7721,
+  "remaining_never_checked": 2684,
+  "updated_at": "2026-12-31T06:02:17Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -7113,15 +7113,12 @@
   },
   "adipose-leptin-messages-tuning-hunger-circuits-in-the-hypothalamus": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/adipose-leptin-messages-tuning-hunger-circuits-in-the-hypothalamus/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T06:02:17Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/adipose-leptin-messages-tuning-hunger-circuits-in-the-hypothalamus/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/adipose-leptin-messages-tuning-hunger-circuits-in-the-hypothalamus/"
-   ],
+   "errors": [],
    "fingerprint": "98a37a0ec132cc90",
    "published_at": "2026-12-23T13:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Adipose leptin messages tuning hunger circuits in the hypothalamus"
   },
   "adivogado-epenthetic-vowel-cluster-repair-brazilian-portuguese": {
@@ -25192,15 +25189,12 @@
   },
   "autoinducer-threshold-switching-in-luminous-vibrio-populations": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/autoinducer-threshold-switching-in-luminous-vibrio-populations/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T06:02:17Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/autoinducer-threshold-switching-in-luminous-vibrio-populations/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/autoinducer-threshold-switching-in-luminous-vibrio-populations/"
-   ],
+   "errors": [],
    "fingerprint": "dcb0708185151eff",
    "published_at": "2026-12-23T13:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Autoinducer threshold switching in luminous Vibrio populations"
   },
   "automap-completeness-grid-dungeon-crawler-mapping-design": {
@@ -29602,15 +29596,12 @@
   },
   "barnacle-cement-curing-and-adhesion-on-submerged-hull-surfaces": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/barnacle-cement-curing-and-adhesion-on-submerged-hull-surfaces/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T06:02:17Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/barnacle-cement-curing-and-adhesion-on-submerged-hull-surfaces/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/barnacle-cement-curing-and-adhesion-on-submerged-hull-surfaces/"
-   ],
+   "errors": [],
    "fingerprint": "2dbd663f23b941fd",
    "published_at": "2026-12-23T13:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Barnacle cement curing and adhesion on submerged hull surfaces"
   },
   "barnacle-cement-settlement-rocky-shores": {
@@ -41807,15 +41798,12 @@
   },
   "brauer-groups-and-quaternion-algebras-over-local-number-domains": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/brauer-groups-and-quaternion-algebras-over-local-number-domains/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T06:02:17Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/brauer-groups-and-quaternion-algebras-over-local-number-domains/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/brauer-groups-and-quaternion-algebras-over-local-number-domains/"
-   ],
+   "errors": [],
    "fingerprint": "50fb72a62a303d88",
    "published_at": "2026-12-23T13:02:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Brauer groups and quaternion algebras over local number domains"
   },
   "braulio-tavares-sete-monstros-brasileiros-folklore": {
@@ -51956,15 +51944,12 @@
   },
   "caspase-cascade-activation-after-mitochondrial-membrane-permeabilization": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/caspase-cascade-activation-after-mitochondrial-membrane-permeabilization/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T06:02:17Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/caspase-cascade-activation-after-mitochondrial-membrane-permeabilization/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/caspase-cascade-activation-after-mitochondrial-membrane-permeabilization/"
-   ],
+   "errors": [],
    "fingerprint": "9084100c6f92d418",
    "published_at": "2026-12-23T13:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Caspase cascade activation after mitochondrial membrane permeabilization"
   },
   "caspian-sea-shrinkage-salinity-fisheries-coastal-settlements": {
@@ -63520,15 +63505,12 @@
   },
   "cnidarian-nematocyst-capsule-discharge-and-prey-capture-mechanics": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/cnidarian-nematocyst-capsule-discharge-and-prey-capture-mechanics/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T06:02:17Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/cnidarian-nematocyst-capsule-discharge-and-prey-capture-mechanics/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/cnidarian-nematocyst-capsule-discharge-and-prey-capture-mechanics/"
-   ],
+   "errors": [],
    "fingerprint": "0d570dc6ea8cd150",
    "published_at": "2026-12-23T13:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cnidarian nematocyst capsule discharge and prey capture mechanics"
   },
   "co-pilot-modes-and-shared-control-two-controllers-driving-one-character": {
@@ -76882,15 +76864,12 @@
   },
   "crispr-spacer-acquisition-by-cas1-cas2-integrase-complexes": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/crispr-spacer-acquisition-by-cas1-cas2-integrase-complexes/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T06:02:17Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/crispr-spacer-acquisition-by-cas1-cas2-integrase-complexes/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/crispr-spacer-acquisition-by-cas1-cas2-integrase-complexes/"
-   ],
+   "errors": [],
    "fingerprint": "f39ca3c1da35e3d0",
    "published_at": "2026-12-23T13:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "CRISPR spacer acquisition by Cas1 Cas2 integrase complexes"
   },
   "cristero-rebellion-catholic-resistance-mexico-1926-1929": {
@@ -119359,15 +119338,12 @@
   },
   "galois-cohomology-and-norm-residue-symbols-in-arithmetic-geometry": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/galois-cohomology-and-norm-residue-symbols-in-arithmetic-geometry/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T06:02:17Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/galois-cohomology-and-norm-residue-symbols-in-arithmetic-geometry/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/galois-cohomology-and-norm-residue-symbols-in-arithmetic-geometry/"
-   ],
+   "errors": [],
    "fingerprint": "63d557aabc5a0c9e",
    "published_at": "2026-12-23T13:03:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Galois cohomology and norm residue symbols in arithmetic geometry"
   },
   "galois-correspondence-between-intermediate-extensions-and-subgroups": {
@@ -124986,15 +124962,12 @@
   },
   "gobi-saxaul-stands-and-well-spacing-along-the-ongi-river": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/gobi-saxaul-stands-and-well-spacing-along-the-ongi-river/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T06:02:17Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/gobi-saxaul-stands-and-well-spacing-along-the-ongi-river/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/gobi-saxaul-stands-and-well-spacing-along-the-ongi-river/"
-   ],
+   "errors": [],
    "fingerprint": "e2994cdd0b9ee3da",
    "published_at": "2026-12-23T13:03:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Gobi saxaul stands and well spacing along the Ongi river"
   },
   "goblin-merchants-and-sisterly-rescue-in-christina-rossetti-narrative-poetry": {
@@ -134570,15 +134543,12 @@
   },
   "hematopoietic-stem-cell-niche-signals-in-bone-marrow-sinusoids": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/hematopoietic-stem-cell-niche-signals-in-bone-marrow-sinusoids/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T06:02:17Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/hematopoietic-stem-cell-niche-signals-in-bone-marrow-sinusoids/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/hematopoietic-stem-cell-niche-signals-in-bone-marrow-sinusoids/"
-   ],
+   "errors": [],
    "fingerprint": "3e94153011b8ec6f",
    "published_at": "2026-12-23T13:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Hematopoietic stem cell niche signals in bone marrow sinusoids"
   },
   "heme-oxygen-binding-bioinorganic": {
@@ -137594,15 +137564,12 @@
   },
   "honeybee-dance-calibration-through-optic-motion-and-odour-samples": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/honeybee-dance-calibration-through-optic-motion-and-odour-samples/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T06:02:17Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/honeybee-dance-calibration-through-optic-motion-and-odour-samples/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/honeybee-dance-calibration-through-optic-motion-and-odour-samples/"
-   ],
+   "errors": [],
    "fingerprint": "528a71a0ca035601",
    "published_at": "2026-12-23T13:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Honeybee dance calibration through optic motion and odour samples"
   },
   "honeybee-gut-microbiome-social-transmission-fidelity": {
@@ -137666,15 +137633,12 @@
   },
   "honeypot-ant-replete-workers-storing-nectar-in-arid-nests": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/honeypot-ant-replete-workers-storing-nectar-in-arid-nests/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T06:02:17Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/honeypot-ant-replete-workers-storing-nectar-in-arid-nests/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/honeypot-ant-replete-workers-storing-nectar-in-arid-nests/"
-   ],
+   "errors": [],
    "fingerprint": "d2d72a322ceaa0bd",
    "published_at": "2026-12-23T13:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Honeypot ant replete workers storing nectar in arid nests"
   },
   "honeytoken-placement-in-hospital-record-systems-to-detect-snooping": {
@@ -138068,15 +138032,12 @@
   },
   "horseshoe-bat-doppler-compensation-during-echolocation-pursuit": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/horseshoe-bat-doppler-compensation-during-echolocation-pursuit/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T06:02:17Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/horseshoe-bat-doppler-compensation-during-echolocation-pursuit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/horseshoe-bat-doppler-compensation-during-echolocation-pursuit/"
-   ],
+   "errors": [],
    "fingerprint": "7b16ce814da12e3c",
    "published_at": "2026-12-23T13:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Horseshoe bat Doppler compensation during echolocation pursuit"
   },
   "horseshoe-bat-interferon-constitutive-antiviral-tolerance": {
@@ -148262,15 +148223,12 @@
   },
   "iwasawa-main-conjecture-and-p-adic-zeta-values-in-cyclotomic-towers": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/iwasawa-main-conjecture-and-p-adic-zeta-values-in-cyclotomic-towers/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T06:02:17Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/iwasawa-main-conjecture-and-p-adic-zeta-values-in-cyclotomic-towers/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/iwasawa-main-conjecture-and-p-adic-zeta-values-in-cyclotomic-towers/"
-   ],
+   "errors": [],
    "fingerprint": "9619ce02f474e35a",
    "published_at": "2026-12-23T13:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Iwasawa main conjecture and p-adic zeta values in cyclotomic towers"
   },
   "ja-chegou-beside-ainda-nao-chegou-at-a-rural-bus-depot-board": {
@@ -149559,15 +149517,12 @@
   },
   "josephson-diode-polarity-in-niobium-germanium-junctions-with-broken-inversion-symmetry": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/josephson-diode-polarity-in-niobium-germanium-junctions-with-broken-inversion-symmetry/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T06:02:17Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/josephson-diode-polarity-in-niobium-germanium-junctions-with-broken-inversion-symmetry/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/josephson-diode-polarity-in-niobium-germanium-junctions-with-broken-inversion-symmetry/"
-   ],
+   "errors": [],
    "fingerprint": "190b98c63bc3eb06",
    "published_at": "2026-12-23T13:03:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Josephson diode polarity in niobium germanium junctions with broken inversion symmetry"
   },
   "josephson-effect-squid-magnetometry": {
@@ -153929,15 +153884,12 @@
   },
   "kubota-leopoldt-interpolation-and-bernoulli-numbers-at-negative-integers": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/kubota-leopoldt-interpolation-and-bernoulli-numbers-at-negative-integers/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T06:02:17Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/kubota-leopoldt-interpolation-and-bernoulli-numbers-at-negative-integers/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/kubota-leopoldt-interpolation-and-bernoulli-numbers-at-negative-integers/"
-   ],
+   "errors": [],
    "fingerprint": "2a8220eefaf0f79d",
    "published_at": "2026-12-23T13:01:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Kubota Leopoldt interpolation and Bernoulli numbers at negative integers"
   },
   "kudla-program-and-arithmetic-theta-series-on-orthogonal-groups": {
@@ -158227,15 +158179,12 @@
   },
   "legume-root-nodule-leghemoglobin-and-nitrogenase-oxygen-protection": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/legume-root-nodule-leghemoglobin-and-nitrogenase-oxygen-protection/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T06:02:17Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/legume-root-nodule-leghemoglobin-and-nitrogenase-oxygen-protection/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/legume-root-nodule-leghemoglobin-and-nitrogenase-oxygen-protection/"
-   ],
+   "errors": [],
    "fingerprint": "4c69431dd84be40f",
    "published_at": "2026-12-23T13:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Legume root nodule leghemoglobin and nitrogenase oxygen protection"
   },
   "leibniz-and-monads-beside-a-jeweller-sorting-pearls-by-lustre-and-weight": {
@@ -175488,15 +175437,12 @@
   },
   "mimosa-pudica-leaf-folding-through-pulvinus-turgor-changes": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/mimosa-pudica-leaf-folding-through-pulvinus-turgor-changes/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T06:02:17Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/mimosa-pudica-leaf-folding-through-pulvinus-turgor-changes/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/mimosa-pudica-leaf-folding-through-pulvinus-turgor-changes/"
-   ],
+   "errors": [],
    "fingerprint": "a55dc90cbc22914f",
    "published_at": "2026-12-23T13:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Mimosa pudica leaf folding through pulvinus turgor changes"
   },
   "mimosa-pudica-pulvini-touch-leaflet-folding": {
@@ -176389,15 +176335,12 @@
   },
   "mitochondrial-heteroplasmy-bottleneck-during-oocyte-maturation": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/mitochondrial-heteroplasmy-bottleneck-during-oocyte-maturation/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T06:02:17Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/mitochondrial-heteroplasmy-bottleneck-during-oocyte-maturation/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/mitochondrial-heteroplasmy-bottleneck-during-oocyte-maturation/"
-   ],
+   "errors": [],
    "fingerprint": "1e834ba5c6390c0e",
    "published_at": "2026-12-23T13:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Mitochondrial heteroplasmy bottleneck during oocyte maturation"
   },
   "mitochondrial-heteroplasmy-threshold-muscle-cells-biology-review": {
@@ -202766,15 +202709,12 @@
   },
   "photon-antibunching-from-a-single-nitrogen-vacancy-centre-in-diamond": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/photon-antibunching-from-a-single-nitrogen-vacancy-centre-in-diamond/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T06:02:17Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/photon-antibunching-from-a-single-nitrogen-vacancy-centre-in-diamond/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/photon-antibunching-from-a-single-nitrogen-vacancy-centre-in-diamond/"
-   ],
+   "errors": [],
    "fingerprint": "2b4787ee7adaabe8",
    "published_at": "2026-12-23T13:05:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Photon antibunching from a single nitrogen vacancy centre in diamond"
   },
   "photon-avalanche-threshold-in-thulium-doped-nanocrystals-under-near-infrared-pumping": {
@@ -216645,15 +216585,12 @@
   },
   "quantum-hall-plateau-width-in-graphene-nanoribbons-with-edge-roughness": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/quantum-hall-plateau-width-in-graphene-nanoribbons-with-edge-roughness/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T06:02:17Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/quantum-hall-plateau-width-in-graphene-nanoribbons-with-edge-roughness/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/quantum-hall-plateau-width-in-graphene-nanoribbons-with-edge-roughness/"
-   ],
+   "errors": [],
    "fingerprint": "86575f62a0999a24",
    "published_at": "2026-12-23T13:02:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Quantum Hall plateau width in graphene nanoribbons with edge roughness"
   },
   "quantum-hall-resistance-standards": {
@@ -229241,15 +229178,12 @@
   },
   "rochdale-pioneers-consumer-cooperative-dividend-1844-1900": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/rochdale-pioneers-consumer-cooperative-dividend-1844-1900/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T06:02:17Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/rochdale-pioneers-consumer-cooperative-dividend-1844-1900/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/rochdale-pioneers-consumer-cooperative-dividend-1844-1900/"
-   ],
+   "errors": [],
    "fingerprint": "dc5ba57d0d890dd4",
    "published_at": "2026-12-23T13:05:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Rochdale Pioneers: Consumer Cooperation, the Dividend and Working-Class Retail, 1844-1900"
   },
   "rock-glacier-creep-and-debris-supply-below-mattertal-cirques": {
@@ -254036,15 +253970,12 @@
   },
   "spin-ice-monopole-density-in-dysprosium-titanate-under-angled-magnetic-bias": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/spin-ice-monopole-density-in-dysprosium-titanate-under-angled-magnetic-bias/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T06:02:17Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/spin-ice-monopole-density-in-dysprosium-titanate-under-angled-magnetic-bias/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/spin-ice-monopole-density-in-dysprosium-titanate-under-angled-magnetic-bias/"
-   ],
+   "errors": [],
    "fingerprint": "33a01f9b97bcf5b3",
    "published_at": "2026-12-23T13:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Spin ice monopole density in dysprosium titanate under angled magnetic bias"
   },
   "spin-liquid-continuum-in-ruthenium-chloride-honeycomb-layers-under-magnetic-tuning": {
@@ -261751,15 +261682,12 @@
   },
   "superconducting-qubit-readout-resonator-purcell-decay-under-tunable-coupling": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/superconducting-qubit-readout-resonator-purcell-decay-under-tunable-coupling/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T06:02:17Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/superconducting-qubit-readout-resonator-purcell-decay-under-tunable-coupling/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/superconducting-qubit-readout-resonator-purcell-decay-under-tunable-coupling/"
-   ],
+   "errors": [],
    "fingerprint": "052af6871b0556c3",
    "published_at": "2026-12-23T13:04:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Superconducting qubit readout resonator Purcell decay under tunable coupling"
   },
   "superconducting-radio-frequency-cavity-quench-limits-from-niobium-hydride-precipitates": {
@@ -263170,15 +263098,12 @@
   },
   "symmetric-square-lifts-and-langlands-functoriality-for-modular-forms": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/symmetric-square-lifts-and-langlands-functoriality-for-modular-forms/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T06:02:17Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/symmetric-square-lifts-and-langlands-functoriality-for-modular-forms/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/symmetric-square-lifts-and-langlands-functoriality-for-modular-forms/"
-   ],
+   "errors": [],
    "fingerprint": "2402c5c599b1a437",
    "published_at": "2026-12-23T13:05:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Symmetric square lifts and Langlands functoriality for modular forms"
   },
   "symplocarpus-foetidus-skunk-cabbage-thermogenesis-alternative-oxidase-snowmelt": {
