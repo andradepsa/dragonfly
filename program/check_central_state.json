@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 27156,
+  "catalog_total": 27157,
   "checked_total": 24472,
-  "failed": 16751,
-  "passed": 7721,
-  "remaining_never_checked": 2684,
-  "updated_at": "2026-12-31T06:02:17Z"
+  "failed": 16726,
+  "passed": 7746,
+  "remaining_never_checked": 2685,
+  "updated_at": "2026-12-31T06:13:30Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -19884,15 +19884,12 @@
   },
   "arbuscular-mycorrhizal-hyphae-trading-phosphorus-for-plant-carbon": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/arbuscular-mycorrhizal-hyphae-trading-phosphorus-for-plant-carbon/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T06:13:30Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/arbuscular-mycorrhizal-hyphae-trading-phosphorus-for-plant-carbon/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/arbuscular-mycorrhizal-hyphae-trading-phosphorus-for-plant-carbon/"
-   ],
+   "errors": [],
    "fingerprint": "c75062e783048e4a",
    "published_at": "2026-12-23T13:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Arbuscular mycorrhizal hyphae trading phosphorus for plant carbon"
   },
   "arbuscular-mycorrhizal-phosphorus-exchange": {
@@ -19956,15 +19953,12 @@
   },
   "arcadia-and-garden-plans-argued-across-two-centuries-at-sidley-park-in-stoppard": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/arcadia-and-garden-plans-argued-across-two-centuries-at-sidley-park-in-stoppard/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T06:13:30Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/arcadia-and-garden-plans-argued-across-two-centuries-at-sidley-park-in-stoppard/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/arcadia-and-garden-plans-argued-across-two-centuries-at-sidley-park-in-stoppard/"
-   ],
+   "errors": [],
    "fingerprint": "d9472e880b3709dd",
    "published_at": "2026-12-23T12:59:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Arcadia and garden plans argued across two centuries at Sidley Park in Stoppard"
   },
   "arcadian-academies-sociability-colonial-letters": {
@@ -26011,15 +26005,12 @@
   },
   "axolotl-limb-regeneration-and-blastema-pattern-memory-in-amputated-arms": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/axolotl-limb-regeneration-and-blastema-pattern-memory-in-amputated-arms/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T06:13:30Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/axolotl-limb-regeneration-and-blastema-pattern-memory-in-amputated-arms/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/axolotl-limb-regeneration-and-blastema-pattern-memory-in-amputated-arms/"
-   ],
+   "errors": [],
    "fingerprint": "8610a18bb179a29e",
    "published_at": "2026-12-23T13:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Axolotl limb regeneration and blastema pattern memory in amputated arms"
   },
   "axolotl-regeneration-limbs-spinal-cord-and-heart": {
@@ -54114,15 +54105,12 @@
   },
   "central-limit-theorem-berry-esseen-rates-and-third-moment-corrections": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/central-limit-theorem-berry-esseen-rates-and-third-moment-corrections/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T06:13:30Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/central-limit-theorem-berry-esseen-rates-and-third-moment-corrections/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/central-limit-theorem-berry-esseen-rates-and-third-moment-corrections/"
-   ],
+   "errors": [],
    "fingerprint": "48b59eb06126d9a4",
    "published_at": "2026-12-23T12:59:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Central limit theorem Berry Esseen rates and third moment corrections"
   },
   "central-limit-theorem-normal-approximation": {
@@ -97906,15 +97894,12 @@
   },
   "emperor-penguin-huddling-waves-and-heat-conservation-in-antarctic-winter": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/emperor-penguin-huddling-waves-and-heat-conservation-in-antarctic-winter/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T06:13:30Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/emperor-penguin-huddling-waves-and-heat-conservation-in-antarctic-winter/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/emperor-penguin-huddling-waves-and-heat-conservation-in-antarctic-winter/"
-   ],
+   "errors": [],
    "fingerprint": "79a38e91006685d9",
    "published_at": "2026-12-23T13:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Emperor penguin huddling waves and heat conservation in Antarctic winter"
   },
   "emperor-penguin-winter-breeding-sea-ice-and-chick-crilches": {
@@ -121080,15 +121065,12 @@
   },
   "gecko-toe-setae-adhesion-through-van-der-waals-contact": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/gecko-toe-setae-adhesion-through-van-der-waals-contact/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T06:13:30Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/gecko-toe-setae-adhesion-through-van-der-waals-contact/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/gecko-toe-setae-adhesion-through-van-der-waals-contact/"
-   ],
+   "errors": [],
    "fingerprint": "83d5d38b65e22d75",
    "published_at": "2026-12-23T13:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Gecko toe setae adhesion through van der Waals contact"
   },
   "gehring-lemma-and-self-improving-reverse-holder-estimates-for-jacobians": {
@@ -173835,15 +173817,12 @@
   },
   "methylxanthine-extraction-from-tea-leaves-with-hot-water-and-solvent-partitioning-steps": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/methylxanthine-extraction-from-tea-leaves-with-hot-water-and-solvent-partitioning-steps/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T06:13:30Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/methylxanthine-extraction-from-tea-leaves-with-hot-water-and-solvent-partitioning-steps/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/methylxanthine-extraction-from-tea-leaves-with-hot-water-and-solvent-partitioning-steps/"
-   ],
+   "errors": [],
    "fingerprint": "b1404bd2e885ec83",
    "published_at": "2026-12-23T12:59:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Methylxanthine extraction from tea leaves with hot water and solvent partitioning steps"
   },
   "metridium-plumose-anemone-filter-feeding": {
@@ -181231,15 +181210,12 @@
   },
   "mussel-byssus-thread-adhesion-on-wet-rock-in-wave-surge": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/mussel-byssus-thread-adhesion-on-wet-rock-in-wave-surge/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T06:13:30Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/mussel-byssus-thread-adhesion-on-wet-rock-in-wave-surge/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/mussel-byssus-thread-adhesion-on-wet-rock-in-wave-surge/"
-   ],
+   "errors": [],
    "fingerprint": "9a8abe65a748b24c",
    "published_at": "2026-12-23T13:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Mussel byssus thread adhesion on wet rock in wave surge"
   },
   "mussel-byssus-underwater-adhesion-threads": {
@@ -182439,15 +182415,12 @@
   },
   "natal-stream-odour-memory-guiding-adult-salmon-spawning-returns": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/natal-stream-odour-memory-guiding-adult-salmon-spawning-returns/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T06:13:30Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/natal-stream-odour-memory-guiding-adult-salmon-spawning-returns/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/natal-stream-odour-memory-guiding-adult-salmon-spawning-returns/"
-   ],
+   "errors": [],
    "fingerprint": "f52e552093f0c33c",
    "published_at": "2026-12-23T13:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Natal stream odour memory guiding adult salmon spawning returns"
   },
   "natech-accidents-floods-chemical-plants": {
@@ -186411,15 +186384,12 @@
   },
   "noctiluca-bioluminescence-triggered-by-shear-stress-in-seawater": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/noctiluca-bioluminescence-triggered-by-shear-stress-in-seawater/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T06:13:30Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/noctiluca-bioluminescence-triggered-by-shear-stress-in-seawater/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/noctiluca-bioluminescence-triggered-by-shear-stress-in-seawater/"
-   ],
+   "errors": [],
    "fingerprint": "fea839d1b85f965e",
    "published_at": "2026-12-23T13:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Noctiluca bioluminescence triggered by shear stress in seawater"
   },
   "noctiluca-scintillans-bioluminescent-blooms-coasts": {
@@ -189119,15 +189089,12 @@
   },
   "octopus-sucker-chemotactile-sensing-and-arm-autonomy-in-prey-handling": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/octopus-sucker-chemotactile-sensing-and-arm-autonomy-in-prey-handling/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T06:13:30Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/octopus-sucker-chemotactile-sensing-and-arm-autonomy-in-prey-handling/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/octopus-sucker-chemotactile-sensing-and-arm-autonomy-in-prey-handling/"
-   ],
+   "errors": [],
    "fingerprint": "f0f75c8476b63218",
    "published_at": "2026-12-23T13:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Octopus sucker chemotactile sensing and arm autonomy in prey handling"
   },
   "octopus-three-hearts-blue-blood-copper-review": {
@@ -196374,15 +196341,12 @@
   },
   "parent-marked-methylation-dosage-control-at-imprinted-loci": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/parent-marked-methylation-dosage-control-at-imprinted-loci/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T06:13:30Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/parent-marked-methylation-dosage-control-at-imprinted-loci/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/parent-marked-methylation-dosage-control-at-imprinted-loci/"
-   ],
+   "errors": [],
    "fingerprint": "8ec0102e93292b32",
    "published_at": "2026-12-23T13:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Parent marked methylation dosage control at imprinted loci"
   },
   "parent-teacher-evening-five-minute-slot-advocacy-overhearing-sociology": {
@@ -198399,15 +198363,12 @@
   },
   "peacock-mantis-dactyl-club-mineral-armour-and-impact-cavitation": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/peacock-mantis-dactyl-club-mineral-armour-and-impact-cavitation/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T06:13:30Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/peacock-mantis-dactyl-club-mineral-armour-and-impact-cavitation/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/peacock-mantis-dactyl-club-mineral-armour-and-impact-cavitation/"
-   ],
+   "errors": [],
    "fingerprint": "53d5401fea2bed7d",
    "published_at": "2026-12-23T13:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Peacock mantis dactyl club mineral armour and impact cavitation"
   },
   "peacock-spider-males-fan-patterned-flaps-while-drumming-leaf-litter": {
@@ -203092,15 +203053,12 @@
   },
   "physarum-plasmodium-network-growth-toward-oat-nutrient-sources": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/physarum-plasmodium-network-growth-toward-oat-nutrient-sources/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T06:13:30Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/physarum-plasmodium-network-growth-toward-oat-nutrient-sources/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/physarum-plasmodium-network-growth-toward-oat-nutrient-sources/"
-   ],
+   "errors": [],
    "fingerprint": "76a9c9324cde7ee0",
    "published_at": "2026-12-23T13:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Physarum plasmodium network growth toward oat nutrient sources"
   },
   "physarum-polycephalum-slime-mould-network-optimisation": {
@@ -204326,15 +204284,12 @@
   },
   "pink1-parkin-mitophagy-tagging-depolarized-mitochondria-for-removal": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/pink1-parkin-mitophagy-tagging-depolarized-mitochondria-for-removal/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T06:13:30Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/pink1-parkin-mitophagy-tagging-depolarized-mitochondria-for-removal/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/pink1-parkin-mitophagy-tagging-depolarized-mitochondria-for-removal/"
-   ],
+   "errors": [],
    "fingerprint": "297c246f92e29211",
    "published_at": "2026-12-23T13:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "PINK1 Parkin mitophagy tagging depolarized mitochondria for removal"
   },
   "pipe-organ-bellows-wind-pressure-reservoir-tuning-temperature-registration-game-design": {
@@ -204500,15 +204455,12 @@
   },
   "pitcher-plant-digestive-enzyme-secretion-and-insect-nutrient-capture": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/pitcher-plant-digestive-enzyme-secretion-and-insect-nutrient-capture/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T06:13:30Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/pitcher-plant-digestive-enzyme-secretion-and-insect-nutrient-capture/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/pitcher-plant-digestive-enzyme-secretion-and-insect-nutrient-capture/"
-   ],
+   "errors": [],
    "fingerprint": "0947572b44983c22",
    "published_at": "2026-12-23T13:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Pitcher plant digestive enzyme secretion and insect nutrient capture"
   },
   "pitcher-plant-traps-digesting-insects-in-acidic-fluid-pools": {
@@ -225957,15 +225909,12 @@
   },
   "restriction-endonuclease-defence-systems-guarding-bacterial-genomes": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/restriction-endonuclease-defence-systems-guarding-bacterial-genomes/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T06:13:30Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/restriction-endonuclease-defence-systems-guarding-bacterial-genomes/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/restriction-endonuclease-defence-systems-guarding-bacterial-genomes/"
-   ],
+   "errors": [],
    "fingerprint": "19f8f8d12073e6cc",
    "published_at": "2026-12-23T13:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Restriction endonuclease defence systems guarding bacterial genomes"
   },
   "restrictor-analysis-of-if-clauses-and-modal-subordination": {
@@ -253865,15 +253814,12 @@
   },
   "spider-dragline-silk-toughness-from-aligned-protein-nanocrystals": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/spider-dragline-silk-toughness-from-aligned-protein-nanocrystals/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T06:13:30Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/spider-dragline-silk-toughness-from-aligned-protein-nanocrystals/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/spider-dragline-silk-toughness-from-aligned-protein-nanocrystals/"
-   ],
+   "errors": [],
    "fingerprint": "15c8cbd65d0a00fb",
    "published_at": "2026-12-23T13:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Spider dragline silk toughness from aligned protein nanocrystals"
   },
   "spider-mender-fable-visible-thread-torn-nets-trustworthy-mend": {
@@ -263151,15 +263097,12 @@
   },
   "synaptic-vesicle-recycling-at-presynaptic-boutons-during-sustained-activity": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/synaptic-vesicle-recycling-at-presynaptic-boutons-during-sustained-activity/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T06:13:30Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/synaptic-vesicle-recycling-at-presynaptic-boutons-during-sustained-activity/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/synaptic-vesicle-recycling-at-presynaptic-boutons-during-sustained-activity/"
-   ],
+   "errors": [],
    "fingerprint": "7b8dd3d5a1423a2a",
    "published_at": "2026-12-23T13:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Synaptic vesicle recycling at presynaptic boutons during sustained activity"
   },
   "synaptic-vesicle-snare-synaptotagmin-release": {
@@ -266991,15 +266934,12 @@
   },
   "termite-mound-chimney-convection-and-nest-temperature-regulation": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/termite-mound-chimney-convection-and-nest-temperature-regulation/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T06:13:30Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/termite-mound-chimney-convection-and-nest-temperature-regulation/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/termite-mound-chimney-convection-and-nest-temperature-regulation/"
-   ],
+   "errors": [],
    "fingerprint": "70a192b01b67f275",
    "published_at": "2026-12-23T13:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Termite mound chimney convection and nest temperature regulation"
   },
   "termite-mound-ventilation-driven-by-daily-thermal-convection": {
@@ -270860,15 +270800,12 @@
   },
   "thymic-selection-shaping-the-t-cell-receptor-repertoire": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/thymic-selection-shaping-the-t-cell-receptor-repertoire/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T06:13:30Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/thymic-selection-shaping-the-t-cell-receptor-repertoire/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/thymic-selection-shaping-the-t-cell-receptor-repertoire/"
-   ],
+   "errors": [],
    "fingerprint": "a6a93ee0542e0114",
    "published_at": "2026-12-23T13:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Thymic selection shaping the T cell receptor repertoire"
   },
   "thymus-t-cells-selection-tolerance-and-aging": {
@@ -282446,15 +282383,12 @@
   },
   "vegf-driven-angiogenesis-sprouting-and-tip-cell-guidance": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/vegf-driven-angiogenesis-sprouting-and-tip-cell-guidance/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T06:13:30Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/vegf-driven-angiogenesis-sprouting-and-tip-cell-guidance/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/vegf-driven-angiogenesis-sprouting-and-tip-cell-guidance/"
-   ],
+   "errors": [],
    "fingerprint": "be368e18cb4bfcd1",
    "published_at": "2026-12-23T13:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "VEGF driven angiogenesis sprouting and tip cell guidance"
   },
   "vehicle-aerodynamics-drag-reduction": {
@@ -282905,15 +282839,12 @@
   },
   "venustrap-snap-closure-and-trigger-hair-mechanosensing": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/venustrap-snap-closure-and-trigger-hair-mechanosensing/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T06:13:30Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/venustrap-snap-closure-and-trigger-hair-mechanosensing/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/venustrap-snap-closure-and-trigger-hair-mechanosensing/"
-   ],
+   "errors": [],
    "fingerprint": "48cdd891121328a2",
    "published_at": "2026-12-23T13:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Venustrap snap closure and trigger hair mechanosensing"
   },
   "ver-o-peso-market-belem-river-trade-iron-sheds-1899-1960": {
@@ -292195,15 +292126,12 @@
   },
   "woodpecker-hyoid-tongue-wrapping-and-skull-shock-absorption": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/woodpecker-hyoid-tongue-wrapping-and-skull-shock-absorption/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T06:13:30Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/woodpecker-hyoid-tongue-wrapping-and-skull-shock-absorption/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/woodpecker-hyoid-tongue-wrapping-and-skull-shock-absorption/"
-   ],
+   "errors": [],
    "fingerprint": "d71e0b2d165aebc1",
    "published_at": "2026-12-23T13:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Woodpecker hyoid tongue wrapping and skull shock absorption"
   },
   "word-formation-prefixes-suffixes-english": {
@@ -293457,15 +293385,12 @@
   },
   "yeast-sup35-prion-inheritance-and-protein-conformation-memory": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/yeast-sup35-prion-inheritance-and-protein-conformation-memory/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-31T06:13:30Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/yeast-sup35-prion-inheritance-and-protein-conformation-memory/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/yeast-sup35-prion-inheritance-and-protein-conformation-memory/"
-   ],
+   "errors": [],
    "fingerprint": "7d42b65172bf6927",
    "published_at": "2026-12-23T13:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Yeast Sup35 prion inheritance and protein conformation memory"
   },
   "yeast-unicellular-bread-dough-rising-fermentation-review": {

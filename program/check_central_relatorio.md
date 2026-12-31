@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-31 03:02:17 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-31 03:13:30 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 27156
+- catalogo_total: 27157
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-31 03:02:17 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 19447
+- restantes: 19423
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 19447
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 19423
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS symmetric-square-lifts-and-langlands-functoriality-for-modular-forms
-- titulo: Symmetric square lifts and Langlands functoriality for modular forms
+### PASS mussel-byssus-thread-adhesion-on-wet-rock-in-wave-surge
+- titulo: Mussel byssus thread adhesion on wet rock in wave surge
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/mussel-byssus-thread-adhesion-on-wet-rock-in-wave-surge/
+- erro: nenhum
+
+### PASS natal-stream-odour-memory-guiding-adult-salmon-spawning-returns
+- titulo: Natal stream odour memory guiding adult salmon spawning returns
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/natal-stream-odour-memory-guiding-adult-salmon-spawning-returns/
+- erro: nenhum
+
+### PASS noctiluca-bioluminescence-triggered-by-shear-stress-in-seawater
+- titulo: Noctiluca bioluminescence triggered by shear stress in seawater
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/noctiluca-bioluminescence-triggered-by-shear-stress-in-seawater/
+- erro: nenhum
+
+### PASS octopus-sucker-chemotactile-sensing-and-arm-autonomy-in-prey-handling
+- titulo: Octopus sucker chemotactile sensing and arm autonomy in prey handling
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/octopus-sucker-chemotactile-sensing-and-arm-autonomy-in-prey-handling/
+- erro: nenhum
+
+### PASS parent-marked-methylation-dosage-control-at-imprinted-loci
+- titulo: Parent marked methylation dosage control at imprinted loci
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/parent-marked-methylation-dosage-control-at-imprinted-loci/
+- erro: nenhum
+
+### PASS peacock-mantis-dactyl-club-mineral-armour-and-impact-cavitation
+- titulo: Peacock mantis dactyl club mineral armour and impact cavitation
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/peacock-mantis-dactyl-club-mineral-armour-and-impact-cavitation/
+- erro: nenhum
+
+### PASS physarum-plasmodium-network-growth-toward-oat-nutrient-sources
+- titulo: Physarum plasmodium network growth toward oat nutrient sources
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/physarum-plasmodium-network-growth-toward-oat-nutrient-sources/
+- erro: nenhum
+
+### PASS pink1-parkin-mitophagy-tagging-depolarized-mitochondria-for-removal
+- titulo: PINK1 Parkin mitophagy tagging depolarized mitochondria for removal
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/pink1-parkin-mitophagy-tagging-depolarized-mitochondria-for-removal/
+- erro: nenhum
+
+### PASS pitcher-plant-digestive-enzyme-secretion-and-insect-nutrient-capture
+- titulo: Pitcher plant digestive enzyme secretion and insect nutrient capture
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/pitcher-plant-digestive-enzyme-secretion-and-insect-nutrient-capture/
+- erro: nenhum
+
+### PASS restriction-endonuclease-defence-systems-guarding-bacterial-genomes
+- titulo: Restriction endonuclease defence systems guarding bacterial genomes
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/restriction-endonuclease-defence-systems-guarding-bacterial-genomes/
+- erro: nenhum
+
+### PASS spider-dragline-silk-toughness-from-aligned-protein-nanocrystals
+- titulo: Spider dragline silk toughness from aligned protein nanocrystals
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/spider-dragline-silk-toughness-from-aligned-protein-nanocrystals/
+- erro: nenhum
+
+### PASS synaptic-vesicle-recycling-at-presynaptic-boutons-during-sustained-activity
+- titulo: Synaptic vesicle recycling at presynaptic boutons during sustained activity
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/synaptic-vesicle-recycling-at-presynaptic-boutons-during-sustained-activity/
+- erro: nenhum
+
+### PASS termite-mound-chimney-convection-and-nest-temperature-regulation
+- titulo: Termite mound chimney convection and nest temperature regulation
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/termite-mound-chimney-convection-and-nest-temperature-regulation/
+- erro: nenhum
+
+### PASS thymic-selection-shaping-the-t-cell-receptor-repertoire
+- titulo: Thymic selection shaping the T cell receptor repertoire
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/thymic-selection-shaping-the-t-cell-receptor-repertoire/
+- erro: nenhum
+
+### PASS woodpecker-hyoid-tongue-wrapping-and-skull-shock-absorption
+- titulo: Woodpecker hyoid tongue wrapping and skull shock absorption
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/woodpecker-hyoid-tongue-wrapping-and-skull-shock-absorption/
+- erro: nenhum
+
+### PASS yeast-sup35-prion-inheritance-and-protein-conformation-memory
+- titulo: Yeast Sup35 prion inheritance and protein conformation memory
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/yeast-sup35-prion-inheritance-and-protein-conformation-memory/
+- erro: nenhum
+
+### PASS venustrap-snap-closure-and-trigger-hair-mechanosensing
+- titulo: Venustrap snap closure and trigger hair mechanosensing
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/venustrap-snap-closure-and-trigger-hair-mechanosensing/
+- erro: nenhum
+
+### PASS gecko-toe-setae-adhesion-through-van-der-waals-contact
+- titulo: Gecko toe setae adhesion through van der Waals contact
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/gecko-toe-setae-adhesion-through-van-der-waals-contact/
+- erro: nenhum
+
+### PASS arbuscular-mycorrhizal-hyphae-trading-phosphorus-for-plant-carbon
+- titulo: Arbuscular mycorrhizal hyphae trading phosphorus for plant carbon
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/arbuscular-mycorrhizal-hyphae-trading-phosphorus-for-plant-carbon/
+- erro: nenhum
+
+### PASS emperor-penguin-huddling-waves-and-heat-conservation-in-antarctic-winter
+- titulo: Emperor penguin huddling waves and heat conservation in Antarctic winter
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/emperor-penguin-huddling-waves-and-heat-conservation-in-antarctic-winter/
+- erro: nenhum
+
+### PASS vegf-driven-angiogenesis-sprouting-and-tip-cell-guidance
+- titulo: VEGF driven angiogenesis sprouting and tip cell guidance
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/vegf-driven-angiogenesis-sprouting-and-tip-cell-guidance/
+- erro: nenhum
+
+### PASS axolotl-limb-regeneration-and-blastema-pattern-memory-in-amputated-arms
+- titulo: Axolotl limb regeneration and blastema pattern memory in amputated arms
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/axolotl-limb-regeneration-and-blastema-pattern-memory-in-amputated-arms/
+- erro: nenhum
+
+### PASS central-limit-theorem-berry-esseen-rates-and-third-moment-corrections
+- titulo: Central limit theorem Berry Esseen rates and third moment corrections
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/symmetric-square-lifts-and-langlands-functoriality-for-modular-forms/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/central-limit-theorem-berry-esseen-rates-and-third-moment-corrections/
 - erro: nenhum
 
-### PASS photon-antibunching-from-a-single-nitrogen-vacancy-centre-in-diamond
-- titulo: Photon antibunching from a single nitrogen vacancy centre in diamond
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/photon-antibunching-from-a-single-nitrogen-vacancy-centre-in-diamond/
+### PASS methylxanthine-extraction-from-tea-leaves-with-hot-water-and-solvent-partitioning-steps
+- titulo: Methylxanthine extraction from tea leaves with hot water and solvent partitioning steps
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/methylxanthine-extraction-from-tea-leaves-with-hot-water-and-solvent-partitioning-steps/
 - erro: nenhum
 
-### PASS rochdale-pioneers-consumer-cooperative-dividend-1844-1900
-- titulo: The Rochdale Pioneers: Consumer Cooperation, the Dividend and Working-Class Retail, 1844-1900
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/rochdale-pioneers-consumer-cooperative-dividend-1844-1900/
-- erro: nenhum
-
-### PASS superconducting-qubit-readout-resonator-purcell-decay-under-tunable-coupling
-- titulo: Superconducting qubit readout resonator Purcell decay under tunable coupling
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/superconducting-qubit-readout-resonator-purcell-decay-under-tunable-coupling/
-- erro: nenhum
-
-### PASS galois-cohomology-and-norm-residue-symbols-in-arithmetic-geometry
-- titulo: Galois cohomology and norm residue symbols in arithmetic geometry
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/galois-cohomology-and-norm-residue-symbols-in-arithmetic-geometry/
-- erro: nenhum
-
-### PASS josephson-diode-polarity-in-niobium-germanium-junctions-with-broken-inversion-symmetry
-- titulo: Josephson diode polarity in niobium germanium junctions with broken inversion symmetry
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/josephson-diode-polarity-in-niobium-germanium-junctions-with-broken-inversion-symmetry/
-- erro: nenhum
-
-### PASS gobi-saxaul-stands-and-well-spacing-along-the-ongi-river
-- titulo: Gobi saxaul stands and well spacing along the Ongi river
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/gobi-saxaul-stands-and-well-spacing-along-the-ongi-river/
-- erro: nenhum
-
-### PASS brauer-groups-and-quaternion-algebras-over-local-number-domains
-- titulo: Brauer groups and quaternion algebras over local number domains
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/brauer-groups-and-quaternion-algebras-over-local-number-domains/
-- erro: nenhum
-
-### PASS quantum-hall-plateau-width-in-graphene-nanoribbons-with-edge-roughness
-- titulo: Quantum Hall plateau width in graphene nanoribbons with edge roughness
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/quantum-hall-plateau-width-in-graphene-nanoribbons-with-edge-roughness/
-- erro: nenhum
-
-### PASS kubota-leopoldt-interpolation-and-bernoulli-numbers-at-negative-integers
-- titulo: Kubota Leopoldt interpolation and Bernoulli numbers at negative integers
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/kubota-leopoldt-interpolation-and-bernoulli-numbers-at-negative-integers/
-- erro: nenhum
-
-### PASS iwasawa-main-conjecture-and-p-adic-zeta-values-in-cyclotomic-towers
-- titulo: Iwasawa main conjecture and p-adic zeta values in cyclotomic towers
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/iwasawa-main-conjecture-and-p-adic-zeta-values-in-cyclotomic-towers/
-- erro: nenhum
-
-### PASS spin-ice-monopole-density-in-dysprosium-titanate-under-angled-magnetic-bias
-- titulo: Spin ice monopole density in dysprosium titanate under angled magnetic bias
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/spin-ice-monopole-density-in-dysprosium-titanate-under-angled-magnetic-bias/
-- erro: nenhum
-
-### PASS adipose-leptin-messages-tuning-hunger-circuits-in-the-hypothalamus
-- titulo: Adipose leptin messages tuning hunger circuits in the hypothalamus
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/adipose-leptin-messages-tuning-hunger-circuits-in-the-hypothalamus/
-- erro: nenhum
-
-### PASS autoinducer-threshold-switching-in-luminous-vibrio-populations
-- titulo: Autoinducer threshold switching in luminous Vibrio populations
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/autoinducer-threshold-switching-in-luminous-vibrio-populations/
-- erro: nenhum
-
-### PASS barnacle-cement-curing-and-adhesion-on-submerged-hull-surfaces
-- titulo: Barnacle cement curing and adhesion on submerged hull surfaces
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/barnacle-cement-curing-and-adhesion-on-submerged-hull-surfaces/
-- erro: nenhum
-
-### PASS caspase-cascade-activation-after-mitochondrial-membrane-permeabilization
-- titulo: Caspase cascade activation after mitochondrial membrane permeabilization
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/caspase-cascade-activation-after-mitochondrial-membrane-permeabilization/
-- erro: nenhum
-
-### PASS cnidarian-nematocyst-capsule-discharge-and-prey-capture-mechanics
-- titulo: Cnidarian nematocyst capsule discharge and prey capture mechanics
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/cnidarian-nematocyst-capsule-discharge-and-prey-capture-mechanics/
-- erro: nenhum
-
-### PASS crispr-spacer-acquisition-by-cas1-cas2-integrase-complexes
-- titulo: CRISPR spacer acquisition by Cas1 Cas2 integrase complexes
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/crispr-spacer-acquisition-by-cas1-cas2-integrase-complexes/
-- erro: nenhum
-
-### PASS hematopoietic-stem-cell-niche-signals-in-bone-marrow-sinusoids
-- titulo: Hematopoietic stem cell niche signals in bone marrow sinusoids
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/hematopoietic-stem-cell-niche-signals-in-bone-marrow-sinusoids/
-- erro: nenhum
-
-### PASS honeybee-dance-calibration-through-optic-motion-and-odour-samples
-- titulo: Honeybee dance calibration through optic motion and odour samples
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/honeybee-dance-calibration-through-optic-motion-and-odour-samples/
-- erro: nenhum
-
-### PASS honeypot-ant-replete-workers-storing-nectar-in-arid-nests
-- titulo: Honeypot ant replete workers storing nectar in arid nests
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/honeypot-ant-replete-workers-storing-nectar-in-arid-nests/
-- erro: nenhum
-
-### PASS horseshoe-bat-doppler-compensation-during-echolocation-pursuit
-- titulo: Horseshoe bat Doppler compensation during echolocation pursuit
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/horseshoe-bat-doppler-compensation-during-echolocation-pursuit/
-- erro: nenhum
-
-### PASS legume-root-nodule-leghemoglobin-and-nitrogenase-oxygen-protection
-- titulo: Legume root nodule leghemoglobin and nitrogenase oxygen protection
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/legume-root-nodule-leghemoglobin-and-nitrogenase-oxygen-protection/
-- erro: nenhum
-
-### PASS mimosa-pudica-leaf-folding-through-pulvinus-turgor-changes
-- titulo: Mimosa pudica leaf folding through pulvinus turgor changes
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/mimosa-pudica-leaf-folding-through-pulvinus-turgor-changes/
-- erro: nenhum
-
-### PASS mitochondrial-heteroplasmy-bottleneck-during-oocyte-maturation
-- titulo: Mitochondrial heteroplasmy bottleneck during oocyte maturation
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/mitochondrial-heteroplasmy-bottleneck-during-oocyte-maturation/
+### PASS arcadia-and-garden-plans-argued-across-two-centuries-at-sidley-park-in-stoppard
+- titulo: Arcadia and garden plans argued across two centuries at Sidley Park in Stoppard
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/arcadia-and-garden-plans-argued-across-two-centuries-at-sidley-park-in-stoppard/
 - erro: nenhum
