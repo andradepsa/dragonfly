@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-31 04:03:44 -03",
+  "gerado_em": "2026-12-31 04:16:22 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 27177,
+    "catalogo_total": 27184,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,19 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 19393
+    "restantes": 19375
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 19393",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 19375",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "cadmium-transfer-into-rice-grain-under-alternate-wetting-drying-paddy-management",
-      "title": "Cadmium transfer into rice grain under alternate wetting drying paddy management",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/cadmium-transfer-into-rice-grain-under-alternate-wetting-drying-paddy-management/",
+      "slug": "kernel-ridge-regression-and-bandwidth-selection-under-reproducing-norm-penalties",
+      "title": "Kernel ridge regression and bandwidth selection under reproducing norm penalties",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/kernel-ridge-regression-and-bandwidth-selection-under-reproducing-norm-penalties/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -38,10 +38,295 @@
       "erros": []
     },
     {
-      "slug": "preconceito-linguistico-and-the-accent-judged-before-the-argument",
-      "title": "Preconceito linguistico and the accent judged before the argument",
+      "slug": "canal-boat-dwellers-mooring-along-a-towpath-through-winter",
+      "title": "Canal boat dwellers mooring along a towpath through winter",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/canal-boat-dwellers-mooring-along-a-towpath-through-winter/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "the-idiot-and-a-portrait-gazed-at-in-a-petersburg-drawing-room-in-dostoevsky",
+      "title": "The Idiot and a portrait gazed at in a Petersburg drawing room in Dostoevsky",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/the-idiot-and-a-portrait-gazed-at-in-a-petersburg-drawing-room-in-dostoevsky/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "curing-bacon-at-home-with-salt-sugar-and-nitrite",
+      "title": "Curing bacon at home with salt sugar and nitrite",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/curing-bacon-at-home-with-salt-sugar-and-nitrite/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "venetian-lazarettos-plague-boards-public-health-1575-1631",
+      "title": "Venetian Lazarettos, Plague Boards and Urban Public Health during the Epidemics of 1575 and 1630",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/venetian-lazarettos-plague-boards-public-health-1575-1631/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "prussian-canton-system-recruitment-villages-1733-1786",
+      "title": "Prussian Canton System, Village Recruitment and Military Obligation from Frederick William I to Frederick II",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/prussian-canton-system-recruitment-villages-1733-1786/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "vauban-fortresses-pre-carre-french-frontier-1667-1707",
+      "title": "Vauban Fortresses and the Pré Carré: Engineering the French Frontier under Louis XIV",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/vauban-fortresses-pre-carre-french-frontier-1667-1707/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "principal-component-extraction-and-power-iteration-gaps-in-covariance-spectra",
+      "title": "Principal component extraction and power iteration gaps in covariance spectra",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/principal-component-extraction-and-power-iteration-gaps-in-covariance-spectra/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "ozonation-of-textile-dye-wastewater-and-aromatic-ring-cleavage-product-formation",
+      "title": "Ozonation of textile dye wastewater and aromatic ring cleavage product formation",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/ozonation-of-textile-dye-wastewater-and-aromatic-ring-cleavage-product-formation/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "the-brothers-karamazov-and-a-monastery-cell-visited-by-grieving-sons-in-dostoevsky",
+      "title": "The Brothers Karamazov and a monastery cell visited by grieving sons in Dostoevsky",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/the-brothers-karamazov-and-a-monastery-cell-visited-by-grieving-sons-in-dostoevsky/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "peace-augsburg-1555-cuius-regio-confessional-territories-empire",
+      "title": "Peace of Augsburg 1555 and Cuius Regio: Confessional Territories inside the Holy Roman Empire",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/peace-augsburg-1555-cuius-regio-confessional-territories-empire/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "peace-westphalia-1648-imperial-constitution-confessional-parity",
+      "title": "Peace of Westphalia 1648 and Imperial Constitution: Confessional Parity after Thirty Years War",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/peace-westphalia-1648-imperial-constitution-confessional-parity/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "matrix-completion-nuclear-norm-relaxation-and-incoherence-assumptions-for-sampling",
+      "title": "Matrix completion nuclear norm relaxation and incoherence assumptions for sampling",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/matrix-completion-nuclear-norm-relaxation-and-incoherence-assumptions-for-sampling/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "coagulation-of-kaolin-suspensions-with-aluminium-sulfate-under-controlled-alkalinity-conditions",
+      "title": "Coagulation of kaolin suspensions with aluminium sulfate under controlled alkalinity conditions",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/coagulation-of-kaolin-suspensions-with-aluminium-sulfate-under-controlled-alkalinity-conditions/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "basis-pursuit-denoising-and-stability-under-measurement-noise-levels",
+      "title": "Basis pursuit denoising and stability under measurement noise levels",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/basis-pursuit-denoising-and-stability-under-measurement-noise-levels/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "ion-exchange-removal-of-calcium-hardness-by-sulfonated-polystyrene-resin-beads",
+      "title": "Ion exchange removal of calcium hardness by sulfonated polystyrene resin beads",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/ion-exchange-removal-of-calcium-hardness-by-sulfonated-polystyrene-resin-beads/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "the-bluest-eye-and-marigold-seeds-that-refuse-to-grow-in-morrison",
+      "title": "The Bluest Eye and marigold seeds that refuse to grow in Morrison",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/the-bluest-eye-and-marigold-seeds-that-refuse-to-grow-in-morrison/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "laying-turf-rolls-and-watering-seams-through-dry-weather",
+      "title": "Laying turf rolls and watering seams through dry weather",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/laying-turf-rolls-and-watering-seams-through-dry-weather/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "butantan-snake-antivenom-vital-brazil-serum-1899-1945",
+      "title": "Butantan Snake Antivenom and Vital Brazil Serum Science, 1899-1945",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/butantan-snake-antivenom-vital-brazil-serum-1899-1945/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "wavelet-threshold-shrinkage-and-sparse-representation-of-piecewise-smooth-signals",
+      "title": "Wavelet threshold shrinkage and sparse representation of piecewise smooth signals",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/wavelet-threshold-shrinkage-and-sparse-representation-of-piecewise-smooth-signals/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "antitese-and-the-opposed-pair-that-sharpens-a-proverb",
+      "title": "Antitese and the opposed pair that sharpens a proverb",
       "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/preconceito-linguistico-and-the-accent-judged-before-the-argument/",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/antitese-and-the-opposed-pair-that-sharpens-a-proverb/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -53,10 +338,10 @@
       "erros": []
     },
     {
-      "slug": "methylmercury-production-in-anoxic-wetland-pore-waters-under-sulfate-rich-conditions",
-      "title": "Methylmercury production in anoxic wetland pore waters under sulfate rich conditions",
+      "slug": "activated-carbon-adsorption-of-phenol-from-wastewater-under-varied-ph-and-temperature",
+      "title": "Activated carbon adsorption of phenol from wastewater under varied pH and temperature",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/methylmercury-production-in-anoxic-wetland-pore-waters-under-sulfate-rich-conditions/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/activated-carbon-adsorption-of-phenol-from-wastewater-under-varied-ph-and-temperature/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -68,85 +353,10 @@
       "erros": []
     },
     {
-      "slug": "gibbs-sampling-mixing-times-and-conductance-bottlenecks-in-markov-chains",
-      "title": "Gibbs sampling mixing times and conductance bottlenecks in Markov chains",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/gibbs-sampling-mixing-times-and-conductance-bottlenecks-in-markov-chains/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "the-seagull-and-a-dead-bird-laid-before-nina-beside-a-country-lake-in-chekhov",
-      "title": "The Seagull and a dead bird laid before Nina beside a country lake in Chekhov",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/the-seagull-and-a-dead-bird-laid-before-nina-beside-a-country-lake-in-chekhov/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "building-a-raised-bed-from-reclaimed-scaffold-boards",
-      "title": "Building a raised bed from reclaimed staging boards",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/building-a-raised-bed-from-reclaimed-scaffold-boards/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "expectation-maximization-monotonicity-and-latent-variable-lower-bounds",
-      "title": "Expectation maximization monotonicity and latent variable lower bounds",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/expectation-maximization-monotonicity-and-latent-variable-lower-bounds/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "lead-corrosion-scale-release-from-old-plumbing-under-orthophosphate-corrosion-control-dosing",
-      "title": "Lead corrosion scale release from old plumbing under orthophosphate corrosion control dosing",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/lead-corrosion-scale-release-from-old-plumbing-under-orthophosphate-corrosion-control-dosing/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "kamchatka-volcanic-ash-fall-and-salmon-river-turbidity-near-petropavlovsk",
-      "title": "Kamchatka volcanic ash fall and salmon river turbidity near Petropavlovsk",
+      "slug": "altai-glacier-retreat-and-moraine-dam-lakes-above-the-akkem-valley",
+      "title": "Altai glacier retreat and moraine dam lakes above the Akkem valley",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/kamchatka-volcanic-ash-fall-and-salmon-river-turbidity-near-petropavlovsk/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/altai-glacier-retreat-and-moraine-dam-lakes-above-the-akkem-valley/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -158,10 +368,10 @@
       "erros": []
     },
     {
-      "slug": "three-sisters-and-a-moscow-dream-deferred-through-provincial-winters-in-chekhov",
-      "title": "Three Sisters and a Moscow dream deferred through provincial winters in Chekhov",
+      "slug": "light-in-august-and-a-house-burning-behind-joanna-burden-in-faulkner",
+      "title": "Light in August and a house burning behind Joanna Burden in Faulkner",
       "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/three-sisters-and-a-moscow-dream-deferred-through-provincial-winters-in-chekhov/",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/light-in-august-and-a-house-burning-behind-joanna-burden-in-faulkner/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -173,220 +383,10 @@
       "erros": []
     },
     {
-      "slug": "bahia-tobacco-rolls-angola-trade-enslaved-people-1640-1800",
-      "title": "Bahia Tobacco Rolls and the Angola Trade: A Currency for Purchasing Enslaved People, 1640-1800",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/bahia-tobacco-rolls-angola-trade-enslaved-people-1640-1800/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "whaling-stations-bahia-coast-oil-bone-enslaved-crews-1602-1820",
-      "title": "Whaling Stations on the Bahia Coast: Oil, Bone and Enslaved Crews in Colonial Brazil, 1602-1820",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/whaling-stations-bahia-coast-oil-bone-enslaved-crews-1602-1820/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "logistic-regression-newton-steps-and-hessian-conditioning-under-class-imbalance",
-      "title": "Logistic regression Newton steps and Hessian conditioning under class imbalance",
+      "slug": "fast-multipole-translations-and-hierarchical-box-interactions-in-potential-sums",
+      "title": "Fast multipole translations and hierarchical box interactions in potential sums",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/logistic-regression-newton-steps-and-hessian-conditioning-under-class-imbalance/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "chlorination-of-drinking-water-and-trihalomethane-formation-from-natural-organic-matter",
-      "title": "Chlorination of drinking water and trihalomethane formation from natural organic matter",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/chlorination-of-drinking-water-and-trihalomethane-formation-from-natural-organic-matter/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "a-hero-of-our-time-and-a-duel-staged-above-a-caucasus-ravine-in-lermontov",
-      "title": "A Hero of Our Time and a duel staged above a Caucasus ravine in Lermontov",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/a-hero-of-our-time-and-a-duel-staged-above-a-caucasus-ravine-in-lermontov/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "cotton-export-boom-maranhao-planter-credit-enslaved-labour-1760-1820",
-      "title": "Cotton, Planter Credit and Enslaved Labour: The Export Boom of Maranhao in Northern Brazil, 1760-1820",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/cotton-export-boom-maranhao-planter-credit-enslaved-labour-1760-1820/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "brazilwood-royal-monopoly-feitorias-coastal-brazil-1501-1534",
-      "title": "Brazilwood, Royal Monopoly and Coastal Trading Posts: Dyewood Extraction in Early Colonial Brazil, 1501-1534",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/brazilwood-royal-monopoly-feitorias-coastal-brazil-1501-1534/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "support-vector-margins-and-hinge-loss-geometry-for-separable-data",
-      "title": "Support vector margins and hinge loss geometry for separable data",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/support-vector-margins-and-hinge-loss-geometry-for-separable-data/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "photodegradation-of-atrazine-herbicide-in-sunlit-surface-waters-with-nitrate-sensitizers",
-      "title": "Photodegradation of atrazine herbicide in sunlit surface waters with nitrate sensitizers",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/photodegradation-of-atrazine-herbicide-in-sunlit-surface-waters-with-nitrate-sensitizers/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "fathers-and-sons-and-nihilist-arguments-across-a-country-estate-in-turgenev",
-      "title": "Fathers and Sons and nihilist arguments across a country estate in Turgenev",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/fathers-and-sons-and-nihilist-arguments-across-a-country-estate-in-turgenev/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "tiling-a-kitchen-splashback-with-spacers-and-powdered-adhesive",
-      "title": "Tiling a kitchen splashback with spacers and powdered adhesive",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/tiling-a-kitchen-splashback-with-spacers-and-powdered-adhesive/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "depth-completion-for-greenhouse-robot-arms-reaching-through-tomato-vines",
-      "title": "Depth completion for greenhouse robot arms reaching through tomato vines",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/depth-completion-for-greenhouse-robot-arms-reaching-through-tomato-vines/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "dutch-polders-water-boards-windmill-drainage-1500-1700",
-      "title": "Dutch Polders, Water Boards and Windmill Drainage: Making Land in the Low Countries, 1500-1700",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/dutch-polders-water-boards-windmill-drainage-1500-1700/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "roman-index-prohibited-books-censorship-print-1559-1664",
-      "title": "Roman Index of Prohibited Books, Censorship and Print Control from Paul IV to Alexander VII",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/roman-index-prohibited-books-censorship-print-1559-1664/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "london-coffeehouses-news-print-sociability-1652-1714",
-      "title": "London Coffeehouses, News Print and Urban Sociability from Pasqua Rosée to Queen Anne",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/london-coffeehouses-news-print-sociability-1652-1714/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/fast-multipole-translations-and-hierarchical-box-interactions-in-potential-sums/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
