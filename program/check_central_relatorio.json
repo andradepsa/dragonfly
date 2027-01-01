@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2027-01-01 05:57:10 -03",
+  "gerado_em": "2027-01-01 14:17:27 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 27602,
+    "catalogo_total": 27750,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,94 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 25978
+    "restantes": 26101
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 25978",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 26101",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "kitchen-sponges-bacterial-reservoir-transfer-disinfection-replacement-schedule",
-      "title": "The helpful reservoir: kitchen sponges, bacterial transfer, disinfection limits and replacement schedules",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/kitchen-sponges-bacterial-reservoir-transfer-disinfection-replacement-schedule/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "microwave-reheating-cold-spots-stirring-standing-thermometer-checks",
-      "title": "Steam is not proof: microwave reheating, cold spots, stirring, standing time and thermometer checks",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/microwave-reheating-cold-spots-stirring-standing-thermometer-checks/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "caenorhabditis-elegans-ascaroside-dauer-decision-insulin-tgf-beta-daf12",
-      "title": "Reading crowding in molecules: ascaroside pheromones and the dauer decision in Caenorhabditis elegans",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/caenorhabditis-elegans-ascaroside-dauer-decision-insulin-tgf-beta-daf12/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "nothobranchius-furzeri-embryonic-diapause-polycomb-cbx7-suspended-development",
-      "title": "Suspended development without apparent cost: Polycomb CBX7 and embryonic diapause in Nothobranchius furzeri",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/nothobranchius-furzeri-embryonic-diapause-polycomb-cbx7-suspended-development/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "ferrihydrite-arsenate-adsorption-phosphate-competition-aging-goethite-water-treatment",
-      "title": "Ferrihydrite and arsenate adsorption: phosphate competition, mineral aging and the dose that actually matters",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/ferrihydrite-arsenate-adsorption-phosphate-competition-aging-goethite-water-treatment/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "hume-problem-induction-uniformity-nature-custom-justification-philosophy",
-      "title": "Why expect the future to resemble the past? Hume, induction, and the uniformity of nature",
+      "slug": "grief-continuing-bonds-identity-rationality-mourning-philosophy",
+      "title": "Grief without letting go: continuing bonds, identity, and the rationality of mourning",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/hume-problem-induction-uniformity-nature-custom-justification-philosophy/",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/grief-continuing-bonds-identity-rationality-mourning-philosophy/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -113,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "micro-ondas-autoescola-hyphen-orthographic-agreement-portuguese",
-      "title": "Micro-ondas or autoescola: the hyphen as boundary marker in the Portuguese Orthographic Agreement",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/micro-ondas-autoescola-hyphen-orthographic-agreement-portuguese/",
+      "slug": "stark-effect-hydrogen-rydberg-linear-quadratic-splitting-field-ionisation",
+      "title": "Linear and Quadratic Stark Splitting from Hydrogen to Rydberg States and Field Ionisation",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/stark-effect-hydrogen-rydberg-linear-quadratic-splitting-field-ionisation/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -128,70 +53,10 @@
       "erros": []
     },
     {
-      "slug": "diffusive-gradients-thin-films-labile-metals-passive-sampling-diffusion-layer-kinetics",
-      "title": "Diffusive gradients in thin films: labile metals, diffusion layers and the kinetic window of passive sampling",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/diffusive-gradients-thin-films-labile-metals-passive-sampling-diffusion-layer-kinetics/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "chernobyl-reactor-four-evacuation-liquidators-containment-1986-2019",
-      "title": "Reactor four at Chernobyl in 1986: secrecy, evacuation and the long containment of a Soviet disaster",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/chernobyl-reactor-four-evacuation-liquidators-containment-1986-2019/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "influenza-pandemic-1918-troop-movement-city-closures-mortality",
-      "title": "The influenza pandemic of 1918 and 1919: troop movement, city closures and a forgotten mortality crisis",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/influenza-pandemic-1918-troop-movement-city-closures-mortality/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "mulberry-harbours-normandy-artificial-ports-storm-supply-1944",
-      "title": "Mulberry harbours at Normandy in 1944: artificial ports, the June storm and Allied supply ashore",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/mulberry-harbours-normandy-artificial-ports-storm-supply-1944/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "cave-dripwater-interval-calcite-growth-ventilation-seasonality-geography",
-      "title": "Cave dripwater interval, ventilation and calcite growth: why faster drips can build thinner seasonal layers",
+      "slug": "qanat-gallery-gradient-mother-well-shaft-spacing-maintenance-geography",
+      "title": "Qanat Gallery Gradient, Mother-Well Depth and Shaft Spacing: A Geographic Review of Gravity Groundwater in Arid Alluvial Fans",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/cave-dripwater-interval-calcite-growth-ventilation-seasonality-geography/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/qanat-gallery-gradient-mother-well-shaft-spacing-maintenance-geography/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -203,10 +68,10 @@
       "erros": []
     },
     {
-      "slug": "periodic-rural-market-rotation-spacing-travel-catchment-trader-threshold-geography",
-      "title": "Periodic rural market rotation: spacing, travel catchments and the trader threshold in a weekly ring",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/periodic-rural-market-rotation-spacing-travel-catchment-trader-threshold-geography/",
+      "slug": "carassius-carassius-crucian-carp-anoxia-ethanol-pyruvate-decarboxylase-winter",
+      "title": "Crucian Carp Anoxia Tolerance: Ethanol Fermentation and Brain Protection in Winter",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/carassius-carassius-crucian-carp-anoxia-ethanol-pyruvate-decarboxylase-winter/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -218,10 +83,10 @@
       "erros": []
     },
     {
-      "slug": "negation-scope-placement-in-blood-donation-sessions",
-      "title": "Negation scope placement in blood donation sessions: Evidence from Production and Reception",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/negation-scope-placement-in-blood-donation-sessions/",
+      "slug": "conceptual-engineering-implementation-revising-concepts-philosophy",
+      "title": "Conceptual engineering and implementation: revising concepts without losing the subject",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/conceptual-engineering-implementation-revising-concepts-philosophy/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -233,10 +98,10 @@
       "erros": []
     },
     {
-      "slug": "adivogado-epenthetic-vowel-cluster-repair-brazilian-portuguese",
-      "title": "Adivogado, ritmo and pneu: the epenthetic vowel as syllable repair in Brazilian Portuguese",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/adivogado-epenthetic-vowel-cluster-repair-brazilian-portuguese/",
+      "slug": "imaginative-resistance-fiction-morality-imagining-philosophy",
+      "title": "Imaginative resistance: why fiction can ask us to imagine what morality refuses",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/imaginative-resistance-fiction-morality-imagining-philosophy/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -248,85 +113,10 @@
       "erros": []
     },
     {
-      "slug": "silica-aerogel-ambient-pressure-drying-capillary-stress-spring-back-hydrophobisation",
-      "title": "Silica aerogels dried at ambient pressure: capillary stress, spring-back and surface hydrophobisation",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/silica-aerogel-ambient-pressure-drying-capillary-stress-spring-back-hydrophobisation/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "adjective-order-subjectivity-restrictiveness-length-english-noun-phrase",
-      "title": "Big red ball: adjective order, subjectivity and restrictiveness in English",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/adjective-order-subjectivity-restrictiveness-length-english-noun-phrase/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "schwa-syncope-post-tonic-deletion-frequency-predictability-english-speech",
-      "title": "The vanishing vowel: schwa syncope, frequency and predictability in English speech",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/schwa-syncope-post-tonic-deletion-frequency-predictability-english-speech/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "hydrothermal-liquefaction-wet-biomass-biocrude-nitrogen-heat-recovery-ledger",
-      "title": "Hydrothermal liquefaction of wet biomass: biocrude yield, nitrogen burden and heat-recovery ledger",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/hydrothermal-liquefaction-wet-biomass-biocrude-nitrogen-heat-recovery-ledger/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "timbuktu-sankore-manuscripts-songhai-scholarship-book-trade",
-      "title": "Manuscripts of Timbuktu: Sankore scholarship, family libraries and the book trade",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/timbuktu-sankore-manuscripts-songhai-scholarship-book-trade/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "repair-cafe-mending-table-tool-sharing-skill-recognition-sociology",
-      "title": "The mending table: repair cafes, tool sharing and the recognition of practical skill",
+      "slug": "hotel-housekeeper-room-entry-privacy-invisible-labour-sociology",
+      "title": "Knocking before entering: hotel housekeepers, guest privacy and invisible labour",
       "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/repair-cafe-mending-table-tool-sharing-skill-recognition-sociology/",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/hotel-housekeeper-room-entry-privacy-invisible-labour-sociology/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,10 +128,25 @@
       "erros": []
     },
     {
-      "slug": "automated-parcel-lockers-collection-distance-dwell-time-last-mile-delivery",
-      "title": "The locker is not the delivery: parcel lockers, collection distance and dwell time",
+      "slug": "lifeboat-volunteer-pager-family-interruption-coastal-belonging-sociology",
+      "title": "The pager at the family table: lifeboat volunteering, interruption and coastal belonging",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/lifeboat-volunteer-pager-family-interruption-coastal-belonging-sociology/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "international-maritime-signal-flags-single-letter-messages-safety",
+      "title": "One flag, one sentence: international maritime signal flags and safety at sea",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/automated-parcel-lockers-collection-distance-dwell-time-last-mile-delivery/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/international-maritime-signal-flags-single-letter-messages-safety/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +158,10 @@
       "erros": []
     },
     {
-      "slug": "desire-lines-worn-shortcuts-pedestrian-paths-pave-redirect-restore",
-      "title": "Written in worn grass: desire lines, pedestrian shortcuts and when to pave them",
+      "slug": "three-point-seat-belt-geometry-load-paths-occupant-protection",
+      "title": "The diagonal strap: three-point seat belt geometry, load paths and occupant protection",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/desire-lines-worn-shortcuts-pedestrian-paths-pave-redirect-restore/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/three-point-seat-belt-geometry-load-paths-occupant-protection/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +173,10 @@
       "erros": []
     },
     {
-      "slug": "gratitude-without-debt-appreciation-obligation-thanks-philosophy",
-      "title": "Gratitude without debt: appreciation, obligation, and the moral grammar of thanks",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/gratitude-without-debt-appreciation-obligation-thanks-philosophy/",
+      "slug": "cuckoo-filter-fingerprint-length-bucket-size-load-deletion-cost",
+      "title": "Fingerprint length is a bucket-size decision in cuckoo filters: load, false positives and deletion",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/cuckoo-filter-fingerprint-length-bucket-size-load-deletion-cost/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +188,205 @@
       "erros": []
     },
     {
-      "slug": "friendship-loyalty-candour-changing-together-ethics-philosophy",
-      "title": "Friendship without sameness: loyalty, candour, and the ethics of changing together",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/friendship-loyalty-candour-changing-together-ethics-philosophy/",
+      "slug": "resin-identification-codes-plastic-recycling-confusion-sorting",
+      "title": "The number in the triangle: resin identification codes and plastic recycling confusion",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/resin-identification-codes-plastic-recycling-confusion-sorting/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "laundry-care-symbols-iso-3758-garment-longevity-label-reading",
+      "title": "Reading the wash tub: laundry care symbols, ISO 3758 and garment longevity",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/laundry-care-symbols-iso-3758-garment-longevity-label-reading/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "present-perfect-puzzle-yesterday-interval-current-relevance-english",
+      "title": "The Present Perfect Puzzle in English: Yesterday, Intervals, and Current Relevance",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/present-perfect-puzzle-yesterday-interval-current-relevance-english/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "raising-versus-control-seem-try-promise-english-infinitival-complements",
+      "title": "Raising and Control in English: Seem, Try, Persuade, and Promise",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/raising-versus-control-seem-try-promise-english-infinitival-complements/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "lisbon-earthquake-1755-pombal-baixa-reconstruction-enlightenment",
+      "title": "Lisbon earthquake 1755: Pombal, Baixa reconstruction and Enlightenment crisis",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/lisbon-earthquake-1755-pombal-baixa-reconstruction-enlightenment/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "ophiocordyceps-unilateralis-zombie-ant-death-grip-muscle-network-brain-manipulation",
+      "title": "The Puppeteer Outside the Brain: Muscle Networks, Clock Hijacking and the Death Grip of Ophiocordyceps-Infected Ants",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/ophiocordyceps-unilateralis-zombie-ant-death-grip-muscle-network-brain-manipulation/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "banknote-security-features-public-authentication-counterfeit-checks",
+      "title": "Feel, look, tilt: banknote security features and public authentication against counterfeits",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/banknote-security-features-public-authentication-counterfeit-checks/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "join-order-dynamic-programming-subset-cost-selectivity-error",
+      "title": "Join order is an exponential bargain: dynamic programming, subset cost and selectivity error",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/join-order-dynamic-programming-subset-cost-selectivity-error/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "tlb-reach-page-size-superpage-promotion-page-walk-cost",
+      "title": "TLB reach is a page-size decision: superpage promotion, working sets and page-walk cost",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/tlb-reach-page-size-superpage-promotion-page-walk-cost/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "hidden-traitor-social-deduction-voting-false-accusation-game-design",
+      "title": "The Friend Who Lies: Hidden Traitors, Voting, and False Accusation in Social Deduction Games",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/hidden-traitor-social-deduction-voting-false-accusation-game-design/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "film-background-extras-holding-area-costume-continuity-visibility-sociology",
+      "title": "Paid to wait, dressed to disappear: background extras, holding areas and continuity on the film set",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/film-background-extras-holding-area-costume-continuity-visibility-sociology/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "haemodialysis-unit-chair-neighbours-machine-alarms-transplant-waiting-sociology",
+      "title": "The chair three times a week: neighbours, alarms and waiting in the haemodialysis unit",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/haemodialysis-unit-chair-neighbours-machine-alarms-transplant-waiting-sociology/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "quantum-mpemba-effect-slow-eigenmode-suppression-relaxation-crossing-diagnostic",
+      "title": "Quantum Mpemba Effect, Slow Eigenmode Suppression, and Criteria for Genuine Accelerated Relaxation",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/quantum-mpemba-effect-slow-eigenmode-suppression-relaxation-crossing-diagnostic/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "fluid-catalytic-cracking-coke-heat-balance-catalyst-circulation-air-ledger",
+      "title": "Fluid Catalytic Cracking: Coke Heat Balance, Catalyst Circulation and the Air Ledger",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/fluid-catalytic-cracking-coke-heat-balance-catalyst-circulation-air-ledger/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
