@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 27750,
+  "catalog_total": 27835,
   "checked_total": 27257,
-  "failed": 25596,
-  "passed": 1661,
-  "remaining_never_checked": 493,
-  "updated_at": "2027-01-01T17:17:27Z"
+  "failed": 25571,
+  "passed": 1686,
+  "remaining_never_checked": 578,
+  "updated_at": "2027-01-01T22:49:06Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -5072,15 +5072,12 @@
   },
   "abrikosov-vortex-lattice-triangular-spacing-flux-quantum-pinning-diagnostic": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/abrikosov-vortex-lattice-triangular-spacing-flux-quantum-pinning-diagnostic/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-01T22:49:06Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/abrikosov-vortex-lattice-triangular-spacing-flux-quantum-pinning-diagnostic/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/abrikosov-vortex-lattice-triangular-spacing-flux-quantum-pinning-diagnostic/"
-   ],
+   "errors": [],
    "fingerprint": "5bfc0e33184c9602",
    "published_at": "2026-12-26T20:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Abrikosov Vortex Lattice Spacing, Flux Quantisation, and the Limits of Geometric Diagnosis"
   },
   "abrir-mao-and-the-striker-passing-instead-of-shooting-from-close-range": {
@@ -23534,15 +23531,12 @@
   },
   "arithmetic-coding-interval-width-renormalisation-adaptation-cost": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/arithmetic-coding-interval-width-renormalisation-adaptation-cost/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-01T22:49:06Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/arithmetic-coding-interval-width-renormalisation-adaptation-cost/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/arithmetic-coding-interval-width-renormalisation-adaptation-cost/"
-   ],
+   "errors": [],
    "fingerprint": "edbfd1b106907887",
    "published_at": "2026-12-26T20:09:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Arithmetic coding interval width, renormalisation and adaptation cost"
   },
   "arithmetic-coding-precision-limits-in-lossless-audio-compression": {
@@ -31474,15 +31468,12 @@
   },
   "balanced-vinyl-chloride-oxychlorination-dichloroethane-cracking-chlorine-ledger": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/balanced-vinyl-chloride-oxychlorination-dichloroethane-cracking-chlorine-ledger/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-01T22:49:06Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/balanced-vinyl-chloride-oxychlorination-dichloroethane-cracking-chlorine-ledger/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/balanced-vinyl-chloride-oxychlorination-dichloroethane-cracking-chlorine-ledger/"
-   ],
+   "errors": [],
    "fingerprint": "a75522cc8787ad13",
    "published_at": "2026-12-26T20:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Balanced Vinyl Chloride Production: Oxychlorination, Dichloroethane Cracking and the Chlorine Ledger"
   },
   "balancing-asymmetric-multiplayer-games-roles-win-rates-counterplay": {
@@ -32986,15 +32977,12 @@
   },
   "barchan-dune-migration-height-sand-flux-saturation-collision-geography": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/barchan-dune-migration-height-sand-flux-saturation-collision-geography/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-01T22:49:06Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/barchan-dune-migration-height-sand-flux-saturation-collision-geography/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/barchan-dune-migration-height-sand-flux-saturation-collision-geography/"
-   ],
+   "errors": [],
    "fingerprint": "86e726598b3177ab",
    "published_at": "2026-12-26T20:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Barchan Dune Migration, Height Scaling, Sand Flux Saturation and Collision"
   },
   "barco-barca-boat-river-sea-portuguese": {
@@ -58463,15 +58451,12 @@
   },
   "cartographer-blank-map-annotation-exploration-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/cartographer-blank-map-annotation-exploration-game-design/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-01T22:49:06Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/cartographer-blank-map-annotation-exploration-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/cartographer-blank-map-annotation-exploration-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "24f84a6bb0a61ee1",
    "published_at": "2026-12-26T20:09:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Drawing the Unknown: Blank Maps, Player Annotation, and Exploration in Games"
   },
   "cartography-design-surveying-landmarks-incomplete-charts-exploration": {
@@ -58785,15 +58770,12 @@
   },
   "cash-rounding-coin-denominations-small-change-payments": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/cash-rounding-coin-denominations-small-change-payments/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-01T22:49:06Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/cash-rounding-coin-denominations-small-change-payments/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/cash-rounding-coin-denominations-small-change-payments/"
-   ],
+   "errors": [],
    "fingerprint": "1d6781cfd0ced958",
    "published_at": "2026-12-26T20:09:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cash rounding and coin denominations: small change, prices and payments"
   },
   "cashback-terms-small-print-portuguese": {
@@ -61107,15 +61089,12 @@
   },
   "cenote-ring-fracture-halocline-depth-freshwater-lens-yucatan-geography": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/cenote-ring-fracture-halocline-depth-freshwater-lens-yucatan-geography/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-01T22:49:06Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/cenote-ring-fracture-halocline-depth-freshwater-lens-yucatan-geography/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/cenote-ring-fracture-halocline-depth-freshwater-lens-yucatan-geography/"
-   ],
+   "errors": [],
    "fingerprint": "7e91acde8abedaf6",
    "published_at": "2026-12-26T20:09:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cenote Ring Fracture, Halocline Depth and the Freshwater Lens of Yucatán"
   },
   "cenote-water-levels-and-limestone-collapse-dolines-near-valladolid": {
@@ -79504,15 +79483,12 @@
   },
   "conditional-inversion-had-were-should-formal-english-grammar": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/conditional-inversion-had-were-should-formal-english-grammar/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-01T22:49:06Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/conditional-inversion-had-were-should-formal-english-grammar/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/conditional-inversion-had-were-should-formal-english-grammar/"
-   ],
+   "errors": [],
    "fingerprint": "a680999cad5297af",
    "published_at": "2026-12-26T20:09:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Conditional Inversion with Had, Were, and Should in Formal English Grammar"
   },
   "conditional-perfect-excuses-in-school-absence-notes-written-by-parents": {
@@ -92411,15 +92387,12 @@
   },
   "de-bruijn-sequences-lyndon-words-cycle-counts-census": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/de-bruijn-sequences-lyndon-words-cycle-counts-census/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-01T22:49:06Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/de-bruijn-sequences-lyndon-words-cycle-counts-census/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/de-bruijn-sequences-lyndon-words-cycle-counts-census/"
-   ],
+   "errors": [],
    "fingerprint": "625bc96e5b6a2c55",
    "published_at": "2026-12-26T20:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Binary de Bruijn sequences and Lyndon words: cycle counts, construction and census"
   },
   "de-cabeca-baixa-and-the-student-leaving-a-hard-exam-room": {
@@ -117625,15 +117598,12 @@
   },
   "esker-bead-spacing-ridge-continuity-sediment-backfilling-conduit-retreat-geography": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/esker-bead-spacing-ridge-continuity-sediment-backfilling-conduit-retreat-geography/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-01T22:49:06Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/esker-bead-spacing-ridge-continuity-sediment-backfilling-conduit-retreat-geography/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/esker-bead-spacing-ridge-continuity-sediment-backfilling-conduit-retreat-geography/"
-   ],
+   "errors": [],
    "fingerprint": "5d362499c917f06b",
    "published_at": "2026-12-26T20:09:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Esker Bead Spacing, Ridge Continuity and Sediment Backfilling in Subglacial Conduits"
   },
   "esker-ridges-and-kettle-lakes-in-finnish-lake-country-near-jyvaskyla": {
@@ -127274,15 +127244,12 @@
   },
   "film-subtitle-condensation-choices-in-mountain-rescue-briefings": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/film-subtitle-condensation-choices-in-mountain-rescue-briefings/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-01T22:49:06Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/film-subtitle-condensation-choices-in-mountain-rescue-briefings/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/film-subtitle-condensation-choices-in-mountain-rescue-briefings/"
-   ],
+   "errors": [],
    "fingerprint": "be63ed303b6e7870",
    "published_at": "2026-12-26T20:08:39Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Film subtitle condensation choices in mountain rescue briefings: Automated Feedback and Human Judgement"
   },
   "filmer-patriarcha-fatherly-power-kings": {
@@ -151668,15 +151635,12 @@
   },
   "hall-heroult-aluminium-cryolite-voltage-carbon-anode-effect-ledger": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/hall-heroult-aluminium-cryolite-voltage-carbon-anode-effect-ledger/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-01T22:49:06Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/hall-heroult-aluminium-cryolite-voltage-carbon-anode-effect-ledger/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/hall-heroult-aluminium-cryolite-voltage-carbon-anode-effect-ledger/"
-   ],
+   "errors": [],
    "fingerprint": "cdda079242d725e5",
    "published_at": "2026-12-26T20:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Hall-Heroult Aluminium Smelting: Cryolite Bath, Cell Voltage and the Carbon Ledger"
   },
   "hall-sensor-throttle-magnets-and-linear-voltage-response": {
@@ -188741,15 +188705,12 @@
   },
   "limulus-polyphemus-amebocyte-lysate-factor-c-endotoxin-coagulation": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/limulus-polyphemus-amebocyte-lysate-factor-c-endotoxin-coagulation/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-01T22:49:06Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/limulus-polyphemus-amebocyte-lysate-factor-c-endotoxin-coagulation/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/limulus-polyphemus-amebocyte-lysate-factor-c-endotoxin-coagulation/"
-   ],
+   "errors": [],
    "fingerprint": "c79fa0928b717618",
    "published_at": "2026-12-26T20:09:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Blue Blood as a Biosensor: Factor C, Amebocyte Lysate and Endotoxin Detection in Limulus polyphemus"
   },
   "lindenstrauss-entropy-and-measure-rigidity-under-diagonal-actions": {
@@ -191484,15 +191445,12 @@
   },
   "loess-thickness-decay-grain-size-fining-downwind-paleowind-geography": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/loess-thickness-decay-grain-size-fining-downwind-paleowind-geography/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-01T22:49:06Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/loess-thickness-decay-grain-size-fining-downwind-paleowind-geography/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/loess-thickness-decay-grain-size-fining-downwind-paleowind-geography/"
-   ],
+   "errors": [],
    "fingerprint": "6bab81a80bfd9f63",
    "published_at": "2026-12-26T20:09:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Loess Thickness Decay, Grain-Size Fining and Downwind Paleowind Reconstruction"
   },
   "log-structured-merge-tiering-for-air-quality-sensors-writing-minute-readings": {
@@ -192099,15 +192057,12 @@
   },
   "look-and-say-audioactive-decay-conway-constant-sixty-generations": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/look-and-say-audioactive-decay-conway-constant-sixty-generations/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-01T22:49:06Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/look-and-say-audioactive-decay-conway-constant-sixty-generations/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/look-and-say-audioactive-decay-conway-constant-sixty-generations/"
-   ],
+   "errors": [],
    "fingerprint": "115380b7cf7a5a94",
    "published_at": "2026-12-26T20:09:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Look-and-say audioactive decay: Conway constant, digit frequencies and sixty exact generations"
   },
   "look-back-in-anger-and-an-ironing-board-dominating-a-cramped-attic-in-osborne": {
@@ -198825,15 +198780,12 @@
   },
   "marine-terrace-shoreline-angle-uplift-rate-sea-level-highstand-geography": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/marine-terrace-shoreline-angle-uplift-rate-sea-level-highstand-geography/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-01T22:49:06Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/marine-terrace-shoreline-angle-uplift-rate-sea-level-highstand-geography/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/marine-terrace-shoreline-angle-uplift-rate-sea-level-highstand-geography/"
-   ],
+   "errors": [],
    "fingerprint": "3cd07341144c8c42",
    "published_at": "2026-12-26T20:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Marine Terrace Shoreline Angle, Uplift Rate and Sea-Level Highstand Correlation"
   },
   "mario-escrava-nao-isaura-aesthetics-essay": {
@@ -198877,15 +198829,12 @@
   },
   "marionette-string-physics-puppet-control-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/marionette-string-physics-puppet-control-game-design/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-01T22:49:06Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/marionette-string-physics-puppet-control-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/marionette-string-physics-puppet-control-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "b42462a53b76456b",
    "published_at": "2026-12-26T20:09:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Held by Threads: Marionette String Physics and Indirect Control in Games"
   },
   "maritime-consulate-arbitration-and-galley-insurance-in-barcelona": {
@@ -207048,15 +206997,12 @@
   },
   "migratory-bird-flocking-v-formation-energy-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/migratory-bird-flocking-v-formation-energy-game-design/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-01T22:49:06Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/migratory-bird-flocking-v-formation-energy-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/migratory-bird-flocking-v-formation-energy-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "a56e57c9ff1b580a",
    "published_at": "2026-12-26T20:09:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Saving Wings Together: V Formation, Energy, and Cooperative Flight in Games"
   },
   "miguel-sanches-neto-chove-infancia-memoir-novel": {
@@ -225245,15 +225191,12 @@
   },
   "offshore-platform-rotation-helicopter-mess-cabin-family-rhythm-sociology": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/offshore-platform-rotation-helicopter-mess-cabin-family-rhythm-sociology/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-01T22:49:06Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/offshore-platform-rotation-helicopter-mess-cabin-family-rhythm-sociology/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/offshore-platform-rotation-helicopter-mess-cabin-family-rhythm-sociology/"
-   ],
+   "errors": [],
    "fingerprint": "f8ed07079758e6bf",
    "published_at": "2026-12-26T20:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Two weeks at sea, two weeks ashore: rotation, mess rooms and family rhythm on the offshore platform"
   },
   "offshore-wind-cable-landing-fishing-grounds-geography-review": {
@@ -233980,15 +233923,12 @@
   },
   "parent-teacher-evening-five-minute-slot-advocacy-overhearing-sociology": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/parent-teacher-evening-five-minute-slot-advocacy-overhearing-sociology/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-01T22:49:06Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/parent-teacher-evening-five-minute-slot-advocacy-overhearing-sociology/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/parent-teacher-evening-five-minute-slot-advocacy-overhearing-sociology/"
-   ],
+   "errors": [],
    "fingerprint": "8f0dd00395ed0d31",
    "published_at": "2026-12-26T20:09:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Five minutes at the small table: parent-teacher evening slots, advocacy and overhearing"
   },
   "parent-teacher-report-comments-in-theatre-interval-conversations": {
@@ -238895,15 +238835,12 @@
   },
   "perrin-pseudoprimes-census-one-million-two-exceptions": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/perrin-pseudoprimes-census-one-million-two-exceptions/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-01T22:49:06Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/perrin-pseudoprimes-census-one-million-two-exceptions/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/perrin-pseudoprimes-census-one-million-two-exceptions/"
-   ],
+   "errors": [],
    "fingerprint": "3aba6632c56de780",
    "published_at": "2026-12-26T20:09:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Perrin pseudoprimes below one million: the recurrence primality test and its two exceptions"
   },
   "perrin-riou-regulators-and-big-exponential-maps-in-iwasawa-modules": {
@@ -298169,15 +298106,12 @@
   },
   "somos-sequences-laurent-phenomenon-integer-terms-growth": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/somos-sequences-laurent-phenomenon-integer-terms-growth/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-01T22:49:06Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/somos-sequences-laurent-phenomenon-integer-terms-growth/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/somos-sequences-laurent-phenomenon-integer-terms-growth/"
-   ],
+   "errors": [],
    "fingerprint": "5bc85ba9fdb54455",
    "published_at": "2026-12-26T20:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Somos sequences and the Laurent phenomenon: integer terms, elliptic growth and census"
   },
   "song-dynasty-maritime-trade-taxes-at-the-quanzhou-port": {
@@ -320645,15 +320579,12 @@
   },
   "tidal-bore-froude-number-funnel-estuary-propagation-sediment-geography": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/tidal-bore-froude-number-funnel-estuary-propagation-sediment-geography/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-01T22:49:06Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/tidal-bore-froude-number-funnel-estuary-propagation-sediment-geography/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/tidal-bore-froude-number-funnel-estuary-propagation-sediment-geography/"
-   ],
+   "errors": [],
    "fingerprint": "8b12e02aaaaac057",
    "published_at": "2026-12-26T20:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Tidal Bore Froude Number, Funnel Estuary Convergence and Sediment Resuspension"
   },
   "tidal-causeways-island-access-windows-and-the-rescue-callouts-at-high-water": {
@@ -324232,15 +324163,12 @@
   },
   "traffic-sign-shapes-colours-symbols-legibility-recognition": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/traffic-sign-shapes-colours-symbols-legibility-recognition/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-01T22:49:06Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/traffic-sign-shapes-colours-symbols-legibility-recognition/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/traffic-sign-shapes-colours-symbols-legibility-recognition/"
-   ],
+   "errors": [],
    "fingerprint": "cbbc8a0ed1ac5edd",
    "published_at": "2026-12-26T20:09:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Traffic sign shapes, colours and symbols: legibility and recognition on the road"
   },
   "traffic-sign-word-order-double-reading-drivers-portuguese-review": {
@@ -333191,15 +333119,12 @@
   },
   "van-eck-sequence-memory-distance-census-two-million": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/van-eck-sequence-memory-distance-census-two-million/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-01T22:49:06Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/van-eck-sequence-memory-distance-census-two-million/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/van-eck-sequence-memory-distance-census-two-million/"
-   ],
+   "errors": [],
    "fingerprint": "4a44370135c9ac4a",
    "published_at": "2026-12-26T20:09:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Van Eck sequence and memory distance: zeros, first appearances and growth to two million terms"
   },
   "van-emde-boas-successor-queries-for-ferry-berth-departure-slots": {
