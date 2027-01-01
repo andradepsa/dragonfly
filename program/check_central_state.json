@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 27459,
+  "catalog_total": 27492,
   "checked_total": 27257,
-  "failed": 25696,
-  "passed": 1561,
-  "remaining_never_checked": 202,
-  "updated_at": "2027-01-01T01:52:45Z"
+  "failed": 25671,
+  "passed": 1586,
+  "remaining_never_checked": 235,
+  "updated_at": "2027-01-01T04:07:53Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -60477,15 +60477,12 @@
   },
   "cedilla-c-spelling-decision-before-a-o-u-portuguese": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/cedilla-c-spelling-decision-before-a-o-u-portuguese/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-01T04:07:53Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/cedilla-c-spelling-decision-before-a-o-u-portuguese/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/cedilla-c-spelling-decision-before-a-o-u-portuguese/"
-   ],
+   "errors": [],
    "fingerprint": "7b6d3576dbd7ddf7",
    "published_at": "2026-12-26T21:22:10Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Cedilla in Portuguese Spelling: Why ç Appears Only before a, o and u"
   },
   "cedo-ou-tarde-and-the-seed-that-answers-after-the-dry-season": {
@@ -85919,15 +85916,12 @@
   },
   "cover-collapse-sinkhole-thickness-span-ratio-arching-volume-karst-geography": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/cover-collapse-sinkhole-thickness-span-ratio-arching-volume-karst-geography/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-01T04:07:53Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/cover-collapse-sinkhole-thickness-span-ratio-arching-volume-karst-geography/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/cover-collapse-sinkhole-thickness-span-ratio-arching-volume-karst-geography/"
-   ],
+   "errors": [],
    "fingerprint": "42231e0d2887393e",
    "published_at": "2026-12-26T21:17:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The buried arch: cover thickness, void span and sinkhole collapse"
   },
   "cover-crop-erosion-nutrient-scavenging-benefits": {
@@ -116081,15 +116075,12 @@
   },
   "enzymatic-pet-depolymerisation-terephthalic-acid-yield-enzyme-salt-ledger": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/enzymatic-pet-depolymerisation-terephthalic-acid-yield-enzyme-salt-ledger/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-01T04:07:53Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/enzymatic-pet-depolymerisation-terephthalic-acid-yield-enzyme-salt-ledger/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/enzymatic-pet-depolymerisation-terephthalic-acid-yield-enzyme-salt-ledger/"
-   ],
+   "errors": [],
    "fingerprint": "33113ba5a154f6be",
    "published_at": "2026-12-26T21:06:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Enzymatic PET depolymerisation: terephthalic acid yield, enzyme dose and the salt ledger"
   },
   "enzyme-competitive-inhibition-drug-design": {
@@ -134804,15 +134795,12 @@
   },
   "frequency-dependent-squeezed-light-gravitational-wave-quantum-noise-loss": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/frequency-dependent-squeezed-light-gravitational-wave-quantum-noise-loss/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-01T04:07:53Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/frequency-dependent-squeezed-light-gravitational-wave-quantum-noise-loss/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/frequency-dependent-squeezed-light-gravitational-wave-quantum-noise-loss/"
-   ],
+   "errors": [],
    "fingerprint": "10f583d808083680",
    "published_at": "2026-12-26T21:06:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Frequency-dependent squeezed light and the loss budget of gravitational-wave detectors"
   },
   "frequency-dependent-squeezing-angle-rotation-for-broadband-interferometer-sensitivity-gains": {
@@ -148825,15 +148813,12 @@
   },
   "griefbots-digital-replicas-dead-consent-stewardship-philosophy": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/griefbots-digital-replicas-dead-consent-stewardship-philosophy/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-01T04:07:53Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/griefbots-digital-replicas-dead-consent-stewardship-philosophy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/griefbots-digital-replicas-dead-consent-stewardship-philosophy/"
-   ],
+   "errors": [],
    "fingerprint": "c778d076c7f3c29f",
    "published_at": "2026-12-26T21:17:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Talking with the dead, by subscription: griefbots, consent, and the stewardship of digital replicas"
   },
   "grifola-frondosa-maitake-beta-glucans-oak": {
@@ -168828,15 +168813,12 @@
   },
   "institutional-apology-public-commitment-remorse-reparation-philosophy": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/institutional-apology-public-commitment-remorse-reparation-philosophy/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-01T04:07:53Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/institutional-apology-public-commitment-remorse-reparation-philosophy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/institutional-apology-public-commitment-remorse-reparation-philosophy/"
-   ],
+   "errors": [],
    "fingerprint": "499597f935e88b39",
    "published_at": "2026-12-26T21:17:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sorry, on behalf of the state: institutional apology as public commitment, not remorse"
   },
   "institutional-development-plan-pdi-portuguese": {
@@ -187744,15 +187726,12 @@
   },
   "library-study-room-laptop-seat-claiming-silence-sociology": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/library-study-room-laptop-seat-claiming-silence-sociology/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-01T04:07:53Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/library-study-room-laptop-seat-claiming-silence-sociology/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/library-study-room-laptop-seat-claiming-silence-sociology/"
-   ],
+   "errors": [],
    "fingerprint": "2260f30bc4b3f787",
    "published_at": "2026-12-26T21:14:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The laptop holds the seat: silence, claiming and the library temporary commons"
   },
   "library-summer-reading-games-reading-logs-prizes-and-book-bingo": {
@@ -202162,15 +202141,12 @@
   },
   "mechanochemical-cocrystallisation-eta-liquid-assisted-grinding-phase-purity-solvent-ledger": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/mechanochemical-cocrystallisation-eta-liquid-assisted-grinding-phase-purity-solvent-ledger/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-01T04:07:53Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/mechanochemical-cocrystallisation-eta-liquid-assisted-grinding-phase-purity-solvent-ledger/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/mechanochemical-cocrystallisation-eta-liquid-assisted-grinding-phase-purity-solvent-ledger/"
-   ],
+   "errors": [],
    "fingerprint": "a0a072a38e570d3f",
    "published_at": "2026-12-26T21:06:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Mechanochemical cocrystallisation: eta, phase purity and the real solvent saving of liquid-assisted grinding"
   },
   "medaka-rice-paddy-life-sex-determination-and-laboratory-genetics": {
@@ -208046,15 +208022,12 @@
   },
   "minimap-rotation-north-up-heading-up-spatial-orientation-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/minimap-rotation-north-up-heading-up-spatial-orientation-game-design/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-01T04:07:53Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/minimap-rotation-north-up-heading-up-spatial-orientation-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/minimap-rotation-north-up-heading-up-spatial-orientation-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "747655ec6c98beec",
    "published_at": "2026-12-26T21:14:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Minimap Rotation in Game Design: North-Up, Heading-Up and Spatial Orientation"
   },
   "minimum-cost-network-scheduling-for-rural-school-bus-routes": {
@@ -218448,15 +218421,12 @@
   },
   "nepenthes-pitcher-plant-carnivory-aquaplaning-peristome-viscoelastic-fluid-digestion": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/nepenthes-pitcher-plant-carnivory-aquaplaning-peristome-viscoelastic-fluid-digestion/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-01T04:07:53Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/nepenthes-pitcher-plant-carnivory-aquaplaning-peristome-viscoelastic-fluid-digestion/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/nepenthes-pitcher-plant-carnivory-aquaplaning-peristome-viscoelastic-fluid-digestion/"
-   ],
+   "errors": [],
    "fingerprint": "8d236e83ea368a90",
    "published_at": "2026-12-26T21:17:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Nepenthes Pitcher Plant Carnivory: Aquaplaning Peristome, Viscoelastic Fluid and Digestive Mutualism"
   },
   "nepenthes-rajah-giant-pitchers-kinabalu-mammal-nitrogen": {
@@ -222585,15 +222555,12 @@
   },
   "nostalgia-restorative-reflective-memory-home-identity-philosophy": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/nostalgia-restorative-reflective-memory-home-identity-philosophy/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-01T04:07:53Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/nostalgia-restorative-reflective-memory-home-identity-philosophy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/nostalgia-restorative-reflective-memory-home-identity-philosophy/"
-   ],
+   "errors": [],
    "fingerprint": "4f82fae0ed74eb42",
    "published_at": "2026-12-26T21:17:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Homesick for a place that never was: nostalgia between restoration and reflection"
   },
   "nostromo-and-a-silver-mine-that-bends-a-republic-around-it-in-conrad": {
@@ -227410,15 +227377,12 @@
   },
   "open-house-viewing-staged-rooms-buyer-inspection-privacy-sociology": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/open-house-viewing-staged-rooms-buyer-inspection-privacy-sociology/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-01T04:07:53Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/open-house-viewing-staged-rooms-buyer-inspection-privacy-sociology/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/open-house-viewing-staged-rooms-buyer-inspection-privacy-sociology/"
-   ],
+   "errors": [],
    "fingerprint": "ef3975e990b674c7",
    "published_at": "2026-12-26T21:12:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Guests who open cupboards: staged rooms, buyer inspection and permitted intrusion"
   },
   "open-identifiers-for-science-communication": {
@@ -229832,15 +229796,12 @@
   },
   "ornithorhynchus-anatinus-platypus-electroreception-venom-genome-monotreme-evolution": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/ornithorhynchus-anatinus-platypus-electroreception-venom-genome-monotreme-evolution/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-01T04:07:53Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/ornithorhynchus-anatinus-platypus-electroreception-venom-genome-monotreme-evolution/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/ornithorhynchus-anatinus-platypus-electroreception-venom-genome-monotreme-evolution/"
-   ],
+   "errors": [],
    "fingerprint": "7c01d65ecaaa5f2a",
    "published_at": "2026-12-26T21:06:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Platypus Electroreception, Venom and Genome Evolution: A Monotreme Synthesis of Mosaic Adaptation"
   },
   "orographic-rainfall-windward-leeward-contrasts": {
@@ -245006,15 +244967,12 @@
   },
   "plasma-wakefield-acceleration-dephasing-density-gradient-energy-gain": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/plasma-wakefield-acceleration-dephasing-density-gradient-energy-gain/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-01T04:07:53Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/plasma-wakefield-acceleration-dephasing-density-gradient-energy-gain/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/plasma-wakefield-acceleration-dephasing-density-gradient-energy-gain/"
-   ],
+   "errors": [],
    "fingerprint": "1bc37890c51b1505",
    "published_at": "2026-12-26T21:17:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Plasma Wakefield Acceleration: Dephasing Length, Density Scaling and the Limits of Energy Gain"
   },
   "plasma-wakefield-electron-bunch-emittance-preservation-through-density-ramps": {
@@ -255451,15 +255409,12 @@
   },
   "prussian-white-sodium-iron-hexacyanoferrate-vacancy-water-inventory-capacity-ledger": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/prussian-white-sodium-iron-hexacyanoferrate-vacancy-water-inventory-capacity-ledger/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-01T04:07:53Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/prussian-white-sodium-iron-hexacyanoferrate-vacancy-water-inventory-capacity-ledger/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/prussian-white-sodium-iron-hexacyanoferrate-vacancy-water-inventory-capacity-ledger/"
-   ],
+   "errors": [],
    "fingerprint": "af47f21fe7f726ce",
    "published_at": "2026-12-26T21:06:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Prussian white sodium iron hexacyanoferrate: vacancy, water and sodium inventories behind usable capacity"
   },
   "prymnesium-parvum-fish-killing-algal-toxins": {
@@ -267921,15 +267876,12 @@
   },
   "residential-lift-lobby-button-pressing-mirrored-avoidance-sociology": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/residential-lift-lobby-button-pressing-mirrored-avoidance-sociology/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-01T04:07:53Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/residential-lift-lobby-button-pressing-mirrored-avoidance-sociology/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/residential-lift-lobby-button-pressing-mirrored-avoidance-sociology/"
-   ],
+   "errors": [],
    "fingerprint": "f0ea60ccaedd57da",
    "published_at": "2026-12-26T21:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Twenty seconds together: lift buttons, mirrored avoidance and vertical civility"
   },
   "residential-segregation-indices-measurement": {
@@ -274973,15 +274925,12 @@
   },
   "rudin-shapiro-signs-block-sums-autocorrelation-census-two-power-twenty": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/rudin-shapiro-signs-block-sums-autocorrelation-census-two-power-twenty/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-01T04:07:53Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/rudin-shapiro-signs-block-sums-autocorrelation-census-two-power-twenty/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/rudin-shapiro-signs-block-sums-autocorrelation-census-two-power-twenty/"
-   ],
+   "errors": [],
    "fingerprint": "4c2c355e3be7b465",
    "published_at": "2026-12-26T21:29:52Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Rudin-Shapiro Signs, Exact Block Sums and Vanishing Autocorrelation in a Million-Term Census"
   },
   "rufous-tailed-jacamar-needle-bills-butterfly-hunting-and-earth-bank-nests": {
@@ -281529,15 +281478,12 @@
   },
   "school-locked-phone-pouch-attention-trust-safeguarding-sociology": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/school-locked-phone-pouch-attention-trust-safeguarding-sociology/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-01T04:07:53Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/school-locked-phone-pouch-attention-trust-safeguarding-sociology/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/school-locked-phone-pouch-attention-trust-safeguarding-sociology/"
-   ],
+   "errors": [],
    "fingerprint": "908ec544d5e87ff5",
    "published_at": "2026-12-26T21:32:47Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Locked Phone Pouches in Schools: Attention, Trust and Proportionate Disconnection"
   },
   "school-lunch-allergy-wristbands-and-the-kitchen-communication-that-prevents-harm": {
@@ -285901,15 +285847,12 @@
   },
   "segunda-feira-weekday-names-ordinal-feira-sabado-domingo-portuguese": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/segunda-feira-weekday-names-ordinal-feira-sabado-domingo-portuguese/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-01T04:07:53Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/segunda-feira-weekday-names-ordinal-feira-sabado-domingo-portuguese/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/segunda-feira-weekday-names-ordinal-feira-sabado-domingo-portuguese/"
-   ],
+   "errors": [],
    "fingerprint": "e5e79bb0adda750c",
    "published_at": "2026-12-26T21:22:10Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Segunda-feira to Sexta-feira: Ordinal Weekday Names and the Portuguese Calendar Week"
   },
   "segundas-feiras-on-a-dance-studio-timetable-and-plurals-with-a-hyphen": {
@@ -291948,15 +291891,12 @@
   },
   "silent-u-que-qui-gue-gui-trema-removal-pronounced-u-portuguese": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/silent-u-que-qui-gue-gui-trema-removal-pronounced-u-portuguese/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-01T04:07:53Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/silent-u-que-qui-gue-gui-trema-removal-pronounced-u-portuguese/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/silent-u-que-qui-gue-gui-trema-removal-pronounced-u-portuguese/"
-   ],
+   "errors": [],
    "fingerprint": "ea9f73b950c00673",
    "published_at": "2026-12-26T21:22:10Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Silent u in Portuguese que, qui, gue and gui after the Loss of the Trema"
   },
   "silica-aerogel-ambient-pressure-drying-capillary-stress-spring-back-hydrophobisation": {
@@ -293513,15 +293453,12 @@
   },
   "site-percolation-square-lattice-spanning-threshold-finite-size-scaling": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/site-percolation-square-lattice-spanning-threshold-finite-size-scaling/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-01T04:07:53Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/site-percolation-square-lattice-spanning-threshold-finite-size-scaling/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/site-percolation-square-lattice-spanning-threshold-finite-size-scaling/"
-   ],
+   "errors": [],
    "fingerprint": "9de651840e8d2cea",
    "published_at": "2026-12-26T21:06:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "When the grid connects: site percolation spanning thresholds and finite-size sharpening"
   },
   "sitting-in-mindfulness-meditation-and-returning-attention-to-breathing": {
@@ -319932,15 +319869,12 @@
   },
   "thermophotovoltaic-spectral-efficiency-emitter-temperature-bandgap-photon-recycling": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/thermophotovoltaic-spectral-efficiency-emitter-temperature-bandgap-photon-recycling/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-01T04:07:53Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/thermophotovoltaic-spectral-efficiency-emitter-temperature-bandgap-photon-recycling/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/thermophotovoltaic-spectral-efficiency-emitter-temperature-bandgap-photon-recycling/"
-   ],
+   "errors": [],
    "fingerprint": "bbc70096e4dd51f7",
    "published_at": "2026-12-26T21:17:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Thermophotovoltaic Spectral Efficiency: Emitter Temperature, Cell Bandgap and Photon Recycling"
   },
   "thermosbaena-mirabilis-back-pouch-brooding-and-thermal-spring-survival": {
@@ -330049,15 +329983,12 @@
   },
   "ultraviolet-hydrogen-peroxide-hydroxyl-radical-scavenging-ledger-organic-carbon-alkalinity": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/ultraviolet-hydrogen-peroxide-hydroxyl-radical-scavenging-ledger-organic-carbon-alkalinity/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-01T04:07:53Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/ultraviolet-hydrogen-peroxide-hydroxyl-radical-scavenging-ledger-organic-carbon-alkalinity/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/ultraviolet-hydrogen-peroxide-hydroxyl-radical-scavenging-ledger-organic-carbon-alkalinity/"
-   ],
+   "errors": [],
    "fingerprint": "a794e0f06b3bf0e5",
    "published_at": "2026-12-26T21:17:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Ultraviolet hydrogen peroxide treatment: the hydroxyl radical scavenging ledger of organic carbon and alkalinity"
   },
   "ultraviolet-lamp-well-water-disinfection-dose-game": {
@@ -330290,15 +330221,12 @@
   },
   "umbrella-canopy-ribs-wind-inversion-drag-rain-protection-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/umbrella-canopy-ribs-wind-inversion-drag-rain-protection-design/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-01T04:07:53Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/umbrella-canopy-ribs-wind-inversion-drag-rain-protection-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/umbrella-canopy-ribs-wind-inversion-drag-rain-protection-design/"
-   ],
+   "errors": [],
    "fingerprint": "1b4280fd9da104a1",
    "published_at": "2026-12-26T21:17:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Umbrella Canopy and Ribs: Wind Drag, Inversion Failure and Rain Protection"
   },
   "umbrella-mender-station-chronicle-reading": {
@@ -349302,15 +349230,12 @@
   },
   "zipper-slider-teeth-interlocking-wedge-failure-repair-clothing-longevity": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/zipper-slider-teeth-interlocking-wedge-failure-repair-clothing-longevity/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-01T04:07:53Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/zipper-slider-teeth-interlocking-wedge-failure-repair-clothing-longevity/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/zipper-slider-teeth-interlocking-wedge-failure-repair-clothing-longevity/"
-   ],
+   "errors": [],
    "fingerprint": "4952ee540d2055b9",
    "published_at": "2026-12-26T21:17:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Zipper Slider and Teeth: Wedge Interlocking, Failure Diagnosis and Clothing Longevity"
   },
   "zirconia-ceramic-sintering-and-yttria-segregation-at-boundaries": {

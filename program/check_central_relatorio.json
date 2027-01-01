@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-31 22:52:45 -03",
+  "gerado_em": "2027-01-01 01:07:53 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 27459,
+    "catalogo_total": 27492,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,19 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 25910
+    "restantes": 25918
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 25910",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 25918",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "beaufort-wind-force-scale-band-widths-pressure-formula-census",
-      "title": "The Beaufort Wind Force Scale: Band Widths, Pressure Growth and Formula Census",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/beaufort-wind-force-scale-band-widths-pressure-formula-census/",
+      "slug": "school-locked-phone-pouch-attention-trust-safeguarding-sociology",
+      "title": "Locked Phone Pouches in Schools: Attention, Trust and Proportionate Disconnection",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/school-locked-phone-pouch-attention-trust-safeguarding-sociology/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -38,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "abo-rh-blood-group-inheritance-possible-impossible-children-census",
-      "title": "ABO and Rh Blood Group Inheritance: A Census of Possible and Impossible Children",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/abo-rh-blood-group-inheritance-possible-impossible-children-census/",
+      "slug": "rudin-shapiro-signs-block-sums-autocorrelation-census-two-power-twenty",
+      "title": "Rudin-Shapiro Signs, Exact Block Sums and Vanishing Autocorrelation in a Million-Term Census",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/rudin-shapiro-signs-block-sums-autocorrelation-census-two-power-twenty/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -53,10 +53,10 @@
       "erros": []
     },
     {
-      "slug": "superconducting-nanowire-single-photon-detector-jitter-dark-count-efficiency",
-      "title": "Superconducting Nanowire Single-Photon Detectors: Timing Jitter, Dark Counts and Efficiency",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/superconducting-nanowire-single-photon-detector-jitter-dark-count-efficiency/",
+      "slug": "cedilla-c-spelling-decision-before-a-o-u-portuguese",
+      "title": "The Cedilla in Portuguese Spelling: Why ç Appears Only before a, o and u",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/cedilla-c-spelling-decision-before-a-o-u-portuguese/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -68,10 +68,10 @@
       "erros": []
     },
     {
-      "slug": "layered-robes-colour-screens-mediated-seeing-genji-murasaki",
-      "title": "Colour through cloth: layered robes, screens and mediated seeing in The Tale of Genji",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/layered-robes-colour-screens-mediated-seeing-genji-murasaki/",
+      "slug": "segunda-feira-weekday-names-ordinal-feira-sabado-domingo-portuguese",
+      "title": "Segunda-feira to Sexta-feira: Ordinal Weekday Names and the Portuguese Calendar Week",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/segunda-feira-weekday-names-ordinal-feira-sabado-domingo-portuguese/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -83,10 +83,25 @@
       "erros": []
     },
     {
-      "slug": "trichlorosilane-siemens-polysilicon-conversion-recycle-chlorine-energy-ledger",
-      "title": "Trichlorosilane Conversion, Recycle Circulation and Chlorine Closure in Siemens Polysilicon",
+      "slug": "silent-u-que-qui-gue-gui-trema-removal-pronounced-u-portuguese",
+      "title": "The Silent u in Portuguese que, qui, gue and gui after the Loss of the Trema",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/silent-u-que-qui-gue-gui-trema-removal-pronounced-u-portuguese/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "ultraviolet-hydrogen-peroxide-hydroxyl-radical-scavenging-ledger-organic-carbon-alkalinity",
+      "title": "Ultraviolet hydrogen peroxide treatment: the hydroxyl radical scavenging ledger of organic carbon and alkalinity",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/trichlorosilane-siemens-polysilicon-conversion-recycle-chlorine-energy-ledger/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/ultraviolet-hydrogen-peroxide-hydroxyl-radical-scavenging-ledger-organic-carbon-alkalinity/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -98,145 +113,10 @@
       "erros": []
     },
     {
-      "slug": "hydra-vulgaris-wnt-head-organizer-stem-cell-turnover-negligible-senescence",
-      "title": "Hydra vulgaris Wnt Head Organizer, Stem-Cell Turnover and Negligible Senescence",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/hydra-vulgaris-wnt-head-organizer-stem-cell-turnover-negligible-senescence/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "loxodonta-africana-tp53-retrogene-expansion-apoptosis-threshold-cancer-resistance",
-      "title": "African Elephant TP53 Retrogene Expansion and the Apoptosis Threshold in Cancer Resistance",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/loxodonta-africana-tp53-retrogene-expansion-apoptosis-threshold-cancer-resistance/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "normal-magic-squares-order-four-pandiagonal-associative-determinant-census",
-      "title": "Normal Magic Squares of Order Four: Pandiagonal, Associative and Determinant Census of All 7,040 Squares",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/normal-magic-squares-order-four-pandiagonal-associative-determinant-census/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "apollonian-circle-packing-curvature-residues-ten-generations-census",
-      "title": "Apollonian Circle Packing Curvatures, Residue Classes and Growth Across Ten Generations",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/apollonian-circle-packing-curvature-residues-ten-generations-census/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "chomp-poisoned-chocolate-rectangle-winning-bites-uniqueness-census",
-      "title": "Chomp on a Poisoned Chocolate Rectangle: Winning Opening Bites, Uniqueness and Losing Profiles to Ten by Ten",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/chomp-poisoned-chocolate-rectangle-winning-bites-uniqueness-census/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "mastermind-opening-guess-feedback-partition-entropy-worst-case-census",
-      "title": "Mastermind Opening Guesses: Feedback Partitions, Entropy, Expected Remainder and the Worst-Case Champion",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/mastermind-opening-guess-feedback-partition-entropy-worst-case-census/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "node-kayles-path-grundy-period-thirty-four-winning-moves-census",
-      "title": "Node Kayles on a Path: Grundy Values, Period Thirty-Four and Winning Opening Moves to Length Two Thousand",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/node-kayles-path-grundy-period-thirty-four-winning-moves-census/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "check-digits-gtin-isbn-issn-luhn-error-detection-transposition-census",
-      "title": "Check Digits in Everyday Codes: Error Detection in GTIN, ISBN, ISSN and Luhn Systems",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/check-digits-gtin-isbn-issn-luhn-error-detection-transposition-census/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "gregorian-calendar-four-hundred-year-cycle-leap-years-weekdays-friday-thirteenth",
-      "title": "The Gregorian Calendar in Four Hundred Years: Leap Years, Weekdays and Friday the Thirteenth",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/gregorian-calendar-four-hundred-year-cycle-leap-years-weekdays-friday-thirteenth/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "hohmann-transfer-delta-v-radius-ratio-transfer-time-normalised-ledger",
-      "title": "Hohmann Transfer Delta-V, Radius Ratio and Transfer Time: A Normalised Ledger from Geostationary Orbit to Mars",
+      "slug": "thermophotovoltaic-spectral-efficiency-emitter-temperature-bandgap-photon-recycling",
+      "title": "Thermophotovoltaic Spectral Efficiency: Emitter Temperature, Cell Bandgap and Photon Recycling",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/hohmann-transfer-delta-v-radius-ratio-transfer-time-normalised-ledger/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/thermophotovoltaic-spectral-efficiency-emitter-temperature-bandgap-photon-recycling/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -248,10 +128,10 @@
       "erros": []
     },
     {
-      "slug": "tokugawa-sankin-kotai-alternate-attendance-daimyo-edo-control",
-      "title": "Hostages on the Highway: Sankin-Kotai, Daimyo Processions and Tokugawa Control of Japan",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/tokugawa-sankin-kotai-alternate-attendance-daimyo-edo-control/",
+      "slug": "plasma-wakefield-acceleration-dephasing-density-gradient-energy-gain",
+      "title": "Plasma Wakefield Acceleration: Dephasing Length, Density Scaling and the Limits of Energy Gain",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/plasma-wakefield-acceleration-dephasing-density-gradient-energy-gain/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -263,10 +143,10 @@
       "erros": []
     },
     {
-      "slug": "supraglacial-lake-volume-hydrofracture-crack-storage-ice-thickness-geography",
-      "title": "When a Supraglacial Lake Can Split the Ice: Lake Volume, Crack Storage and Ice Thickness",
+      "slug": "cover-collapse-sinkhole-thickness-span-ratio-arching-volume-karst-geography",
+      "title": "The buried arch: cover thickness, void span and sinkhole collapse",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/supraglacial-lake-volume-hydrofracture-crack-storage-ice-thickness-geography/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/cover-collapse-sinkhole-thickness-span-ratio-arching-volume-karst-geography/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -278,40 +158,10 @@
       "erros": []
     },
     {
-      "slug": "street-canyon-aspect-ratio-ventilation-pollutant-residence-sky-view-geography",
-      "title": "How Street Canyon Aspect Ratio Governs Ventilation, Pollutant Residence and Sky View",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/street-canyon-aspect-ratio-ventilation-pollutant-residence-sky-view-geography/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "mountain-summit-trap-elevational-shift-area-shrinkage-climate-velocity-geography",
-      "title": "The Summit Trap: Elevational Shift, Area Shrinkage and Climate Velocity on Mountains",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/mountain-summit-trap-elevational-shift-area-shrinkage-climate-velocity-geography/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "euperipatoides-rowelli-velvet-worm-slime-jet-oscillation-nanoglobule-fibre-assembly",
-      "title": "Glue That Oscillates, Then Hardens: Velvet Worm Slime Jet Oscillation and Nanoglobule Fibre Assembly in Euperipatoides rowelli",
+      "slug": "nepenthes-pitcher-plant-carnivory-aquaplaning-peristome-viscoelastic-fluid-digestion",
+      "title": "Nepenthes Pitcher Plant Carnivory: Aquaplaning Peristome, Viscoelastic Fluid and Digestive Mutualism",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/euperipatoides-rowelli-velvet-worm-slime-jet-oscillation-nanoglobule-fibre-assembly/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/nepenthes-pitcher-plant-carnivory-aquaplaning-peristome-viscoelastic-fluid-digestion/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,10 +173,10 @@
       "erros": []
     },
     {
-      "slug": "estou-a-fazer-estou-fazendo-progressive-periphrasis-european-brazilian-portuguese",
-      "title": "Estou a fazer or estou fazendo: The Progressive Periphrasis in European and Brazilian Portuguese",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/estou-a-fazer-estou-fazendo-progressive-periphrasis-european-brazilian-portuguese/",
+      "slug": "griefbots-digital-replicas-dead-consent-stewardship-philosophy",
+      "title": "Talking with the dead, by subscription: griefbots, consent, and the stewardship of digital replicas",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/griefbots-digital-replicas-dead-consent-stewardship-philosophy/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,10 +188,10 @@
       "erros": []
     },
     {
-      "slug": "camisas-rosa-olhos-castanhos-color-adjective-agreement-portuguese",
-      "title": "Camisas rosa or camisas rosas: Colour Adjective Agreement and Invariability in Portuguese",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/camisas-rosa-olhos-castanhos-color-adjective-agreement-portuguese/",
+      "slug": "institutional-apology-public-commitment-remorse-reparation-philosophy",
+      "title": "Sorry, on behalf of the state: institutional apology as public commitment, not remorse",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/institutional-apology-public-commitment-remorse-reparation-philosophy/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +203,10 @@
       "erros": []
     },
     {
-      "slug": "dei-lhe-o-livro-dative-clitic-lhes-para-ele-brazilian-portuguese",
-      "title": "Dei-lhe o livro or dei o livro para ele: The Dative Clitic lhe in Brazilian Portuguese",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/dei-lhe-o-livro-dative-clitic-lhes-para-ele-brazilian-portuguese/",
+      "slug": "nostalgia-restorative-reflective-memory-home-identity-philosophy",
+      "title": "Homesick for a place that never was: nostalgia between restoration and reflection",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/nostalgia-restorative-reflective-memory-home-identity-philosophy/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +218,40 @@
       "erros": []
     },
     {
-      "slug": "algorithmic-tenant-screening-score-opacity-contestability-housing-sociology",
-      "title": "Algorithmic Tenant Screening, Score Opacity and Contestability in Private Renting",
+      "slug": "umbrella-canopy-ribs-wind-inversion-drag-rain-protection-design",
+      "title": "Umbrella Canopy and Ribs: Wind Drag, Inversion Failure and Rain Protection",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/umbrella-canopy-ribs-wind-inversion-drag-rain-protection-design/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "zipper-slider-teeth-interlocking-wedge-failure-repair-clothing-longevity",
+      "title": "Zipper Slider and Teeth: Wedge Interlocking, Failure Diagnosis and Clothing Longevity",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/zipper-slider-teeth-interlocking-wedge-failure-repair-clothing-longevity/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "library-study-room-laptop-seat-claiming-silence-sociology",
+      "title": "The laptop holds the seat: silence, claiming and the library temporary commons",
       "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/algorithmic-tenant-screening-score-opacity-contestability-housing-sociology/",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/library-study-room-laptop-seat-claiming-silence-sociology/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +263,130 @@
       "erros": []
     },
     {
-      "slug": "prepaid-smart-meter-self-disconnection-energy-poverty-household-sociology",
-      "title": "Prepaid Smart Meters, Self-Disconnection and Metered Responsibility in Energy Poverty",
+      "slug": "minimap-rotation-north-up-heading-up-spatial-orientation-game-design",
+      "title": "Minimap Rotation in Game Design: North-Up, Heading-Up and Spatial Orientation",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/minimap-rotation-north-up-heading-up-spatial-orientation-game-design/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "open-house-viewing-staged-rooms-buyer-inspection-privacy-sociology",
+      "title": "Guests who open cupboards: staged rooms, buyer inspection and permitted intrusion",
       "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/prepaid-smart-meter-self-disconnection-energy-poverty-household-sociology/",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/open-house-viewing-staged-rooms-buyer-inspection-privacy-sociology/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "residential-lift-lobby-button-pressing-mirrored-avoidance-sociology",
+      "title": "Twenty seconds together: lift buttons, mirrored avoidance and vertical civility",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/residential-lift-lobby-button-pressing-mirrored-avoidance-sociology/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "site-percolation-square-lattice-spanning-threshold-finite-size-scaling",
+      "title": "When the grid connects: site percolation spanning thresholds and finite-size sharpening",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/site-percolation-square-lattice-spanning-threshold-finite-size-scaling/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "mechanochemical-cocrystallisation-eta-liquid-assisted-grinding-phase-purity-solvent-ledger",
+      "title": "Mechanochemical cocrystallisation: eta, phase purity and the real solvent saving of liquid-assisted grinding",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/mechanochemical-cocrystallisation-eta-liquid-assisted-grinding-phase-purity-solvent-ledger/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "prussian-white-sodium-iron-hexacyanoferrate-vacancy-water-inventory-capacity-ledger",
+      "title": "Prussian white sodium iron hexacyanoferrate: vacancy, water and sodium inventories behind usable capacity",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/prussian-white-sodium-iron-hexacyanoferrate-vacancy-water-inventory-capacity-ledger/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "enzymatic-pet-depolymerisation-terephthalic-acid-yield-enzyme-salt-ledger",
+      "title": "Enzymatic PET depolymerisation: terephthalic acid yield, enzyme dose and the salt ledger",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/enzymatic-pet-depolymerisation-terephthalic-acid-yield-enzyme-salt-ledger/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "frequency-dependent-squeezed-light-gravitational-wave-quantum-noise-loss",
+      "title": "Frequency-dependent squeezed light and the loss budget of gravitational-wave detectors",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/frequency-dependent-squeezed-light-gravitational-wave-quantum-noise-loss/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "ornithorhynchus-anatinus-platypus-electroreception-venom-genome-monotreme-evolution",
+      "title": "Platypus Electroreception, Venom and Genome Evolution: A Monotreme Synthesis of Mosaic Adaptation",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/ornithorhynchus-anatinus-platypus-electroreception-venom-genome-monotreme-evolution/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

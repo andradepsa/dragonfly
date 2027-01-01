@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-31 22:52:45 -03 (America/Sao_Paulo)
+Data/hora: 2027-01-01 01:07:53 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 27459
+- catalogo_total: 27492
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-31 22:52:45 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 25910
+- restantes: 25918
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 25910
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 25918
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS beaufort-wind-force-scale-band-widths-pressure-formula-census
-- titulo: The Beaufort Wind Force Scale: Band Widths, Pressure Growth and Formula Census
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/beaufort-wind-force-scale-band-widths-pressure-formula-census/
+### PASS school-locked-phone-pouch-attention-trust-safeguarding-sociology
+- titulo: Locked Phone Pouches in Schools: Attention, Trust and Proportionate Disconnection
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/school-locked-phone-pouch-attention-trust-safeguarding-sociology/
 - erro: nenhum
 
-### PASS abo-rh-blood-group-inheritance-possible-impossible-children-census
-- titulo: ABO and Rh Blood Group Inheritance: A Census of Possible and Impossible Children
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/abo-rh-blood-group-inheritance-possible-impossible-children-census/
+### PASS rudin-shapiro-signs-block-sums-autocorrelation-census-two-power-twenty
+- titulo: Rudin-Shapiro Signs, Exact Block Sums and Vanishing Autocorrelation in a Million-Term Census
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/rudin-shapiro-signs-block-sums-autocorrelation-census-two-power-twenty/
 - erro: nenhum
 
-### PASS superconducting-nanowire-single-photon-detector-jitter-dark-count-efficiency
-- titulo: Superconducting Nanowire Single-Photon Detectors: Timing Jitter, Dark Counts and Efficiency
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/superconducting-nanowire-single-photon-detector-jitter-dark-count-efficiency/
+### PASS cedilla-c-spelling-decision-before-a-o-u-portuguese
+- titulo: The Cedilla in Portuguese Spelling: Why ç Appears Only before a, o and u
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/cedilla-c-spelling-decision-before-a-o-u-portuguese/
 - erro: nenhum
 
-### PASS layered-robes-colour-screens-mediated-seeing-genji-murasaki
-- titulo: Colour through cloth: layered robes, screens and mediated seeing in The Tale of Genji
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/layered-robes-colour-screens-mediated-seeing-genji-murasaki/
+### PASS segunda-feira-weekday-names-ordinal-feira-sabado-domingo-portuguese
+- titulo: Segunda-feira to Sexta-feira: Ordinal Weekday Names and the Portuguese Calendar Week
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/segunda-feira-weekday-names-ordinal-feira-sabado-domingo-portuguese/
 - erro: nenhum
 
-### PASS trichlorosilane-siemens-polysilicon-conversion-recycle-chlorine-energy-ledger
-- titulo: Trichlorosilane Conversion, Recycle Circulation and Chlorine Closure in Siemens Polysilicon
+### PASS silent-u-que-qui-gue-gui-trema-removal-pronounced-u-portuguese
+- titulo: The Silent u in Portuguese que, qui, gue and gui after the Loss of the Trema
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/silent-u-que-qui-gue-gui-trema-removal-pronounced-u-portuguese/
+- erro: nenhum
+
+### PASS ultraviolet-hydrogen-peroxide-hydroxyl-radical-scavenging-ledger-organic-carbon-alkalinity
+- titulo: Ultraviolet hydrogen peroxide treatment: the hydroxyl radical scavenging ledger of organic carbon and alkalinity
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/trichlorosilane-siemens-polysilicon-conversion-recycle-chlorine-energy-ledger/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/ultraviolet-hydrogen-peroxide-hydroxyl-radical-scavenging-ledger-organic-carbon-alkalinity/
 - erro: nenhum
 
-### PASS hydra-vulgaris-wnt-head-organizer-stem-cell-turnover-negligible-senescence
-- titulo: Hydra vulgaris Wnt Head Organizer, Stem-Cell Turnover and Negligible Senescence
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/hydra-vulgaris-wnt-head-organizer-stem-cell-turnover-negligible-senescence/
-- erro: nenhum
-
-### PASS loxodonta-africana-tp53-retrogene-expansion-apoptosis-threshold-cancer-resistance
-- titulo: African Elephant TP53 Retrogene Expansion and the Apoptosis Threshold in Cancer Resistance
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/loxodonta-africana-tp53-retrogene-expansion-apoptosis-threshold-cancer-resistance/
-- erro: nenhum
-
-### PASS normal-magic-squares-order-four-pandiagonal-associative-determinant-census
-- titulo: Normal Magic Squares of Order Four: Pandiagonal, Associative and Determinant Census of All 7,040 Squares
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/normal-magic-squares-order-four-pandiagonal-associative-determinant-census/
-- erro: nenhum
-
-### PASS apollonian-circle-packing-curvature-residues-ten-generations-census
-- titulo: Apollonian Circle Packing Curvatures, Residue Classes and Growth Across Ten Generations
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/apollonian-circle-packing-curvature-residues-ten-generations-census/
-- erro: nenhum
-
-### PASS chomp-poisoned-chocolate-rectangle-winning-bites-uniqueness-census
-- titulo: Chomp on a Poisoned Chocolate Rectangle: Winning Opening Bites, Uniqueness and Losing Profiles to Ten by Ten
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/chomp-poisoned-chocolate-rectangle-winning-bites-uniqueness-census/
-- erro: nenhum
-
-### PASS mastermind-opening-guess-feedback-partition-entropy-worst-case-census
-- titulo: Mastermind Opening Guesses: Feedback Partitions, Entropy, Expected Remainder and the Worst-Case Champion
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/mastermind-opening-guess-feedback-partition-entropy-worst-case-census/
-- erro: nenhum
-
-### PASS node-kayles-path-grundy-period-thirty-four-winning-moves-census
-- titulo: Node Kayles on a Path: Grundy Values, Period Thirty-Four and Winning Opening Moves to Length Two Thousand
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/node-kayles-path-grundy-period-thirty-four-winning-moves-census/
-- erro: nenhum
-
-### PASS check-digits-gtin-isbn-issn-luhn-error-detection-transposition-census
-- titulo: Check Digits in Everyday Codes: Error Detection in GTIN, ISBN, ISSN and Luhn Systems
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/check-digits-gtin-isbn-issn-luhn-error-detection-transposition-census/
-- erro: nenhum
-
-### PASS gregorian-calendar-four-hundred-year-cycle-leap-years-weekdays-friday-thirteenth
-- titulo: The Gregorian Calendar in Four Hundred Years: Leap Years, Weekdays and Friday the Thirteenth
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/gregorian-calendar-four-hundred-year-cycle-leap-years-weekdays-friday-thirteenth/
-- erro: nenhum
-
-### PASS hohmann-transfer-delta-v-radius-ratio-transfer-time-normalised-ledger
-- titulo: Hohmann Transfer Delta-V, Radius Ratio and Transfer Time: A Normalised Ledger from Geostationary Orbit to Mars
+### PASS thermophotovoltaic-spectral-efficiency-emitter-temperature-bandgap-photon-recycling
+- titulo: Thermophotovoltaic Spectral Efficiency: Emitter Temperature, Cell Bandgap and Photon Recycling
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/hohmann-transfer-delta-v-radius-ratio-transfer-time-normalised-ledger/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/thermophotovoltaic-spectral-efficiency-emitter-temperature-bandgap-photon-recycling/
 - erro: nenhum
 
-### PASS tokugawa-sankin-kotai-alternate-attendance-daimyo-edo-control
-- titulo: Hostages on the Highway: Sankin-Kotai, Daimyo Processions and Tokugawa Control of Japan
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/tokugawa-sankin-kotai-alternate-attendance-daimyo-edo-control/
+### PASS plasma-wakefield-acceleration-dephasing-density-gradient-energy-gain
+- titulo: Plasma Wakefield Acceleration: Dephasing Length, Density Scaling and the Limits of Energy Gain
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/plasma-wakefield-acceleration-dephasing-density-gradient-energy-gain/
 - erro: nenhum
 
-### PASS supraglacial-lake-volume-hydrofracture-crack-storage-ice-thickness-geography
-- titulo: When a Supraglacial Lake Can Split the Ice: Lake Volume, Crack Storage and Ice Thickness
+### PASS cover-collapse-sinkhole-thickness-span-ratio-arching-volume-karst-geography
+- titulo: The buried arch: cover thickness, void span and sinkhole collapse
 - disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/supraglacial-lake-volume-hydrofracture-crack-storage-ice-thickness-geography/
+- url: https://andradepsa.github.io/dragonfly-geography/articles/cover-collapse-sinkhole-thickness-span-ratio-arching-volume-karst-geography/
 - erro: nenhum
 
-### PASS street-canyon-aspect-ratio-ventilation-pollutant-residence-sky-view-geography
-- titulo: How Street Canyon Aspect Ratio Governs Ventilation, Pollutant Residence and Sky View
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/street-canyon-aspect-ratio-ventilation-pollutant-residence-sky-view-geography/
-- erro: nenhum
-
-### PASS mountain-summit-trap-elevational-shift-area-shrinkage-climate-velocity-geography
-- titulo: The Summit Trap: Elevational Shift, Area Shrinkage and Climate Velocity on Mountains
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/mountain-summit-trap-elevational-shift-area-shrinkage-climate-velocity-geography/
-- erro: nenhum
-
-### PASS euperipatoides-rowelli-velvet-worm-slime-jet-oscillation-nanoglobule-fibre-assembly
-- titulo: Glue That Oscillates, Then Hardens: Velvet Worm Slime Jet Oscillation and Nanoglobule Fibre Assembly in Euperipatoides rowelli
+### PASS nepenthes-pitcher-plant-carnivory-aquaplaning-peristome-viscoelastic-fluid-digestion
+- titulo: Nepenthes Pitcher Plant Carnivory: Aquaplaning Peristome, Viscoelastic Fluid and Digestive Mutualism
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/euperipatoides-rowelli-velvet-worm-slime-jet-oscillation-nanoglobule-fibre-assembly/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/nepenthes-pitcher-plant-carnivory-aquaplaning-peristome-viscoelastic-fluid-digestion/
 - erro: nenhum
 
-### PASS estou-a-fazer-estou-fazendo-progressive-periphrasis-european-brazilian-portuguese
-- titulo: Estou a fazer or estou fazendo: The Progressive Periphrasis in European and Brazilian Portuguese
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/estou-a-fazer-estou-fazendo-progressive-periphrasis-european-brazilian-portuguese/
+### PASS griefbots-digital-replicas-dead-consent-stewardship-philosophy
+- titulo: Talking with the dead, by subscription: griefbots, consent, and the stewardship of digital replicas
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/griefbots-digital-replicas-dead-consent-stewardship-philosophy/
 - erro: nenhum
 
-### PASS camisas-rosa-olhos-castanhos-color-adjective-agreement-portuguese
-- titulo: Camisas rosa or camisas rosas: Colour Adjective Agreement and Invariability in Portuguese
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/camisas-rosa-olhos-castanhos-color-adjective-agreement-portuguese/
+### PASS institutional-apology-public-commitment-remorse-reparation-philosophy
+- titulo: Sorry, on behalf of the state: institutional apology as public commitment, not remorse
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/institutional-apology-public-commitment-remorse-reparation-philosophy/
 - erro: nenhum
 
-### PASS dei-lhe-o-livro-dative-clitic-lhes-para-ele-brazilian-portuguese
-- titulo: Dei-lhe o livro or dei o livro para ele: The Dative Clitic lhe in Brazilian Portuguese
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/dei-lhe-o-livro-dative-clitic-lhes-para-ele-brazilian-portuguese/
+### PASS nostalgia-restorative-reflective-memory-home-identity-philosophy
+- titulo: Homesick for a place that never was: nostalgia between restoration and reflection
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/nostalgia-restorative-reflective-memory-home-identity-philosophy/
 - erro: nenhum
 
-### PASS algorithmic-tenant-screening-score-opacity-contestability-housing-sociology
-- titulo: Algorithmic Tenant Screening, Score Opacity and Contestability in Private Renting
+### PASS umbrella-canopy-ribs-wind-inversion-drag-rain-protection-design
+- titulo: Umbrella Canopy and Ribs: Wind Drag, Inversion Failure and Rain Protection
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/umbrella-canopy-ribs-wind-inversion-drag-rain-protection-design/
+- erro: nenhum
+
+### PASS zipper-slider-teeth-interlocking-wedge-failure-repair-clothing-longevity
+- titulo: Zipper Slider and Teeth: Wedge Interlocking, Failure Diagnosis and Clothing Longevity
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/zipper-slider-teeth-interlocking-wedge-failure-repair-clothing-longevity/
+- erro: nenhum
+
+### PASS library-study-room-laptop-seat-claiming-silence-sociology
+- titulo: The laptop holds the seat: silence, claiming and the library temporary commons
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/algorithmic-tenant-screening-score-opacity-contestability-housing-sociology/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/library-study-room-laptop-seat-claiming-silence-sociology/
 - erro: nenhum
 
-### PASS prepaid-smart-meter-self-disconnection-energy-poverty-household-sociology
-- titulo: Prepaid Smart Meters, Self-Disconnection and Metered Responsibility in Energy Poverty
+### PASS minimap-rotation-north-up-heading-up-spatial-orientation-game-design
+- titulo: Minimap Rotation in Game Design: North-Up, Heading-Up and Spatial Orientation
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/minimap-rotation-north-up-heading-up-spatial-orientation-game-design/
+- erro: nenhum
+
+### PASS open-house-viewing-staged-rooms-buyer-inspection-privacy-sociology
+- titulo: Guests who open cupboards: staged rooms, buyer inspection and permitted intrusion
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/prepaid-smart-meter-self-disconnection-energy-poverty-household-sociology/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/open-house-viewing-staged-rooms-buyer-inspection-privacy-sociology/
+- erro: nenhum
+
+### PASS residential-lift-lobby-button-pressing-mirrored-avoidance-sociology
+- titulo: Twenty seconds together: lift buttons, mirrored avoidance and vertical civility
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/residential-lift-lobby-button-pressing-mirrored-avoidance-sociology/
+- erro: nenhum
+
+### PASS site-percolation-square-lattice-spanning-threshold-finite-size-scaling
+- titulo: When the grid connects: site percolation spanning thresholds and finite-size sharpening
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/site-percolation-square-lattice-spanning-threshold-finite-size-scaling/
+- erro: nenhum
+
+### PASS mechanochemical-cocrystallisation-eta-liquid-assisted-grinding-phase-purity-solvent-ledger
+- titulo: Mechanochemical cocrystallisation: eta, phase purity and the real solvent saving of liquid-assisted grinding
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/mechanochemical-cocrystallisation-eta-liquid-assisted-grinding-phase-purity-solvent-ledger/
+- erro: nenhum
+
+### PASS prussian-white-sodium-iron-hexacyanoferrate-vacancy-water-inventory-capacity-ledger
+- titulo: Prussian white sodium iron hexacyanoferrate: vacancy, water and sodium inventories behind usable capacity
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/prussian-white-sodium-iron-hexacyanoferrate-vacancy-water-inventory-capacity-ledger/
+- erro: nenhum
+
+### PASS enzymatic-pet-depolymerisation-terephthalic-acid-yield-enzyme-salt-ledger
+- titulo: Enzymatic PET depolymerisation: terephthalic acid yield, enzyme dose and the salt ledger
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/enzymatic-pet-depolymerisation-terephthalic-acid-yield-enzyme-salt-ledger/
+- erro: nenhum
+
+### PASS frequency-dependent-squeezed-light-gravitational-wave-quantum-noise-loss
+- titulo: Frequency-dependent squeezed light and the loss budget of gravitational-wave detectors
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/frequency-dependent-squeezed-light-gravitational-wave-quantum-noise-loss/
+- erro: nenhum
+
+### PASS ornithorhynchus-anatinus-platypus-electroreception-venom-genome-monotreme-evolution
+- titulo: Platypus Electroreception, Venom and Genome Evolution: A Monotreme Synthesis of Mosaic Adaptation
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/ornithorhynchus-anatinus-platypus-electroreception-venom-genome-monotreme-evolution/
 - erro: nenhum
