@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 27588,
+  "catalog_total": 27602,
   "checked_total": 27257,
-  "failed": 25646,
-  "passed": 1611,
-  "remaining_never_checked": 331,
-  "updated_at": "2027-01-01T07:45:39Z"
+  "failed": 25621,
+  "passed": 1636,
+  "remaining_never_checked": 345,
+  "updated_at": "2027-01-01T08:57:10Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -7970,28 +7970,22 @@
   },
   "adivogado-epenthetic-vowel-cluster-repair-brazilian-portuguese": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/adivogado-epenthetic-vowel-cluster-repair-brazilian-portuguese/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-01T08:57:10Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/adivogado-epenthetic-vowel-cluster-repair-brazilian-portuguese/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/adivogado-epenthetic-vowel-cluster-repair-brazilian-portuguese/"
-   ],
+   "errors": [],
    "fingerprint": "1aadcda1ecc827f2",
    "published_at": "2026-12-26T20:38:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Adivogado, ritmo and pneu: the epenthetic vowel as syllable repair in Brazilian Portuguese"
   },
   "adjective-order-subjectivity-restrictiveness-length-english-noun-phrase": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/adjective-order-subjectivity-restrictiveness-length-english-noun-phrase/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-01T08:57:10Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/adjective-order-subjectivity-restrictiveness-length-english-noun-phrase/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/adjective-order-subjectivity-restrictiveness-length-english-noun-phrase/"
-   ],
+   "errors": [],
    "fingerprint": "5ec297c872a4747a",
    "published_at": "2026-12-26T20:36:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Big red ball: adjective order, subjectivity and restrictiveness in English"
   },
   "adjective-position-casa-grande-grande-casa": {
@@ -28423,15 +28417,12 @@
   },
   "automated-parcel-lockers-collection-distance-dwell-time-last-mile-delivery": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/automated-parcel-lockers-collection-distance-dwell-time-last-mile-delivery/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-01T08:57:10Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/automated-parcel-lockers-collection-distance-dwell-time-last-mile-delivery/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/automated-parcel-lockers-collection-distance-dwell-time-last-mile-delivery/"
-   ],
+   "errors": [],
    "fingerprint": "94fe2dc0f4fd7f0d",
    "published_at": "2026-12-26T20:36:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The locker is not the delivery: parcel lockers, collection distance and dwell time"
   },
   "automated-welfare-decisions-due-process-opacity": {
@@ -52799,15 +52790,12 @@
   },
   "caenorhabditis-elegans-ascaroside-dauer-decision-insulin-tgf-beta-daf12": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/caenorhabditis-elegans-ascaroside-dauer-decision-insulin-tgf-beta-daf12/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-01T08:57:10Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/caenorhabditis-elegans-ascaroside-dauer-decision-insulin-tgf-beta-daf12/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/caenorhabditis-elegans-ascaroside-dauer-decision-insulin-tgf-beta-daf12/"
-   ],
+   "errors": [],
    "fingerprint": "3e1f24669b3f9b16",
    "published_at": "2026-12-26T20:44:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Reading crowding in molecules: ascaroside pheromones and the dauer decision in Caenorhabditis elegans"
   },
   "caenorhabditis-elegans-nematode-model-organism": {
@@ -60100,15 +60088,12 @@
   },
   "cave-dripwater-interval-calcite-growth-ventilation-seasonality-geography": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/cave-dripwater-interval-calcite-growth-ventilation-seasonality-geography/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-01T08:57:10Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/cave-dripwater-interval-calcite-growth-ventilation-seasonality-geography/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/cave-dripwater-interval-calcite-growth-ventilation-seasonality-geography/"
-   ],
+   "errors": [],
    "fingerprint": "b59e06704fb65d37",
    "published_at": "2026-12-26T20:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cave dripwater interval, ventilation and calcite growth: why faster drips can build thinner seasonal layers"
   },
   "cave-fish-lose-working-eyes-beneath-skin-in-permanent-darkness": {
@@ -65056,15 +65041,12 @@
   },
   "chernobyl-reactor-four-evacuation-liquidators-containment-1986-2019": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/chernobyl-reactor-four-evacuation-liquidators-containment-1986-2019/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-01T08:57:10Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/chernobyl-reactor-four-evacuation-liquidators-containment-1986-2019/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/chernobyl-reactor-four-evacuation-liquidators-containment-1986-2019/"
-   ],
+   "errors": [],
    "fingerprint": "1dc68c01d8296ae1",
    "published_at": "2026-12-26T20:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Reactor four at Chernobyl in 1986: secrecy, evacuation and the long containment of a Soviet disaster"
   },
   "chesapeake-eelgrass-heat-dieback-recovery": {
@@ -96700,15 +96682,12 @@
   },
   "desire-lines-worn-shortcuts-pedestrian-paths-pave-redirect-restore": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/desire-lines-worn-shortcuts-pedestrian-paths-pave-redirect-restore/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-01T08:57:10Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/desire-lines-worn-shortcuts-pedestrian-paths-pave-redirect-restore/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/desire-lines-worn-shortcuts-pedestrian-paths-pave-redirect-restore/"
-   ],
+   "errors": [],
    "fingerprint": "6c6b1bc76783b283",
    "published_at": "2026-12-26T20:36:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Written in worn grass: desire lines, pedestrian shortcuts and when to pave them"
   },
   "desire-pleasure-addiction-habit-and-freedom": {
@@ -98753,15 +98732,12 @@
   },
   "diffusive-gradients-thin-films-labile-metals-passive-sampling-diffusion-layer-kinetics": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/diffusive-gradients-thin-films-labile-metals-passive-sampling-diffusion-layer-kinetics/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-01T08:57:10Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/diffusive-gradients-thin-films-labile-metals-passive-sampling-diffusion-layer-kinetics/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/diffusive-gradients-thin-films-labile-metals-passive-sampling-diffusion-layer-kinetics/"
-   ],
+   "errors": [],
    "fingerprint": "f6d63c725f98f325",
    "published_at": "2026-12-26T20:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Diffusive gradients in thin films: labile metals, diffusion layers and the kinetic window of passive sampling"
   },
   "diga-o-que-disser-and-the-clause-that-discounts-every-reply": {
@@ -125577,15 +125553,12 @@
   },
   "ferrihydrite-arsenate-adsorption-phosphate-competition-aging-goethite-water-treatment": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/ferrihydrite-arsenate-adsorption-phosphate-competition-aging-goethite-water-treatment/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-01T08:57:10Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/ferrihydrite-arsenate-adsorption-phosphate-competition-aging-goethite-water-treatment/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/ferrihydrite-arsenate-adsorption-phosphate-competition-aging-goethite-water-treatment/"
-   ],
+   "errors": [],
    "fingerprint": "3e22a1205b257d3a",
    "published_at": "2026-12-26T20:42:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Ferrihydrite and arsenate adsorption: phosphate competition, mineral aging and the dose that actually matters"
   },
   "ferrioxalate-actinometry-quantum-yield-photon-flux-iron-phenanthroline-ledger": {
@@ -135217,15 +135190,12 @@
   },
   "friendship-loyalty-candour-changing-together-ethics-philosophy": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/friendship-loyalty-candour-changing-together-ethics-philosophy/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-01T08:57:10Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/friendship-loyalty-candour-changing-together-ethics-philosophy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/friendship-loyalty-candour-changing-together-ethics-philosophy/"
-   ],
+   "errors": [],
    "fingerprint": "de02fdcd892140a8",
    "published_at": "2026-12-26T20:32:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Friendship without sameness: loyalty, candour, and the ethics of changing together"
   },
   "friendship-loyalty-wrongdoing-cover-up": {
@@ -147182,15 +147152,12 @@
   },
   "gratitude-without-debt-appreciation-obligation-thanks-philosophy": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/gratitude-without-debt-appreciation-obligation-thanks-philosophy/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-01T08:57:10Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/gratitude-without-debt-appreciation-obligation-thanks-philosophy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/gratitude-without-debt-appreciation-obligation-thanks-philosophy/"
-   ],
+   "errors": [],
    "fingerprint": "a8f0f2f76775cfb1",
    "published_at": "2026-12-26T20:34:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Gratitude without debt: appreciation, obligation, and the moral grammar of thanks"
   },
   "grave-diggers-sexton-fees-and-the-pauper-graves-of-the-parish-churchyard": {
@@ -162417,15 +162384,12 @@
   },
   "hume-problem-induction-uniformity-nature-custom-justification-philosophy": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/hume-problem-induction-uniformity-nature-custom-justification-philosophy/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-01T08:57:10Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/hume-problem-induction-uniformity-nature-custom-justification-philosophy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/hume-problem-induction-uniformity-nature-custom-justification-philosophy/"
-   ],
+   "errors": [],
    "fingerprint": "b2f3bcc265e06860",
    "published_at": "2026-12-26T20:42:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Why expect the future to resemble the past? Hume, induction, and the uniformity of nature"
   },
   "hume-sympathy-moral-sentiment-spectator": {
@@ -163609,15 +163573,12 @@
   },
   "hydrothermal-liquefaction-wet-biomass-biocrude-nitrogen-heat-recovery-ledger": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/hydrothermal-liquefaction-wet-biomass-biocrude-nitrogen-heat-recovery-ledger/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-01T08:57:10Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/hydrothermal-liquefaction-wet-biomass-biocrude-nitrogen-heat-recovery-ledger/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/hydrothermal-liquefaction-wet-biomass-biocrude-nitrogen-heat-recovery-ledger/"
-   ],
+   "errors": [],
    "fingerprint": "779b249f95897ddd",
    "published_at": "2026-12-26T20:36:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Hydrothermal liquefaction of wet biomass: biocrude yield, nitrogen burden and heat-recovery ledger"
   },
   "hydrothermal-synthesis-of-hydroxyapatite-powder-toward-bone-graft-granules": {
@@ -167790,15 +167751,12 @@
   },
   "influenza-pandemic-1918-troop-movement-city-closures-mortality": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/influenza-pandemic-1918-troop-movement-city-closures-mortality/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-01T08:57:10Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/influenza-pandemic-1918-troop-movement-city-closures-mortality/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/influenza-pandemic-1918-troop-movement-city-closures-mortality/"
-   ],
+   "errors": [],
    "fingerprint": "c9c497746f2820c8",
    "published_at": "2026-12-26T20:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The influenza pandemic of 1918 and 1919: troop movement, city closures and a forgotten mortality crisis"
   },
   "infographic-reading-textbook-data-text-integration": {
@@ -178995,15 +178953,12 @@
   },
   "kitchen-sponges-bacterial-reservoir-transfer-disinfection-replacement-schedule": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/kitchen-sponges-bacterial-reservoir-transfer-disinfection-replacement-schedule/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-01T08:57:10Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/kitchen-sponges-bacterial-reservoir-transfer-disinfection-replacement-schedule/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/kitchen-sponges-bacterial-reservoir-transfer-disinfection-replacement-schedule/"
-   ],
+   "errors": [],
    "fingerprint": "c6ad61eefcdd841f",
    "published_at": "2026-12-26T20:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The helpful reservoir: kitchen sponges, bacterial transfer, disinfection limits and replacement schedules"
   },
   "kite-festival-ground-crew-calls-and-the-wind-window-words-that-launch-large-kites": {
@@ -206057,15 +206012,12 @@
   },
   "micro-ondas-autoescola-hyphen-orthographic-agreement-portuguese": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/micro-ondas-autoescola-hyphen-orthographic-agreement-portuguese/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-01T08:57:10Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/micro-ondas-autoescola-hyphen-orthographic-agreement-portuguese/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/micro-ondas-autoescola-hyphen-orthographic-agreement-portuguese/"
-   ],
+   "errors": [],
    "fingerprint": "e84aca2e37e026f9",
    "published_at": "2026-12-26T20:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Micro-ondas or autoescola: the hyphen as boundary marker in the Portuguese Orthographic Agreement"
   },
   "micro-script-video-morning-train-poem-review": {
@@ -206623,15 +206575,12 @@
   },
   "microwave-reheating-cold-spots-stirring-standing-thermometer-checks": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/microwave-reheating-cold-spots-stirring-standing-thermometer-checks/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-01T08:57:10Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/microwave-reheating-cold-spots-stirring-standing-thermometer-checks/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/microwave-reheating-cold-spots-stirring-standing-thermometer-checks/"
-   ],
+   "errors": [],
    "fingerprint": "e33de48355705578",
    "published_at": "2026-12-26T20:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Steam is not proof: microwave reheating, cold spots, stirring, standing time and thermometer checks"
   },
   "mid-infrared-gas-sensor-detection-limit-in-hollow-waveguide-cells-with-multipass-geometry": {
@@ -213313,15 +213262,12 @@
   },
   "mulberry-harbours-normandy-artificial-ports-storm-supply-1944": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/mulberry-harbours-normandy-artificial-ports-storm-supply-1944/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-01T08:57:10Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/mulberry-harbours-normandy-artificial-ports-storm-supply-1944/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/mulberry-harbours-normandy-artificial-ports-storm-supply-1944/"
-   ],
+   "errors": [],
    "fingerprint": "7e7f97cea76e417c",
    "published_at": "2026-12-26T20:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Mulberry harbours at Normandy in 1944: artificial ports, the June storm and Allied supply ashore"
   },
   "mulching-a-vegetable-bed-with-straw-after-rain": {
@@ -217346,15 +217292,12 @@
   },
   "negation-scope-placement-in-blood-donation-sessions": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/negation-scope-placement-in-blood-donation-sessions/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-01T08:57:10Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/negation-scope-placement-in-blood-donation-sessions/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/negation-scope-placement-in-blood-donation-sessions/"
-   ],
+   "errors": [],
    "fingerprint": "8152d2581f7028ba",
    "published_at": "2026-12-26T20:38:39Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Negation scope placement in blood donation sessions: Evidence from Production and Reception"
   },
   "negative-concord-in-blues-verses-sung-in-delta-juke-joints": {
@@ -222776,15 +222719,12 @@
   },
   "nothobranchius-furzeri-embryonic-diapause-polycomb-cbx7-suspended-development": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/nothobranchius-furzeri-embryonic-diapause-polycomb-cbx7-suspended-development/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-01T08:57:10Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/nothobranchius-furzeri-embryonic-diapause-polycomb-cbx7-suspended-development/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/nothobranchius-furzeri-embryonic-diapause-polycomb-cbx7-suspended-development/"
-   ],
+   "errors": [],
    "fingerprint": "dcabe46e3e1402aa",
    "published_at": "2026-12-26T20:43:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Suspended development without apparent cost: Polycomb CBX7 and embryonic diapause in Nothobranchius furzeri"
   },
   "nothobranchius-killifish-rapid-ageing-vertebrate-model": {
@@ -238387,15 +238327,12 @@
   },
   "periodic-rural-market-rotation-spacing-travel-catchment-trader-threshold-geography": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/periodic-rural-market-rotation-spacing-travel-catchment-trader-threshold-geography/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-01T08:57:10Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/periodic-rural-market-rotation-spacing-travel-catchment-trader-threshold-geography/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/periodic-rural-market-rotation-spacing-travel-catchment-trader-threshold-geography/"
-   ],
+   "errors": [],
    "fingerprint": "3e9ed954fcde6d65",
    "published_at": "2026-12-26T20:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Periodic rural market rotation: spacing, travel catchments and the trader threshold in a weekly ring"
   },
   "periodic-trends-ionisation-electron-affinity": {
@@ -266401,15 +266338,12 @@
   },
   "repair-cafe-mending-table-tool-sharing-skill-recognition-sociology": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/repair-cafe-mending-table-tool-sharing-skill-recognition-sociology/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-01T08:57:10Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/repair-cafe-mending-table-tool-sharing-skill-recognition-sociology/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/repair-cafe-mending-table-tool-sharing-skill-recognition-sociology/"
-   ],
+   "errors": [],
    "fingerprint": "8865a821660dca16",
    "published_at": "2026-12-26T20:36:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The mending table: repair cafes, tool sharing and the recognition of practical skill"
   },
   "repair-cafe-toaster-care-waste-philosophy-review": {
@@ -282415,15 +282349,12 @@
   },
   "schwa-syncope-post-tonic-deletion-frequency-predictability-english-speech": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/schwa-syncope-post-tonic-deletion-frequency-predictability-english-speech/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-01T08:57:10Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/schwa-syncope-post-tonic-deletion-frequency-predictability-english-speech/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/schwa-syncope-post-tonic-deletion-frequency-predictability-english-speech/"
-   ],
+   "errors": [],
    "fingerprint": "021102aebb61dc88",
    "published_at": "2026-12-26T20:36:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The vanishing vowel: schwa syncope, frequency and predictability in English speech"
   },
   "schwa-vowels-in-rapid-english-speech-and-the-words-listeners-restore-from-context": {
@@ -291835,15 +291766,12 @@
   },
   "silica-aerogel-ambient-pressure-drying-capillary-stress-spring-back-hydrophobisation": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/silica-aerogel-ambient-pressure-drying-capillary-stress-spring-back-hydrophobisation/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-01T08:57:10Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/silica-aerogel-ambient-pressure-drying-capillary-stress-spring-back-hydrophobisation/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/silica-aerogel-ambient-pressure-drying-capillary-stress-spring-back-hydrophobisation/"
-   ],
+   "errors": [],
    "fingerprint": "605eb7e5667aabb9",
    "published_at": "2026-12-26T20:38:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Silica aerogels dried at ambient pressure: capillary stress, spring-back and surface hydrophobisation"
   },
   "silica-aerogel-pore-collapse-during-ambient-pressure-drying": {
@@ -321518,15 +321446,12 @@
   },
   "timbuktu-sankore-manuscripts-songhai-scholarship-book-trade": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/timbuktu-sankore-manuscripts-songhai-scholarship-book-trade/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-01T08:57:10Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/timbuktu-sankore-manuscripts-songhai-scholarship-book-trade/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/timbuktu-sankore-manuscripts-songhai-scholarship-book-trade/"
-   ],
+   "errors": [],
    "fingerprint": "2e0f913cc5a35a55",
    "published_at": "2026-12-26T20:36:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Manuscripts of Timbuktu: Sankore scholarship, family libraries and the book trade"
   },
   "time-aware-shaping-for-robot-cells-sharing-one-factory-ethernet": {
