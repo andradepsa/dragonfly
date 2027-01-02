@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 28588,
+  "catalog_total": 29746,
   "checked_total": 27257,
-  "failed": 25496,
-  "passed": 1761,
-  "remaining_never_checked": 1331,
-  "updated_at": "2027-01-02T16:59:09Z"
+  "failed": 25471,
+  "passed": 1786,
+  "remaining_never_checked": 2489,
+  "updated_at": "2027-01-02T21:33:29Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -7629,15 +7629,12 @@
   },
   "adaptive-radix-tree-node-fanout-path-compression-ordered-index": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/adaptive-radix-tree-node-fanout-path-compression-ordered-index/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-02T21:33:29Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/adaptive-radix-tree-node-fanout-path-compression-ordered-index/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/adaptive-radix-tree-node-fanout-path-compression-ordered-index/"
-   ],
+   "errors": [],
    "fingerprint": "fdada1db1693bc23",
    "published_at": "2026-12-26T19:22:40Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Adaptive radix trees: node fanout, path compression and ordered main-memory indexing"
   },
   "adaptive-respawn-delay-comeback-balance-fps-shooter-design": {
@@ -11379,15 +11376,12 @@
   },
   "airport-multi-faith-prayer-room-threshold-neutrality-sociology": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/airport-multi-faith-prayer-room-threshold-neutrality-sociology/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-02T21:33:29Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/airport-multi-faith-prayer-room-threshold-neutrality-sociology/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/airport-multi-faith-prayer-room-threshold-neutrality-sociology/"
-   ],
+   "errors": [],
    "fingerprint": "6f0df44e8b189016",
    "published_at": "2026-12-26T19:32:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Behind the plain door: threshold neutrality in the airport multi-faith prayer room"
   },
   "airport-restroom-english-word-under-pictogram-sign-audit": {
@@ -27603,15 +27597,12 @@
   },
   "augmentative-ao-ona-amigao-golaco-evaluative-portuguese": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/augmentative-ao-ona-amigao-golaco-evaluative-portuguese/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-02T21:33:29Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/augmentative-ao-ona-amigao-golaco-evaluative-portuguese/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/augmentative-ao-ona-amigao-golaco-evaluative-portuguese/"
-   ],
+   "errors": [],
    "fingerprint": "8b00921f587ee84d",
    "published_at": "2026-12-26T19:21:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Amigão, golaço and chorão: the Portuguese augmentative as evaluative amplifier"
   },
   "augmentative-ao-sports-nicknames": {
@@ -30182,15 +30173,12 @@
   },
   "backgammon-doubling-cube-take-point-gammon-price-match-equity-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/backgammon-doubling-cube-take-point-gammon-price-match-equity-design/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-02T21:33:29Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/backgammon-doubling-cube-take-point-gammon-price-match-equity-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/backgammon-doubling-cube-take-point-gammon-price-match-equity-design/"
-   ],
+   "errors": [],
    "fingerprint": "cec6cdeaa864dd89",
    "published_at": "2026-12-26T19:22:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Owning the cube: take points, gammon price, and match equity in backgammon design"
   },
   "background-actors-waiting-in-costume-for-a-scene-that-may-be-cut": {
@@ -46016,15 +46004,12 @@
   },
   "bottom-k-sketch-size-cardinality-jaccard-error-merging": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/bottom-k-sketch-size-cardinality-jaccard-error-merging/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-02T21:33:29Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/bottom-k-sketch-size-cardinality-jaccard-error-merging/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/bottom-k-sketch-size-cardinality-jaccard-error-merging/"
-   ],
+   "errors": [],
    "fingerprint": "07de29b18e3985cf",
    "published_at": "2026-12-26T19:13:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bottom-k sketch size, cardinality and Jaccard error under merging"
   },
   "bottom-trawl-door-spread-net-width-swept-area-denominator-audit": {
@@ -98152,15 +98137,12 @@
   },
   "dictyostelium-discoideum-aggregation-stalk-altruism-cheating-bacterial-farming": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/dictyostelium-discoideum-aggregation-stalk-altruism-cheating-bacterial-farming/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-02T21:33:29Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/dictyostelium-discoideum-aggregation-stalk-altruism-cheating-bacterial-farming/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/dictyostelium-discoideum-aggregation-stalk-altruism-cheating-bacterial-farming/"
-   ],
+   "errors": [],
    "fingerprint": "7d44c656089a59f3",
    "published_at": "2026-12-26T19:20:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A society built by hunger: Dictyostelium discoideum aggregation, stalk altruism, cheating and bacterial farming"
   },
   "dictyostelium-discoideum-social-amoeba-fruiting-cooperation": {
@@ -103208,15 +103190,12 @@
   },
   "drainage-divide-migration-chi-contrast-river-capture-timescale-geography": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/drainage-divide-migration-chi-contrast-river-capture-timescale-geography/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-02T21:33:29Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/drainage-divide-migration-chi-contrast-river-capture-timescale-geography/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/drainage-divide-migration-chi-contrast-river-capture-timescale-geography/"
-   ],
+   "errors": [],
    "fingerprint": "02f4ad1733bb9603",
    "published_at": "2026-12-26T19:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Divides that walk: chi contrast, drainage divide migration and river capture timescale"
   },
   "drainage-gullies-road-flooding-blockage-cleaning-sediment-inspection": {
@@ -138823,15 +138802,12 @@
   },
   "gaslighting-epistemic-self-trust-testimony-power-philosophy": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/gaslighting-epistemic-self-trust-testimony-power-philosophy/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-02T21:33:29Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/gaslighting-epistemic-self-trust-testimony-power-philosophy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/gaslighting-epistemic-self-trust-testimony-power-philosophy/"
-   ],
+   "errors": [],
    "fingerprint": "759996d570b6f37f",
    "published_at": "2026-12-26T19:20:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Gaslighting and epistemic self-trust: testimony, power and dependence"
   },
   "gasoline-alkylation-sulphuric-acid-soluble-oil-regeneration-economics": {
@@ -140194,15 +140170,12 @@
   },
   "generic-you-versus-one-english-norms-resonance-distance-pronoun-choice": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/generic-you-versus-one-english-norms-resonance-distance-pronoun-choice/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-02T21:33:29Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/generic-you-versus-one-english-norms-resonance-distance-pronoun-choice/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/generic-you-versus-one-english-norms-resonance-distance-pronoun-choice/"
-   ],
+   "errors": [],
    "fingerprint": "2655f04a00fad529",
    "published_at": "2026-12-26T19:25:22Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Generic you versus one in English: norms, resonance and distance"
   },
   "generosity-giving-wealth-need-and-community": {
@@ -153171,15 +153144,12 @@
   },
   "harps-arranged-around-spring-mazurkas-in-crimson-opera-colonnade-usher-rostrums": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/harps-arranged-around-spring-mazurkas-in-crimson-opera-colonnade-usher-rostrums/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-02T21:33:29Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/harps-arranged-around-spring-mazurkas-in-crimson-opera-colonnade-usher-rostrums/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/harps-arranged-around-spring-mazurkas-in-crimson-opera-colonnade-usher-rostrums/"
-   ],
+   "errors": [],
    "fingerprint": "cbcbcd8a95a376ba",
    "published_at": "2026-12-26T19:14:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Harps arranged around spring mazurkas in crimson opera colonnade usher rostrums"
   },
   "harpy-eagle-canopy-hunting-monkey-prey-and-nest-trees": {
@@ -167972,15 +167942,12 @@
   },
   "inka-khipu-accounting-census-tribute-storehouse-taxation": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/inka-khipu-accounting-census-tribute-storehouse-taxation/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-02T21:33:29Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/inka-khipu-accounting-census-tribute-storehouse-taxation/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/inka-khipu-accounting-census-tribute-storehouse-taxation/"
-   ],
+   "errors": [],
    "fingerprint": "d1c5a46dd313e630",
    "published_at": "2026-12-26T19:25:13Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Counting without letters: Inka khipu accounting, census, storehouses and taxation"
   },
   "inkjet-ink-pigment-dispersion-stability-and-nozzle-clogging": {
@@ -180233,15 +180200,12 @@
   },
   "kundt-tube-dust-heap-spacing-rod-resonance-speed-sound-gases": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/kundt-tube-dust-heap-spacing-rod-resonance-speed-sound-gases/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-02T21:33:29Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/kundt-tube-dust-heap-spacing-rod-resonance-speed-sound-gases/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/kundt-tube-dust-heap-spacing-rod-resonance-speed-sound-gases/"
-   ],
+   "errors": [],
    "fingerprint": "465112b1bedd5df7",
    "published_at": "2026-12-26T19:13:44Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Kundt tube dust heaps as a ruler: rod resonance and speed of sound in gases"
   },
   "kunneth-theorem-and-tensor-products-in-homology-computations": {
@@ -185078,15 +185042,12 @@
   },
   "lee-disc-thermal-conductivity-poor-conductor-cooling-slope-edge-loss": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/lee-disc-thermal-conductivity-poor-conductor-cooling-slope-edge-loss/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-02T21:33:29Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/lee-disc-thermal-conductivity-poor-conductor-cooling-slope-edge-loss/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/lee-disc-thermal-conductivity-poor-conductor-cooling-slope-edge-loss/"
-   ],
+   "errors": [],
    "fingerprint": "38a176b804e66da2",
    "published_at": "2026-12-26T19:13:44Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Lee disc heat flow in poor conductors: steady state, cooling slope and edge losses"
   },
   "lee-ninefox-gambit-cheris-jedao-calendar": {
@@ -186575,15 +186536,12 @@
   },
   "levulinic-acid-gamma-valerolactone-hydrogen-source-mass-intensity-catalyst-lifetime-ledger": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/levulinic-acid-gamma-valerolactone-hydrogen-source-mass-intensity-catalyst-lifetime-ledger/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-02T21:33:29Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/levulinic-acid-gamma-valerolactone-hydrogen-source-mass-intensity-catalyst-lifetime-ledger/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/levulinic-acid-gamma-valerolactone-hydrogen-source-mass-intensity-catalyst-lifetime-ledger/"
-   ],
+   "errors": [],
    "fingerprint": "23313daa298392a3",
    "published_at": "2026-12-26T19:20:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Hydrogen-source ledgers for levulinic acid conversion to gamma-valerolactone: mass intensity, selectivity and catalyst lifetime"
   },
   "levy-continuity-theorem-and-weak-convergence-of-probability-measures": {
@@ -190662,15 +190620,12 @@
   },
   "local-democracy-reporting-service-journalists-negotiating-minority-administration-coalition-terms-in": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/local-democracy-reporting-service-journalists-negotiating-minority-administration-coalition-terms-in/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-02T21:33:29Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/local-democracy-reporting-service-journalists-negotiating-minority-administration-coalition-terms-in/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/local-democracy-reporting-service-journalists-negotiating-minority-administration-coalition-terms-in/"
-   ],
+   "errors": [],
    "fingerprint": "08dfe817872d303c",
    "published_at": "2026-12-26T19:20:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Local Democracy Reporting Service Journalists Negotiating Minority Administration Coalition Terms inside MP Surgery Waiting Rooms"
   },
   "local-differential-privacy-randomised-response-in-a-pupil-wellbeing-survey": {
@@ -206215,15 +206170,12 @@
   },
   "microsporidian-polar-tube-invasion-spore-ejection-host-cell-entry": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/microsporidian-polar-tube-invasion-spore-ejection-host-cell-entry/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-02T21:33:29Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/microsporidian-polar-tube-invasion-spore-ejection-host-cell-entry/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/microsporidian-polar-tube-invasion-spore-ejection-host-cell-entry/"
-   ],
+   "errors": [],
    "fingerprint": "ea2da7fd1a14c354",
    "published_at": "2026-12-26T19:32:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A harpoon fired from a spore: microsporidian polar tube ejection, host cell invasion and reductive evolution"
   },
   "microtubule-dynamic-instability-catastrophe-rescue": {
@@ -226191,15 +226143,12 @@
   },
   "one-dimensional-wasserstein-distance-empirical-convergence-quantile-benchmarks": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/one-dimensional-wasserstein-distance-empirical-convergence-quantile-benchmarks/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-02T21:33:29Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/one-dimensional-wasserstein-distance-empirical-convergence-quantile-benchmarks/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/one-dimensional-wasserstein-distance-empirical-convergence-quantile-benchmarks/"
-   ],
+   "errors": [],
    "fingerprint": "27bc9665f61ee0b0",
    "published_at": "2026-12-26T19:26:03Z",
-   "status": "fail",
+   "status": "pass",
    "title": "One-dimensional Wasserstein distance: empirical convergence constants and exact quantile benchmarks"
   },
   "one-handed-phone-use-on-a-crowded-bus-and-the-thumb-that-cannot-reach-the-top-corner": {
@@ -230725,15 +230674,12 @@
   },
   "oxala-tomara-quem-dera-optative-wish-subjunctive-portuguese": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/oxala-tomara-quem-dera-optative-wish-subjunctive-portuguese/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-02T21:33:29Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/oxala-tomara-quem-dera-optative-wish-subjunctive-portuguese/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/oxala-tomara-quem-dera-optative-wish-subjunctive-portuguese/"
-   ],
+   "errors": [],
    "fingerprint": "39d1cd71ee170ad4",
    "published_at": "2026-12-26T19:21:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Oxalá, tomara que and quem dera: grading hope with the Portuguese subjunctive"
   },
   "oxbow-inlet-sill-height-connection-days-fish-access-geography": {
@@ -253195,15 +253141,12 @@
   },
   "prochlorococcus-streamlined-genome-light-ecotypes-ocean-photosynthesis-microdiversity": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/prochlorococcus-streamlined-genome-light-ecotypes-ocean-photosynthesis-microdiversity/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-02T21:33:29Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/prochlorococcus-streamlined-genome-light-ecotypes-ocean-photosynthesis-microdiversity/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/prochlorococcus-streamlined-genome-light-ecotypes-ocean-photosynthesis-microdiversity/"
-   ],
+   "errors": [],
    "fingerprint": "fd98ac7dce495306",
    "published_at": "2026-12-26T19:24:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The smallest phototroph runs an ocean: Prochlorococcus streamlined genomes, light ecotypes and microdiversity"
   },
   "proclamation-republic-1889-oligarchy": {
@@ -255306,15 +255249,12 @@
   },
   "public-benches-rest-walking-older-adults-exclusion-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/public-benches-rest-walking-older-adults-exclusion-design/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-02T21:33:29Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/public-benches-rest-walking-older-adults-exclusion-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/public-benches-rest-walking-older-adults-exclusion-design/"
-   ],
+   "errors": [],
    "fingerprint": "1c3df07b937c1f35",
    "published_at": "2026-12-26T19:13:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A place to sit down: public benches, rest, walking, older adults and exclusion by design"
   },
   "public-broadcasting-independence-funding-editorial-freedom": {
@@ -289682,15 +289622,12 @@
   },
   "ship-of-theseus-gradual-replacement-material-constitution-philosophy": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/ship-of-theseus-gradual-replacement-material-constitution-philosophy/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-02T21:33:29Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/ship-of-theseus-gradual-replacement-material-constitution-philosophy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/ship-of-theseus-gradual-replacement-material-constitution-philosophy/"
-   ],
+   "errors": [],
    "fingerprint": "53db3d479625db9b",
    "published_at": "2026-12-26T19:31:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Ship of Theseus: gradual replacement, material constitution, and persistence"
   },
   "ship-sonar-ocean-floor-pulses": {
@@ -309783,15 +309720,12 @@
   },
   "supermarket-yellow-sticker-reduction-crowd-fairness-stigma-sociology": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/supermarket-yellow-sticker-reduction-crowd-fairness-stigma-sociology/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-02T21:33:29Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/supermarket-yellow-sticker-reduction-crowd-fairness-stigma-sociology/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/supermarket-yellow-sticker-reduction-crowd-fairness-stigma-sociology/"
-   ],
+   "errors": [],
    "fingerprint": "743a70da2f5ab57d",
    "published_at": "2026-12-26T19:20:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The yellow-sticker hour: supermarket reduction crowds, fairness, stigma and food waste"
   },
   "supermassive-black-hole-galactic-centre-stellar-orbits-review": {
@@ -320207,15 +320141,12 @@
   },
   "ti3c2tx-mxene-aqueous-oxidation-dissolved-oxygen-headspace-inventory-budget": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/ti3c2tx-mxene-aqueous-oxidation-dissolved-oxygen-headspace-inventory-budget/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-02T21:33:29Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/ti3c2tx-mxene-aqueous-oxidation-dissolved-oxygen-headspace-inventory-budget/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/ti3c2tx-mxene-aqueous-oxidation-dissolved-oxygen-headspace-inventory-budget/"
-   ],
+   "errors": [],
    "fingerprint": "fa2dc8537a982006",
    "published_at": "2026-12-26T19:20:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Oxygen inventory budgets for aqueous Ti3C2Tx MXene oxidation: dissolved gas, headspace, concentration and flake edges"
   },
   "tia-and-dia-with-palatal-stops-before-a-raised-vowel-sound": {
@@ -325395,15 +325326,12 @@
   },
   "travertine-barrage-growth-pool-step-morphology-karst-river-geography": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/travertine-barrage-growth-pool-step-morphology-karst-river-geography/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-02T21:33:29Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/travertine-barrage-growth-pool-step-morphology-karst-river-geography/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/travertine-barrage-growth-pool-step-morphology-karst-river-geography/"
-   ],
+   "errors": [],
    "fingerprint": "eb19720760dc3573",
    "published_at": "2026-12-26T19:31:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Dams built by water itself: travertine barrage growth and pool-step morphology in karst rivers"
   },
   "travertine-tufa-springs-landscape-building": {
@@ -346937,15 +346865,12 @@
   },
   "yardang-proportion-wind-erosion-feedback-qaidam-geography": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/yardang-proportion-wind-erosion-feedback-qaidam-geography/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-02T21:33:29Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/yardang-proportion-wind-erosion-feedback-qaidam-geography/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/yardang-proportion-wind-erosion-feedback-qaidam-geography/"
-   ],
+   "errors": [],
    "fingerprint": "f59395b8a16e5011",
    "published_at": "2026-12-26T19:21:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Yardang proportion and spacing as wind erosion feedback in cohesive desert sediment"
   },
   "yardangs-aeolian-abrasion-deserts": {
