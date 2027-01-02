@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2027-01-02 07:10:39 -03",
+  "gerado_em": "2027-01-02 13:59:09 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 28428,
+    "catalogo_total": 28588,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,19 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 26707
+    "restantes": 26842
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 26707",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 26842",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "great-zimbabwe-stone-walls-shona-authorship-colonial-denial",
-      "title": "Houses of stone reclaimed: Great Zimbabwe, Shona authorship and colonial denial",
+      "slug": "haitian-revolution-bois-caiman-toussaint-dessalines-vertieres-1791-1804",
+      "title": "From Bois Caiman to Vertieres: enslaved insurgency and Haitian independence, 1791 to 1804",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/great-zimbabwe-stone-walls-shona-authorship-colonial-denial/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/haitian-revolution-bois-caiman-toussaint-dessalines-vertieres-1791-1804/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -38,55 +38,10 @@
       "erros": []
     },
     {
-      "slug": "rapa-nui-moai-transport-collapse-debate-deforestation",
-      "title": "Walking statues, not a suicide note: Rapa Nui, moai transport and the collapse debate",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/rapa-nui-moai-transport-collapse-debate-deforestation/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "zong-massacre-insurance-gregson-gilbert-1781-1783",
-      "title": "Cargo that was people: the Zong massacre, insurance and Gregson v Gilbert, 1781-1783",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/zong-massacre-insurance-gregson-gilbert-1781-1783/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "tafoni-cavity-depth-salt-weathering-aspect-coastal-sandstone-geography",
-      "title": "The hollow that makes its own weather: tafoni cavity depth, salt weathering and aspect in coastal sandstone",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/tafoni-cavity-depth-salt-weathering-aspect-coastal-sandstone-geography/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "deinococcus-radiodurans-manganese-antioxidant-proteome-double-strand-break-reassembly",
-      "title": "Manganese antioxidant protection and double-strand break reassembly in Deinococcus radiodurans radiation resistance",
+      "slug": "streptococcus-pyogenes-crispr-cas9-programmable-cleavage-repair-base-prime-editing",
+      "title": "Programmable DNA cleavage and repair outcomes in Streptococcus pyogenes CRISPR-Cas9 genome editing",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/deinococcus-radiodurans-manganese-antioxidant-proteome-double-strand-break-reassembly/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/streptococcus-pyogenes-crispr-cas9-programmable-cleavage-repair-base-prime-editing/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -98,10 +53,10 @@
       "erros": []
     },
     {
-      "slug": "bdellovibrio-bacteriovorus-periplasmic-predation-bdelloplast-attack-phase-genome",
-      "title": "Periplasmic predation and the attack-phase life cycle of Bdellovibrio bacteriovorus",
+      "slug": "arabidopsis-thaliana-flowering-locus-c-vernalization-polycomb-cold-memory",
+      "title": "Cold memory at FLOWERING LOCUS C: vernalization and Polycomb silencing in Arabidopsis thaliana",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/bdellovibrio-bacteriovorus-periplasmic-predation-bdelloplast-attack-phase-genome/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/arabidopsis-thaliana-flowering-locus-c-vernalization-polycomb-cold-memory/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -113,10 +68,25 @@
       "erros": []
     },
     {
-      "slug": "camus-absurd-sisyphus-revolt-lucidity-meaning-philosophy",
-      "title": "Imagining Sisyphus without consolation: Camus, revolt, and finite meaning",
+      "slug": "drosophila-melanogaster-circadian-clock-period-timeless-cryptochrome-coupled-neurons",
+      "title": "Delayed feedback and coupled neurons in the Drosophila melanogaster circadian clock",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/drosophila-melanogaster-circadian-clock-period-timeless-cryptochrome-coupled-neurons/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "love-reasons-particularity-irreplaceability-duplicate-philosophy",
+      "title": "Love, reasons, and particularity: why a duplicate cannot inherit irreplaceability",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/camus-absurd-sisyphus-revolt-lucidity-meaning-philosophy/",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/love-reasons-particularity-irreplaceability-duplicate-philosophy/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -128,85 +98,10 @@
       "erros": []
     },
     {
-      "slug": "animal-sentience-precaution-uncertainty-suffering-duties-philosophy",
-      "title": "Precaution at the edge of sentience: uncertainty, suffering, and duties to animals",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/animal-sentience-precaution-uncertainty-suffering-duties-philosophy/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "punishment-desert-deterrence-restoration-return-philosophy",
-      "title": "Punishment without disposal: desert, deterrence, restoration, and the path back",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/punishment-desert-deterrence-restoration-return-philosophy/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "livestock-auction-ring-bidding-signals-reputation-price-sociology",
-      "title": "A nod in the ring: bidding signals, reputation and price in the livestock auction",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/livestock-auction-ring-bidding-signals-reputation-price-sociology/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "crowd-in-trunk-heteronyms-pessoa-caeiro-reis-campos-soares",
-      "title": "A crowd in a trunk: heteronyms, discipleship and distributed authorship in Fernando Pessoa",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/crowd-in-trunk-heteronyms-pessoa-caeiro-reis-campos-soares/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "greener-than-grass-symptoms-desire-sappho-fragment-thirtyone",
-      "title": "Greener than grass: the ordered symptoms of desire in Sappho fragment 31",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/greener-than-grass-symptoms-desire-sappho-fragment-thirtyone/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "refrigerator-door-gasket-seal-leakage-frost-energy-food-safety",
-      "title": "The refrigerator door gasket: seal leakage, frost, energy use and food safety",
+      "slug": "electric-kettle-fill-volume-overfilling-reboiling-household-energy",
+      "title": "Electric kettles, fill volume and reboiling: household energy in everyday use",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/refrigerator-door-gasket-seal-leakage-frost-energy-food-safety/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/electric-kettle-fill-volume-overfilling-reboiling-household-energy/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -218,10 +113,10 @@
       "erros": []
     },
     {
-      "slug": "shoelace-knot-security-friction-loosening-walking-running-safety",
-      "title": "Why shoelaces come undone: knot security, friction, loosening and safety",
+      "slug": "escalator-capacity-step-occupancy-entry-headway-standing-safety",
+      "title": "Escalators: step occupancy, entry headway, standing rules and passenger safety",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/shoelace-knot-security-friction-loosening-walking-running-safety/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/escalator-capacity-step-occupancy-entry-headway-standing-safety/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -233,10 +128,25 @@
       "erros": []
     },
     {
-      "slug": "earley-chart-parsing-predictor-scanner-completer-ambiguity-cost",
-      "title": "Every prefix, every possibility: Earley chart parsing, ambiguity and item cost",
+      "slug": "household-dishwasher-eco-programme-load-fullness-water-energy-hygiene",
+      "title": "Household dishwashers: eco programmes, load fullness, water, energy and hygiene",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/household-dishwasher-eco-programme-load-fullness-water-energy-hygiene/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "split-radix-fft-operation-count-cache-vectorisation-regimes",
+      "title": "Split-radix FFT savings: when fewer operations become faster transforms",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/earley-chart-parsing-predictor-scanner-completer-ambiguity-cost/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/split-radix-fft-operation-count-cache-vectorisation-regimes/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -248,10 +158,10 @@
       "erros": []
     },
     {
-      "slug": "laplace-mechanism-epsilon-sensitivity-noise-scale-counting-means",
-      "title": "Noise scale is the budget: Laplace mechanism, sensitivity and epsilon for counts and means",
+      "slug": "ricart-agrawala-mutual-exclusion-message-cost-failure-regimes",
+      "title": "Ricart-Agrawala mutual exclusion: message cost, fairness, and failure regimes",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/laplace-mechanism-epsilon-sensitivity-noise-scale-counting-means/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/ricart-agrawala-mutual-exclusion-message-cost-failure-regimes/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -263,10 +173,10 @@
       "erros": []
     },
     {
-      "slug": "checkpoint-save-point-return-time-resource-reset-failure-cost-game-design",
-      "title": "What Failure Is Allowed to Erase: Checkpoints, Save Points, Return Time, and Resource Reset in Games",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/checkpoint-save-point-return-time-resource-reset-failure-cost-game-design/",
+      "slug": "fragments-shored-against-ruin-eliot-waste-land-recurrence",
+      "title": "Fragments shored against ruin: recurrence and adjacency in The Waste Land",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/fragments-shored-against-ruin-eliot-waste-land-recurrence/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -278,10 +188,10 @@
       "erros": []
     },
     {
-      "slug": "ghost-replay-rival-distance-delta-feedback-restart-economy-racing-game-design",
-      "title": "Chasing a Car That Cannot Touch You: Ghost Replays, Rival Distance, Delta Feedback, and Restart Economy in Racing Games",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/ghost-replay-rival-distance-delta-feedback-restart-economy-racing-game-design/",
+      "slug": "braille-six-dot-cell-tactile-reading-literacy-displays",
+      "title": "Six dots for literacy: the Braille cell, tactile reading, hand movement and refreshable displays",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/braille-six-dot-cell-tactile-reading-literacy-displays/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -293,10 +203,10 @@
       "erros": []
     },
     {
-      "slug": "parry-deflect-startup-active-recovery-posture-telegraph-action-game-design",
-      "title": "Meeting the Blow: Parry and Deflect Timing, Posture, Telegraphs, and Commitment in Action Games",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/parry-deflect-startup-active-recovery-posture-telegraph-action-game-design/",
+      "slug": "morse-code-timing-rhythm-assistive-communication-emergency-signalling",
+      "title": "Dots, dashes and disciplined silence: Morse code timing, rhythm, assistive communication and emergency signalling",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/morse-code-timing-rhythm-assistive-communication-emergency-signalling/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,10 +218,10 @@
       "erros": []
     },
     {
-      "slug": "davisson-germer-electron-diffraction-voltage-wavelength-nickel-peak-angle",
-      "title": "Davisson-Germer electron diffraction: voltage, wavelength and nickel peak angle",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/davisson-germer-electron-diffraction-voltage-wavelength-nickel-peak-angle/",
+      "slug": "used-to-versus-would-discontinued-habit-past-state-english",
+      "title": "Used to and would: discontinued habits, past states and narrative routine in English",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/used-to-versus-would-discontinued-habit-past-state-english/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,10 +233,55 @@
       "erros": []
     },
     {
-      "slug": "standard-young-tableaux-hook-length-census-fifteen-cells",
-      "title": "Standard Young tableaux and the hook-length formula: an exact census to fifteen cells",
+      "slug": "in-case-versus-if-precaution-conditional-english-grammar",
+      "title": "In case and if: precaution, contingency and the timing of action in English",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/in-case-versus-if-precaution-conditional-english-grammar/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "bpe-merge-count-vocabulary-size-sequence-length-embedding-cost",
+      "title": "Merges buy shorter sequences: byte-pair encoding vocabulary size and embedding cost",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/bpe-merge-count-vocabulary-size-sequence-length-embedding-cost/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "nested-quantifier-regex-catastrophic-backtracking-ambiguity-nfa-simulation",
+      "title": "One string, exponentially many parses: nested quantifiers and catastrophic backtracking",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/nested-quantifier-regex-catastrophic-backtracking-ambiguity-nfa-simulation/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "narcissistic-numbers-digit-multiset-census-ten-digits",
+      "title": "Narcissistic numbers by digit multisets: an exact census to ten digits",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/standard-young-tableaux-hook-length-census-fifteen-cells/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/narcissistic-numbers-digit-multiset-census-ten-digits/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,10 +293,40 @@
       "erros": []
     },
     {
-      "slug": "ainda-still-yet-even-boundary-expectation-brazilian-portuguese",
-      "title": "Ainda as Still, Yet and Even: Boundary and Expectation in Brazilian Portuguese",
+      "slug": "bell-numbers-set-partitions-census-hundred-ratios-congruences",
+      "title": "Bell numbers to one hundred: growth, ratios, block concentration and congruences",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/bell-numbers-set-partitions-census-hundred-ratios-congruences/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "thue-morse-prefix-census-balance-runs-blocks-shifts",
+      "title": "Thue-Morse prefix census: balance, runs, blocks and shift agreement to 2^20 terms",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/thue-morse-prefix-census-balance-runs-blocks-shifts/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "todes-elu-neutral-e-agreement-cascade-brazilian-portuguese",
+      "title": "Todes and elu in Brazilian Portuguese: the neutral -e and its agreement cascade",
       "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/ainda-still-yet-even-boundary-expectation-brazilian-portuguese/",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/todes-elu-neutral-e-agreement-cascade-brazilian-portuguese/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +338,10 @@
       "erros": []
     },
     {
-      "slug": "pois-pois-e-pois-nao-cause-conclusion-assent-brazilian-portuguese",
-      "title": "Pois, Pois É and Pois Não: Cause, Conclusion and Assent in Brazilian Portuguese",
+      "slug": "so-que-expectation-denial-adversative-brazilian-portuguese-conversation",
+      "title": "Só que in Brazilian Portuguese conversation: expectation denial beyond simple contrast",
       "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/pois-pois-e-pois-nao-cause-conclusion-assent-brazilian-portuguese/",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/so-que-expectation-denial-adversative-brazilian-portuguese-conversation/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +353,10 @@
       "erros": []
     },
     {
-      "slug": "extraposition-dummy-it-clausal-subject-weight-english",
-      "title": "Extraposition and dummy it: clausal subjects, weight and evaluation in English",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/extraposition-dummy-it-clausal-subject-weight-english/",
+      "slug": "coffee-grounds-activated-carbon-methylene-blue-adsorption-isotherm",
+      "title": "Spent coffee grounds activated carbon for methylene blue adsorption from water: isotherms, pores and regeneration",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/coffee-grounds-activated-carbon-methylene-blue-adsorption-isotherm/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +368,25 @@
       "erros": []
     },
     {
-      "slug": "group-genitive-possessive-clitic-phrasal-scope-english",
-      "title": "The group genitive: possessive clitic, phrasal scope and genitive choice in English",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/group-genitive-possessive-clitic-phrasal-scope-english/",
+      "slug": "guernica-bombing-condor-legion-picasso-memory-1937",
+      "title": "Ruins, denial and an icon: the bombing of Guernica, Picasso and memory, 1937 to the present",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/guernica-bombing-condor-legion-picasso-memory-1937/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "alluvial-fan-avulsion-nodal-point-slope-advantage-hazard-geography",
+      "title": "When the channel leaves: alluvial fan avulsion, nodal points and slope advantage hazard",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/alluvial-fan-avulsion-nodal-point-slope-advantage-hazard-geography/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
