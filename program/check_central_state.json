@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 27835,
+  "catalog_total": 28061,
   "checked_total": 27257,
-  "failed": 25571,
-  "passed": 1686,
-  "remaining_never_checked": 578,
-  "updated_at": "2027-01-01T22:49:06Z"
+  "failed": 25546,
+  "passed": 1711,
+  "remaining_never_checked": 804,
+  "updated_at": "2027-01-02T02:58:15Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -9245,15 +9245,12 @@
   },
   "afinal-after-all-finally-justification-expectation-brazilian-portuguese": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/afinal-after-all-finally-justification-expectation-brazilian-portuguese/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-02T02:58:15Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/afinal-after-all-finally-justification-expectation-brazilian-portuguese/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/afinal-after-all-finally-justification-expectation-brazilian-portuguese/"
-   ],
+   "errors": [],
    "fingerprint": "a3967ec8b45038a1",
    "published_at": "2026-12-26T19:51:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Afinal as After All and Finally: Justification, Expectation and the Last Word in Brazilian Portuguese"
   },
   "afinal-and-the-reminder-that-a-reason-was-there-all-along": {
@@ -28525,15 +28522,12 @@
   },
   "automorphic-numbers-idempotents-census-fifteen-digits-bases": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/automorphic-numbers-idempotents-census-fifteen-digits-bases/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-02T02:58:15Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/automorphic-numbers-idempotents-census-fifteen-digits-bases/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/automorphic-numbers-idempotents-census-fifteen-digits-bases/"
-   ],
+   "errors": [],
    "fingerprint": "959a5d8cfc7fe074",
    "published_at": "2026-12-26T19:51:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Automorphic numbers censused: idempotents to fifteen digits and across bases two to sixteen"
   },
   "automotive-assembly-lines-english-torque-traceability-rework-tags": {
@@ -37224,15 +37218,12 @@
   },
   "benin-bronzes-looting-1897-restitution-ownership-museums": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/benin-bronzes-looting-1897-restitution-ownership-museums/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-02T02:58:15Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/benin-bronzes-looting-1897-restitution-ownership-museums/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/benin-bronzes-looting-1897-restitution-ownership-museums/"
-   ],
+   "errors": [],
    "fingerprint": "e4c17caffbbd23dc",
    "published_at": "2026-12-26T20:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Benin Bronzes after 1897: looting, museum ownership and restitution"
   },
   "benin-city-brass-ivory-atlantic-diplomacy-1485-1700": {
@@ -41613,15 +41604,12 @@
   },
   "blackbody-cavity-spectral-radiance-peak-wavelength-temperature-emissivity-aperture": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/blackbody-cavity-spectral-radiance-peak-wavelength-temperature-emissivity-aperture/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-02T02:58:15Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/blackbody-cavity-spectral-radiance-peak-wavelength-temperature-emissivity-aperture/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/blackbody-cavity-spectral-radiance-peak-wavelength-temperature-emissivity-aperture/"
-   ],
+   "errors": [],
    "fingerprint": "df05bc54716d7f0f",
    "published_at": "2026-12-26T20:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Blackbody cavity spectral radiance, peak wavelength, temperature, and aperture emissivity"
   },
   "blackbody-radiation-shift-uncertainty-in-strontium-optical-lattice-clocks": {
@@ -41691,15 +41679,12 @@
   },
   "blackmail-paradox-wrongful-leverage-threats-offers-philosophy": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/blackmail-paradox-wrongful-leverage-threats-offers-philosophy/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-02T02:58:15Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/blackmail-paradox-wrongful-leverage-threats-offers-philosophy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/blackmail-paradox-wrongful-leverage-threats-offers-philosophy/"
-   ],
+   "errors": [],
    "fingerprint": "18bf375f4618c52a",
    "published_at": "2026-12-26T20:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Blackmail and wrongful leverage: why lawful threats become coercive"
   },
   "blackout-poetry-erasure-newspaper-classroom-making": {
@@ -42710,15 +42695,12 @@
   },
   "bloom-filter-bits-per-key-probe-count-overload-false-positive-cost": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/bloom-filter-bits-per-key-probe-count-overload-false-positive-cost/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-02T02:58:15Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/bloom-filter-bits-per-key-probe-count-overload-false-positive-cost/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/bloom-filter-bits-per-key-probe-count-overload-false-positive-cost/"
-   ],
+   "errors": [],
    "fingerprint": "6bb80bfda9b713b7",
    "published_at": "2026-12-26T20:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bloom filter sizing by bits per key, probe count and overload false positive cost"
   },
   "bloom-filter-false-positives-when-checking-archived-photograph-identifiers": {
@@ -60198,15 +60180,12 @@
   },
   "cavendish-torsion-balance-gravitational-constant-fibre-period-mass-separation": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/cavendish-torsion-balance-gravitational-constant-fibre-period-mass-separation/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-02T02:58:15Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/cavendish-torsion-balance-gravitational-constant-fibre-period-mass-separation/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/cavendish-torsion-balance-gravitational-constant-fibre-period-mass-separation/"
-   ],
+   "errors": [],
    "fingerprint": "11bba4add2de6f75",
    "published_at": "2026-12-26T20:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cavendish torsion balance, gravitational constant, fibre period, and mass separation"
   },
   "caveolae-cavin-membrane-tension-buffering": {
@@ -73451,15 +73430,12 @@
   },
   "cognitive-enhancement-fairness-authenticity-pressure-agency-philosophy": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/cognitive-enhancement-fairness-authenticity-pressure-agency-philosophy/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-02T02:58:15Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/cognitive-enhancement-fairness-authenticity-pressure-agency-philosophy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/cognitive-enhancement-fairness-authenticity-pressure-agency-philosophy/"
-   ],
+   "errors": [],
    "fingerprint": "a2e342fe03812c11",
    "published_at": "2026-12-26T20:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cognitive enhancement, fairness, and authenticity under institutional pressure"
   },
   "cognitive-load-dual-coding-maps-geography": {
@@ -91314,15 +91290,12 @@
   },
   "dark-sky-reserve-buffer-width-skyglow-decay-settlement-lighting-geography": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/dark-sky-reserve-buffer-width-skyglow-decay-settlement-lighting-geography/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-02T02:58:15Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/dark-sky-reserve-buffer-width-skyglow-decay-settlement-lighting-geography/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/dark-sky-reserve-buffer-width-skyglow-decay-settlement-lighting-geography/"
-   ],
+   "errors": [],
    "fingerprint": "8552aff37feea2a6",
    "published_at": "2026-12-26T20:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Dark-Sky Reserve Buffer Width, Skyglow Decay and Settlement Lighting"
   },
   "dark-windows-service-charges-blocks-bought-distant-investments": {
@@ -98016,15 +97989,12 @@
   },
   "dice-mitigation-reroll-tokens-probability-control-board-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/dice-mitigation-reroll-tokens-probability-control-board-game-design/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-02T02:58:15Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/dice-mitigation-reroll-tokens-probability-control-board-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/dice-mitigation-reroll-tokens-probability-control-board-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "ff50904051691433",
    "published_at": "2026-12-26T20:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bending Chance Without Breaking It: Dice Mitigation, Reroll Tokens, and Probability Control in Board Games"
   },
   "dice-regulation-and-medieval-gambling-law-ordinances-loaded-dice-and-moral-panics": {
@@ -115383,15 +115353,12 @@
   },
   "enquanto-simultaneity-contrast-duration-window-brazilian-portuguese": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/enquanto-simultaneity-contrast-duration-window-brazilian-portuguese/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-02T02:58:15Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/enquanto-simultaneity-contrast-duration-window-brazilian-portuguese/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/enquanto-simultaneity-contrast-duration-window-brazilian-portuguese/"
-   ],
+   "errors": [],
    "fingerprint": "c8c20fcac0a67549",
    "published_at": "2026-12-26T19:51:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Enquanto as a Duration Window: Simultaneity, Contrast and Pending Time in Brazilian Portuguese"
   },
   "enright-gathering-veronica-brother": {
@@ -172022,15 +171989,12 @@
   },
   "island-ferry-foot-passenger-queue-weather-lifeline-sociology": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/island-ferry-foot-passenger-queue-weather-lifeline-sociology/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-02T02:58:15Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/island-ferry-foot-passenger-queue-weather-lifeline-sociology/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/island-ferry-foot-passenger-queue-weather-lifeline-sociology/"
-   ],
+   "errors": [],
    "fingerprint": "a82940489b7ea527",
    "published_at": "2026-12-26T20:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Waiting for the lifeline: foot passengers, weather and fairness on the island ferry"
   },
   "island-ferry-timetable-frequency-mainland-access-thresholds-geography": {
@@ -183327,15 +183291,12 @@
   },
   "latin-squares-reduced-census-six-symmetry-intercalates-transversals": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/latin-squares-reduced-census-six-symmetry-intercalates-transversals/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-02T02:58:15Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/latin-squares-reduced-census-six-symmetry-intercalates-transversals/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/latin-squares-reduced-census-six-symmetry-intercalates-transversals/"
-   ],
+   "errors": [],
    "fingerprint": "1b9f05862518b117",
    "published_at": "2026-12-26T19:51:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Latin squares to order six: exact census of symmetry, intercalates and transversals"
   },
   "latin-squares-rotating-tasting-panel-orders-so-each-sample-meets-each-position": {
@@ -189053,15 +189014,12 @@
   },
   "linking-intrusive-r-sandhi-nonrhotic-english-hiatus-vowel-boundary": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/linking-intrusive-r-sandhi-nonrhotic-english-hiatus-vowel-boundary/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-02T02:58:15Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/linking-intrusive-r-sandhi-nonrhotic-english-hiatus-vowel-boundary/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/linking-intrusive-r-sandhi-nonrhotic-english-hiatus-vowel-boundary/"
-   ],
+   "errors": [],
    "fingerprint": "20e9be6a192759a6",
    "published_at": "2026-12-26T20:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Linking R and Intrusive R in Non-Rhotic English: Hiatus, Sandhi, and Social Evaluation"
   },
   "linking-sounds-in-running-club-briefings": {
@@ -191126,15 +191084,12 @@
   },
   "locative-inversion-presentational-verb-class-english-word-order": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/locative-inversion-presentational-verb-class-english-word-order/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-02T02:58:15Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/locative-inversion-presentational-verb-class-english-word-order/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/locative-inversion-presentational-verb-class-english-word-order/"
-   ],
+   "errors": [],
    "fingerprint": "18ce6a1dc31b06ee",
    "published_at": "2026-12-26T19:51:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Locative inversion in English: presentational verbs, scene setting and subject placement"
   },
   "lock-contention-and-lock-free-alternatives-for-procedural-content-generation-in-air": {
@@ -193297,15 +193252,12 @@
   },
   "luddites-machine-breaking-textile-workers-england-1811-1816": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/luddites-machine-breaking-textile-workers-england-1811-1816/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-02T02:58:15Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/luddites-machine-breaking-textile-workers-england-1811-1816/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/luddites-machine-breaking-textile-workers-england-1811-1816/"
-   ],
+   "errors": [],
    "fingerprint": "8b8723e39b3ad437",
    "published_at": "2026-12-26T20:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Luddites reconsidered: machine-breaking, textile work and bargaining power"
   },
   "ludonarrative-dissonance-mechanics-story-conflict": {
@@ -205249,15 +205201,12 @@
   },
   "methanol-carbonylation-iridium-iodide-water-inventory-acetic-acid-selectivity-ledger": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/methanol-carbonylation-iridium-iodide-water-inventory-acetic-acid-selectivity-ledger/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-02T02:58:15Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/methanol-carbonylation-iridium-iodide-water-inventory-acetic-acid-selectivity-ledger/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/methanol-carbonylation-iridium-iodide-water-inventory-acetic-acid-selectivity-ledger/"
-   ],
+   "errors": [],
    "fingerprint": "87b1adde27582c46",
    "published_at": "2026-12-26T20:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Methanol Carbonylation with Iridium and Iodide: Water Inventory, Promoter Action and Acetic Acid Selectivity"
   },
   "methanol-conversion-over-sapo-34-and-cage-coke-deactivation": {
@@ -213248,15 +213197,12 @@
   },
   "multi-use-cards-opportunity-cost-hand-management-board-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/multi-use-cards-opportunity-cost-hand-management-board-game-design/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-02T02:58:15Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/multi-use-cards-opportunity-cost-hand-management-board-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/multi-use-cards-opportunity-cost-hand-management-board-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "cb6f8ec694d88fac",
    "published_at": "2026-12-26T20:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "One Card, Several Lives: Multi-Use Cards, Opportunity Cost, and Hand Management in Board Games"
   },
   "multiball-ball-save-jackpot-risk-pinball-design": {
@@ -232326,15 +232272,12 @@
   },
   "palmares-quilombo-zumbi-maroon-state-brazil-1605-1695": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/palmares-quilombo-zumbi-maroon-state-brazil-1605-1695/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-02T02:58:15Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/palmares-quilombo-zumbi-maroon-state-brazil-1605-1695/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/palmares-quilombo-zumbi-maroon-state-brazil-1605-1695/"
-   ],
+   "errors": [],
    "fingerprint": "f1501a7c907e5fb8",
    "published_at": "2026-12-26T20:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Palmares and Zumbi: a maroon state, colonial war and Afro-Brazilian memory"
   },
   "palmaria-dulse-red-seaweed-shores": {
@@ -236829,15 +236772,12 @@
   },
   "pedestrian-countdown-signals-crossing-speed-older-pedestrians": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/pedestrian-countdown-signals-crossing-speed-older-pedestrians/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-02T02:58:15Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/pedestrian-countdown-signals-crossing-speed-older-pedestrians/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/pedestrian-countdown-signals-crossing-speed-older-pedestrians/"
-   ],
+   "errors": [],
    "fingerprint": "10328bf37f349d3a",
    "published_at": "2026-12-26T20:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Pedestrian countdown signals, crossing speed and older pedestrians at junctions"
   },
   "pedestrian-crossings-history-general-knowledge": {
@@ -255800,15 +255740,12 @@
   },
   "public-piano-station-concourse-performance-permission-audience-sociology": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/public-piano-station-concourse-performance-permission-audience-sociology/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-02T02:58:15Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/public-piano-station-concourse-performance-permission-audience-sociology/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/public-piano-station-concourse-performance-permission-audience-sociology/"
-   ],
+   "errors": [],
    "fingerprint": "d6fbeebc4199417a",
    "published_at": "2026-12-26T20:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Permission to play: the public piano, strangers and audience-making in the station concourse"
   },
   "public-playground-inspection-surfacing-maintenance-child-safety": {
@@ -282181,15 +282118,12 @@
   },
   "schur-colourings-sum-free-census-two-three-colours-weak": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/schur-colourings-sum-free-census-two-three-colours-weak/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-02T02:58:15Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/schur-colourings-sum-free-census-two-three-colours-weak/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/schur-colourings-sum-free-census-two-three-colours-weak/"
-   ],
+   "errors": [],
    "fingerprint": "4755e5985dba3a57",
    "published_at": "2026-12-26T19:51:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sum-free colourings censused: Schur profiles for two and three colours, classical and weak"
   },
   "schurman-learned-women-education-languages": {
@@ -285131,15 +285065,12 @@
   },
   "seed-library-envelope-borrowing-return-germination-trust-sociology": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/seed-library-envelope-borrowing-return-germination-trust-sociology/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-02T02:58:15Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/seed-library-envelope-borrowing-return-germination-trust-sociology/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/seed-library-envelope-borrowing-return-germination-trust-sociology/"
-   ],
+   "errors": [],
    "fingerprint": "4a0b935f889675b5",
    "published_at": "2026-12-26T20:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The envelope that must come back: seed libraries, slow reciprocity and trust across seasons"
   },
   "seed-library-exchange-envelopes-and-the-provenance-notes-gardeners-trust": {
@@ -302788,15 +302719,12 @@
   },
   "stair-handrails-lighting-step-edges-falls-homes": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/stair-handrails-lighting-step-edges-falls-homes/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-02T02:58:15Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/stair-handrails-lighting-step-edges-falls-homes/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/stair-handrails-lighting-step-edges-falls-homes/"
-   ],
+   "errors": [],
    "fingerprint": "a78306f9fe5ca849",
    "published_at": "2026-12-26T20:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Stair handrails, lighting and step edges: reducing falls in the home"
   },
   "staircase-nim-odd-steps-cold-positions-winning-moves-census": {
@@ -316166,15 +316094,12 @@
   },
   "terraforming-mars-planetary-protection-preservation-stewardship-philosophy": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/terraforming-mars-planetary-protection-preservation-stewardship-philosophy/",
-   "checked_at": "2026-12-31T11:23:12Z",
+   "checked_at": "2027-01-02T02:58:15Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/terraforming-mars-planetary-protection-preservation-stewardship-philosophy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/terraforming-mars-planetary-protection-preservation-stewardship-philosophy/"
-   ],
+   "errors": [],
    "fingerprint": "434cd819d98d5d60",
    "published_at": "2026-12-26T20:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Terraforming Mars: planetary protection, preservation, and stewardship"
   },
   "terraria-digging-building-and-fighting-bosses-that-transform-the-world-state": {
